@@ -33,9 +33,9 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Do you like watching movies? If your answer is yes, here are some movies for you to enjoy in cinemas after a long week's learning at school.",
         "**Paddington in Peru** — Comedy, cartoon, family\nEnglish / 106 minutes\nTicket: 40.9 yuan (Wanda Cinema), 45 yuan (CGV Cinema)\nIn the movie, the kind and polite bear begins his new journey in Peru. It is a fun movie for the whole family to enjoy and will surely make you happy and feel warm.",
-        "**Mufasa· The Lion King** — Action, drama, musical\nEnglish / 119 minutes\nTicket: 40.9 yuan (Wanda Cinema), 39.9 yuan (Hollywood Cinema)\nThe story happens before the events of the \"Lion King\" (1994). It shows how Mufasa becomes the king after overcoming different kinds of challenges. It's very exciting.",
+        "**Mufasa: The Lion King** — Action, drama, musical\nEnglish / 119 minutes\nTicket: 40.9 yuan (Wanda Cinema), 39.9 yuan (Hollywood Cinema)\nThe story happens before the events of the \"Lion King\" (1994). It shows how Mufasa becomes the king after overcoming different kinds of challenges. It's very exciting.",
         "**Big World** — Family, drama\nChinese / 131 minutes\nTicket: 37.9 yuan (Oscar Cinema), 53 yuan (CGV IMAX Cinema)\nIt tells the story of a young man with a serious health problem. He works hard to realize his college dream. People can feel the power of love from it.",
-        "**Detective Conan 7** — Mystery, thriller\nJapanese / 107 minutes\nTicket: 39.9 yuan (Hollywood Cinema), 50 yuan (CGV IMAX Cinema)\nIn the movie, Conan and his friend race against the time to solve the mystery hidden in the ancient city. If you are a fan of Conan, never miss it!"
+        "**Detective Conan 7** — Mystery, thriller\nJapanese / 107 minutes\nTicket: 39.9 yuan (Hollywood Cinema), 50 yuan (CGV IMAX Cinema)\nIn the movie, Conan and his friend race against time to solve the mystery hidden in the ancient city. If you are a fan of Conan, never miss it!"
       ],
       "questions": [
         {
@@ -62,7 +62,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节定位 · 信息归类与去重计数",
-          "analysis": "逐栏核对四部电影的语言信息：《Paddington in Peru》为 **English**，《Mufasa· The Lion King》为 **English**，《Big World》为 **Chinese**，《Detective Conan 7》为 **Japanese**。合并重复的 English 后，共提及英语、汉语、日语 **3 种**语言。官方答案：C。",
+          "analysis": "逐栏核对四部电影的语言信息：《Paddington in Peru》为 **English**，《Mufasa: The Lion King》为 **English**，《Big World》为 **Chinese**，《Detective Conan 7》为 **Japanese**。合并重复的 English 后，共提及英语、汉语、日语 **3 种**语言。官方答案：C。",
           "handout": {
             "core": "English（两部）+ Chinese + Japanese = 3 种语言 → C（Three）。",
             "trap": "切勿数成“四部电影就是四种语言”，前两部都是 English，必须去重！",
@@ -89,7 +89,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "Mufasa· The Lion King"
+              "text": "Mufasa: The Lion King"
             },
             {
               "key": "C",
@@ -113,7 +113,7 @@ window.JINAN_PAPERS.push({
               "polite adj. 有礼貌的"
             ]
           },
-          "stemZh": "如果你想看一部能让你开怀大笑的英语电影，可以选择哪一部？",
+          "stemZh": "如果你想看一部能让你笑出来的英语电影，可以选择哪一部？",
           "optionsZh": {
             "A": "《帕丁顿熊在秘鲁》",
             "B": "《木法沙：狮子王》",
@@ -154,7 +154,7 @@ window.JINAN_PAPERS.push({
               "ticket n. 票；门票"
             ]
           },
-          "stemZh": "如果你和父母一起去 CGV IMAX 影院看《小小的我》，应该付多少钱？",
+          "stemZh": "如果你和父母一起去 CGV IMAX 影城看《小小的我》，应该付多少钱？",
           "optionsZh": {
             "A": "119.7 元。",
             "B": "159 元。",
@@ -172,7 +172,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "Mufasa· The Lion King first came out in 1994 in China."
+              "text": "Mufasa: The Lion King first came out in 1994 in China."
             },
             {
               "key": "C",
@@ -186,7 +186,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "细节辨析 · 逐项比对排除法",
-          "analysis": "逐项核对原文：① A 错：《Paddington in Peru》片长 106 分钟，最短而非最长（最长为《Big World》131 分钟）；② B 错：原文说《Mufasa· The Lion King》的故事发生在 1994 年版《狮子王》事件之前，并非该片 1994 年在中国上映；③ C 错：《Big World》男主角有严重健康问题（with a serious health problem），并非 very healthy；④ D 对：《Detective Conan 7》票价明确写有 **39.9 yuan (Hollywood Cinema)**，可见可在好莱坞影院观看。官方答案：D。",
+          "analysis": "逐项核对原文：① A 错：《Paddington in Peru》片长 106 分钟，最短而非最长（最长为《Big World》131 分钟）；② B 错：原文说《Mufasa: The Lion King》的故事发生在 1994 年版《狮子王》事件之前，并非该片 1994 年在中国上映；③ C 错：《Big World》男主角有严重健康问题（with a serious health problem），并非 very healthy；④ D 对：《Detective Conan 7》票价明确写有 **39.9 yuan (Hollywood Cinema)**，可见可在好莱坞影院观看。官方答案：D。",
           "handout": {
             "core": "Detective Conan 7 → Ticket: 39.9 yuan (Hollywood Cinema) → D 项完全属实。",
             "trap": "B 项将“前传背景（1994 年《狮子王》之前）”偷换为“1994 年在中国首映”，审题务必看清 before the events of。",
@@ -200,8 +200,8 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "《帕丁顿熊在秘鲁》的片长最长。",
             "B": "《木法沙：狮子王》1994 年首次在中国上映。",
-            "C": "《小小的我》里的年轻男子非常健康且勤奋。",
-            "D": "你可以在好莱坞影院观看《名侦探柯南7》。"
+            "C": "《小小的我》里的男子非常健康且勤奋。",
+            "D": "你可以在好莱坞影城观看《名侦探柯南7》。"
           }
         },
         {
@@ -263,7 +263,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "If your answer is yes, here are some movies for you to enjoy in cinemas after a long week's learning at school.",
-          "zh": "如果你的回答是肯定的，这里有一些电影供你在学校学习了一整周后去电影院欣赏。",
+          "zh": "如果你的回答是肯定的，这里有一些电影供你在学校学习了漫长的一周后去电影院欣赏。",
           "words": [
             {
               "w": "cinema",
@@ -355,7 +355,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Mufasa· The Lion King — Action, drama, musical",
+          "en": "Mufasa: The Lion King — Action, drama, musical",
           "zh": "《木法沙：狮子王》—— 动作、剧情、音乐剧",
           "words": [
             {
@@ -420,7 +420,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It's very exciting.",
-          "zh": "这部电影非常精彩刺激。",
+          "zh": "这部电影非常刺激。",
           "words": [
             {
               "w": "exciting",
@@ -526,7 +526,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "In the movie, Conan and his friend race against the time to solve the mystery hidden in the ancient city.",
+          "en": "In the movie, Conan and his friend race against time to solve the mystery hidden in the ancient city.",
           "zh": "在电影中，柯南和他的朋友争分夺秒，解开隐藏在古城里的谜团。",
           "words": [
             {
@@ -891,7 +891,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "During the day, they felt the sun was too hot, while at night it was very windy and rainy.",
-          "zh": "白天他们觉得太阳太晒，而到了晚上又刮风又下雨。",
+          "zh": "白天他们觉得太阳太晒，而到了晚上风很大，雨也很大。",
           "words": [
             {
               "w": "during",
@@ -937,7 +937,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "With the bananas gone, the three boys tried their best to get whatever they could find.",
-          "zh": "香蕉吃完后，三个男孩竭尽全力寻找一切能找到的东西。",
+          "zh": "香蕉吃完后，三个男孩竭尽全力弄到一切能找到的东西。",
           "words": [
             {
               "w": "gone",
@@ -971,7 +971,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Their biggest meal during the whole time was a bird they caught, as it sat on the side of the boat.",
-          "zh": "整个漂流期间他们最丰盛的一顿饭，是抓住的一只停在船边的海鸟。",
+          "zh": "整个漂流期间他们最丰盛的一顿饭，是他们趁一只鸟停在船边时抓住的那只鸟。",
           "words": [
             {
               "w": "catch",
@@ -1225,7 +1225,7 @@ window.JINAN_PAPERS.push({
               "wildlife n. 野生动物"
             ]
           },
-          "stemZh": "不符合企鹅编织规定的毛衣会被怎么处理？",
+          "stemZh": "不符合企鹅毛衣编织规定的那些毛衣会被怎么处理？",
           "optionsZh": {
             "A": "它们被扔进大海。",
             "B": "它们被出售来为野生动物筹款。",
@@ -1266,7 +1266,7 @@ window.JINAN_PAPERS.push({
               "nature n. 自然"
             ]
           },
-          "stemZh": "我们可能在报纸的哪个版块读到这篇文章？",
+          "stemZh": "我们可以在报纸的哪个版块读到这篇文章？",
           "optionsZh": {
             "A": "体育。",
             "B": "历史。",
@@ -1341,7 +1341,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Many years ago, near Phillip Island in Australia, a big oil spill happened.",
-          "zh": "许多年前，在澳大利亚菲利普岛附近发生了一次严重的石油泄漏事件。",
+          "zh": "许多年前，在澳大利亚菲利普岛附近发生了一次大型石油泄漏事件。",
           "words": [
             {
               "w": "island",
@@ -1358,7 +1358,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "After that, the population of baby penguins became much smaller.",
-          "zh": "那之后，幼年企鹅的数量大幅减少。",
+          "zh": "那之后，企鹅宝宝的数量大幅减少。",
           "words": [
             {
               "w": "population",
@@ -1399,7 +1399,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Their feathers (羽毛), which are very important for keeping them warm and swimming, can be damaged by the oil.",
-          "zh": "它们的羽毛对保暖和游泳都非常重要，而石油会破坏这些羽毛。",
+          "zh": "它们的羽毛对保暖和游泳都非常重要，而石油可能会破坏这些羽毛。",
           "words": [
             {
               "w": "feather",
@@ -1416,7 +1416,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "To help, the Penguin Foundation and Phillip Island Nature Parks asked people who like to make sweaters for the penguins.",
-          "zh": "为了提供帮助，企鹅基金会和菲利普岛自然公园号召喜欢手工的人为企鹅织毛衣。",
+          "zh": "为了提供帮助，企鹅基金会和菲利普岛自然公园请喜欢织毛衣的人为企鹅织毛衣。",
           "words": [
             {
               "w": "foundation",
@@ -1428,7 +1428,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "These sweaters keep the penguins warm and stop them from eating the oil.",
-          "zh": "这些毛衣既能让企鹅保暖，又能防止它们误食石油。",
+          "zh": "这些毛衣既能让企鹅保暖，又能防止它们吃下石油。",
           "words": [
             {
               "w": "stop ... from doing",
@@ -1520,7 +1520,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "The sweaters for the penguins must be made of wool and follow certain rules for knitting (编织).",
-          "zh": "给企鹅穿的毛衣必须用羊毛制成，并遵循一定的编织规范。",
+          "zh": "给企鹅穿的毛衣必须用羊毛制成，并遵循一定的编织规定。",
           "words": [
             {
               "w": "be made of",
@@ -1542,7 +1542,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "If sweaters don't meet these rules, they are transformed (转变) into toy penguins.",
-          "zh": "如果毛衣不符合这些标准，就会被改造成玩具企鹅。",
+          "zh": "如果毛衣不符合这些规定，就会被改造成玩具企鹅。",
           "words": [
             {
               "w": "meet",
@@ -1801,7 +1801,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Birdsong, Natural Soundscapes and Human Happiness",
-          "zh": "鸟鸣、自然声景与人类幸福感",
+          "zh": "鸟鸣、自然声音环境与人类幸福感",
           "words": [
             {
               "w": "birdsong",
@@ -1869,7 +1869,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Our study explores the link between birdsong and people, specifically on English vineyards (葡萄园).",
-          "zh": "我们的研究探索了鸟鸣与人类之间的联系，尤其聚焦于英格兰的葡萄园。",
+          "zh": "我们的研究探索了鸟鸣与人类之间的联系，具体是在英格兰的葡萄园里。",
           "words": [
             {
               "w": "explore",
@@ -1913,7 +1913,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But does the silencing of our soundscapes matter to us?",
-          "zh": "但自然声音环境变得沉寂对我们有影响吗？",
+          "zh": "但我们的声音环境变得沉寂，对我们来说要紧吗？",
           "words": [
             {
               "w": "matter",
@@ -1925,13 +1925,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The short answer is yes.",
-          "zh": "简短的回答是：有影响。",
+          "zh": "简短的回答是：要紧。",
           "words": []
         },
         {
           "para": 3,
           "en": "There is growing evidence about the health benefits of spending time in nature, including reducing risks of heart disease and anxiety.",
-          "zh": "越来越多的证据表明，花时间亲近自然有益健康，包括降低患心脏病和焦虑的风险。",
+          "zh": "越来越多的证据表明，花时间待在大自然中有益健康，包括降低患心脏病和焦虑的风险。",
           "words": [
             {
               "w": "evidence",
@@ -1953,7 +1953,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "So as part of our research, we explored the experience of 186 wine-tour participants across three vineyards with different soundscapes.",
-          "zh": "因此，作为研究的一部分，我们调查了三个不同声景葡萄园中 186 名葡萄酒之旅参与者的体验。",
+          "zh": "因此，作为研究的一部分，我们探究了三座声音环境不同的葡萄园里 186 名葡萄酒之旅参与者的体验。",
           "words": [
             {
               "w": "participant",
@@ -1992,7 +1992,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This was designed to see how participants' contact with nature would be affected by increasing the kinds of birds and songs.",
-          "zh": "这一设计旨在观察增加鸟类种类和鸟鸣声将如何影响参与者与自然的接触。",
+          "zh": "这一设计旨在观察增加鸟和鸟鸣的种类将如何影响参与者与自然的接触。",
           "words": [
             {
               "w": "design",
@@ -2014,7 +2014,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The results were fascinating.",
-          "zh": "结果非常迷人。",
+          "zh": "结果非常吸引人。",
           "words": [
             {
               "w": "fascinating",
@@ -2026,7 +2026,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Visitors who experienced louder and more complex sounds — whether on vineyards with naturally richer soundscapes or on those we had improved — reported enjoying the sounds more.",
-          "zh": "无论是身处原本声景就更丰富的葡萄园，还是在我们改善过的葡萄园，体验到更响亮、更复杂声音的游客都表示更喜欢这些声音。",
+          "zh": "无论是身处天然声音环境就更丰富的葡萄园，还是在我们改善过的葡萄园，体验到更响亮、更复杂声音的游客都表示更喜欢这些声音。",
           "words": [
             {
               "w": "whether ... or ...",
@@ -2094,7 +2094,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "So, we hope businesses and people will be inspired to invest (投资) in protection and promote connection with nature.",
-          "zh": "因此，我们希望企业和个人都能受到启发，投入自然保护并促进人与自然的联系。",
+          "zh": "因此，我们希望企业和个人都能受到启发，投资于保护工作，并促进人与自然的联系。",
           "words": [
             {
               "w": "inspire",
@@ -2126,7 +2126,7 @@ window.JINAN_PAPERS.push({
         "For a moment, I'm surprised. I look at the one-meter-tall machine, and it looks back at me. I've never met a robot before!",
         "Temi says its job is to help humans. ___41___ They check on patients, bring items to customers, and do some other things.",
         "While Temi has taken on many human jobs, you'd never mistake it for a person. The robot has a screen for a \"face\". Its \"body\" looks like a vacuum (真空吸尘器).",
-        "___42___ These products of technology are at the center of a debate: Should they be made to look like humans or just like what they are machines?",
+        "___42___ These products of technology are at the center of a debate: Should they be made to look like humans or just like what they are—machines?",
         "Robots are playing a bigger role in our lives. In some countries, robots have been amusing kids and helping the elderly. Some experts say robots will be better at such jobs if they look like humans. ___43___",
         "\"Humanizing the machines can turn cold technology into something that speaks to the human heart,\" said roboticist (机器人专家) David Hanson. Hanson is the creator of Sophia, one of the most human-like robots ever built.",
         "___44___ Just look at popular fictional robots like WALL-E. They don't look like us at all.",
@@ -2148,7 +2148,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "Research has shown that people feel closer to human-like robots.",
-          "zh": "研究表明，人们对类人机器人更有亲近感。"
+          "zh": "研究表明，人们对类人机器人感到更亲近。"
         },
         {
           "key": "D",
@@ -2168,7 +2168,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "But other experts say robots don't need to appear human for us to connect with them.",
-          "zh": "但另一些专家说，机器人不必看起来像人，我们也能与它们建立情感连接。"
+          "zh": "但另一些专家说，机器人不必看起来像人，我们也能与它们建立联系。"
         }
       ],
       "questions": [
@@ -2195,7 +2195,7 @@ window.JINAN_PAPERS.push({
           "answer": "E",
           "score": 2,
           "knowledgePoint": "七选五 · 转折过渡与全文辩题引出",
-          "analysis": "上一段强调 Temi 虽然承担人类工作但外形完全不像人（屏幕当脸、机身像吸尘器）；本空后句说“These products of technology are at the center of a debate: Should they be made to look like humans or just like what they are machines?”。因此本空需要通过转折引出“另一类——被设计得尽可能像人类的机器人”，从而与 Temi 形成对照、引出辩论焦点，精准对应 E 项。官方答案：E。",
+          "analysis": "上一段强调 Temi 虽然承担人类工作但外形完全不像人（屏幕当脸、机身像吸尘器）；本空后句说“These products of technology are at the center of a debate: Should they be made to look like humans or just like what they are—machines?”。因此本空需要通过转折引出“另一类——被设计得尽可能像人类的机器人”，从而与 Temi 形成对照、引出辩论焦点，精准对应 E 项。官方答案：E。",
           "handout": {
             "core": "上段 Temi 不像人 + However 形成对比 → some robots are designed to look as human as possible → 引出“该像人还是像机器”的辩论（E）。",
             "trap": "注意不要误选 F，此处是在引出“类人机器人”这一辩论对象，尚未评价人们是否满意。",
@@ -2457,7 +2457,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "These products of technology are at the center of a debate: Should they be made to look like humans or just like what they are machines?",
+          "en": "These products of technology are at the center of a debate: Should they be made to look like humans or just like what they are—machines?",
           "zh": "这些科技产品正处于一场辩论的中心：它们应该被造成像人类，还是就像它们本来的样子——机器？",
           "words": [
             {
@@ -2475,7 +2475,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Robots are playing a bigger role in our lives.",
-          "zh": "机器人正在我们的生活中扮演越来越重要的角色。",
+          "zh": "机器人正在我们的生活中扮演更重要的角色。",
           "words": [
             {
               "w": "play a role in",
@@ -2550,7 +2550,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Hanson is the creator of Sophia, one of the most human-like robots ever built.",
-          "zh": "汉森是索菲亚的创造者，她是有史以来制造出的最像人类的机器人之一。",
+          "zh": "汉森是索菲亚的创造者，索菲亚是有史以来制造出的最像人类的机器人之一。",
           "words": [
             {
               "w": "creator",
@@ -2562,7 +2562,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "[[44|But other experts say robots don't need to appear human for us to connect with them.]]",
-          "zh": "但另一些专家说，机器人不必看起来像人，我们也能与它们建立情感连接。",
+          "zh": "但另一些专家说，机器人不必看起来像人，我们也能与它们建立联系。",
           "words": [
             {
               "w": "appear",
@@ -2579,7 +2579,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Just look at popular fictional robots like WALL-E.",
-          "zh": "只要看看像《瓦力》这样受欢迎的虚构机器人就知道了。",
+          "zh": "只要看看像瓦力这样受欢迎的虚构机器人就知道了。",
           "words": [
             {
               "w": "fictional",
@@ -2603,7 +2603,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "Plus, human-like robots have disadvantages, these experts say.",
-          "zh": "此外，这些专家还指出，类人机器人存在不少缺点。",
+          "zh": "此外，这些专家还指出，类人机器人有缺点。",
           "words": [
             {
               "w": "plus",
@@ -2689,19 +2689,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "What's more, the human body is not the best design for many of the jobs we want robots to do.",
-          "zh": "更重要的是，对于我们希望机器人完成的许多工作来说，人体并不是最佳设计。",
+          "zh": "此外，对于我们希望机器人完成的许多工作来说，人体并不是最佳设计。",
           "words": [
             {
               "w": "what's more",
               "pos": "phr.",
-              "zh": "更重要的是；此外"
+              "zh": "此外；而且"
             }
           ]
         },
         {
           "para": 10,
           "en": "Just think of small, smooth robot vacuums.",
-          "zh": "想想小巧光滑的扫地机器人吧。",
+          "zh": "只要想想小巧光滑的扫地机器人吧。",
           "words": [
             {
               "w": "smooth",
@@ -2749,7 +2749,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-dialogue",
-      "title": "第三部分 语言运用 · 第一节 补全对话（校园二手书义卖活动与志愿协助）",
+      "title": "第三部分 语言运用 · 第一节 补全对话（校园二手书售卖活动与志愿协助）",
       "subtitle": "共5小题，每小题1分，满分5分",
       "type": "mcq",
       "passageTitle": "Completing the Dialogue · School Used Book Sale",
@@ -2844,7 +2844,7 @@ window.JINAN_PAPERS.push({
           },
           "optionsZh": {
             "A": "我很乐意。",
-            "B": "不完全是。",
+            "B": "不太想。",
             "C": "也许下次吧。",
             "D": "谢谢你。"
           }
@@ -2976,19 +2976,19 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "School Used Book Sale",
-          "zh": "校园二手书义卖",
+          "zh": "校园二手书售卖活动",
           "words": [
             {
               "w": "used book sale",
               "pos": "phr.",
-              "zh": "二手书义卖"
+              "zh": "二手书售卖活动"
             }
           ]
         },
         {
           "para": 1,
           "en": "A: Hi, Linda! Do you know our school is having a used book sale tomorrow?",
-          "zh": "A：嗨，琳达！你知道我们学校明天有一场二手书义卖吗？",
+          "zh": "A：嗨，琳达！你知道我们学校明天有一场二手书售卖活动吗？",
           "words": [
             {
               "w": "used",
@@ -2998,7 +2998,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "sale",
               "pos": "n.",
-              "zh": "义卖；特价销售"
+              "zh": "售卖活动；出售"
             }
           ]
         },
@@ -3069,7 +3069,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "A: Yes! We need volunteers to help to organize the book sale.",
-          "zh": "A：需要！我们需要志愿者来帮忙组织这次书展义卖。",
+          "zh": "A：需要！我们需要志愿者来帮忙组织这次图书售卖活动。",
           "words": [
             {
               "w": "volunteer",
@@ -3104,7 +3104,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "B: OK. How long will the sale last?",
-          "zh": "B：好的。义卖会持续多久？",
+          "zh": "B：好的。售卖活动会持续多久？",
           "words": [
             {
               "w": "last",
@@ -3148,7 +3148,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Wang Xingxing, a young man from Ningbo, always believes technology could change lives, and his love ___51___ robotics has never gone away.",
         "At 18, he ___52___ an old bicycle motor into his first robot arm. His dormitory became a mini workshop. Friends often found him ___53___ through junkyards, collecting electronics that were thrown away. \"These parts still have ___54___,\" he thought. Teachers doubted his ability ___55___ he showed a robot that could sort recyclables.",
-        "In 2018, Wang faced his biggest ___56___ — creating a low cost robotic guide dog. For months, he ___57___ late into the night, testing sensors. One rainy evening, his robotic guide dog finally ___58___ to recognize (辨识出) roadside. \"That moment made all the ___59___ meaningful,\" he recalled.",
+        "In 2018, Wang faced his biggest ___56___ — creating a low cost robotic guide dog. For months, he ___57___ late into the night, testing sensors. One rainy evening, his robotic guide dog finally ___58___ to recognize (辨识出) the roadside. \"That moment made all the ___59___ meaningful,\" he recalled.",
         "When a technology company offered to buy his design, Wang refused. ___60___, he set up a startup to keep prices affordable. \"Robots should serve ___61___, not just laboratories,\" Wang said.",
         "Now, ___62___ robots help communities in nursing homes and schools. At a recent technology exhibition, a child hugged his creation, ___63___, \"This robot is my friend!\" Seeing this, Wang ___64___ — his childhood dream of blending technology with kindness had ___65___."
       ],
@@ -3843,7 +3843,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Friends often found him [[53|digging]] through junkyards, collecting electronics that were thrown away.",
-          "zh": "朋友们常常发现他在废品场里翻找，收集别人扔掉的电子零件。",
+          "zh": "朋友们常常发现他在废品场里翻找，收集别人扔掉的电子产品。",
           "words": [
             {
               "w": "dig through",
@@ -3916,7 +3916,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "For months, he [[57|studied]] late into the night, testing sensors.",
-          "zh": "连续几个月，他一直钻研到深夜，反复测试传感器。",
+          "zh": "连续几个月，他一直钻研到深夜，测试传感器。",
           "words": [
             {
               "w": "late into the night",
@@ -3932,8 +3932,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "One rainy evening, his robotic guide dog finally [[58|managed]] to recognize (辨识出) roadside.",
-          "zh": "在一个雨夜，他的机器导盲犬终于成功辨识出了路边环境。",
+          "en": "One rainy evening, his robotic guide dog finally [[58|managed]] to recognize (辨识出) the roadside.",
+          "zh": "在一个雨夜，他的机器导盲犬终于成功辨识出了路边。",
           "words": [
             {
               "w": "manage to do",
@@ -4067,7 +4067,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Seeing this, Wang [[64|smiled]] — his childhood dream of blending technology with kindness had [[65|come true]].",
-          "zh": "看到这一幕，王兴兴笑了——他童年时将科技与善意融合的梦想已经实现了。",
+          "zh": "看到这一幕，王兴兴微笑了——他童年时将科技与善意融合的梦想已经实现了。",
           "words": [
             {
               "w": "blend ... with ...",
@@ -4095,17 +4095,17 @@ window.JINAN_PAPERS.push({
       "type": "fill",
       "passageTitle": "An Unexpected Birthday Guest: A Bear in the Living Room",
       "passage": [
-        "A British family was going to have a birthday party for their child. Before guests' arriving, a bear landed in the middle of the living room (66) ______ a window on the top. The bear was about 180 pounds.",
+        "A British family was going to have a birthday party for their child. Before the guests arrived, a bear landed in the middle of the living room (66) ______ a window on the top. The bear was about 180 pounds.",
         "\"I was in the room, and I (67) ______ (hear) this sound,\" Glenn Merrill, the father, said. \"And the next thing you know, this bear was like 1.5 (68) ______ (metre) away from me!\"",
         "The father ran into the next room and closed the door, locking the bear in the living room. The bear seemed to be quite happy staying in the living room, as it ate the (69) ______ (child) birthday cakes.",
         "The father told that to the mother. \"You (70) ______ (kid) me,\" said the mother, Alicia Bishop. (71) ______ when she saw the bear, she was so scared that she could say nothing. Later they were able to quickly open a door in the living room that led to the backyard. (72) ______ (them) shouted and scared the bear outside.",
-        "The heavy bear quickly regretted leaving. It went back to the window and looked at the left cakes. It seemed to say \"I want (73) ______ (many) cakes.\"",
+        "The heavy bear quickly regretted leaving. It went back to the window and looked at the cakes left. It seemed to say \"I want (73) ______ (many) cakes.\"",
         "Bishop called 911 and Merrill used a stick (74) ______ (scare) the bear away. When officers arrived, they killed the animal in the nearby house because it was (75) ______ (danger) to the family."
       ],
       "questions": [
         {
           "id": "66",
-          "stem": "Before guests' arriving, a bear landed in the middle of the living room ______ a window on the top.",
+          "stem": "Before the guests arrived, a bear landed in the middle of the living room ______ a window on the top.",
           "answer": "through",
           "accept": [
             "through"
@@ -4121,7 +4121,7 @@ window.JINAN_PAPERS.push({
               "through prep. 穿过"
             ]
           },
-          "stemZh": "在客人到达之前，一只熊______顶部的窗户掉到了客厅中央。"
+          "stemZh": "在客人到来之前，一只熊______顶部的窗户掉进了客厅中央。"
         },
         {
           "id": "67",
@@ -4140,7 +4140,7 @@ window.JINAN_PAPERS.push({
               "hear v. 听见（过去式 heard）"
             ]
           },
-          "stemZh": "“我当时在房间里，我______ (hear) 这个声音，”父亲格伦·梅里尔说。"
+          "stemZh": "“我当时在房间里，______ (hear) 这个声音，”父亲格伦·梅里尔说。"
         },
         {
           "id": "68",
@@ -4161,7 +4161,7 @@ window.JINAN_PAPERS.push({
               "away from 距离……"
             ]
           },
-          "stemZh": "“紧接着你猜怎么着，这只熊离我就只有 1.5 ______ (metre) 远！”"
+          "stemZh": "“然后一转眼，这只熊离我大概就 1.5 ______ (metre) 远！”"
         },
         {
           "id": "69",
@@ -4282,7 +4282,7 @@ window.JINAN_PAPERS.push({
               "scare ... away 把……吓跑"
             ]
           },
-          "stemZh": "毕晓普拨打了 911，梅里尔用一根棍子______ (scare) 这只熊走开。"
+          "stemZh": "毕晓普拨打了 911，梅里尔用一根棍子把熊______ (scare) 跑了。"
         },
         {
           "id": "75",
@@ -4303,7 +4303,7 @@ window.JINAN_PAPERS.push({
               "dangerous adj. 危险的"
             ]
           },
-          "stemZh": "当警官赶到时，他们在附近的房子里击毙了这只动物，因为它对这家人来说是______ (danger) 的。"
+          "stemZh": "当警官赶到时，他们在附近的房子里杀死了这只动物，因为它对这家人来说是______ (danger) 的。"
         }
       ],
       "translation": [
@@ -4311,7 +4311,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "An Unexpected Birthday Guest: A Bear in the Living Room",
-          "zh": "不速之客：闯入客厅的黑熊",
+          "zh": "意想不到的生日客人：客厅里的一只熊",
           "words": [
             {
               "w": "unexpected",
@@ -4339,7 +4339,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Before guests' arriving, a bear landed in the middle of the living room [[66|through]] a window on the top.",
+          "en": "Before the guests arrived, a bear landed in the middle of the living room [[66|through]] a window on the top.",
           "zh": "在客人到来之前，一只熊穿过顶部的窗户掉进了客厅中央。",
           "words": [
             {
@@ -4386,7 +4386,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"And the next thing you know, this bear was like 1.5 [[68|meters]] away from me!\"",
-          "zh": "“紧接着你猜怎么着，这只熊离我就只有 1.5 米远！”",
+          "zh": "“然后一转眼，这只熊离我大概就 1.5 米远！”",
           "words": [
             {
               "w": "away from",
@@ -4507,7 +4507,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "It went back to the window and looked at the left cakes.",
+          "en": "It went back to the window and looked at the cakes left.",
           "zh": "它又回到窗边，看着剩下的蛋糕。",
           "words": [
             {
@@ -4543,7 +4543,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "When officers arrived, they killed the animal in the nearby house because it was [[75|dangerous]] to the family.",
-          "zh": "当警官赶到时，他们在附近的房子里击毙了这只动物，因为它对这家人来说太危险了。",
+          "zh": "当警官赶到时，他们在附近的房子里杀死了这只动物，因为它对这家人来说是危险的。",
           "words": [
             {
               "w": "officer",
@@ -4777,7 +4777,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "79",
-          "stem": "A: ____________________________________________?\nB: It was produced by Chinese.",
+          "stem": "A: ____________________________________________?\nB: It was produced by the Chinese.",
           "visual": "eng9b_lc_ym1_25_q79",
           "answer": "Who was the kite produced by?",
           "accept": [
@@ -4790,7 +4790,7 @@ window.JINAN_PAPERS.push({
           "knowledgePoint": "情景运用 · 一般过去时的被动语态特殊疑问句（Who was ... produced by?）",
           "analysis": "图中是一只传统的中国沙燕风筝（kite）。答语为被动语态“It **was produced by Chinese.**”（它是由中国人发明/制作出来的），画线对应的核心信息是动作执行者 **Chinese**（人），因此须用疑问词 **Who** 引导一般过去时的被动语态特殊疑问句：**Who was the kite produced by?** 官方答案：Who was the kite produced by?",
           "handout": {
-            "core": "答语 It was produced by Chinese. + 风筝图 → Who was the kite produced by?",
+            "core": "答语 It was produced by the Chinese. + 风筝图 → Who was the kite produced by?",
             "trap": "① 句尾介词 by 千万不能丢；② 问句中要说出具体物品 the kite，不能只写 Who was it produced by?（否则脱离图片信息）；③ produced 用过去分词！",
             "vocab": [
               "produce v. 生产；制作",
@@ -4802,7 +4802,7 @@ window.JINAN_PAPERS.push({
             "en": "Who was the kite produced by?",
             "zh": "这只风筝是由谁制作出来的？",
             "see": "图里画着一只传统的中国沙燕风筝。",
-            "ask": "B 回答 It was produced by Chinese.（它是由中国人制作出来的。）。\n答句用的是过去时的被动语态（was produced by + 人），所以 A 是在问“风筝是由谁制作出来的”，且必须点出图里的物品 the kite。",
+            "ask": "B 回答 It was produced by the Chinese.（它是由中国人制作出来的。）。\n答句用的是过去时的被动语态（was produced by + 人），所以 A 是在问“风筝是由谁制作出来的”，且必须点出图里的物品 the kite。",
             "parts": [
               [
                 "Who",

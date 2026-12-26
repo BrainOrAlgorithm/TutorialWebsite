@@ -397,7 +397,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The bottle couldn't compare with the football.",
-          "zh": "那个旧瓶子根本没法和真正的足球相比。",
+          "zh": "那个瓶子没法和足球相比。",
           "words": [
             {
               "w": "compare with",
@@ -731,14 +731,14 @@ window.JINAN_PAPERS.push({
         "How do you go to school every day? Take a car or go on foot? These ways mean you have to stay on the ground. But what if you could fly? Speeder is a flying motorbike (摩托车). It is the world's first flying motorbike. Do you want to fly it?",
         "**Motorbike flies high in the sky!**\n**Meet Speeder**\n● It doesn't have wheels.\n● It can fly for 10 to 32 minutes each time.\n● It flies at 240 km/h. That's much faster than a car.\n● It can fly more than 4500 meters high.\n● There is a screen on it. Riders find their way by searching the app on the screen.\n⚠ Don't use the phone when riding Speeder!",
         "**Want to ride Speeder?**\nThe rider must\n1. be over 20 years old.\n2. have a pilot's licence (证件).\n3. take the training class and pass the exam.\n4. weigh less than 109 kg. (If someone is too heavy, it will be too hard for Speeder to take off.)",
-        "**More uses of Speeder**\n1. It can take people to the hospital more quickly.\n2. It can moves things more easily than a plane."
+        "**More uses of Speeder**\n1. It can take people to the hospital more quickly.\n2. It can move things more easily than a plane."
       ],
       "translation": [
         {
           "para": 1,
           "heading": true,
           "en": "Meet Speeder",
-          "zh": "认识“飞速者”飞行摩托车",
+          "zh": "认识“飞速者”（Speeder）",
           "words": []
         },
         {
@@ -900,7 +900,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "1. be over 20 years old.",
-          "zh": "1. 年满 20 周岁以上。",
+          "zh": "1. 超过 20 岁。",
           "words": []
         },
         {
@@ -960,12 +960,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "1. It can take people to the hospital more quickly.",
-          "zh": "1. 它可以更快地将病人送往医院。",
+          "zh": "1. 它可以更快地把人送往医院。",
           "words": []
         },
         {
           "para": 4,
-          "en": "2. It can moves things more easily than a plane.",
+          "en": "2. It can move things more easily than a plane.",
           "zh": "2. 它可以比飞机更轻松地运送物品。",
           "words": []
         }
@@ -1193,7 +1193,7 @@ window.JINAN_PAPERS.push({
         "In 2000, the orchestra was set up. It has reproduced (复制) more than 1000 ancient Chinese musical instruments (乐器) since its start. And it has discovered and performed nearly 200 ancient Chinese songs.",
         "With instruments and scores (乐谱), most orchestras can perform at any time. However, this orchestra has to make its own instruments first, because the ancient instruments they need are cultural treasures and cannot be used. Yuan Jiayin, a musician of the orchestra, often plays an ancient Chinese traditional song with Se—an ancient traditional Chinese musical instrument. There are fewer records about Se for it has long been lost in China. People have more questions about the authenticity (真实性) of the instrument. \"We try to explain everything about Se. We also explain how we restore and recreate this instrument,\" Yuan said.",
         "Including performing ancient Chinese music, Huaxia Ancient Music Orchestra is also trying other new kinds of music styles. For example, by playing pop music and classical music with some ancient instruments, it tries to <u>combine</u> the ancient with the modern, as well as the Chinese with the Western. It seems to have a magic power to give new life to the old musical instruments.",
-        "The orchestra performs twice a day and three times on weekends at the Henan Museum. It plays to a full house almost every time. \"If we want to make culture stay alive, we must do something about promotion (推广),\" said HuoKun, head of the orchestra, \"We want visitors to learn culture through not only eyes, but also ears.\""
+        "The orchestra performs twice a day and three times on weekends at the Henan Museum. It plays to a full house almost every time. \"If we want to make culture stay alive, we must do something about promotion (推广),\" said Huo Kun, head of the orchestra, \"We want visitors to learn culture through not only eyes, but also ears.\""
       ],
       "translation": [
         {
@@ -1381,7 +1381,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It seems to have a magic power to give new life to the old musical instruments.",
-          "zh": "这似乎拥有一种神奇的力量，赋予古老乐器新的生命。",
+          "zh": "它似乎拥有一种神奇的力量，赋予古老乐器新的生命。",
           "words": [
             {
               "w": "give new life to",
@@ -1410,7 +1410,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"If we want to make culture stay alive, we must do something about promotion (推广),\" said HuoKun, head of the orchestra, \"We want visitors to learn culture through not only eyes, but also ears.\"",
+          "en": "\"If we want to make culture stay alive, we must do something about promotion (推广),\" said Huo Kun, head of the orchestra, \"We want visitors to learn culture through not only eyes, but also ears.\"",
           "zh": "“如果我们想让文化保持鲜活，就必须在推广方面下功夫，”乐团团长霍锟说，“我们希望游客不仅用眼睛，也用耳朵去学习文化。”",
           "words": [
             {
@@ -1512,7 +1512,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "作者为什么在第 2 段举存钱的例子？",
           "optionsZh": {
-            "A": "为了告诉我们进步和提升能带来快乐。",
+            "A": "为了告诉我们提升能带来幸福。",
             "B": "为了说明存钱的重要性。",
             "C": "为了让我们知道目标能带来满足感。",
             "D": "为了要求我们花更多时间做小事。"
@@ -1721,7 +1721,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They found that satisfaction is not from big wins, but from the progress in meaningful work.",
-          "zh": "他们发现，满足感并非来自巨大的胜利，而是来自有意义的工作中的点滴进步。",
+          "zh": "他们发现，满足感并非来自巨大的胜利，而是来自有意义的工作中的进步。",
           "words": [
             {
               "w": "satisfaction",
@@ -1733,7 +1733,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Other researchers have found that progress always beats achievement when it comes to happiness.",
-          "zh": "其他研究人员也发现，就幸福感而言，进步总是胜过成就。",
+          "zh": "其他研究人员发现，就幸福感而言，进步总是胜过成就。",
           "words": [
             {
               "w": "beat",
@@ -1750,7 +1750,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It seems that humans are often excited about improvement.",
-          "zh": "人类似乎常常为自身的提升而感到兴奋。",
+          "zh": "人类似乎常常为提升而感到兴奋。",
           "words": [
             {
               "w": "improvement",
@@ -1815,7 +1815,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"Worse than feeling nothing, you might have a little depression (沮丧) in the days after a big achievement like winning a prize.\"",
-          "zh": "“比毫无感觉更糟的是，在赢得大奖这类重大成就之后的几天里，你甚至可能会感到一丝沮丧。”",
+          "zh": "“比毫无感觉更糟的是，在获奖这类重大成就之后的几天里，你甚至可能会感到一丝沮丧。”",
           "words": [
             {
               "w": "depression",
@@ -1884,7 +1884,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This <u>shift</u> leads to a more positive (积极的) view on life and can finally lead to greater happiness.",
-          "zh": "这种转变会带来更加积极的人生观，并最终带来更大的幸福。",
+          "zh": "这种转变会带来更加积极的人生观，并最终能够带来更大的幸福。",
           "words": [
             {
               "w": "shift",
@@ -1907,7 +1907,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "So, next time you find yourself focusing on the end goal, remember that true happiness lies in the progress you make along the way.",
-          "zh": "所以，下次当你发现自己只盯着最终目标时，请记住：真正的幸福蕴含在你一路走来取得的进步之中。",
+          "zh": "所以，下次当你发现自己专注于最终目标时，请记住：真正的幸福蕴含在你一路走来取得的进步之中。",
           "words": [
             {
               "w": "lie in",
@@ -1991,10 +1991,10 @@ window.JINAN_PAPERS.push({
           "stem": "请选择填入第 42 空的最佳选项：",
           "answer": "E",
           "score": 2,
-          "knowledgePoint": "七选五 · 细节流程衔接（revolvable arrow → turn the arrow → pointed by the arrow）",
+          "knowledgePoint": "七选五 · 细节流程衔接（revolvable arrow → turn the arrow → pointed to by the arrow）",
           "analysis": "第 3 段描述转盘选图案的流程：空前介绍木盘上装有可旋转箭头（a revolvable **arrow**），盘面画有龙、鸟、花等图案；空后说“The picture pointed by **the arrow** is the one the painters will make.”（箭头指到的图案就是艺人要画的）。中间缺少“转动箭头等待停下”的动作，E 项“After paying, people **turn the arrow** and wait until it stops.”完整补足这一环节。官方答案：E。",
           "handout": {
-            "core": "空前 revolvable arrow → 空处 turn the arrow and wait until it stops → 空后 pointed by the arrow（选 E）。",
+            "core": "空前 revolvable arrow → 空处 turn the arrow and wait until it stops → 空后 pointed to by the arrow（选 E）。",
             "trap": "抓住关键词 arrow 沿动作顺序衔接即可快速锁定 E。",
             "vocab": [
               "revolvable arrow 可旋转箭头",
@@ -2055,9 +2055,9 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "Have you ever tasted a kind of snack, which is also of the traditional Chinese of forms of art—sugar painting.",
+        "Have you ever tasted a kind of snack, which is also one of the traditional Chinese forms of art—sugar painting.",
         "Sugar painting started from the Ming Dynasty and became popular in the Qing Dynasty. At that time, many people made a living through sugar painting, setting up stalls (货摊) in crowded streets, in front of theaters and busy public places. ___41___",
-        "The sugar painters usually sit before a wooden table. On the side, there is a wooden plate with a revolvable arrow (可旋转箭头) on it. The plate is painted with different pictures such as a dragon, a bird, a flower and so on. ___42___ The picture pointed by the arrow is the one the painters will make.",
+        "The sugar painters usually sit before a wooden table. On the side, there is a wooden plate with a revolvable arrow (可旋转箭头) on it. The plate is painted with different pictures such as a dragon, a bird, a flower and so on. ___42___ The picture pointed to by the arrow is the one the painters will make.",
         "___43___ The sugar painters use syrup (糖浆) as the material, a spoon as the \"paintbrush\", and a smooth slab (台面) as the \"paper\". ___44___ Since the syrup may become solid (固体的) if it cools, the painters have to make the work very quickly. They move the spoon full of the syrup up and down, left and right. Soon a sugar painting of an animal, a flower or a bike is done.",
         "___45___ However, some of them still continue to keep this art. They make their efforts to hold different activities such as offering classes and giving speeches. Now, sugar painting has already been listed as National Non-Material Culture Heritage."
       ],
@@ -2066,13 +2066,13 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Sugar Painting",
-          "zh": "传统艺术——糖画",
+          "zh": "糖画",
           "words": []
         },
         {
           "para": 1,
-          "en": "Have you ever tasted a kind of snack, which is also of the traditional Chinese of forms of art—sugar painting.",
-          "zh": "你曾经品尝过一种既美味又是中国传统艺术形式之一的小吃——糖画吗？",
+          "en": "Have you ever tasted a kind of snack, which is also one of the traditional Chinese forms of art—sugar painting.",
+          "zh": "你曾经品尝过一种小吃吗？它也是中国传统艺术形式之一——糖画。",
           "words": [
             {
               "w": "snack",
@@ -2101,7 +2101,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "At that time, many people made a living through sugar painting, setting up stalls (货摊) in crowded streets, in front of theaters and busy public places.",
-          "zh": "那时，许多人靠画糖画谋生，在热闹的街道、戏院门前和繁忙的公共场所摆起货摊。",
+          "zh": "那时，许多人靠画糖画谋生，在拥挤的街道、戏院门前和繁忙的公共场所摆起货摊。",
           "words": [
             {
               "w": "make a living",
@@ -2169,7 +2169,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The picture pointed by the arrow is the one the painters will make.",
+          "en": "The picture pointed to by the arrow is the one the painters will make.",
           "zh": "箭头指向的图案就是艺人将要制作的糖画。",
           "words": []
         },
@@ -2188,7 +2188,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The sugar painters use syrup (糖浆) as the material, a spoon as the \"paintbrush\", and a smooth slab (台面) as the \"paper\".",
-          "zh": "糖画艺人以糖浆作颜料，以勺子作“画笔”，以光滑的台面作“画纸”。",
+          "zh": "糖画艺人以糖浆作材料，以勺子作“画笔”，以光滑的台面作“画纸”。",
           "words": [
             {
               "w": "syrup",
@@ -2216,7 +2216,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Since the syrup may become solid (固体的) if it cools, the painters have to make the work very quickly.",
-          "zh": "由于糖浆冷却后会变硬成为固体，艺人们必须以极快的速度完成作品。",
+          "zh": "由于糖浆冷却后会变硬成为固体，艺人们必须非常快地完成作品。",
           "words": [
             {
               "w": "solid",
@@ -2228,7 +2228,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "They move the spoon full of the syrup up and down, left and right.",
-          "zh": "他们端着盛满糖浆的勺子上下左右灵活移动。",
+          "zh": "他们端着盛满糖浆的勺子上下左右移动。",
           "words": []
         },
         {
@@ -3211,10 +3211,10 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "A",
           "score": 1,
-          "knowledgePoint": "人称代词辨析 · 紧扣直接引语第一人称视角（I cramp... → me → I'll talk）",
-          "analysis": "本句为马克对吉姆说的话（直接引语）：“It's not your mistake. **I** cramp (绊倒) in **my** leg when **I** was running. Such a thing hardly happens to ___65___. **I**'ll talk with the doctor.”（不是你的错，我跑步时腿抽筋绊倒了，这种事几乎从来没发生在**我**身上，我会去咨询医生）。前后全用第一人称 I / my，且介词 to 后须用宾格 **me**，选 A。官方答案：A。",
+          "knowledgePoint": "人称代词辨析 · 紧扣直接引语第一人称视角（I had a cramp... → me → I'll talk）",
+          "analysis": "本句为马克对吉姆说的话（直接引语）：“It's not your mistake. **I** cramp (绊倒) in **my** leg when **I** was running. Such a thing hardly happens to ___65___. **I**'ll talk with the doctor.”（不是你的错，我跑步时腿抽筋了，这种事几乎从来没发生在**我**身上，我会去咨询医生）。前后全用第一人称 I / my，且介词 to 后须用宾格 **me**，选 A。官方答案：A。",
           "handout": {
-            "core": "直接引语中马克自述：I cramp in my leg... I'll talk with the doctor → 发生在“我”身上（me，选 A）。",
+            "core": "直接引语中马克自述：I had a cramp in my leg... I'll talk with the doctor → 发生在“我”身上（me，选 A）。",
             "trap": "看清引号内的说话人是 Mark，不是第三人称转述，不能误选 him。",
             "vocab": [
               "happen to sb. 发生在某人身上",
@@ -3232,9 +3232,9 @@ window.JINAN_PAPERS.push({
       "passage": [
         "The starter called the runners in the men's 3000 meters to the starting line. As the runners were moving to their marks, the crowd became ___51___. No one spoke. Everyone held their breath. All ___52___ were on two runners: Mark, the favourite for the winner, and a newcomer, Jim.",
         "Mark was very experienced and was thought by many to be the ___53___ 3000 meters runner in the country. Until a few months before, Jim was almost unknown outside his hometown. ___54___ he amazed sports fans by leaving the others far behind him at one race after another. Many people thought Jim would do very well to finish second or maybe third. It was going to be an(a) ___55___ race!",
-        "The starter raised his pistol (发令枪). Bang! The race ___56___. For the first half, Jim ran with Mark in the leading group. At the 1700 metre mark, Jim was in second place about a metre ___57___ Mark. ___58___, the crowds, who were cheering, fell silent again. Mark fell down. He tried to ___59___, but failed (失败). He hurt seriously and had to ___60___ the race.",
+        "The starter raised his pistol (发令枪). Bang! The race ___56___. For the first half, Jim ran with Mark in the leading group. At the 1700 metre mark, Jim was in second place about a metre ___57___ Mark. ___58___, the crowds, who were cheering, fell silent again. Mark fell down. He tried to ___59___, but failed (失败). He was hurt seriously and had to ___60___ the race.",
         "The crowd believed it was Jim who ___61___ Mark and they began to shout at him angrily. Jim looked back, then went on with the race. But the race was over for Jim too, he slowly ___62___ back and finished in seventh place. Jim was very ___63___ by what happened.",
-        "Later, after the judges (裁判) studied the video of the race, they decided that Jim had ___64___ to do with the accident. Jim felt relieved (放松的), but he still worried about Mark so he went to see Mark. \"It's not your mistake. I cramp (绊倒) in my leg when I was running. Such a thing hardly happens to ___65___. I'll talk with the doctor.\" Mark smiled, before Jim said anything.",
+        "Later, after the judges (裁判) studied the video of the race, they decided that Jim had ___64___ to do with the accident. Jim felt relieved (放松的), but he still worried about Mark so he went to see Mark. \"It's not your mistake. I had a cramp (抽筋) in my leg when I was running. Such a thing hardly happens to ___65___. I'll talk with the doctor.\" Mark smiled, before Jim said anything.",
         "The two went on to become good friends and were often seen training together."
       ],
       "translation": [
@@ -3353,13 +3353,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Many people thought Jim would do very well to finish second or maybe third.",
-          "zh": "许多人认为吉姆能拿到第二名甚至第三名就已经非常出色了。",
+          "zh": "许多人认为吉姆能拿到第二名或者也许第三名就已经非常出色了。",
           "words": []
         },
         {
           "para": 2,
           "en": "It was going to be an(a) [[55|exciting]] race!",
-          "zh": "这注定会是一场激动人心的比赛！",
+          "zh": "这将会是一场激动人心的比赛！",
           "words": [
             {
               "w": "exciting",
@@ -3464,7 +3464,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "He hurt seriously and had to [[60|leave]] the race.",
+          "en": "He was hurt seriously and had to [[60|leave]] the race.",
           "zh": "他伤得很重，不得不退出比赛。",
           "words": [
             {
@@ -3569,13 +3569,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "I cramp (绊倒) in my leg when I was running.",
-          "zh": "“我跑步时腿抽筋绊倒了。”",
+          "en": "I had a cramp (抽筋) in my leg when I was running.",
+          "zh": "“我跑步时腿抽筋了。”",
           "words": [
             {
               "w": "cramp",
               "pos": "v.",
-              "zh": "（原卷注：绊倒；本义：抽筋）"
+              "zh": "抽筋；痉挛"
             }
           ]
         },
@@ -3636,7 +3636,7 @@ window.JINAN_PAPERS.push({
               "hall n. 走廊；大厅"
             ]
           },
-          "stemZh": "他______ (clean) 学校走廊已经有 15 年了。"
+          "stemZh": "他已经______ (clean) 学校走廊 15 年了。"
         },
         {
           "id": "67",
@@ -3699,7 +3699,7 @@ window.JINAN_PAPERS.push({
               "sign language 手语"
             ]
           },
-          "stemZh": "那天，当吉姆走进教室时，一群孩子开始用手语唱起《生日快乐》______ (celebrate) 他的生日。"
+          "stemZh": "那天，当吉姆走进一间教室时，一群孩子开始用手语“唱”起《生日快乐》来______ (celebrate) 他的生日。"
         },
         {
           "id": "70",
@@ -3741,7 +3741,7 @@ window.JINAN_PAPERS.push({
               "guide v. 引导；带领"
             ]
           },
-          "stemZh": "吉姆观看时，几位______ (teacher) 带领孩子们完成了整首歌。"
+          "stemZh": "吉姆观看时，几位______ (teacher) 领着孩子们完成了整首歌曲。"
         },
         {
           "id": "72",
@@ -3761,7 +3761,7 @@ window.JINAN_PAPERS.push({
               "child n. 孩子（复数 children）"
             ]
           },
-          "stemZh": "孩子们很开心，甚至还制作了一段生日视频。"
+          "stemZh": "孩子们都______ (be) 很开心，甚至还制作了一段生日视频。"
         },
         {
           "id": "73",
@@ -3781,7 +3781,7 @@ window.JINAN_PAPERS.push({
               "share ... online 在网上分享……"
             ]
           },
-          "stemZh": "学校在网上分享了______生日视频，并且它比学校其他任何视频都更受欢迎。"
+          "stemZh": "学校把______生日视频分享到了网上，它变得比学校其他任何视频都 (74) ______ (popular)。"
         },
         {
           "id": "74",
@@ -3801,7 +3801,7 @@ window.JINAN_PAPERS.push({
               "popular adj. 受欢迎的（比较级 more popular）"
             ]
           },
-          "stemZh": "学校在网上分享了这段生日视频，它变得比学校其他任何视频都______ (popular)。"
+          "stemZh": "学校把 (73) ______ 生日视频分享到了网上，它变得比学校其他任何视频都______ (popular)。"
         },
         {
           "id": "75",
@@ -3822,7 +3822,7 @@ window.JINAN_PAPERS.push({
               "organizer n. 组织者"
             ]
           },
-          "stemZh": "安娜·米勒说：“今天他彻底在______ (we) 脸上绽放了笑容。”"
+          "stemZh": "此次惊喜活动的组织者之一安娜·米勒说：“吉姆非常棒，他总是说我们让他露出了多少笑容，但今天他彻底让______ (we) 脸上绽放了笑容。”"
         }
       ],
       "passage": [
@@ -3970,7 +3970,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "A big smile was on his face.",
-          "zh": "他的脸上绽放出灿烂的笑容。",
+          "zh": "他的脸上露出了大大的笑容。",
           "words": []
         },
         {
@@ -4103,7 +4103,7 @@ window.JINAN_PAPERS.push({
               ]
             ]
           },
-          "stemZh": "A：你在庭院旧货义卖上买了什么？\nB：______。"
+          "stemZh": "A：你在庭院旧货出售会上买了什么？\nB：______。"
         },
         {
           "id": "77",
@@ -4523,7 +4523,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I recommend it because it teaches us how to learn well, get on with others and become better people.",
-          "zh": "我推荐它是因为它教导我们如何学好知识、与他人和睦相处以及成为更优秀的人。",
+          "zh": "我推荐它是因为它教导我们如何学好知识、与他人和睦相处以及成为更好的人。",
           "words": [
             {
               "w": "get on with",
@@ -4806,7 +4806,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "I recommend it because it teaches us how to learn well, get on with others and become better people.",
-            "zh": "我推荐它是因为它教导我们如何学好知识、与他人和睦相处以及成为更优秀的人。",
+            "zh": "我推荐它是因为它教导我们如何学好知识、与他人和睦相处以及成为更好的人。",
             "pattern": "I recommend it because it teaches us how to A, B and C.",
             "note": "用 because 引出理由，并以三个并列动词短语高度凝练《论语》的育人价值。"
           },

@@ -313,7 +313,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "What else to do: Drink more warm water and have enough sleep.",
-          "zh": "其他注意事项：多喝温水并保证充足睡眠。",
+          "zh": "还要做什么：多喝温水并保证充足睡眠。",
           "words": [
             {
               "w": "enough",
@@ -342,7 +342,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "3. Stop taking the medicine if you have a fever or a stomachache.",
-          "zh": "3. 如果出现发烧或胃痛，请立即停止服药。",
+          "zh": "3. 如果出现发烧或胃痛，请停止服药。",
           "words": [
             {
               "w": "fever",
@@ -483,7 +483,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "它已经在全球范围内上映。",
             "B": "它的总票房超过 95.1 亿美元。",
-            "C": "今年春节期间它有 100 亿观影人次。",
+            "C": "今年春节期间它有 100 亿名观众。",
             "D": "它已成为影史上全球动画电影票房冠军。"
           }
         },
@@ -526,7 +526,7 @@ window.JINAN_PAPERS.push({
             "A": "谁创作了《哪吒 2》？",
             "B": "《哪吒 2》为什么如此受欢迎？",
             "C": "《哪吒 2》讲了什么故事？",
-            "D": "《哪吒 2》的制作有多困难？"
+            "D": "《哪吒 2》的制作难在哪里？"
           }
         },
         {
@@ -861,7 +861,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It is expected to continue its success and introduce more people to Chinese culture through animation.",
-          "zh": "人们期待它延续辉煌，并通过动画把中华文化介绍给更多人。",
+          "zh": "人们期待它继续取得成功，并通过动画把中华文化介绍给更多人。",
           "words": [
             {
               "w": "be expected to",
@@ -909,9 +909,9 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "细节理解 · 定位人物最初画石头的目的（do with anxiety following a hurricane）",
-          "analysis": "定位第 2 段首句：“Jen Justiniano began painting rocks as a way to do with anxiety (焦虑) following a hurricane (飓风), posting photos of her creations on Facebook.”。最初（in the first place）她画石头是为了应对飓风后的焦虑情绪，对应 D 项“To get out of after-hurricane anxiety.”。C 项“发照片”是附带动作而非最初目的；A 项“对抗大飓风”曲解了 following a hurricane（在飓风之后）；B 项是后来社群发展起来的效果。官方答案：D。",
+          "analysis": "定位第 2 段首句：“Jen Justiniano began painting rocks as a way to deal with anxiety (焦虑) following a hurricane (飓风), posting photos of her creations on Facebook.”。最初（in the first place）她画石头是为了应对飓风后的焦虑情绪，对应 D 项“To get out of after-hurricane anxiety.”。C 项“发照片”是附带动作而非最初目的；A 项“对抗大飓风”曲解了 following a hurricane（在飓风之后）；B 项是后来社群发展起来的效果。官方答案：D。",
           "handout": {
-            "core": "began painting rocks as a way to do with anxiety following a hurricane → 摆脱飓风后的焦虑（选 D）。",
+            "core": "began painting rocks as a way to deal with anxiety following a hurricane → 摆脱飓风后的焦虑（选 D）。",
             "trap": "注意问题里的 in the first place（最初），以及 following a hurricane 是“飓风过后”，不是“对抗飓风”。",
             "vocab": [
               "in the first place 最初；起初",
@@ -964,7 +964,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "这两位女士为什么创建了 Brevard Rocks FL 群组？",
           "optionsZh": {
             "A": "因为她们想表达自己的善意。",
-            "B": "因为她们想要有所作为。",
+            "B": "因为她们想要带来改变。",
             "C": "因为她们准备变得更出名。",
             "D": "因为她们期待拥有更多粉丝。"
           }
@@ -1089,8 +1089,8 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "这篇文章的最佳标题是什么？",
           "optionsZh": {
-            "A": "通过彩绘彩色石头传递善意",
-            "B": "爱无处不在，温暖处处流淌",
+            "A": "通过画彩色的石头传递善意",
+            "B": "爱无处不在，处处流动",
             "C": "细心彩绘石头，绘就精彩人生",
             "D": "绘制写满故事的彩色石头"
           }
@@ -1098,7 +1098,7 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "What started as a small act of kindness between two women has grown into a successful online community with more than 40,000 members.",
-        "Jen Justiniano began painting rocks as a way to do with anxiety (焦虑) following a hurricane (飓风), posting photos of her creations on Facebook. At the same time, her friend Carrie Cerve was sharing positive messages on the platform, encouraging others to spread kindness.",
+        "Jen Justiniano began painting rocks as a way to deal with anxiety (焦虑) following a hurricane (飓风), posting photos of her creations on Facebook. At the same time, her friend Carrie Cerve was sharing positive messages on the platform, encouraging others to spread kindness.",
         "\"I just felt like today was the day to show some kindness, show some reminders (提醒) that you, as one person, can make a difference,\" Cerve told Florida Today.",
         "Finally, the two women decided to create a private Facebook group called Brevard Rocks FL. To their surprise, within weeks, the group grew to 1,000 members, and today, it has an amazing 41,500 members, with more people joining every day.",
         "The concept (概念) is simple yet powerful: members paint rocks with messages like \"Be kind\", \"Spread kindness\" and \"Love\", and then hide them around the community. Those who find the rocks often feel a strong sense of gratitude (感激), leading them to join the group ______▲______.",
@@ -1111,7 +1111,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Brevard Rocks FL: Painting Kindness",
-          "zh": "布里瓦德彩石群：彩绘善意",
+          "zh": "Brevard Rocks FL（布里瓦德彩石群）：彩绘善意",
           "words": [
             {
               "w": "kindness",
@@ -1139,7 +1139,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Jen Justiniano began painting rocks as a way to do with anxiety (焦虑) following a hurricane (飓风), posting photos of her creations on Facebook.",
+          "en": "Jen Justiniano began painting rocks as a way to deal with anxiety (焦虑) following a hurricane (飓风), posting photos of her creations on Facebook.",
           "zh": "一场飓风过后，Jen Justiniano 开始通过画石头来应对焦虑，并把自己的作品照片发到脸书上。",
           "words": [
             {
@@ -1184,7 +1184,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"I just felt like today was the day to show some kindness, show some reminders (提醒) that you, as one person, can make a difference,\" Cerve told Florida Today.",
-          "zh": "“我只是觉得今天就是表达善意的日子，给出一些小提醒：哪怕你只是一个人，也能带来改变，”Cerve 对《今日佛罗里达》说道。",
+          "zh": "“我只是觉得今天就是表达善意的日子，给出一些提醒：哪怕你只是一个人，也能带来改变，”Cerve 对《今日佛罗里达》说道。",
           "words": [
             {
               "w": "reminder",
@@ -1320,7 +1320,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "\"I burst into tears and knew the rock was meant just for me,\" she said.",
-          "zh": "“我顿时热泪盈眶，感觉这块石头就是专门为我准备的，”她说。",
+          "zh": "“我顿时热泪盈眶，知道这块石头就是专门为我准备的，”她说。",
           "words": [
             {
               "w": "burst into tears",
@@ -1337,7 +1337,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "\"I kept the rock for several years, until I had a friend going through a hard time too.",
-          "zh": "“我把这块石头珍藏了好几年，直到我有一位朋友也正在经历人生低谷。",
+          "zh": "“我把这块石头保存了好几年，直到我有一位朋友也在经历一段艰难的时期。",
           "words": [
             {
               "w": "go through",
@@ -1349,13 +1349,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "I gave her the rock, and she cried with me.\"",
-          "zh": "我把石头送给了她，她和我相拥而泣。”",
+          "zh": "我把石头送给了她，她和我一起哭了。”",
           "words": []
         },
         {
           "para": 8,
           "en": "This growing community shows the power of small acts of kindness.",
-          "zh": "这个不断壮大的社群展现了小小善举的巨大力量。",
+          "zh": "这个不断壮大的社群展现了小小善举的力量。",
           "words": [
             {
               "w": "power",
@@ -1367,7 +1367,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "What started with a few painted rocks has turned into a movement that's lifting spirits and spreading love across Brevard County and beyond.",
-          "zh": "最初几块彩绘石头开启的善举，如今已演变成一场鼓舞人心、在布里瓦德县乃至更远地区传递爱心的暖心行动。",
+          "zh": "最初从几块彩绘石头开始的事，如今已变成一场行动，在布里瓦德县乃至更远的地方鼓舞人心、传播爱。",
           "words": [
             {
               "w": "turn into",
@@ -1461,7 +1461,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "词义猜测 · 依托同位语解释线索（out of breath / heavy breathing）",
-          "analysis": "定位第 4 段画线/加粗词所在句：“While having fun together, they made **panting** sounds, **almost like they were out of breath**, which reminded Winkler of quiet laughter... They believe that laughter come from **heavy breathing** during play.”。紧随其后的 out of breath（上气不接下气）与句末 heavy breathing（急促呼吸）直接点明 panting 意为“气喘吁吁的；喘息的”，与 C 项 breathless（气喘吁吁的；喘不过气来的）意思最接近。D 项 calm-breathing（平静呼吸的）恰恰相反。官方答案：C。",
+          "analysis": "定位第 4 段画线/加粗词所在句：“While having fun together, they made **panting** sounds, **almost like they were out of breath**, which reminded Winkler of quiet laughter... They believe that laughter comes from **heavy breathing** during play.”。紧随其后的 out of breath（上气不接下气）与句末 heavy breathing（急促呼吸）直接点明 panting 意为“气喘吁吁的；喘息的”，与 C 项 breathless（气喘吁吁的；喘不过气来的）意思最接近。D 项 calm-breathing（平静呼吸的）恰恰相反。官方答案：C。",
           "handout": {
             "core": "panting sounds, almost like they were out of breath + heavy breathing → 气喘吁吁的（breathless，选 C）。",
             "trap": "千万别被同句里的 quiet laughter 带偏而误选 B（quiet），解释 panting 的紧邻线索是 out of breath。",
@@ -1539,7 +1539,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "To suggest that human should train animals to laugh while playing."
+              "text": "To suggest that humans should train animals to laugh while playing."
             }
           ],
           "answer": "A",
@@ -1559,7 +1559,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "为了引出未来关于笑声研究的话题。",
             "B": "为了展示动物在玩耍时笑声的功能。",
-            "C": "为了解释大笑是人类归属群体的标志。",
+            "C": "为了解释响亮的笑声是人们属于同一个群体的标志。",
             "D": "为了建议人类应该训练动物在玩耍时发笑。"
           }
         },
@@ -1610,8 +1610,8 @@ window.JINAN_PAPERS.push({
         "People use laughter to communicate with others. It's how we tell friends that we find their jokes funny, or how kids in a park show that they are having fun. Humans laugh to express many kinds of feelings, from happy to sad, from like to hate and so on. But how about animals? Do they also laugh? If they do laugh, is there a connection between animals' laughing and playing?",
         "A study shows that not only humans but also some animals enjoy good laughter. Scientists at the University of California, Los Angeles (UCLA) suggested that a number of animals can laugh. Through their research, they found that 65 kinds or groups of animals laugh while playing. The animals that laugh the most include monkeys, rats and dolphins.",
         "Animal sound sometimes is like a short laughter, but scientists said that not all of these are connected to playing. After all, animals sometimes make sound as if they are laughing but in fact, they are in danger, or perhaps they are using it to fight with animals that may eat them.",
-        "Sasha Winkler, a scientist studying animal behavior, noticed that the small monkeys she worked with liked to play together by catching each other. While having fun together, they made **panting** sounds, almost like they were out of breath, which reminded Winkler of quiet laughter. In that sense, researchers pointed out very interesting ideas of laughter and panting. They believe that laughter come from heavy breathing during play.",
-        "Study suggests that many animals laugh so that their playing partner knows they are having fun. This is important because animal play can sometimes look like fighting. Laughter becomes a way for animals to stop harmful act when communicating with others. Some animals also make a \"play face\" like a smile to show that they are happy and not angry.",
+        "Sasha Winkler, a scientist studying animal behavior, noticed that the small monkeys she worked with liked to play together by catching each other. While having fun together, they made **panting** sounds, almost like they were out of breath, which reminded Winkler of quiet laughter. In that sense, researchers pointed out very interesting ideas of laughter and panting. They believe that laughter comes from heavy breathing during play.",
+        "A study suggests that many animals laugh so that their playing partner knows they are having fun. This is important because animal play can sometimes look like fighting. Laughter becomes a way for animals to stop harmful act when communicating with others. Some animals also make a \"play face\" like a smile to show that they are happy and not angry.",
         "One big difference between human laughter and animal laughter is that humans laugh much more loudly. Most sounds animals make during play are very quiet so they can only be heard by the animal they are playing with. But for humans, loud laughter is a sign that we're part of a group. \"It's really amazing that so many animals have a similar function (功能) of sound during play,\" said Winkler. \"These special parts of animal laughter will also be an important area for future study.\""
       ],
       "translation": [
@@ -1619,7 +1619,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Do Animals Laugh?",
-          "zh": "动物也会笑吗？",
+          "zh": "动物会笑吗？",
           "words": [
             {
               "w": "laughter",
@@ -1848,7 +1848,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "They believe that laughter come from heavy breathing during play.",
+          "en": "They believe that laughter comes from heavy breathing during play.",
           "zh": "他们认为笑声源于玩耍时急促的呼吸。",
           "words": [
             {
@@ -1860,8 +1860,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Study suggests that many animals laugh so that their playing partner knows they are having fun.",
-          "zh": "研究表明，许多动物发笑是为了让玩耍的伙伴知道它们玩得很开心。",
+          "en": "A study suggests that many animals laugh so that their playing partner knows they are having fun.",
+          "zh": "一项研究表明，许多动物发笑是为了让玩耍的伙伴知道它们玩得很开心。",
           "words": [
             {
               "w": "partner",
@@ -1879,7 +1879,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Laughter becomes a way for animals to stop harmful act when communicating with others.",
-          "zh": "笑声成了动物在彼此交流时避免伤害行为的一种方式。",
+          "zh": "笑声成了动物在彼此交流时阻止伤害行为的一种方式。",
           "words": [
             {
               "w": "harmful",
@@ -1896,7 +1896,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Some animals also make a \"play face\" like a smile to show that they are happy and not angry.",
-          "zh": "有些动物还会像微笑一样做出“玩耍表情”，以表明它们很开心而不是生气了。",
+          "zh": "有些动物还会做出像微笑一样的“玩耍表情”，以表明它们很开心，而不是在生气。",
           "words": [
             {
               "w": "smile",
@@ -1943,7 +1943,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "\"It's really amazing that so many animals have a similar function (功能) of sound during play,\" said Winkler.",
-          "zh": "“如此多的动物在玩耍时拥有相似的声音功能，这真是太令人惊奇了，”Winkler 说。",
+          "zh": "“这么多动物在玩耍时发出的声音有着相似的功能，这真是太令人惊奇了，”Winkler 说。",
           "words": [
             {
               "w": "similar",
@@ -2573,7 +2573,7 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "A: Wow, so nice music! Cindy, I didn't know you could play the violin.",
+        "A: Wow, such nice music! Cindy, I didn't know you could play the violin.",
         "B: You didn't?",
         "A: No. ___46___",
         "B: I started to learn the violin when I was 10.",
@@ -2602,7 +2602,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "A: Wow, so nice music! Cindy, I didn't know you could play the violin.",
+          "en": "A: Wow, such nice music! Cindy, I didn't know you could play the violin.",
           "zh": "A：哇，多美妙的音乐啊！Cindy，我以前都不知道你会拉小提琴。",
           "words": [
             {
@@ -2645,7 +2645,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "B: Because of a CD. It was my 10th birthday gift from my uncle. I love the violin music so much and began learning to play the violin.",
-          "zh": "B：因为一张唱片。那是叔叔送给我的十岁生日礼物。我非常喜欢小提琴音乐，于是开始学习拉小提琴。",
+          "zh": "B：因为一张 CD。那是叔叔送给我的十岁生日礼物。我非常喜欢小提琴音乐，于是开始学习拉小提琴。",
           "words": [
             {
               "w": "because of",
@@ -3424,7 +3424,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I approached (接近) cautiously (谨慎地) and touched her shoulder.",
-          "zh": "我小心翼翼地走近她，轻轻碰了碰她的肩膀。",
+          "zh": "我小心翼翼地走近她，碰了碰她的肩膀。",
           "words": [
             {
               "w": "approach",
@@ -3593,7 +3593,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "She was still my mother, but she was something more: a person like me, capable of fear and hurt and [[60|failure]].",
-          "zh": "她依然是我的母亲，但又不止于此：她像我一样是一个普通人，也会害怕、受伤，也会经历失败。",
+          "zh": "她依然是我的母亲，但又不止于此：她是一个像我一样的人，也会害怕、受伤，也会经历失败。",
           "words": [
             {
               "w": "capable of",
@@ -3610,7 +3610,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "I could feel her pain as she must have felt [[61|mine]] on a hundred occasions (场合) when I had found comfort in her arms.",
-          "zh": "我能感受到她的痛苦，正如在无数个我在她怀里寻求安慰的时刻，她一定也曾感受到我的痛苦一样。",
+          "zh": "我能感受到她的痛苦，正如在上百个我在她怀里得到安慰的时刻，她一定也曾感受到我的痛苦一样。",
           "words": [
             {
               "w": "occasion",
@@ -3627,7 +3627,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "A week later, Mother took a job selling dry goods, but the evening practice sessions (时段) on that green typewriter [[62|continued]].",
-          "zh": "一周后，母亲找了一份卖干货的工作，但每晚在那台绿色打字机上的练习时段仍在继续。",
+          "zh": "一周后，母亲找了一份卖布匹和服装的工作，但每晚在那台绿色打字机上的练习时段仍在继续。",
           "words": [
             {
               "w": "session",
@@ -3690,7 +3690,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "The [[63|old]] green typewriter sits in my office now, unrepaired.",
-          "zh": "那台旧的绿色打字机如今静静摆在我的办公室里，一直未曾修理。",
+          "zh": "那台旧的绿色打字机如今摆在我的办公室里，一直未曾修理。",
           "words": [
             {
               "w": "unrepaired",
@@ -3724,7 +3724,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "What keeps in my mind then is not her failure, but her [[65|will]] to go ahead.",
-          "zh": "那时留在我心中的不是她的失败，而是她勇往直前的坚强意志。",
+          "zh": "那时留在我心中的不是她的失败，而是她继续前行的意志。",
           "words": [
             {
               "w": "will",
@@ -3805,7 +3805,7 @@ window.JINAN_PAPERS.push({
               "however adv. 然而；不过"
             ]
           },
-          "stemZh": "______，他去新学校之后情况发生了变化。"
+          "stemZh": "______，他去了新学校之后，情况发生了变化。"
         },
         {
           "id": "69",
@@ -3830,7 +3830,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "70",
-          "stem": "So his dad decided to visit the school and had a talk with him by ______ (he).",
+          "stem": "So his dad decided to visit the school and have a talk with him by ______ (he).",
           "answer": "himself",
           "accept": [
             "himself"
@@ -3846,7 +3846,7 @@ window.JINAN_PAPERS.push({
               "have a talk with sb. 和某人谈一谈"
             ]
           },
-          "stemZh": "于是他爸爸决定去学校，并______ (he) 和他谈一谈。"
+          "stemZh": "于是，他爸爸决定去学校看看，并______ (he) 和他谈一谈。"
         },
         {
           "id": "71",
@@ -3927,7 +3927,7 @@ window.JINAN_PAPERS.push({
               "care about 关心；在意"
             ]
           },
-          "stemZh": "现在男孩知道，世界上有个人______ (deep) 关心着他。"
+          "stemZh": "现在男孩知道，这个世界上有一个人______ (deep) 关心着他。"
         },
         {
           "id": "75",
@@ -3953,11 +3953,11 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "There was a boy who was forced to a boarding school by his parents. Before being sent away, this boy used (66) ______ (be) the best student in his class. He was at the top in every (67) ______ (compete). (68) ______, things changed after he went to the new school. His grades started (69) ______ (drop). He hated being in a group. He was lonely all the time. He felt he was worthless and that no one loved him.",
-        "His parents began to worry about him, but they even did not know what was wrong with him. So his dad decided to visit the school and had a talk with him by (70) ______ (he).",
+        "His parents began to worry about him, but they even did not know what was wrong with him. So his dad decided to visit the school and have a talk with him by (70) ______ (he).",
         "They sat on the bench near the school. The father started asking him questions about his classes, teachers and sports with a smile on his face. After some time his dad said kindly, \"Do you know (71) ______ I am here today, my dear son?\"",
         "The boy answered back quickly, \"To check my grades.\"",
         "\"No, no,\" his dad replied calmly, \"I am here to make you understand that you are (72) ______ (importance) person for me. I want to see you happy. I don't care about grades. I care about you. (73) ______ (something) could be more valuable than your happiness. You are my life!\"",
-        "These words made the boy's eyes filled with tears. He hugged his dad happily. They didn't say anything to each other for a long time.",
+        "These words made the boy's eyes fill with tears. He hugged his dad happily. They didn't say anything to each other for a long time.",
         "Now the boy knew there was someone in the world who cared about him (74) ______ (deep). He (75) ______ (mean) the world to someone. From then on, the boy felt confident in his life again."
       ],
       "translation": [
@@ -4017,7 +4017,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[68|However]], things changed after he went to the new school.",
-          "zh": "然而，他去了新学校之后，一切都变了。",
+          "zh": "然而，他去了新学校之后，情况发生了变化。",
           "words": [
             {
               "w": "however",
@@ -4087,7 +4087,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "So his dad decided to visit the school and had a talk with him by [[70|himself]].",
+          "en": "So his dad decided to visit the school and have a talk with him by [[70|himself]].",
           "zh": "于是，他爸爸决定去学校看看，并亲自和他谈一谈。",
           "words": [
             {
@@ -4200,7 +4200,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "These words made the boy's eyes filled with tears.",
+          "en": "These words made the boy's eyes fill with tears.",
           "zh": "这些话让男孩热泪盈眶。",
           "words": [
             {
@@ -4682,7 +4682,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "With the development of science and society, a new era has come.",
-          "zh": "随着科技与社会的发展，一个新时代已经到来。",
+          "zh": "随着科学与社会的发展，一个新时代已经到来。",
           "words": [
             {
               "w": "development",
@@ -5016,7 +5016,7 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "With the development of science and society, a new era has come.",
-            "zh": "随着科技与社会的发展，一个新时代已经到来。",
+            "zh": "随着科学与社会的发展，一个新时代已经到来。",
             "pattern": "With the development of ..., ...",
             "note": "时代主题、科技生活类作文的通用高分开头句式。"
           },

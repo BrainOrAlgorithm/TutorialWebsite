@@ -83,7 +83,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "22",
           "num": 22,
-          "stem": "Sam went to Hunter Valley with his wife and five-year old son. How much did it cost?",
+          "stem": "Sam went to Hunter Valley with his wife and five-year-old son. How much did it cost?",
           "options": [
             {
               "key": "A",
@@ -446,7 +446,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "We have our own boats, too.",
-          "zh": "我们还有自己的游船。",
+          "zh": "我们还有自己的船。",
           "words": [
             {
               "w": "own",
@@ -779,7 +779,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I was so worried about my book that I ran to the closest office.",
-          "zh": "我太担心我的书会被淋湿，于是跑进了最近的一间办公室。",
+          "zh": "我太担心我的书了，于是跑向了最近的一间办公室。",
           "words": [
             {
               "w": "be worried about",
@@ -867,7 +867,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I'm sorry to say that I have only <u>one</u>,\" he said.",
-          "zh": "很抱歉，我只有一把伞，”他说。",
+          "zh": "很抱歉，我只有一把，”他说。",
           "words": []
         },
         {
@@ -1011,7 +1011,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "做志愿服务能带来什么帮助？",
           "optionsZh": {
             "A": "以同样的方式看待世界。",
-            "B": "清晰地看清世界。",
+            "B": "清楚地看世界。",
             "C": "让一个人的生活一成不变。",
             "D": "让一个人的生活变得更好。"
           }
@@ -1218,7 +1218,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "You see how little things can change a person's life for the better, which makes everyone a better person.\" Mason, a volunteer said.",
-          "zh": "你会看到微小的善举如何让一个人的生活变得更美好，这也让每个人都成为更好的人。”志愿者梅森说道。",
+          "zh": "你会看到小小的事情如何能让一个人的生活变得更好，这也让每个人都成为更好的人。”志愿者梅森说道。",
           "words": [
             {
               "w": "for the better",
@@ -1242,7 +1242,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It is a time to thank volunteers for their achievements.",
-          "zh": "这是向志愿者们所取得成就表达感谢的时刻。",
+          "zh": "这是为志愿者们取得的成就向他们表示感谢的时刻。",
           "words": [
             {
               "w": "achievement",
@@ -1394,7 +1394,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "◇ Work with a <u>veteran</u> volunteer.",
-          "zh": "◇ 与经验丰富的资深志愿者一起工作。",
+          "zh": "◇ 与一位资深的志愿者一起工作。",
           "words": [
             {
               "w": "veteran",
@@ -1508,7 +1508,7 @@ window.JINAN_PAPERS.push({
         "For thousands of years, humans have explored (探索) the Earth. Nowadays, we are exploring space. Astronomers (天文学家) are the modern-day explorers. Now, many astronomers are looking for new planets and new places for humans to live in the future. But where do astronomers start exploring?",
         "First of all, astronomers look for a star. That's because our own Earth moves around a star—the Sun. More importantly, it is neither too far from nor too near to the Sun for heat and light. So when astronomers have found the star, they look at the planets around it. In recent years, astronomers have found nearly 400 new planets with stars. However, many of these planets are either too near to the star or too far away.",
         "However, if the planet is in a good place, astronomers look for three key things: water, air and rock. Water is the most important because all life needs water. Humans can drink it and they can also grow plants with water. And plants produce air for humans to breathe and food to eat. Rock on a planet is also important. That's because there is often water under the rock.",
-        "After many years of exploring, astronomers have found a planet like the Earth. It's Gliese 581g and it's near a star. The astronomers think **<u>it</u>** has water and rock and the temperature is between -31 ℃ and -12 ℃. That's cold, but not colder than Antarctica or the Arctic Circle, for example, Gliese 581g is bigger than the Earth. A year on Gliese 581g is only 37 Earth days, not 365 Earth days. But astronomers do not think these are big differences and some of them think Gliese 581g will be a new Earth. However, Gliese 581g is twenty light years from the Earth."
+        "After many years of exploring, astronomers have found a planet like the Earth. It's Gliese 581g and it's near a star. The astronomers think **<u>it</u>** has water and rock and the temperature is between -31 ℃ and -12 ℃. That's cold, but not colder than Antarctica or the Arctic Circle. Gliese 581g is bigger than the Earth. A year on Gliese 581g is only 37 Earth days, not 365 Earth days. But astronomers do not think these are big differences and some of them think Gliese 581g will be a new Earth. However, Gliese 581g is twenty light years from the Earth."
       ],
       "questions": [
         {
@@ -1782,7 +1782,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Now, many astronomers are looking for new planets and new places for humans to live in the future.",
-          "zh": "现在，许多天文学家正在寻找新的行星和供人类未来居住的新家园。",
+          "zh": "现在，许多天文学家正在寻找新的行星和供人类未来居住的新地方。",
           "words": [
             {
               "w": "planet",
@@ -1829,7 +1829,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "More importantly, it is neither too far from nor too near to the Sun for heat and light.",
-          "zh": "更重要的是，地球与太阳的距离不远也不近，正好可以获得适宜的热量与光照。",
+          "zh": "更重要的是，地球离太阳既不太远也不太近，正好可以获得热量与光照。",
           "words": [
             {
               "w": "neither ... nor ...",
@@ -1934,7 +1934,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "That's because there is often water under the rock.",
-          "zh": "那是因为岩石下面往往存在水源。",
+          "zh": "那是因为岩石下面往往有水。",
           "words": []
         },
         {
@@ -1963,8 +1963,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "That's cold, but not colder than Antarctica or the Arctic Circle, for example, Gliese 581g is bigger than the Earth.",
-          "zh": "这听起来很冷，但并不比南极洲或北极圈更冷；例如，格利泽 581g 的体积比地球更大。",
+          "en": "That's cold, but not colder than Antarctica or the Arctic Circle. Gliese 581g is bigger than the Earth.",
+          "zh": "这很冷，但并不比南极洲或北极圈更冷。格利泽 581g 的体积比地球大。",
           "words": [
             {
               "w": "Antarctica",
@@ -2045,11 +2045,11 @@ window.JINAN_PAPERS.push({
         {
           "key": "E",
           "text": "As a result, people need to grow more food to feed everyone.",
-          "zh": "结果，人们需要种植更多的粮食来养活每个人。"
+          "zh": "结果，人们需要种植更多的粮食来养活每一个人。"
         },
         {
           "key": "F",
-          "text": "This led to the invention of special kind of robots.",
+          "text": "This led to the invention of a special kind of robot.",
           "zh": "这促成了一种特殊机器人的发明。"
         },
         {
@@ -2100,10 +2100,10 @@ window.JINAN_PAPERS.push({
           "stem": "请选择填入第 43 空的最佳选项：",
           "answer": "F",
           "score": 2,
-          "knowledgePoint": "七选五 · 词汇呼应与因果引出新事物（special kind of robots ↔ These special robots）",
-          "analysis": "前两句写科学家调研农民遇到的问题及解决办法；空后紧接着出现指代词特指：“**These special robots** move around on farms.”（这些特殊的机器人在农场上移动）。由此反推第 43 空必须首次引出“特殊机器人”这一概念！F 项“**This led to the invention of special kind of robots.**”（这促成了一种特殊机器人的发明）与下句 These special robots 精准衔接。官方答案：F。",
+          "knowledgePoint": "七选五 · 词汇呼应与因果引出新事物（a special kind of robot ↔ These special robots）",
+          "analysis": "前两句写科学家调研农民遇到的问题及解决办法；空后紧接着出现指代词特指：“**These special robots** move around on farms.”（这些特殊的机器人在农场上移动）。由此反推第 43 空必须首次引出“特殊机器人”这一概念！F 项“**This led to the invention of a special kind of robot.**”（这促成了一种特殊机器人的发明）与下句 These special robots 精准衔接。官方答案：F。",
           "handout": {
-            "core": "后句出现 These special robots → 前空必先引出 special kind of robots（选 F）。",
+            "core": "后句出现 These special robots → 前空必先引出 a special kind of robot（选 F）。",
             "trap": "紧盯后句指示代词 These special robots，顺藤摸瓜寻找首次提到 robots 的 F 项。",
             "vocab": [
               "lead to 导致；促成",
@@ -2251,7 +2251,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "[[43|This led to the invention of special kind of robots.]]",
+          "en": "[[43|This led to the invention of a special kind of robot.]]",
           "zh": "这促成了一种特殊机器人的发明。",
           "words": [
             {
@@ -2386,7 +2386,7 @@ window.JINAN_PAPERS.push({
         "Mark: I agree. ___49___",
         "John: Yes. I am in a running club, and we often run together. Would you like to join us?",
         "Mark: ___50___ But I'm afraid it's too difficult for me.",
-        "John: Don't worry. Rome isn't built in one day."
+        "John: Don't worry. Rome wasn't built in a day."
       ],
       "questions": [
         {
@@ -2578,13 +2578,13 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "情景交际 · 委婉回应邀请（Would you like to join us? → I'd love to. But ...）",
-          "analysis": "上句约翰发出邀请：“**Would you like to join us?**”（你愿意加入我们吗？），空后马克用转折词 **But** 表达顾虑：“**But** I'm afraid it's too difficult for me.”（但我怕对我来说太难了），约翰随即鼓励“Don't worry. Rome isn't built in one day.”。由此可见空处先表愿意参加，再转折说出担心，最地道搭配为 B 项“**I'd love to.**”（我很乐意）。A、C、D 均为直接拒绝，与后句 But 逻辑矛盾。官方答案：B。",
+          "analysis": "上句约翰发出邀请：“**Would you like to join us?**”（你愿意加入我们吗？），空后马克用转折词 **But** 表达顾虑：“**But** I'm afraid it's too difficult for me.”（但我怕对我来说太难了），约翰随即鼓励“Don't worry. Rome wasn't built in a day.”。由此可见空处先表愿意参加，再转折说出担心，最地道搭配为 B 项“**I'd love to.**”（我很乐意）。A、C、D 均为直接拒绝，与后句 But 逻辑矛盾。官方答案：B。",
           "handout": {
             "core": "Would you like to join us? + 后接 But I'm afraid... → 先表乐意 I'd love to.（选 B）。",
             "trap": "看到空后转折连词 But，说明前半句语义必须与“怕太难”相反，排除直接拒绝的 A、C、D。",
             "vocab": [
               "I'd love to. 我很乐意。",
-              "Rome isn't built in one day. 罗马不是一天建成的。"
+              "Rome wasn't built in a day. 罗马不是一天建成的。"
             ]
           },
           "optionsZh": {
@@ -2636,7 +2636,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Mark: Are you sure? But it's windy outside.",
-          "zh": "马克：你确定吗？外面正在刮风呢。",
+          "zh": "马克：你确定吗？但是外面在刮风。",
           "words": [
             {
               "w": "windy",
@@ -2725,11 +2725,11 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 13,
-          "en": "John: Don't worry. Rome isn't built in one day.",
+          "en": "John: Don't worry. Rome wasn't built in a day.",
           "zh": "约翰：别担心。罗马不是一天建成的（万事循序渐进）。",
           "words": [
             {
-              "w": "Rome isn't built in one day.",
+              "w": "Rome wasn't built in a day.",
               "pos": "phr.",
               "zh": "罗马不是一天建成的（冰冻三尺非一日之寒）。"
             }
@@ -2747,7 +2747,7 @@ window.JINAN_PAPERS.push({
         "I still remember that day. I was waiting to get some ___51___ for shopping in a bank. Among the crowd, I ___52___ a little boy carrying some sunglasses in one hand and a big bag in the other.",
         "The boy was about 10 years old. He was walking around the people inside the ___53___ and asked them to buy his sunglasses. But ___54___ would buy any from him. He tried from one person to another. From the look on his face, I knew he would not ___55___ anyway.",
         "Now, I decided to have a ___56___ with him. I went up and asked, \"Do you go to school?\" He nodded his head. Then I continued, \"Why do you ___57___ sunglasses?\" He said nothing. I gave him $20 and said that I was not in ___58___ of the sunglasses but he could keep the money. To my ___59___, his face changed a lot, which is still in my memory today. I didn't know ___60___ to say next. Then he replied, \"Either you buy sunglasses or you ___61___ back the money. I don't need your pity.\" I felt very ___62___ for what I did, and I told him that I would buy two pairs.",
-        "I took these sunglasses home and kept ___63___ myself, \"Did such a young boy need to do it for his self-respect (自尊)?\" He could ___64___ take the $20 and left. But he chose to sell his sunglasses and get the money not because of others' ___65___. I will remember this lesson forever."
+        "I took these sunglasses home and kept ___63___ myself, \"Did such a young boy need to do it for his self-respect (自尊)?\" He could ___64___ take the $20 and leave. But he chose to sell his sunglasses and get the money not because of others' ___65___. I will remember this lesson forever."
       ],
       "questions": [
         {
@@ -3597,7 +3597,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "He could [[64|easily]] take the $20 and left.",
+          "en": "He could [[64|easily]] take the $20 and leave.",
           "zh": "他本可以轻而易举地拿着这 20 美元离开。",
           "words": [
             {
@@ -3634,7 +3634,7 @@ window.JINAN_PAPERS.push({
       "type": "fill",
       "passageTitle": "The Last Leaf",
       "passage": [
-        "It was in autumn. A woman was ill. She stayed in hospital (66) ______ (lonely). She had no daughters or sons. Her husband died ten years ago. So nobody took care (67) ______ her. She felt lonely. There was a tree outside her room. She saw the (68) ______ (leaf) fall down. Day after day, there were fewer and fewer leaves on the tree. The woman was very sad. She didn't want to eat or drink. She became much (69) ______ (bad) day by day. She got a strong (70) ______ (feel) of death. One day she said \"When the last leaf falls down, I will die.\" When (71) ______ artist heard that, he (72) ______ (come) up with a good idea. He volunteered (73) ______ (paint) a green and yellow leaf and put it in the tree when all yellow leaves fell down on a cold night. The next morning, when the woman looked out of the window, she noticed the last leaf was still there. The woman was (74) ______ surprised that she decided to live strongly like the leaf. (75) ______ (final), she gradually (逐渐地) got better."
+        "It was in autumn. A woman was ill. She stayed in hospital (66) ______ (lonely). She had no daughters or sons. Her husband died ten years ago. So nobody took care (67) ______ her. She felt lonely. There was a tree outside her room. She saw the (68) ______ (leaf) fall down. Day after day, there were fewer and fewer leaves on the tree. The woman was very sad. She didn't want to eat or drink. She became much (69) ______ (bad) day by day. She got a strong (70) ______ (feel) of death. One day she said, \"When the last leaf falls down, I will die.\" When (71) ______ artist heard that, he (72) ______ (come) up with a good idea. He volunteered (73) ______ (paint) a green and yellow leaf and put it in the tree when all yellow leaves fell down on a cold night. The next morning, when the woman looked out of the window, she noticed the last leaf was still there. The woman was (74) ______ surprised that she decided to live strongly like the leaf. (75) ______ (final), she gradually (逐渐地) got better."
       ],
       "questions": [
         {
@@ -3656,7 +3656,7 @@ window.JINAN_PAPERS.push({
               "lonely adj. 孤独的；寂寞的"
             ]
           },
-          "stemZh": "她独自一人住在医院里。"
+          "stemZh": "她______ (lonely) 住在医院里。"
         },
         {
           "id": "67",
@@ -3676,7 +3676,7 @@ window.JINAN_PAPERS.push({
               "take care of 照顾；照料"
             ]
           },
-          "stemZh": "所以没有人照顾她。"
+          "stemZh": "所以没有人照顾______她。"
         },
         {
           "id": "68",
@@ -3697,7 +3697,7 @@ window.JINAN_PAPERS.push({
               "fall down 掉落；落下"
             ]
           },
-          "stemZh": "她看着树叶纷纷飘落。"
+          "stemZh": "她看着______ (leaf) 落下来。"
         },
         {
           "id": "69",
@@ -3718,7 +3718,7 @@ window.JINAN_PAPERS.push({
               "day by day 一天天地"
             ]
           },
-          "stemZh": "她的情况一天比一天糟糕得多。"
+          "stemZh": "她的情况一天天变得______ (bad) 得多。"
         },
         {
           "id": "70",
@@ -3739,7 +3739,7 @@ window.JINAN_PAPERS.push({
               "death n. 死亡"
             ]
           },
-          "stemZh": "她产生了一种强烈的死亡预感。"
+          "stemZh": "她有了一种强烈的死亡的______ (feel)。"
         },
         {
           "id": "71",
@@ -3759,7 +3759,7 @@ window.JINAN_PAPERS.push({
               "artist n. 艺术家；画家"
             ]
           },
-          "stemZh": "当一位画家听说这件事后，他想出了一个好主意。"
+          "stemZh": "当______画家听说这件事后，他 (72)______ (come) 出了一个好主意。"
         },
         {
           "id": "72",
@@ -3779,7 +3779,7 @@ window.JINAN_PAPERS.push({
               "come up with 想出；提出"
             ]
           },
-          "stemZh": "当一位画家听说这件事后，他想出了一个好主意。"
+          "stemZh": "当 (71)______画家听说这件事后，他______ (come) 出了一个好主意。"
         },
         {
           "id": "73",
@@ -3800,7 +3800,7 @@ window.JINAN_PAPERS.push({
               "paint v. 画；涂色"
             ]
           },
-          "stemZh": "在一个寒冷的夜晚所有黄叶都落光时，他主动画了一片绿黄相间的叶子并把它放到树上。"
+          "stemZh": "在一个寒冷的夜晚所有黄叶都落尽时，他主动______ (paint) 一片绿黄相间的叶子，并把它放到了树上。"
         },
         {
           "id": "74",
@@ -3821,7 +3821,7 @@ window.JINAN_PAPERS.push({
               "decide to do sth. 决定做某事"
             ]
           },
-          "stemZh": "这位女士如此惊讶，以至于她决定像那片叶子一样坚强地活下去。"
+          "stemZh": "这位女士______惊讶，以至于她决定像那片叶子一样坚强地活下去。"
         },
         {
           "id": "75",
@@ -3842,7 +3842,7 @@ window.JINAN_PAPERS.push({
               "gradually adv. 逐渐地"
             ]
           },
-          "stemZh": "最终，她的身体逐渐好转起来。"
+          "stemZh": "______ (final)，她的身体逐渐好了起来。"
         }
       ],
       "translation": [
@@ -3922,7 +3922,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She felt lonely.",
-          "zh": "她感到十分孤独。",
+          "zh": "她感到孤独。",
           "words": [
             {
               "w": "lonely",
@@ -3940,7 +3940,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She saw the [[68|leaves]] fall down.",
-          "zh": "她看着树叶纷纷飘落。",
+          "zh": "她看着树叶落下来。",
           "words": [
             {
               "w": "fall down",
@@ -3976,7 +3976,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She became much [[69|worse]] day by day.",
-          "zh": "她的身体一天比一天糟糕得多。",
+          "zh": "她的情况一天天变得糟糕得多。",
           "words": [
             {
               "w": "worse",
@@ -3993,7 +3993,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She got a strong [[70|feeling]] of death.",
-          "zh": "她产生了强烈的死亡预感。",
+          "zh": "她有了一种强烈的死亡的感觉。",
           "words": [
             {
               "w": "feeling",
@@ -4009,7 +4009,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "One day she said \"When the last leaf falls down, I will die.\"",
+          "en": "One day she said, \"When the last leaf falls down, I will die.\"",
           "zh": "一天她说：“当最后一片叶子落下来的时候，我就会死去。”",
           "words": []
         },
@@ -4079,7 +4079,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[75|Finally]], she gradually (逐渐地) got better.",
-          "zh": "最终，她的身体逐渐康复起来。",
+          "zh": "最终，她的身体逐渐好了起来。",
           "words": [
             {
               "w": "finally",
@@ -4106,7 +4106,7 @@ window.JINAN_PAPERS.push({
           "第 76 题（Unit 1 就医建议）：问句 <b>Maybe I have a fever. What should I do?</b> + 图示体温计 → <b>You should take your temperature.</b>（牢记固定短语 take one's temperature）。",
           "第 77 题（Unit 3 礼貌请求做家务）：答句 <b>Sure, mom.</b> + 图示女孩叠衣服 → <b>could you (please) fold your clothes?</b>（注意题干横线前已印出 <b>Linda,</b>，开头用小写 could 且句末带问号）。",
           "第 78 题（Unit 5 过去进行时）：问句 <b>What was Amy doing when the rainstorm came?</b> + 图示女孩在公交站牌旁等车 → <b>She was waiting for the bus (at the bus stop).</b>。",
-          "第 79 题（Unit 4 提建议化解矛盾）：问句 <b>What should Sam do when he fought with his friend?</b> + 图示信封、“Dear Friend,”信纸与铅笔 → <b>He should write him/her a letter (to say sorry).</b> 或 <b>He should write a letter to him/her (and say sorry / so that he can say sorry).</b>。",
+          "第 79 题（Unit 4 提建议化解矛盾）：问句 <b>What should Sam do when he fights with his friend?</b> + 图示信封、“Dear Friend,”信纸与铅笔 → <b>He should write him/her a letter (to say sorry).</b> 或 <b>He should write a letter to him/her (and say sorry / so that he can say sorry).</b>。",
           "第 80 题（Unit 2 志愿服务一般将来时）：问句 <b>What will they help to do on the weekend?</b> + 图示“城市公园”男女生拿扫帚扫落叶 → <b>They will help (to) clean up the city park(s).</b>。"
         ],
         "vocabulary": [
@@ -4346,7 +4346,7 @@ window.JINAN_PAPERS.push({
           "points": 2,
           "score": 2,
           "visual": "eng8b_gx_mid_25_q79",
-          "stem": "A: What should Sam do when he fought with his friend?\nB: ____________________________________________",
+          "stem": "A: What should Sam do when he fights with his friend?\nB: ____________________________________________",
           "answer": "He should write him a letter.",
           "accept": [
             "He should write him a letter.",
@@ -4369,7 +4369,7 @@ window.JINAN_PAPERS.push({
             "He should write a letter to her so that he can say sorry."
           ],
           "knowledgePoint": "情境运用 · 化解冲突提建议（write sb. a letter / write a letter to sb. + to say sorry / so that ...）",
-          "analysis": "图中画着一个信封、一支铅笔和一张写有“Dear Friend,”并带笑脸的信纸，对应八下 Unit 4 核心课文建议表达 **write sb. a letter / write a letter to sb.**（给某人写信）。问句问“What **should** Sam do when he fought with his friend?”（萨姆和朋友吵架后应该做什么？），答句用 **He should + 动词原形** 提建议，还可补充目的或并列动作（and say sorry / to say sorry / so that he can say sorry）。官方答案：He should write her / him a letter / write a letter to her / him (and say sorry). / He should write her / him a letter / write a letter to her / him to say sorry. / He should write her / him a letter / write a letter to her / him so that he can say sorry.",
+          "analysis": "图中画着一个信封、一支铅笔和一张写有“Dear Friend,”并带笑脸的信纸，对应八下 Unit 4 核心课文建议表达 **write sb. a letter / write a letter to sb.**（给某人写信）。问句问“What **should** Sam do when he fights with his friend?”（萨姆和朋友吵架后应该做什么？），答句用 **He should + 动词原形** 提建议，还可补充目的或并列动作（and say sorry / to say sorry / so that he can say sorry）。官方答案：He should write her / him a letter / write a letter to her / him (and say sorry). / He should write her / him a letter / write a letter to her / him to say sorry. / He should write her / him a letter / write a letter to her / him so that he can say sorry.",
           "handout": {
             "core": "What should Sam do? + 信封与“Dear Friend,”信纸 → He should write him/her a letter (to say sorry).",
             "trap": "注意双宾语结构转换：write him a letter = write a letter to him，绝不能写成 write to him a letter；人称代词宾格用 him 或 her（不要误用主格 he/she）。",
@@ -4384,7 +4384,7 @@ window.JINAN_PAPERS.push({
             "en": "He should write him a letter to say sorry.",
             "zh": "他应该给他写一封信来道歉。",
             "see": "图里有一个带斜纹边框的信封、一支削好的铅笔，还有一张开头写着 Dear Friend, 的信纸。",
-            "ask": "A 问 What should Sam do when he fought with his friend（萨姆和朋友吵架后应该做什么），所以 B 要用 He should（他应该）给建议。\n图里的信封、铅笔和信纸提示“写信”，用八下第四单元句型 write him/her a letter 或 write a letter to him/her，后面还可以加上 to say sorry（来道歉）。",
+            "ask": "A 问 What should Sam do when he fights with his friend（萨姆和朋友吵架后应该做什么），所以 B 要用 He should（他应该）给建议。\n图里的信封、铅笔和信纸提示“写信”，用八下第四单元句型 write him/her a letter 或 write a letter to him/her，后面还可以加上 to say sorry（来道歉）。",
             "parts": [
               [
                 "He should",
@@ -4648,7 +4648,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Finally, try to communicate openly with your parents and teachers about your stress, and share some housework like doing the dishes in your spare time.",
-          "zh": "最后，试着向父母和老师坦诚交流你的压力，并在课余时间帮父母分担一些家务，比如洗碗。",
+          "zh": "最后，试着和父母、老师坦诚地交流你的压力，并在课余时间帮父母分担一些家务，比如洗碗。",
           "words": [
             {
               "w": "communicate with",
@@ -4894,7 +4894,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Finally, try to communicate openly with your parents and teachers about your stress, and share some housework like doing the dishes in your spare time.",
-            "zh": "最后，试着向父母和老师坦诚交流你的压力，并在课余时间帮父母分担一些家务，比如洗碗。",
+            "zh": "最后，试着和父母、老师坦诚地交流你的压力，并在课余时间帮父母分担一些家务，比如洗碗。",
             "pattern": "Finally, try to communicate with ... about ..., and share ...",
             "note": "一条长句流畅融合沟通与分担家务两层信息。"
           }

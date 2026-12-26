@@ -61,7 +61,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It's time once again for the biggest event of the year in Fredericksburg.",
-          "zh": "弗雷德里克斯堡一年一度的最大盛事又一次到来了。",
+          "zh": "弗雷德里克斯堡一年中最大的盛事又一次到来了。",
           "words": [
             {
               "w": "once again",
@@ -571,7 +571,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Every now and then, John watched other boys jump, dive (跳水), and even do challenging actions off the diving board, like flipping in the air, but he did not feel brave enough to try it himself.",
-          "zh": "约翰时不时看着其他男孩从跳板上纵身跃下、跳水，甚至在空中翻滚等高难度动作，但他觉得自己还不够勇敢去亲自尝试。",
+          "zh": "约翰时不时看着其他男孩从跳板上纵身跃下、跳水，甚至做出在空中翻转这样有挑战性的动作，但他觉得自己还不够勇敢去亲自尝试。",
           "words": [
             {
               "w": "every now and then",
@@ -743,7 +743,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Then they spent the rest of the day enjoying themselves jumping off the diving board.",
-          "zh": "接着，他们把剩下的时间都开心地花在从跳板上跳水上了。",
+          "zh": "接着，他们这一天剩下的时间都在开心地从跳板上往下跳。",
           "words": [
             {
               "w": "the rest of",
@@ -868,7 +868,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "他对游泳不感兴趣。",
             "B": "他太紧张以至于不敢在公共场合游泳。",
-            "C": "他害怕从跳水板上跳下去。",
+            "C": "他害怕从跳板上跳下去。",
             "D": "他无法与丹尼相处融洽。"
           },
           "answer": "C",
@@ -1022,7 +1022,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Why can one easily discover a fake smile and why does it seem so difficult to give a real smile in photos?",
-          "zh": "为什么人们能轻易识破假笑，而在照片中露出真诚的微笑又显得如此困难呢？",
+          "zh": "为什么人们能轻易识破假笑，而在照片中露出真正的微笑又显得如此困难呢？",
           "words": [
             {
               "w": "discover",
@@ -1061,7 +1061,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When we smile, they lift our mouth upwards and cause the skin around our eyes to gather into folds.",
-          "zh": "当我们微笑时，这两组肌肉会向上提起嘴角，并使眼周皮肤聚拢形成褶皱。",
+          "zh": "当我们微笑时，这两种肌肉运动会向上提起嘴角，并使眼周皮肤聚拢形成褶皱。",
           "words": [
             {
               "w": "lift ... upwards",
@@ -1100,7 +1100,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Our brains are highly skilled at <u>distinguishing</u> the differences in muscle movements.",
-          "zh": "我们的大脑非常擅长分辨肌肉运动的细微差别。",
+          "zh": "我们的大脑非常擅长分辨肌肉运动的差别。",
           "words": [
             {
               "w": "be skilled at",
@@ -1173,7 +1173,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "A smile looks best when it comes naturally.",
-          "zh": "发自自然流露的微笑看起来最动人。",
+          "zh": "自然流露的微笑看起来最好。",
           "words": [
             {
               "w": "naturally",
@@ -1185,7 +1185,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Warm and welcoming smiles come along with warm and welcoming body language, but when you're in front of the camera, trying too hard to perform can make your body language appear stiff (僵硬的) and far from welcoming.",
-          "zh": "温暖亲切的微笑伴随着温暖亲切的肢体语言，但当你面对镜头时，过于用力摆拍会让你的肢体语言显得僵硬，毫无亲和力。",
+          "zh": "温暖亲切的微笑伴随着温暖亲切的肢体语言，但当你面对镜头时，过于用力地去表现，可能会让你的肢体语言显得僵硬，一点也不亲切。",
           "words": [
             {
               "w": "body language",
@@ -1241,12 +1241,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "For example, a wide smile that seems welcoming to some may appear fake and dishonest.",
-          "zh": "例如，在有些人看来热情友好的灿烂大笑，在另一些人眼中可能显得虚假和不诚实。",
+          "zh": "例如，在有些人看来热情友好的灿烂笑容，在另一些人眼中可能显得虚假和不诚实。",
           "words": [
             {
               "w": "wide smile",
               "pos": "n.",
-              "zh": "灿烂的微笑；大笑"
+              "zh": "灿烂的笑容；大大的微笑"
             },
             {
               "w": "dishonest",
@@ -1258,7 +1258,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This may also influence how people feel about your smile in photos.",
-          "zh": "这也会影响人们对你在照片中微笑的感受。",
+          "zh": "这也可能影响人们对你在照片中微笑的感受。",
           "words": [
             {
               "w": "influence",
@@ -1270,7 +1270,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "However, we shouldn't let this trouble us too much.",
-          "zh": "不过，我们不必让这件事过分困扰自己。",
+          "zh": "不过，我们不应该让这件事过分困扰自己。",
           "words": [
             {
               "w": "trouble",
@@ -1282,7 +1282,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "So, if you want to smile naturally before the camera, perhaps the simplest trick is to give your brain a real reason to feel happy.",
-          "zh": "因此，如果你想在镜头前笑得自然，也许最简单的窍门就是给大脑一个真正感到开心的理由。",
+          "zh": "因此，如果你想在镜头前笑得自然，也许最简单的窍门就是给大脑一个感到开心的真正理由。",
           "words": [
             {
               "w": "trick",
@@ -1299,7 +1299,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Maybe recall a joyful moment or just think back to a funny story you read... that should work!",
-          "zh": "不妨回忆一个愉快的瞬间，或者想想你读过的一个有趣故事……那一定管用！",
+          "zh": "不妨回忆一个愉快的瞬间，或者只是回想你读过的一个有趣故事……那应该会管用！",
           "words": [
             {
               "w": "recall",
@@ -1430,7 +1430,7 @@ window.JINAN_PAPERS.push({
             "A": "他们没能掩饰自己的情绪。",
             "B": "他们厌倦了拍照。",
             "C": "他们过于在意自己的外表。",
-            "D": "他们不擅长耍花招。"
+            "D": "他们不擅长表演把戏。"
           },
           "answer": "C",
           "score": 2,
@@ -1493,7 +1493,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "15",
           "stem": "What can be a suitable title for the text?",
-          "stemZh": "这篇文章最合适的标题是什么？",
+          "stemZh": "这篇文章合适的标题可以是什么？",
           "options": [
             {
               "key": "A",
@@ -1586,7 +1586,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "They dance to communicate where to find food, showing an advanced form of communication.",
-          "zh": "它们通过跳舞来传递寻找食物的地点，展现出一种高级的交流形式。",
+          "zh": "它们通过跳舞来传达在哪里能找到食物，展现出一种高级的交流形式。",
           "words": [
             {
               "w": "communicate",
@@ -1603,7 +1603,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "His discovery suggested that bees seem to \"think\" much like humans.",
-          "zh": "他的发现表明，蜜蜂似乎能像人类一样“思考”。",
+          "zh": "他的发现表明，蜜蜂的“思考”方式似乎和人类很像。",
           "words": [
             {
               "w": "discovery",
@@ -1659,7 +1659,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Studying bees' brains is challenging, but scientists have found ways.",
-          "zh": "研究蜜蜂的大脑极具挑战性，但科学家们已经找到了方法。",
+          "zh": "研究蜜蜂的大脑有挑战性，但科学家们已经找到了方法。",
           "words": [
             {
               "w": "challenging",
@@ -1756,7 +1756,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This ability to make decisions according to their chances of success before is similar to how humans choose whether to take a test.",
-          "zh": "这种事前根据成功概率作出决策的能力，与人类决定是否参加某项测试的方式十分相似。",
+          "zh": "这种事前根据成功概率作出决策的能力，与人类决定是否参加某项测试的方式相似。",
           "words": [
             {
               "w": "make decisions",
@@ -2114,7 +2114,7 @@ window.JINAN_PAPERS.push({
             "A": "蜜蜂特殊的交流技巧。",
             "B": "蜜蜂如何处理重要信息。",
             "C": "蜜蜂有趣的“摇摆舞”。",
-            "D": "蜜蜂令人惊叹的能力和智慧。"
+            "D": "蜜蜂令人惊讶的能力和智慧。"
           },
           "answer": "D",
           "score": 2,
@@ -2198,7 +2198,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "This will tell you where your true joy comes from.",
-          "zh": "这会告诉你真正的快乐源自哪里。"
+          "zh": "这会告诉你，你真正的快乐源自哪里。"
         }
       ],
       "translation": [
@@ -2222,7 +2222,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "However, the biggest journey one can make is within oneself.",
-          "zh": "然而，一个人能踏上的最宏大的旅程，就在自己的内心之中。",
+          "zh": "然而，一个人能踏上的最大的旅程，就在自己的内心之中。",
           "words": [
             {
               "w": "within oneself",
@@ -2279,7 +2279,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "You may start with finding out what you like most about yourself.",
-          "zh": "你可以先从找出你最欣赏自己的地方开始。",
+          "zh": "你可以先从找出你最喜欢自己的哪一点开始。",
           "words": [
             {
               "w": "start with",
@@ -2318,12 +2318,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "This will help you know better about your personal values or abilities.",
-          "zh": "这将帮助你更好地了解自己的个人价值或能力。",
+          "zh": "这将帮助你更好地了解自己的个人价值观或能力。",
           "words": [
             {
               "w": "personal value",
               "pos": "n.",
-              "zh": "个人价值"
+              "zh": "个人价值观"
             }
           ]
         },
@@ -2354,7 +2354,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[22|This will tell you where your true joy comes from.]]",
-          "zh": "这会告诉你真正的快乐源自哪里。",
+          "zh": "这会告诉你，你真正的快乐源自哪里。",
           "words": [
             {
               "w": "true joy",
@@ -2405,7 +2405,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "However, in order to discover yourself, you will need to put yourself in some uncomfortable situations.",
-          "zh": "然而，为了发现真正的自己，你需要把自己置身于一些不那么自在的情境中。",
+          "zh": "然而，为了发现真正的自己，你需要把自己置身于一些不自在的情境中。",
           "words": [
             {
               "w": "in order to",
@@ -2770,7 +2770,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Li Hua: [[28|They're different ways of having Chinese tea.]] With da wan cha, you can feel more relaxed and with gong fu cha, you can have an idea about tea ceremony.",
-          "zh": "李华：它们是品饮中国茶的不同方式。喝大碗茶你会觉得更放松惬意，而喝功夫茶能让你领略茶道文化。",
+          "zh": "李华：它们是喝中国茶的不同方式。喝大碗茶，你会觉得更放松；喝功夫茶，你可以对茶道有所了解。",
           "words": [
             {
               "w": "tea ceremony",
@@ -2874,7 +2874,7 @@ window.JINAN_PAPERS.push({
             "A": "茶馆里的茶多少钱？",
             "B": "你多久去一次茶馆？",
             "C": "茶馆离这里有多远？",
-            "D": "我们在茶馆里能喝到什么茶？"
+            "D": "我们在茶馆里能喝到什么种类的茶？"
           },
           "answer": "D",
           "score": 1,
@@ -3084,7 +3084,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I work in the cosmetic (化妆品) business, an industry focused on making people [[31|look]] attractive and younger.",
-          "zh": "我在化妆品行业工作，这是一个专注于让人看起来更有魅力、更年轻的行业。",
+          "zh": "我在化妆品行业工作，这是一个专注于让人看起来有魅力、更年轻的行业。",
           "words": [
             {
               "w": "cosmetic",
@@ -3106,7 +3106,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "However, putting creams [[32|on]] your face is only part of the answer; it is important that we keep fit and healthy.",
-          "zh": "然而，往脸上涂面霜只是答案的一部分；保持健康健美才同样重要。",
+          "zh": "然而，往脸上涂面霜只是答案的一部分；重要的是我们要保持健美和健康。",
           "words": [
             {
               "w": "cream",
@@ -3123,7 +3123,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "For me, [[33|running]] keeps me looking and feeling good.",
-          "zh": "对我而言，跑步让我保持良好的气色与状态。",
+          "zh": "对我而言，跑步让我看起来不错，感觉也不错。",
           "words": [
             {
               "w": "keep sb. doing",
@@ -3198,7 +3198,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I guessed I was on the [[37|danger]] list!",
-          "zh": "我当时觉得自己的健康已经亮起红灯（上了危险名单）！",
+          "zh": "我当时猜自己（的健康）已经上了危险名单！",
           "words": [
             {
               "w": "danger",
@@ -3210,7 +3210,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "To my surprise, after two months' running, I began to eat in a [[38|proper]] way, sleep better, feel more relaxed, and more able to [[39|deal with]] everyday stresses.",
-          "zh": "令我惊讶的是，坚持跑步两个月后，我开始以健康恰当的方式饮食，睡得更香，感觉更放松，也更能应对日常压力了。",
+          "zh": "令我惊讶的是，坚持跑步两个月后，我开始以恰当的方式饮食，睡得更好，感觉更放松，也更能应对日常压力了。",
           "words": [
             {
               "w": "to one's surprise",
@@ -3302,7 +3302,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Although I wasn't [[42|in a hurry]], I was quick to appreciate the changes in both mind and body; as I got stronger, I ran [[43|faster]].",
-          "zh": "尽管我并不急于求成，但我很快就体会到了身心的积极变化；随着体能增强，我跑得更快了。",
+          "zh": "尽管我并不急于求成，但我很快就体会到了身心的变化；随着体能增强，我跑得更快了。",
           "words": [
             {
               "w": "in a hurry",
@@ -3343,7 +3343,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[45|Whatever]] the case is, I expect I'll still be on the roads when I'm sixty!",
-          "zh": "无论情况是哪一种，我都期待自己六十岁时依然奔跑在路上！",
+          "zh": "无论情况是哪一种，我预计自己六十岁时仍然会在路上跑步！",
           "words": [
             {
               "w": "whatever",
@@ -3358,7 +3358,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "expect",
               "pos": "v.",
-              "zh": "期待；预料"
+              "zh": "预计；料想"
             }
           ]
         }
@@ -4182,7 +4182,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I had to spell the word \"acrobat\".",
-          "zh": "我需要拼写单词 \"acrobat\"（杂技演员）。",
+          "zh": "我得拼写单词 \"acrobat\"（杂技演员）。",
           "words": [
             {
               "w": "acrobat",
@@ -4194,7 +4194,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I tried to picture it in my mind.",
-          "zh": "我试着在脑海里浮现它的拼写。",
+          "zh": "我试着在脑海里想象它的样子。",
           "words": [
             {
               "w": "picture",
@@ -4247,7 +4247,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "My classmates [[54|cheered]] to show they were proud of how hard I had tried.",
-          "zh": "我的同学们欢呼鼓掌，表达他们为我的努力尝试感到骄傲。",
+          "zh": "我的同学们欢呼起来，表示他们为我这么努力而骄傲。",
           "words": [
             {
               "w": "cheer",
@@ -4278,7 +4278,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "46",
           "stem": "This vocabulary competition ______ (hold) at our school every year.",
-          "stemZh": "这项词汇竞赛每年都会在我们学校举办。",
+          "stemZh": "这项词汇竞赛每年都会在我们学校______ (hold)。",
           "answer": "is held",
           "accept": [
             "is held"
@@ -4298,7 +4298,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "47",
           "stem": "This year it was the first time ______ me to take part in it.",
-          "stemZh": "今年是我第一次参加这项比赛。",
+          "stemZh": "今年是______我第一次参加这项比赛。",
           "answer": "for",
           "accept": [
             "for"
@@ -4318,7 +4318,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "48",
           "stem": "When I looked up, I saw that the whole school had come ______ (watch) us take turns to spell words aloud.",
-          "stemZh": "当我抬起头时，看到全校师生都来观看我们轮流大声拼写单词。",
+          "stemZh": "当我抬起头时，看到全校师生都来______ (watch) 我们轮流大声拼写单词。",
           "answer": "to watch",
           "accept": [
             "to watch"
@@ -4338,7 +4338,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "49",
           "stem": "One at a time, each of ______ (we) stood at the microphone in the center of the stage.",
-          "stemZh": "我们一个接一个地站到舞台中央的麦克风前。",
+          "stemZh": "______ (we) 一个接一个地站到舞台中央的麦克风前。",
           "answer": "us",
           "accept": [
             "us"
@@ -4359,7 +4359,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "50",
           "stem": "You had to spell it ______ (correct) to stay in the contest.",
-          "stemZh": "你必须拼写正确才能留在比赛中。",
+          "stemZh": "你必须拼写______ (correct) 才能留在比赛中。",
           "answer": "correctly",
           "accept": [
             "correctly"
@@ -4380,7 +4380,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "51",
           "stem": "The judge began with a list of easy words, but soon the words got ______ (hard).",
-          "stemZh": "裁判从一列简单单词开始，但很快单词就变得更难了。",
+          "stemZh": "裁判从一列简单单词开始，但很快单词就变得______ (hard)。",
           "answer": "harder",
           "accept": [
             "harder"
@@ -4401,7 +4401,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "52",
           "stem": "Then I started to spell aloud, ______ I said the letter \"k\" instead of \"c\".",
-          "stemZh": "然后我开始大声拼读，却把字母 \"c\" 说成了 \"k\"。",
+          "stemZh": "然后我开始大声拼读，______把字母 \"c\" 说成了 \"k\"。",
           "answer": "but",
           "accept": [
             "but"
@@ -4421,7 +4421,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "53",
           "stem": "As soon as I said the wrong letter, I knew I had made ______ mistake.",
-          "stemZh": "一说出那个错误的字母，我就知道自己犯了一个错误。",
+          "stemZh": "一说出那个错误的字母，我就知道自己犯了______错误。",
           "answer": "a",
           "accept": [
             "a"
@@ -4442,7 +4442,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "54",
           "stem": "My classmates ______ (cheer) to show they were proud of how hard I had tried.",
-          "stemZh": "我的同学们欢呼鼓掌，表达他们为我的努力尝试感到骄傲。",
+          "stemZh": "我的同学们______ (cheer)，表示他们为我这么努力而骄傲。",
           "answer": "cheered",
           "accept": [
             "cheered"
@@ -4463,7 +4463,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "55",
           "stem": "Of course, I was a little disappointed that I did not win, but I ______ (try) again next year!",
-          "stemZh": "当然，没能获胜我还是有点失望，但明年我会再试一次！",
+          "stemZh": "当然，没能获胜我还是有点失望，但明年我再______ (try)！",
           "answer": "will try",
           "accept": [
             "will try",
@@ -4967,7 +4967,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The activity began at 2:00 p.m. in the school hall.",
-          "zh": "活动于下午两点在学校礼堂拉开帷幕。",
+          "zh": "活动于下午两点在学校礼堂开始。",
           "words": [
             {
               "w": "school hall",
@@ -5001,7 +5001,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "With vivid expressions and fluent English, the actors brought every character to life and won warm applause.",
-          "zh": "凭借生动的表情和流利的英语，小演员们把每个角色演得栩栩如生，赢得了阵阵热烈的掌声。",
+          "zh": "凭借生动的表情和流利的英语，演员们把每个角色演得栩栩如生，赢得了热烈的掌声。",
           "words": [
             {
               "w": "vivid",
@@ -5258,7 +5258,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "With vivid expressions and fluent English, the actors brought every character to life and won warm applause.",
-            "zh": "凭借生动的表情和流利的英语，小演员们把每个角色演得栩栩如生，赢得了阵阵热烈的掌声。",
+            "zh": "凭借生动的表情和流利的英语，演员们把每个角色演得栩栩如生，赢得了热烈的掌声。",
             "pattern": "With + 名词短语, 主语 + brought ... to life and won ...",
             "note": "With 伴随结构让活动报道立刻具备画面感，非常适合校园文艺活动类写作。"
           },

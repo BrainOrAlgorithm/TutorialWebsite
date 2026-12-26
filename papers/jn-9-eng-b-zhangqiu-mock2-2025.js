@@ -33,7 +33,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "It is in Chengdu. It is a modern thematic site (专题性遗址) museum in China. There are two halls with a display area of nearly 12,000 square meters in it. Welcome!",
         "**Opening Hours:** The first hall: 8:30—18:00. The second hall: 8:30—18:30. Whole year except for the afternoon on Chinese New Year's Eve.",
-        "**Ways to Buy Tickets:** Alipay, WeChat and cash (现金).\n**Tickets Selling Time:** 8:30—17:00.\n**Ticket Price:** Adult: ¥72. Student: ¥36.\nPeople aged 60 or above: Free.\nChildren under 1.2 meters: Free.",
+        "**Ways to Buy Tickets:** Alipay, WeChat and cash (现金).\n**Ticket Selling Time:** 8:30—17:00.\n**Ticket Price:** Adult: ¥72. Student: ¥36.\nPeople aged 60 or above: Free.\nChildren under 1.2 meters: Free.",
         "**Tourist Services:**\n1. The Visitor Center offers free drinking water, self-serve coffee and milk tea machines (paid by WeChat) and chairs for visitors.\n2. Provide some Chinese-English guide services."
       ],
       "questions": [
@@ -73,7 +73,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "你什么时候可以参观三星堆博物馆？",
           "optionsZh": {
-            "A": "国际劳动节（国际日）上午 8 点。",
+            "A": "国际日上午 8 点。",
             "B": "中秋节上午 9 点。",
             "C": "除夕下午 2 点。",
             "D": "端午节晚上 7 点。"
@@ -364,7 +364,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Tickets Selling Time: 8:30—17:00.",
+          "en": "Ticket Selling Time: 8:30—17:00.",
           "zh": "售票时间：8:30—17:00。",
           "words": [
             {
@@ -450,7 +450,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "2. Provide some Chinese-English guide services.",
-          "zh": "2. 提供部分中英文导览服务。",
+          "zh": "2. 提供一些中英文导览服务。",
           "words": [
             {
               "w": "provide",
@@ -477,7 +477,7 @@ window.JINAN_PAPERS.push({
         "Even though the teacher explained that this task was very special, Rita could not help feeling disappointed. However, she decided to do her best with her new job. She began to study and care for the ant, learning about its habitat (栖息地) and needs. She made the box a comfortable home for the ant, and it grew much bigger than anyone expected.",
         "Rita's efforts caught the attention of her science teacher, Mr. Thompson. He turned her work into a class project, and Rita became the class expert on ants. Her hard work helped the whole class learn about ant behavior and habitats. They even built a small ant farm in the classroom to observe (观察) the ant closely.",
         "Gradually, Rita's classmates became more and more interested in the ant project. They started asking her questions and observing the ant's behavior themselves. Rita organized a presentation where she shared her findings with the whole school during the science fair.",
-        "At the end of the year, Rita's class was recognized as the best of the year. Rita was as well praised for her hard work and how she turned a small task into something big. Rita learned that every task, no matter how small, could make a big difference. She also learned that sometimes the most unexpected things can lead to great success."
+        "At the end of the year, Rita's class was recognized as the best of the year. Rita was also praised for her hard work and how she turned a small task into something big. Rita learned that every task, no matter how small, could make a big difference. She also learned that sometimes the most unexpected things can lead to great success."
       ],
       "questions": [
         {
@@ -748,7 +748,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "instead",
               "pos": "adv.",
-              "zh": "然而；代替"
+              "zh": "反而；却"
             },
             {
               "w": "receive",
@@ -919,7 +919,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Rita organized a presentation where she shared her findings with the whole school during the science fair.",
-          "zh": "Rita 组织了一场展示活动，在科技节期间与全校师生分享了她的发现。",
+          "zh": "Rita 组织了一场展示活动，在科学展览会期间与全校师生分享了她的发现。",
           "words": [
             {
               "w": "organize",
@@ -939,7 +939,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "science fair",
               "pos": "phr.",
-              "zh": "科技节；科学展览会"
+              "zh": "科学展览会"
             }
           ]
         },
@@ -957,8 +957,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Rita was as well praised for her hard work and how she turned a small task into something big.",
-          "zh": "Rita 也因为自己的努力以及把一项小任务做成大事的能力而受到表扬。",
+          "en": "Rita was also praised for her hard work and how she turned a small task into something big.",
+          "zh": "Rita 也因为自己的努力，以及她把一项小任务变成大事的做法而受到表扬。",
           "words": [
             {
               "w": "as well",
@@ -1110,7 +1110,7 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "Because they will value more soon."
+              "text": "Because they will be worth more soon."
             },
             {
               "key": "B",
@@ -1399,7 +1399,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "By 2026, the number will be around 110.1 billion.",
-          "zh": "到 2026 年，这一数字预计将达到 1101 亿元左右。",
+          "zh": "到 2026 年，这一数字将达到 1101 亿元左右。",
           "words": []
         },
         {
@@ -1475,7 +1475,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Shoppers must often search a while before they find their favorite item.",
-          "zh": "顾客往往要挑选好一会儿，才能找到自己心仪的那一件。",
+          "zh": "顾客往往得找上好一会儿，才能找到自己心仪的那一件。",
           "words": [
             {
               "w": "shopper",
@@ -1741,7 +1741,7 @@ window.JINAN_PAPERS.push({
               "innovation n. 创新"
             ]
           },
-          "stemZh": "提到中国的“光热塔（Sunlight Tower）”项目的主要目的是什么？",
+          "stemZh": "提到中国的“阳光塔（Sunlight Tower）”项目的主要目的是什么？",
           "optionsZh": {
             "A": "质疑其高昂的成本。",
             "B": "展示中国在太阳能领域的技术进步。",
@@ -1870,7 +1870,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "太阳能只在沙漠中有用。",
             "B": "化石燃料将在 10 年内消失。",
-            "C": "太阳能技术正在进步并被广泛应用于多个领域。",
+            "C": "太阳能技术正在进步，并以多种方式得到应用。",
             "D": "太阳能板的效率低于风力涡轮机。"
           }
         }
@@ -2002,7 +2002,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "For example, China's \"Sunlight Tower\" project uses advanced mirrors to focus sunlight onto a central tower, generating (产生) heat that can be stored in molten salt (熔盐) and used to produce electricity even at night.",
-          "zh": "例如，中国的“光热塔”项目利用先进镜面将阳光聚焦到中央塔上，产生可储存在熔盐中的热量，即使在夜间也能用于发电。",
+          "zh": "例如，中国的“阳光塔”项目利用先进镜面将阳光聚焦到中央塔上，产生可储存在熔盐中的热量，即使在夜间也能用于发电。",
           "words": [
             {
               "w": "advanced",
@@ -2051,7 +2051,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Despite its advantages, solar energy still faces challenges.",
-          "zh": "尽管优势众多，太阳能依然面临挑战。",
+          "zh": "尽管有自身的优势，太阳能依然面临挑战。",
           "words": [
             {
               "w": "despite",
@@ -2107,7 +2107,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Some new designs can capture sunlight reflected from clouds, improving efficiency (效率).",
-          "zh": "一些新设计还能捕捉云层反射的阳光，从而提高效率。",
+          "zh": "一些新设计能捕捉云层反射的阳光，从而提高效率。",
           "words": [
             {
               "w": "capture",
@@ -2272,7 +2272,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "With further research, solar technology could become cheaper and more efficient, possibly replacing fossil fuels completely in the future.",
-          "zh": "随着进一步研究，太阳能技术可能会变得更便宜、更高效，未来甚至有望完全取代化石燃料。",
+          "zh": "随着进一步研究，太阳能技术可能会变得更便宜、更高效，未来可能会完全取代化石燃料。",
           "words": [
             {
               "w": "further",
@@ -2327,7 +2327,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "She gave boxes to both of the groups.",
-          "zh": "她给了两组猫都有纸箱。"
+          "zh": "两组猫她都给了纸箱。"
         },
         {
           "key": "D",
@@ -2347,7 +2347,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "But for most cats that do, these are some of the most widely believed reasons for why this is so.",
-          "zh": "但对大多数喜欢纸箱的猫来说，这些就是人们最普遍相信的原因。"
+          "zh": "但对大多数喜欢纸箱的猫来说，这些就是人们最普遍相信的原因中的几个。"
         }
       ],
       "questions": [
@@ -2635,7 +2635,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But it's their natural behavior to act this way.",
-          "zh": "但这样做是它们的自然天性。",
+          "zh": "但这样做是它们天生的行为。",
           "words": [
             {
               "w": "natural",
@@ -2708,7 +2708,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "A box offers them the opportunity to run away from the outside world.",
-          "zh": "纸箱为它们提供了远离外界的机会。",
+          "zh": "纸箱为它们提供了逃离外面的世界的机会。",
           "words": [
             {
               "w": "offer",
@@ -2801,7 +2801,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Therefore, it could be said that the cats got comfort and safety from being able to stay in the boxes.",
-          "zh": "因此，可以说猫咪通过能待在纸箱里获得了安慰和安全感。",
+          "zh": "因此，可以说猫咪因为能待在纸箱里而获得了安慰和安全感。",
           "words": [
             {
               "w": "therefore",
@@ -2830,7 +2830,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "[[45|But for most cats that do, these are some of the most widely believed reasons for why this is so.]]",
-          "zh": "但对大多数喜欢纸箱的猫来说，这些就是人们最普遍相信的原因。",
+          "zh": "但对大多数喜欢纸箱的猫来说，这些就是人们最普遍相信的原因中的几个。",
           "words": [
             {
               "w": "widely",
@@ -2961,9 +2961,9 @@ window.JINAN_PAPERS.push({
           },
           "optionsZh": {
             "A": "它们是谁的夏令营？",
-            "B": "我怎么去那里？",
+            "B": "那我怎么去那里呢？",
             "C": "我应该付多少钱？",
-            "D": "它持续多长时间？"
+            "D": "那它持续多长时间呢？"
           }
         },
         {
@@ -3890,12 +3890,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "One of the most surprising things in the Gala was that Li Bai, a great Chinese poet from the Tang Dynasty, [[52|appeared]] at the event.",
-          "zh": "这场晚会最令人惊喜的事情之一，是唐代伟大的中国诗人李白出现在晚会现场。",
+          "zh": "这场晚会最令人惊讶的事情之一，是唐代伟大的中国诗人李白出现在晚会现场。",
           "words": [
             {
               "w": "surprising",
               "pos": "adj.",
-              "zh": "令人惊喜的"
+              "zh": "令人惊讶的"
             },
             {
               "w": "poet",
@@ -3929,7 +3929,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The two technologies helped to make the virtual picture of Li true and achieved a perfect match with the [[54|real]] world.",
-          "zh": "这两项技术帮助让李白的虚拟画面变得逼真，并与现实世界实现了完美融合。",
+          "zh": "这两项技术有助于让李白的虚拟画面变得逼真，并与现实世界实现了完美匹配。",
           "words": [
             {
               "w": "virtual",
@@ -3944,14 +3944,14 @@ window.JINAN_PAPERS.push({
             {
               "w": "match",
               "pos": "n.",
-              "zh": "匹配；融合"
+              "zh": "匹配；相配"
             }
           ]
         },
         {
           "para": 2,
           "en": "People could see the poet walking in the local street, [[55|flying]] high in the night sky and standing on the top of ancient buildings saying [[56|his]] famous line from a poem \"the water of the Yellow River comes from the sky\".",
-          "zh": "人们可以看到这位诗人漫步在当地街头，高高飞翔在夜空中，还站在古建筑顶端吟诵着他的千古名句“黄河之水天上来”。",
+          "zh": "人们可以看到这位诗人漫步在当地街头，高高飞翔在夜空中，还站在古建筑顶端念着他一首诗里的名句“黄河之水天上来”。",
           "words": [
             {
               "w": "ancient",
@@ -3968,7 +3968,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[57|During]] the show, people also sang poems together with Li Bai.",
-          "zh": "在演出期间，人们还和李白一起齐声吟诗。",
+          "zh": "在演出期间，人们还和李白一起吟唱诗歌。",
           "words": [
             {
               "w": "during",
@@ -3997,7 +3997,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "For people, it seemed that [[58|dancers]] were moving in the water.",
-          "zh": "在观众看来，仿佛是舞者们正在水中游动。",
+          "zh": "在观众看来，仿佛舞者们正在水中移动。",
           "words": [
             {
               "w": "seem",
@@ -4053,7 +4053,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "After these machines collected and sent the [[62|information]] about the positions to other machines, they would create special effects according to that.",
-          "zh": "当这些机器收集并把有关位置的信息发送给其他机器后，它们就会据此制作出特效。",
+          "zh": "当这些机器收集有关位置的信息并把它发送给其他机器后，它们就会据此制作出特效。",
           "words": [
             {
               "w": "collect",
@@ -4075,7 +4075,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The 2024 Spring Festival Gala gave people a [[63|wonderful]] experience.",
-          "zh": "2024 年春晚带给了人们一场精彩绝伦的体验。",
+          "zh": "2024 年春晚带给了人们一次精彩的体验。",
           "words": [
             {
               "w": "wonderful",
@@ -4144,16 +4144,16 @@ window.JINAN_PAPERS.push({
       "type": "fill",
       "passageTitle": "Shen Ji and Her Cultural Fridge Magnets",
       "passage": [
-        "Fridge magnets (冰箱贴) are a new business in the cultural tourism. They are popular among young people (66) ______ they are usually not too expensive, easy to carry and show local cultural characters.",
+        "Fridge magnets (冰箱贴) are a new business in cultural tourism. They are popular among young people (66) ______ they are usually not too expensive, easy to carry and show local cultural characteristics.",
         "Shen Ji, who graduated (67) ______ the University of Manchester in the UK with a Master's degree, gave up her job in Hangzhou, and returned to her hometown to design fridge magnets. Her mother is running a homestay (民宿). If Shen Ji likes, she can take over (68) ______ homestay. But Shen Ji started her fridge magnet business instead.",
         "In fact, Shen Ji is a fridge magnet lover (69) ______ (she). Wherever she travels, she will buy local fridge magnets. The double-door fridge at her home (70) ______ (cover) with fridge magnets of different sizes and shapes, leaving nearly no more space.",
         "Shen Ji's hometown, Moganshan, is a (71) ______ (wide) known tourist attraction in China. \"Cultural and creative (72) ______ (product) are needed in Moganshan, and fridge magnets are one kind of the products\", she says, \"but there are few people making fridge magnets of Moganshan.\" As a local, she (73) ______ (have) a deep understanding of her hometown culture. Therefore, designing fridge magnets for her hometown has become Shen Ji's life goal.",
-        "So far, Shen Ji (74) ______ (design) 7 fridge magnets with Moganshan characters. About 3,200 magnets have been sold. Shen Ji will improve her design (75) ______ (meet) the needs of more people and spread local culture through her design."
+        "So far, Shen Ji (74) ______ (design) 7 fridge magnets with Moganshan characteristics. About 3,200 magnets have been sold. Shen Ji will improve her design (75) ______ (meet) the needs of more people and spread local culture through her design."
       ],
       "questions": [
         {
           "id": "66",
-          "stem": "They are popular among young people ______ they are usually not too expensive, easy to carry and show local cultural characters.",
+          "stem": "They are popular among young people ______ they are usually not too expensive, easy to carry and show local cultural characteristics.",
           "answer": "because",
           "accept": [
             "because"
@@ -4189,7 +4189,7 @@ window.JINAN_PAPERS.push({
               "Master's degree 硕士学位"
             ]
           },
-          "stemZh": "以硕士学位毕业______英国曼彻斯特大学的沈吉，辞去了杭州的工作，回到家乡设计冰箱贴。"
+          "stemZh": "以硕士学位毕业______英国曼彻斯特大学的沈吉，辞去了在杭州的工作，回到家乡设计冰箱贴。"
         },
         {
           "id": "68",
@@ -4312,7 +4312,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "74",
-          "stem": "So far, Shen Ji ______ (design) 7 fridge magnets with Moganshan characters.",
+          "stem": "So far, Shen Ji ______ (design) 7 fridge magnets with Moganshan characteristics.",
           "answer": "has designed",
           "accept": [
             "has designed"
@@ -4328,7 +4328,7 @@ window.JINAN_PAPERS.push({
               "design v. 设计"
             ]
           },
-          "stemZh": "到目前为止，沈吉已经______ (design) 了 7 款具有莫干山特色的冰箱贴。"
+          "stemZh": "到目前为止，沈吉已经______ (design) 了 7 款带有莫干山特色的冰箱贴。"
         },
         {
           "id": "75",
@@ -4348,7 +4348,7 @@ window.JINAN_PAPERS.push({
               "spread v. 传播"
             ]
           },
-          "stemZh": "沈吉将继续改进她的设计，______ (meet) 更多人的需求，并通过她的设计传播当地文化。"
+          "stemZh": "沈吉将改进她的设计，______ (meet) 更多人的需求，并通过她的设计传播当地文化。"
         }
       ],
       "translation": [
@@ -4367,7 +4367,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Fridge magnets (冰箱贴) are a new business in the cultural tourism.",
+          "en": "Fridge magnets (冰箱贴) are a new business in cultural tourism.",
           "zh": "冰箱贴是文化旅游中的一项新兴业务。",
           "words": [
             {
@@ -4379,7 +4379,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "They are popular among young people [[66|because]] they are usually not too expensive, easy to carry and show local cultural characters.",
+          "en": "They are popular among young people [[66|because]] they are usually not too expensive, easy to carry and show local cultural characteristics.",
           "zh": "它们在年轻人中很受欢迎，因为它们通常不太贵、便于携带，还能展示当地的文化特色。",
           "words": [
             {
@@ -4518,7 +4518,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"Cultural and creative [[72|products]] are needed in Moganshan, and fridge magnets are one kind of the products\", she says, \"but there are few people making fridge magnets of Moganshan.\"",
-          "zh": "她说：“莫干山需要文创产品，冰箱贴正是其中的一种，但很少有人做莫干山的冰箱贴。”",
+          "zh": "她说：“莫干山需要文创产品，而冰箱贴正是其中的一种，但很少有人做莫干山的冰箱贴。”",
           "words": [
             {
               "w": "creative",
@@ -4563,7 +4563,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "So far, Shen Ji [[74|has designed]] 7 fridge magnets with Moganshan characters.",
+          "en": "So far, Shen Ji [[74|has designed]] 7 fridge magnets with Moganshan characteristics.",
           "zh": "到目前为止，沈吉已经设计了 7 款带有莫干山特色的冰箱贴。",
           "words": [
             {
@@ -4581,7 +4581,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "About 3,200 magnets have been sold.",
-          "zh": "大约已经卖出了 3,200 个冰箱贴。",
+          "zh": "已经卖出了大约 3,200 个冰箱贴。",
           "words": [
             {
               "w": "sell",
@@ -4593,7 +4593,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Shen Ji will improve her design [[75|to meet]] the needs of more people and spread local culture through her design.",
-          "zh": "沈吉将继续改进她的设计，以满足更多人的需求，并通过她的设计传播当地文化。",
+          "zh": "沈吉将改进她的设计，以满足更多人的需求，并通过她的设计传播当地文化。",
           "words": [
             {
               "w": "improve",
@@ -5036,13 +5036,13 @@ window.JINAN_PAPERS.push({
       "title": "第四部分 写作 · 第二节 作文（科技周英文演讲稿：AI Makes Life Better）",
       "subtitle": "满分25分 · 词数100左右",
       "type": "writing",
-      "passage": "2025年4月19日，北京亦庄开发区承办了全球首个人形机器人半程马拉松赛事。由北京人形机器人创新中心研发的“Ultra”天工以2小时40分的成绩冲线，成为首个在半程马拉松赛事中夺冠的人形机器人。这场马拉松赛事展示了中国在人形机器人（humanoid robots）和人工智能（AI）方面的领先技术。随着中国经济的发展，科技的腾飞，人工智能（AI）已经应用于社会的方方面面。辅助医疗、无人驾驶、手机拍照等等，生活中各个领域都会发现人工智能的存在。假设你是李华，你学校要举办“科技周英文演讲比赛”，请你以“AI Makes Life Better”为题，写一篇演讲稿：\n1. 简述人工智能在现代生活中的重要性；\n2. 举例说明 1–2 个人工智能应用场景；\n3. 表达你对智能时代的美好期待。\n\n注意：\n1. 词数 100 左右，开头/结尾已给出，不计入总词数；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等信息。\n\n**AI Makes Life Better**\nDear teachers and classmates,\n    I'm Li Hua. I'm very glad to stand here and give you a short speech. __________________________________________________________________\nThanks for your listening.",
-      "modelEssay": "AI Makes Life Better\n\nDear teachers and classmates,\n    I'm Li Hua. I'm very glad to stand here and give you a short speech. Today, AI plays an important role in our modern lives. It helps us work faster, live more safely and solve problems easily. Without AI, many conveniences we enjoy today would be impossible.\n    Here are two examples of how AI improves our lives. First, AI in smartphones makes photography amazing. When we take pictures, it adjusts colors and light automatically so even beginners can take clear photos. Second, AI helps doctors examine patients quickly and find illnesses early, which saves more lives.\n    I believe AI will make our future even brighter. Maybe one day AI robots will assist teachers at school or help clean the oceans. Let's welcome the smart age with hope and wisdom!\nThanks for your listening.",
+      "passage": "2025年4月19日，北京亦庄开发区承办了全球首个人形机器人半程马拉松赛事。由北京人形机器人创新中心研发的“Ultra”天工以2小时40分的成绩冲线，成为首个在半程马拉松赛事中夺冠的人形机器人。这场马拉松赛事展示了中国在人形机器人（humanoid robots）和人工智能（AI）方面的领先技术。随着中国经济的发展，科技的腾飞，人工智能（AI）已经应用于社会的方方面面。辅助医疗、无人驾驶、手机拍照等等，生活中各个领域都会发现人工智能的存在。假设你是李华，你学校要举办“科技周英文演讲比赛”，请你以“AI Makes Life Better”为题，写一篇演讲稿：\n1. 简述人工智能在现代生活中的重要性；\n2. 举例说明 1–2 个人工智能应用场景；\n3. 表达你对智能时代的美好期待。\n\n注意：\n1. 词数 100 左右，开头/结尾已给出，不计入总词数；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等信息。\n\n**AI Makes Life Better**\nDear teachers and classmates,\n    I'm Li Hua. I'm very glad to stand here and give you a short speech. __________________________________________________________________\nThanks for listening.",
+      "modelEssay": "AI Makes Life Better\n\nDear teachers and classmates,\n    I'm Li Hua. I'm very glad to stand here and give you a short speech. Today, AI plays an important role in our modern lives. It helps us work faster, live more safely and solve problems easily. Without AI, many conveniences we enjoy today would be impossible.\n    Here are two examples of how AI improves our lives. First, AI in smartphones makes photography amazing. When we take pictures, it adjusts colors and light automatically so even beginners can take clear photos. Second, AI helps doctors examine patients quickly and find illnesses early, which saves more lives.\n    I believe AI will make our future even brighter. Maybe one day AI robots will assist teachers at school or help clean the oceans. Let's welcome the smart age with hope and wisdom!\nThanks for listening.",
       "handout": {
         "title": "2025章丘二模科技演讲稿《AI Makes Life Better》写作攻略与官方评分标准",
         "corePoints": [
           "审题紧扣三大必写要点：① 简述人工智能（AI）在现代生活中的重要性（plays an important role / makes a big difference）；② 举例说明 1–2 个具体应用场景（可从材料提示的辅助医疗、无人驾驶、手机拍照中任选两项写透细节）；③ 表达对智能时代的美好期待（make our future brighter / welcome the smart age）。",
-          "高分三段式演讲布局（正文约 110 词，不含题目已给的开头和结尾）：① 紧接已给首句切入主题，点明 AI 的重要地位与整体价值；② 以 First... Second... 清晰展开两个生活化场景（如手机拍照自动调色测光 + 医疗快速检查与早筛）；③ 展望未来愿景并向听众发出热情倡议，自然衔接到结尾句 Thanks for your listening.。",
+          "高分三段式演讲布局（正文约 110 词，不含题目已给的开头和结尾）：① 紧接已给首句切入主题，点明 AI 的重要地位与整体价值；② 以 First... Second... 清晰展开两个生活化场景（如手机拍照自动调色测光 + 医疗快速检查与早筛）；③ 展望未来愿景并向听众发出热情倡议，自然衔接到结尾句 Thanks for listening.。",
           "【章丘区官方评分标准（满分 25 分）】卷面书写潦草不工整、影响交际酌情扣 1–2 分；拼写错误每个扣 1 分（同样错误不重复扣）。共分五个等级：① 一档（21–25 分）：内容覆盖所有要点，能正确表达个人观点，语句通顺、语言丰富、书写工整，语法错误 3 处内，字数符合要求；② 二档（16–20 分）：基本覆盖所有要点，能基本正确表达观点，语句通顺、语言较丰富、书写工整，语法错误较少（4–6 处），字数符合要求；③ 三档（11–15 分）：基本覆盖要点，语句尚通顺、书写较工整，语法错误较多，字数基本符合要求；④ 四档（6–10 分）：要点不全，语句不够通顺，错误较多，字数不足；⑤ 五档（5 分以下）：明显遗漏要点或写无关内容，语法词汇错误较多，影响理解。"
         ],
         "vocabulary": [
@@ -5260,7 +5260,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Thanks for your listening.",
+          "en": "Thanks for listening.",
           "zh": "感谢大家的聆听。",
           "words": []
         }
@@ -5280,7 +5280,7 @@ window.JINAN_PAPERS.push({
             "AI Makes Life Better",
             "Dear teachers and classmates,",
             "I'm Li Hua. I'm very glad to stand here and give you a short speech.",
-            "Thanks for your listening."
+            "Thanks for listening."
           ],
           "points": [
             {
@@ -5370,7 +5370,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "第三段：展望智能时代并发出演讲号召",
-            "detail": "用一般将来时表达对未来的期待：I believe AI will make our future even brighter. 再举一两个具体想象画面：Maybe one day AI robots will assist teachers at school or help clean the oceans. 最后用演讲最常用的祈使号召句 Let's welcome the smart age with hope and wisdom! 收束全场，自然过渡到已给结尾 Thanks for your listening.。",
+            "detail": "用一般将来时表达对未来的期待：I believe AI will make our future even brighter. 再举一两个具体想象画面：Maybe one day AI robots will assist teachers at school or help clean the oceans. 最后用演讲最常用的祈使号召句 Let's welcome the smart age with hope and wisdom! 收束全场，自然过渡到已给结尾 Thanks for listening.。",
             "write": [
               "I believe AI will make our future even brighter.",
               "Maybe one day AI robots will assist teachers at school or help clean the oceans.",

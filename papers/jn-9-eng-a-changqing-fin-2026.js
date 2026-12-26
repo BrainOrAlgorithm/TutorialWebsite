@@ -39,7 +39,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "FIRST AID FOR BURNS",
-          "zh": "烧伤急救指南",
+          "zh": "烧伤急救",
           "words": [
             {
               "w": "first aid",
@@ -227,7 +227,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "▲ Stay away from fire.",
-          "zh": "▲ 远离明火。",
+          "zh": "▲ 远离火源。",
           "words": [
             {
               "w": "stay away from",
@@ -261,7 +261,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "▲ Be careful when using electricity.",
-          "zh": "▲ 用电时务必小心。",
+          "zh": "▲ 用电时要小心。",
           "words": [
             {
               "w": "electricity",
@@ -449,7 +449,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "5",
           "stem": "In which part of a newspaper is the material probably from?",
-          "stemZh": "这份材料最可能出自报纸的哪个板块？",
+          "stemZh": "这份材料很可能出自报纸的哪个板块？",
           "options": [
             {
               "key": "A",
@@ -632,7 +632,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Chinese people treat (款待) their guests with a big meal.",
-          "zh": "中国人习惯用丰盛的大餐款待客人。",
+          "zh": "中国人用丰盛的大餐款待客人。",
           "words": [
             {
               "w": "treat ... with ...",
@@ -690,7 +690,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "As you are done eating, the host usually says, \"It seems that you didn't eat much. Please have more.\" Although you tell them you are full, they still put more food in your bowl.",
-          "zh": "当你快吃完时，主人通常会说：“你好像没怎么吃，请多吃点儿。”尽管你告诉他们自己已经饱了，他们还是会往你碗里再夹些菜。",
+          "zh": "当你吃完时，主人通常会说：“你好像没怎么吃，请多吃点儿。”尽管你告诉他们自己已经饱了，他们还是会往你碗里再夹些菜。",
           "words": [
             {
               "w": "be done eating",
@@ -761,7 +761,7 @@ window.JINAN_PAPERS.push({
             "A": "开心的",
             "B": "勤劳的",
             "C": "诚实的",
-            "D": "友好热情的"
+            "D": "友好的"
           },
           "answer": "D",
           "score": 2,
@@ -974,7 +974,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "C · Voice Shopping and AI Assistants",
       "passage": [
         "Brooke wanted a dollhouse and some sugar cookies. So the 6-year-old girl asked Alexa to get them. Alexa wasn't her mom or sister. It was a voice-activated home assistant (语音助手) powered by artificial intelligence (AI). Alexa quickly made Brooke's wishes come true. A few days later, much to her parents' surprise, a $170 dollhouse and four pounds of cookies arrived at their house. (They ate the cookies and donated the dollhouse to a local hospital.) And that's not the end of the story. When a news reporter told the story of what happened on TV, Alexa devices in many listeners' homes woke up and tried to order dollhouses!",
-        "Alexa isn't the only AI ready to order up gifts for you. Apple HomePod has Siri, and Google Home has its Assistant. People who own these devices use them mainly for listening to music, checking the weather, and setting times. According to a report from The Information, voice shopping is not very common yet. People who do it mainly order simple things like paper towels. But many experts predict a boom (暴涨) in voice shopping in the near future. Is that a good thing?",
+        "Alexa isn't the only AI ready to order up gifts for you. Apple HomePod has Siri, and Google Home has its Assistant. People who own these devices use them mainly for listening to music, checking the weather, and setting timers. According to a report from The Information, voice shopping is not very common yet. People who do it mainly order simple things like paper towels. But many experts predict a boom (暴涨) in voice shopping in the near future. Is that a good thing?",
         "Convenience is the main advantage of voice shopping. You can shout out an order as soon as you think of it, even if you're cooking, cleaning, or driving. In addition, people with disabilities who are unable to use a keyboard or mouse can shop without others' help.",
         "But voice shopping also has its <u>**downsides**</u>. Unwanted dollhouses aren't the biggest problem. It's usually very easy to cancel an order or return items. The thing that worries some people is that these assistants are always listening. They have to be able to respond when you want them to. So they listen for \"Alexa\" or \"OK Google\" or another command. When they hear it, they start recording (录音) the conversation. Some have worried about what happens to these recordings. Will companies be allowed to use them to learn about people's shopping habits?"
       ],
@@ -1040,7 +1040,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "When a news reporter told the story of what happened on TV, Alexa devices in many listeners' homes woke up and tried to order dollhouses!",
-          "zh": "当一位新闻记者在电视上讲述这件事时，许多观众家中的 Alexa 设备竟被唤醒，纷纷试图下单购买玩具屋！",
+          "zh": "当一位新闻记者在电视上讲述这件事时，许多观众家中的 Alexa 设备醒了过来，并试图订购玩具屋！",
           "words": [
             {
               "w": "device",
@@ -1073,7 +1073,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "People who own these devices use them mainly for listening to music, checking the weather, and setting times.",
+          "en": "People who own these devices use them mainly for listening to music, checking the weather, and setting timers.",
           "zh": "拥有这些设备的人主要用它们来听音乐、查天气和定时。",
           "words": [
             {
@@ -1183,7 +1183,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Unwanted dollhouses aren't the biggest problem. It's usually very easy to cancel an order or return items.",
-          "zh": "买到不想要的玩具屋并非最大的问题，因为取消订单或退货通常都很容易。",
+          "zh": "买到不想要的玩具屋并不是最大的问题。取消订单或退货通常都非常容易。",
           "words": [
             {
               "w": "cancel",
@@ -1206,7 +1206,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "They have to be able to respond when you want them to. So they listen for \"Alexa\" or \"OK Google\" or another command.",
-          "zh": "为了能在你需要时作出回应，它们会持续监听“Alexa”“OK Google”或其他唤醒词。",
+          "zh": "在你想要它们回应时，它们必须能够作出回应。所以它们会一直留意听“Alexa”“OK Google”或其他指令。",
           "words": [
             {
               "w": "respond",
@@ -1235,7 +1235,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Some have worried about what happens to these recordings. Will companies be allowed to use them to learn about people's shopping habits?",
-          "zh": "有些人担心这些录音会被怎样处置：公司会被允许利用这些录音去分析人们的购物习惯吗？",
+          "zh": "有些人担心这些录音会被怎样处置：公司会被允许利用这些录音去了解人们的购物习惯吗？",
           "words": [
             {
               "w": "be allowed to do",
@@ -1254,7 +1254,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "11",
           "stem": "What did Brooke ask Alexa to get for her?",
-          "stemZh": "布鲁克让 Alexa 给她买了什么？",
+          "stemZh": "布鲁克让 Alexa 给她买什么？",
           "options": [
             {
               "key": "A",
@@ -1402,7 +1402,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "它们会买很多不想要的东西。",
-            "B": "录音可能会被不当使用。",
+            "B": "录音会被以错误的方式使用。",
             "C": "它们不能用来打电话。",
             "D": "它们不擅长理解指令。"
           },
@@ -1523,12 +1523,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "There are baskets, flower pots, and cloth bags—all made from recycled materials.",
-          "zh": "有篮子、花盆和布袋——全都是用可回收材料制成的。",
+          "zh": "有篮子、花盆和布袋——全都是用回收来的材料制成的。",
           "words": [
             {
               "w": "recycled material",
               "pos": "phr.",
-              "zh": "可回收材料"
+              "zh": "回收再利用的材料"
             }
           ]
         },
@@ -1587,7 +1587,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "One afternoon, Sarah noticed some kids selling orange juice at the park.",
-          "zh": "一天下午，萨拉注意到几个孩子在公园里卖橙汁，路人都停下来买。",
+          "zh": "一天下午，萨拉注意到几个孩子在公园里卖橙汁。",
           "words": [
             {
               "w": "notice",
@@ -1599,7 +1599,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "People stopped to buy it. That was when Sarah got an idea.",
-          "zh": "就在那时，萨拉灵机一动，有了主意。",
+          "zh": "人们停下来买。就在那时，萨拉有了一个主意。",
           "words": []
         },
         {
@@ -1669,13 +1669,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "A kind woman bought a cloth bag, saying it was perfect for shopping.",
-          "zh": "一位热心的女士买了一个布袋，说用来购物再合适不过了。",
+          "zh": "一位和善的女士买了一个布袋，说用来购物再合适不过了。",
           "words": []
         },
         {
           "para": 6,
           "en": "Kids liked the flower pots, and one boy even asked Sarah to make him a special basket for his toys.",
-          "zh": "孩子们喜欢花盆，有个男孩甚至请萨拉为他的玩具特制了一个篮子。",
+          "zh": "孩子们喜欢花盆，有个男孩甚至请萨拉给他做一个特别的篮子来装玩具。",
           "words": []
         },
         {
@@ -1751,7 +1751,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "\"Making a greener community is important,\" she said proudly. \"If everyone helps a little, we can make our life better.\"",
-          "zh": "“建设更绿色的社区非常重要，”她自豪地说，“如果每个人都尽一点微薄之力，我们就能让生活更美好。”",
+          "zh": "“建设更绿色的社区很重要，”她自豪地说，“如果每个人都尽一点微薄之力，我们就能让生活更美好。”",
           "words": [
             {
               "w": "proudly",
@@ -1896,7 +1896,7 @@ window.JINAN_PAPERS.push({
             "A": "行胜于言。",
             "B": "伟大的抱负造就伟大的人。",
             "C": "万事开头难。",
-            "D": "小小的行动也能带来大改变。"
+            "D": "小小的行动也能带来改变。"
           },
           "answer": "D",
           "score": 2,
@@ -2032,31 +2032,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "But do you believe that a color has weight?"
+          "text": "But do you believe that a color has weight?",
+          "zh": "但你相信颜色有重量吗？"
         },
         {
           "key": "B",
-          "text": "People are also interested in the sounds of colors."
+          "text": "People are also interested in the sounds of colors.",
+          "zh": "人们也对颜色的声音感兴趣。"
         },
         {
           "key": "C",
-          "text": "Colors are always the same at any time and any place."
+          "text": "Colors are always the same at any time and any place.",
+          "zh": "颜色在任何时间、任何地点都总是一样的。"
         },
         {
           "key": "D",
-          "text": "First, put two objects with the same weight into two boxes."
+          "text": "First, put two objects with the same weight into two boxes.",
+          "zh": "首先，把两个重量相同的物体放进两个盒子里。"
         },
         {
           "key": "E",
-          "text": "That means our body temperature will change with different colors."
+          "text": "That means our body temperature will change with different colors.",
+          "zh": "这意味着我们的体温会随着颜色的不同而变化。"
         },
         {
           "key": "F",
-          "text": "A scientist found that different colors have different weight in a man's mind."
+          "text": "A scientist found that different colors have different weight in a man's mind.",
+          "zh": "一位科学家发现，不同的颜色在人的心理上有不同的分量。"
         },
         {
           "key": "G",
-          "text": "That is because every color stands for a kind of light with a certain wavelength (波长)."
+          "text": "That is because every color stands for a kind of light with a certain wavelength (波长).",
+          "zh": "这是因为每种颜色都代表一种具有特定波长的光。"
         }
       ],
       "translation": [
@@ -2256,7 +2263,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "So your body and mind will be healthy by using the colors you like. Or you'll be nervous or even get ill.",
-          "zh": "因此使用你喜欢的颜色有助于身心健康，否则你就会感到紧张甚至生病。",
+          "zh": "所以，使用你喜欢的颜色，你的身心就会健康。否则你就会感到紧张，甚至会生病。",
           "words": [
             {
               "w": "nervous",
@@ -2625,7 +2632,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "你觉得它怎么样？",
-            "B": "你是和你妹妹一起去的吗？",
+            "B": "你是和你的姐姐/妹妹一起去的吗？",
             "C": "你在哪里找到它们的？",
             "D": "最美丽的地方是哪里？"
           },
@@ -2853,7 +2860,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Soon after, I noticed that they responded (回应) [[35|differently]] to my care.",
-          "zh": "不久之后，我发现它们对我的照料作出了截然不同的回应。",
+          "zh": "不久之后，我发现它们对我的照料作出了不同的回应。",
           "words": [
             {
               "w": "respond to",
@@ -2906,7 +2913,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "After five years, I [[39|finally]] saw a shy twig (嫩枝) was coming out from the ground.",
-          "zh": "五年之后，我终于看到一根稚嫩的新芽破土而出。",
+          "zh": "五年之后，我终于看到一根害羞的嫩枝正从地里冒出来。",
           "words": [
             {
               "w": "twig",
@@ -2929,7 +2936,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "After a few months, it continued to grow and became a huge bamboo of more than 10 meters.",
-          "zh": "几个月后，它继续生长，长成了一棵超过 10 米高的参天大竹。",
+          "zh": "几个月后，它继续生长，长成了一棵超过 10 米的巨大竹子。",
           "words": [
             {
               "w": "continue to do",
@@ -2948,13 +2955,7 @@ window.JINAN_PAPERS.push({
           "para": 4,
           "en": "The carpenter didn't know what to say.",
           "zh": "木匠不知如何作答。",
-          "words": [
-            {
-              "w": "not ... until ...",
-              "pos": "phr.",
-              "zh": "直到……才……"
-            }
-          ]
+          "words": []
         },
         {
           "para": 4,
@@ -2971,19 +2972,24 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It believed that it would grow very [[42|tall]] and that was why it didn't come out until it had a [[43|strong]] base that will allow it to grow well.\"",
-          "zh": "它相信自己将来会长得非常高大，所以直到打下足够牢固的根基、能支撑自己茁壮成长时，它才肯破土而出。”",
+          "zh": "它相信自己会长得很高，所以直到有了能让它好好生长的牢固根基，它才破土而出。”",
           "words": [
             {
               "w": "base",
               "pos": "n.",
               "zh": "根基；基础"
+            },
+            {
+              "w": "not ... until ...",
+              "pos": "phr.",
+              "zh": "直到……才……"
             }
           ]
         },
         {
           "para": 4,
           "en": "\"Just like you, young man, all you need is to take your root, sharpen your skills and then [[44|no one]] will replace you,\" he encouraged.",
-          "zh": "“就像你一样，年轻人，你所需要做的就是深深扎根、打磨技艺，到那时就没有人能取代你了，”老人鼓励道。",
+          "zh": "“就像你一样，年轻人，你所需要做的就是扎下根、磨练技能，到那时就没有人能取代你了，”老人鼓励道。",
           "words": [
             {
               "w": "sharpen one's skills",
@@ -3012,7 +3018,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The important thing is to carry on and not to lose hope.",
-          "zh": "重要的是坚持下去，永不失去希望。",
+          "zh": "重要的是坚持下去，不要失去希望。",
           "words": [
             {
               "w": "carry on",
@@ -3676,7 +3682,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The Xuelong-2 is China's first domestically-built (本国建造的) icebreaker.",
-          "zh": "“雪龙2号”是中国第一艘自主建造的破冰船。",
+          "zh": "“雪龙2号”是中国第一艘本国建造的破冰船。",
           "words": [
             {
               "w": "icebreaker",
@@ -3752,12 +3758,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This icebreaker is [[49|exactly]] designed for polar work.",
-          "zh": "这艘破冰船是专门为极地作业精准设计的。",
+          "zh": "这艘破冰船是为极地作业精准设计的。",
           "words": [
             {
               "w": "exactly",
               "pos": "adv.",
-              "zh": "精确地；专门地；确切地"
+              "zh": "精确地；确切地"
             },
             {
               "w": "design",
@@ -3775,7 +3781,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "When it breaks ice, it can break ice which [[50|is]] 1.5 meters thick with 0.2 meters of snow on it.",
-          "zh": "破冰时，它能够破开上方覆盖着 0.2 米积雪的 1.5 米厚冰层。",
+          "zh": "破冰时，它能破开厚度是 1.5 米、上面有 0.2 米积雪的冰。",
           "words": [
             {
               "w": "thick",
@@ -3787,19 +3793,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The Xuelong-2 is special. It can break ice with both the front and the back.",
-          "zh": "“雪龙2号”十分特别，船首和船尾都可以破冰。",
+          "zh": "“雪龙2号”很特别，船首和船尾都可以破冰。",
           "words": []
         },
         {
           "para": 4,
           "en": "The front of the ship is like a knife for ice. It can break ice well.",
-          "zh": "船首就像一把破冰利刃，破冰效果极佳。",
+          "zh": "船首就像一把切冰的刀。它能很好地破冰。",
           "words": []
         },
         {
           "para": 4,
           "en": "[[51|If]] the ice is too thick, it can move back a little and then go forward fast to break the ice.",
-          "zh": "如果（/当）冰层太厚，它可以稍微后退，再快速前冲将冰破开。",
+          "zh": "如果冰层太厚，它可以稍微后退，再快速前冲将冰破开。",
           "words": [
             {
               "w": "go forward",
@@ -3811,7 +3817,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The back of the ship is much [[52|stronger]]. It has a nice shape.",
-          "zh": "船尾则坚固得多，造型也很出色。",
+          "zh": "船尾要坚固得多，它的形状很好。",
           "words": [
             {
               "w": "shape",
@@ -3840,7 +3846,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The Xuelong-2 has good scientific research equipment on it so it is like [[53|a]] moving research place.",
-          "zh": "“雪龙2号”配备了精良的科研设备，因此它就像一座移动的科研基地。",
+          "zh": "“雪龙2号”配备了精良的科研设备，因此它就像一个移动的科研场所。",
           "words": [
             {
               "w": "equipment",
@@ -3852,7 +3858,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Scientists on the ship can study many things about the polar environment, such as ocean currents, weather [[54|changes]] and different animals and plants.",
-          "zh": "船上的科学家可以研究极地环境的方方面面，例如洋流、天气变化以及各类动植物。",
+          "zh": "船上的科学家可以研究极地环境的许多方面，例如洋流、天气变化以及不同的动植物。",
           "words": [
             {
               "w": "ocean current",
@@ -3864,7 +3870,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It provides them [[55|with]] a good platform (平台) for collecting important data and samples.",
-          "zh": "它为科学家们收集重要数据和样本提供了良好的平台。",
+          "zh": "它为他们提供了一个收集重要数据和样本的良好平台。",
           "words": [
             {
               "w": "provide sb. with sth.",
@@ -3888,7 +3894,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "46",
           "stem": "It ______ (build) in 2017.",
-          "stemZh": "它在 2017 年被建造。",
+          "stemZh": "它______ (build) 于 2017 年。",
           "answer": "was built",
           "accept": [
             "was built"
@@ -3908,7 +3914,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "47",
           "stem": "Recently, the Xuelong-2 icebreaker ______ (reach) the Antarctic ice sheet.",
-          "stemZh": "最近，“雪龙2号”破冰船已经抵达南极冰盖。",
+          "stemZh": "最近，“雪龙2号”破冰船______ (reach) 南极冰盖。",
           "answer": "has reached",
           "accept": [
             "has reached"
@@ -3929,7 +3935,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "48",
           "stem": "It is busy ______ (break) ice.",
-          "stemZh": "它正忙着破冰。",
+          "stemZh": "它正忙着______ (break) 冰。",
           "answer": "breaking",
           "accept": [
             "breaking"
@@ -3949,7 +3955,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "49",
           "stem": "This icebreaker is ______ (exact) designed for polar work.",
-          "stemZh": "这艘破冰船是专门为极地工作精准设计的。",
+          "stemZh": "这艘破冰船是为极地作业______ (exact) 设计的。",
           "answer": "exactly",
           "accept": [
             "exactly"
@@ -3970,7 +3976,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "50",
           "stem": "When it breaks ice, it can break ice which ______ (be) 1.5 meters thick with 0.2 meters of snow on it.",
-          "stemZh": "当它破冰时，能破开表面有 0.2 米积雪、厚达 1.5 米的冰。",
+          "stemZh": "破冰时，它能破开厚度______ (be) 1.5 米、上面有 0.2 米积雪的冰。",
           "answer": "is",
           "accept": [
             "is"
@@ -3990,7 +3996,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "51",
           "stem": "______ the ice is too thick, it can move back a little and then go forward fast to break the ice.",
-          "stemZh": "如果（/当）冰层太厚时，它可以稍微后退，然后快速前进破冰。",
+          "stemZh": "______冰层太厚，它可以稍微后退，再快速前冲将冰破开。",
           "answer": "If",
           "accept": [
             "If",
@@ -4011,7 +4017,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "52",
           "stem": "The back of the ship is much ______ (strong).",
-          "stemZh": "船的尾部要坚固得多。",
+          "stemZh": "船尾要______ (strong) 得多。",
           "answer": "stronger",
           "accept": [
             "stronger"
@@ -4031,7 +4037,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "53",
           "stem": "The Xuelong-2 has good scientific research equipment on it so it is like ______ moving research place.",
-          "stemZh": "“雪龙2号”配有精良的科研设备，因此它就像一个移动的科研场所。",
+          "stemZh": "“雪龙2号”配备了精良的科研设备，因此它就像______移动的科研场所。",
           "answer": "a",
           "accept": [
             "a"
@@ -4051,7 +4057,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "54",
           "stem": "Scientists on the ship can study many things about the polar environment, such as ocean currents, weather ______ (change) and different animals and plants.",
-          "stemZh": "船上的科学家可以研究极地环境的诸多方面，比如洋流、天气变化和不同的动植物。",
+          "stemZh": "船上的科学家可以研究极地环境的许多方面，例如洋流、天气______ (change) 以及不同的动植物。",
           "answer": "changes",
           "accept": [
             "changes"
@@ -4072,7 +4078,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "55",
           "stem": "It provides them ______ a good platform (平台) for collecting important data and samples.",
-          "stemZh": "它为他们提供了一个收集重要数据和样本的良好平台。",
+          "stemZh": "它为他们提供______一个收集重要数据和样本的良好平台。",
           "answer": "with",
           "accept": [
             "with"
@@ -4311,7 +4317,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "First, we should dare to try new things and keep challenging ourselves. Stepping out of our comfort zone helps us discover fresh ideas and hidden talents.",
-          "zh": "首先，我们应该敢于尝试新事物，不断挑战自我。走出舒适区有助于我们发现新鲜创意和隐藏的潜能。",
+          "zh": "首先，我们应该敢于尝试新事物，不断挑战自我。走出舒适区有助于我们发现新鲜创意和隐藏的才能。",
           "words": [
             {
               "w": "dare to do sth.",
@@ -4338,7 +4344,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Second, never be afraid of making mistakes. Instead of feeling down, we should learn from every failure and turn it into a stepping stone to growth.",
-          "zh": "其次，永远不要害怕犯错。与其沮丧消沉，我们不如从每一次失败中汲取教训，把它变成成长的垫脚石。",
+          "zh": "其次，永远不要害怕犯错。我们不该沮丧消沉，而应该从每一次失败中学习，把它变成成长的垫脚石。",
           "words": [
             {
               "w": "be afraid of doing sth.",
@@ -4387,7 +4393,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "In short, if we practice these habits every day, we will become more creative and go beyond ourselves.",
-          "zh": "简而言之，如果我们每天践行这些习惯，我们就会变得更具创造力，并不断超越自我。",
+          "zh": "简而言之，如果我们每天践行这些习惯，我们就会变得更具创造力，并超越自我。",
           "words": [
             {
               "w": "in short",
@@ -4635,13 +4641,13 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "Stepping out of our comfort zone helps us discover fresh ideas and hidden talents.",
-            "zh": "走出舒适区有助于我们发现新鲜创意和隐藏的潜能。",
+            "zh": "走出舒适区有助于我们发现新鲜创意和隐藏的才能。",
             "pattern": "Doing sth. + helps sb. + do sth.",
             "note": "动名词短语作主语，谓语动词用第三人称单数 helps，高级且不易出错。"
           },
           {
             "en": "Instead of feeling down, we should learn from every failure and turn it into a stepping stone to growth.",
-            "zh": "与其沮丧消沉，我们不如从每一次失败中汲取教训，把它变成成长的垫脚石。",
+            "zh": "我们不该沮丧消沉，而应该从每一次失败中学习，把它变成成长的垫脚石。",
             "pattern": "Instead of doing sth., we should ... and turn ... into ...",
             "note": "对比结构 + 隐喻表达 stepping stone to growth，极具阅卷感染力。"
           },
@@ -4653,7 +4659,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "In short, if we practice these habits every day, we will become more creative and go beyond ourselves.",
-            "zh": "简而言之，如果我们每天践行这些习惯，我们就会变得更具创造力，并不断超越自我。",
+            "zh": "简而言之，如果我们每天践行这些习惯，我们就会变得更具创造力，并超越自我。",
             "pattern": "In short, if + 一般现在时, 主语 + will + 动词原形",
             "note": "主将从现收束全文，首尾呼应题干“超越自我”。"
           }

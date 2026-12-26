@@ -28,7 +28,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "A · Should Friends Be Different or the Same?",
       "passage": [
         "Should friends be different or the same? We asked some people what they thought.",
-        "<b>John Green</b>\nI like to have friends who are like me. I'm quieter than most of the kids in my class, and my best friend David is quiet too. There are some differences, though I'm smarter than David. He's stronger than me.",
+        "<b>John Green</b>\nI like to have friends who are like me. I'm quieter than most of the kids in my class, and my best friend David is quiet too. There are some differences, though. I'm smarter than David. He's stronger than me.",
         "<b>Wu Lei</b>\nIt's not necessary (必要的) to be the same. I like to have friends who are different from me. My best friend Leo is taller and more outgoing than me. We both like sports but Leo is more athletic than me. He always beats me at tennis. Also, I'm quieter than he is.",
         "<b>Tilly Smith</b>\nI don't really care. My best friend is Carol. Carol is very funny and more outgoing than I am. But we both like doing the same things. I don't think differences are important in a friendship."
       ],
@@ -237,7 +237,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "细节理解 · 综合正误判断",
-          "analysis": "逐项核对原文：A 项对应 John Green 栏原句“There are some differences, though I'm smarter than David. He's stronger than me.”，完全正确；B 项错误，Wu Lei 明确表示喜欢与自己不同的朋友（different from me）；C 项错误，Tilly Smith 说的是“I don't think differences are important in a friendship”；D 项错误，三位学生看法各不相同，并未一致认为朋友应有相同习惯。参考答案：A。",
+          "analysis": "逐项核对原文：A 项对应 John Green 栏原句“There are some differences, though. I'm smarter than David. He's stronger than me.”，完全正确；B 项错误，Wu Lei 明确表示喜欢与自己不同的朋友（different from me）；C 项错误，Tilly Smith 说的是“I don't think differences are important in a friendship”；D 项错误，三位学生看法各不相同，并未一致认为朋友应有相同习惯。参考答案：A。",
           "handout": {
             "core": "John Green 原文：There are some differences... → A 项与原文完全吻合。",
             "trap": "C 项漏看原文否定词 don't think；D 项以偏概全（all think）。",
@@ -312,8 +312,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "There are some differences, though I'm smarter than David.",
-          "zh": "我们之间也有一些不同，比如我比戴维聪明。",
+          "en": "There are some differences, though. I'm smarter than David.",
+          "zh": "不过，我们之间有一些不同。我比戴维聪明。",
           "words": [
             {
               "w": "difference",
@@ -349,7 +349,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It's not necessary (必要的) to be the same.",
-          "zh": "没必要完全一样。",
+          "zh": "没有必要一样。",
           "words": [
             {
               "w": "necessary",
@@ -621,7 +621,7 @@ window.JINAN_PAPERS.push({
               "result n. 结果"
             ]
           },
-          "stemZh": "以下哪一句可以填入第4段的空白处？",
+          "stemZh": "以下哪一句可以填入第4段的 ______ 处？",
           "optionsZh": {
             "A": "为什么会发生这种情况？",
             "B": "最终结果是什么？",
@@ -667,7 +667,7 @@ window.JINAN_PAPERS.push({
               "hairstyle n. 发型"
             ]
           },
-          "stemZh": "鲍勃可能长什么样？"
+          "stemZh": "鲍勃很可能长什么样？"
         },
         {
           "id": "30",
@@ -922,9 +922,9 @@ window.JINAN_PAPERS.push({
       "passageTitle": "C · Future Space Travel",
       "passage": [
         "Space travel used to be only for astronauts, but this will change in the future. With new technology, more people will have the chance to travel to space and even visit other planets.",
-        "In the next 30 years, space tourism will become popular. Companies are developing reusable rockets that can reduce (降低) the cost of space travel. This means ordinary people may be able to take a short space trip for a reasonable price. During the trip, they will fly around the Earth, see the beautiful blue planet from space, and even experience weightlessness-floating like astronauts!",
+        "In the next 30 years, space tourism will become popular. Companies are developing reusable rockets that can reduce (降低) the cost of space travel. This means ordinary people may be able to take a short space trip for a reasonable price. During the trip, they will fly around the Earth, see the beautiful blue planet from space, and even experience weightlessness—floating like astronauts!",
         "Scientists also plan to build a lunar (月球的) base on the moon. This base will be a home for astronauts and scientists. They will live there to study the moon and do experiments. Later, it may become a stop for people traveling to Mars. The trip to Mars will take about six months, but it will be an amazing journey. People will live in special spaceships with all necessary things, like food, water, and exercise equipment.",
-        "However, space travel also has some challenges. It can be dangerous because of radiation (辐射) and unexpected problems in space. Travelers will need to train hard to get used to the space environment. Also, we need to keep space clean-we shouldn't leave trash in space.",
+        "However, space travel also has some challenges. It can be dangerous because of radiation (辐射) and unexpected problems in space. Travelers will need to train hard to get used to the space environment. Also, we need to keep space clean—we shouldn't leave trash in space.",
         "Despite these challenges, space travel is an exciting future dream. It will help us learn more about the universe and bring people closer to the stars."
       ],
       "handout": {
@@ -1054,7 +1054,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 逆向选非题（NOT）",
-          "analysis": "定位第二段末句关于短途太空旅行（a short space trip）的活动内容：“During the trip, they will fly around the Earth, see the beautiful blue planet from space, and even experience weightlessness-floating like astronauts!”可见 A、B、D 均是短途太空旅行会做的事；而“建造月球基地（build a lunar base）”是第三段中科学家们的计划，并非普通游客短途旅行的活动。参考答案：C。",
+          "analysis": "定位第二段末句关于短途太空旅行（a short space trip）的活动内容：“During the trip, they will fly around the Earth, see the beautiful blue planet from space, and even experience weightlessness—floating like astronauts!”可见 A、B、D 均是短途太空旅行会做的事；而“建造月球基地（build a lunar base）”是第三段中科学家们的计划，并非普通游客短途旅行的活动。参考答案：C。",
           "handout": {
             "core": "圈出题干 NOT：A/B/D 均在第2段末句原样列出，C 项是第3段科学家建基地的计划，故选 C。",
             "trap": "切勿漏看大写否定词 NOT！",
@@ -1209,7 +1209,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Companies are developing reusable rockets that can reduce (降低) the cost of space travel.",
-          "zh": "许多公司正在研发可重复使用的火箭，这能降低太空旅行的成本。",
+          "zh": "有公司正在研发可重复使用的火箭，这能降低太空旅行的成本。",
           "words": [
             {
               "w": "develop",
@@ -1252,8 +1252,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "During the trip, they will fly around the Earth, see the beautiful blue planet from space, and even experience weightlessness-floating like astronauts!",
-          "zh": "旅途中，他们将绕地球飞行，从太空俯瞰这颗美丽的蓝色星球，甚至还能体验失重——像宇航员一样漂浮在空中！",
+          "en": "During the trip, they will fly around the Earth, see the beautiful blue planet from space, and even experience weightlessness—floating like astronauts!",
+          "zh": "旅途中，他们将绕地球飞行，从太空看这颗美丽的蓝色星球，甚至还能体验失重——像宇航员一样漂浮在空中！",
           "words": [
             {
               "w": "experience",
@@ -1310,7 +1310,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Later, it may become a stop for people traveling to Mars.",
-          "zh": "以后，它还可能成为人们前往火星的中转站。",
+          "zh": "以后，它可能成为人们前往火星的中转站。",
           "words": [
             {
               "w": "Mars",
@@ -1363,7 +1363,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It can be dangerous because of radiation (辐射) and unexpected problems in space.",
-          "zh": "由于太空中的辐射和突发状况，它可能存在危险。",
+          "zh": "由于太空中的辐射和意想不到的问题，它可能有危险。",
           "words": [
             {
               "w": "radiation",
@@ -1380,7 +1380,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Travelers will need to train hard to get used to the space environment.",
-          "zh": "旅行者需要刻苦训练，以适应太空环境。",
+          "zh": "旅行者将需要刻苦训练，以适应太空环境。",
           "words": [
             {
               "w": "train",
@@ -1401,7 +1401,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Also, we need to keep space clean-we shouldn't leave trash in space.",
+          "en": "Also, we need to keep space clean—we shouldn't leave trash in space.",
           "zh": "此外，我们还需要保持太空清洁——不应该在太空留下垃圾。",
           "words": [
             {
@@ -1426,7 +1426,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It will help us learn more about the universe and bring people closer to the stars.",
-          "zh": "它将帮助我们更多地了解宇宙，让人类离星辰更近一步。",
+          "zh": "它将帮助我们更多地了解宇宙，让人们离星星更近。",
           "words": [
             {
               "w": "universe",
@@ -1680,7 +1680,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "A recent study finds that grey squirrels are making red squirrels' lives more difficult in the UK.",
-          "zh": "最近的一项研究发现，在英国，灰松鼠正让红松鼠的生存变得更加艰难。",
+          "zh": "最近的一项研究发现，在英国，灰松鼠正让红松鼠的生活变得更加艰难。",
           "words": [
             {
               "w": "recent",
@@ -1824,7 +1824,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This disease does not hurt grey squirrels, but it is very dangerous to red squirrels.",
-          "zh": "这种病不会伤害灰松鼠，但对红松鼠却极其危险。",
+          "zh": "这种病不会伤害灰松鼠，但对红松鼠却非常危险。",
           "words": []
         },
         {
@@ -1883,7 +1883,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The tool helps red squirrels get to special feeding boxes.",
-          "zh": "这个工具帮助红松鼠进入专门的喂食箱。",
+          "zh": "这个工具帮助红松鼠到达专门的喂食箱。",
           "words": []
         },
         {
@@ -1907,7 +1907,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The food stops them from having babies.",
-          "zh": "这种食物能阻止它们繁衍幼崽。",
+          "zh": "这种食物能阻止它们生育后代。",
           "words": []
         },
         {
@@ -1931,7 +1931,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Maybe one day, red squirrels will live in all UK forests again.",
-          "zh": "也许有一天，红松鼠会再次生活在全英国的森林里。",
+          "zh": "也许有一天，红松鼠会再次生活在英国所有的森林里。",
           "words": []
         }
       ]
@@ -1945,7 +1945,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "Tips for Effective Communication",
       "passage": [
         "Effective communication is a key skill in our daily life. It helps us build good relationships with others and avoid misunderstandings. ____41____ Here are some useful tips to improve your communication skills.",
-        "First, be a good listener. ____42____ When someone is talking to you, look at them in the eye, nod your head sometimes and don't cut in. Listening carefully shows that you respect the speaker.",
+        "First, be a good listener. ____42____ When someone is talking to you, look them in the eye, nod your head sometimes and don't cut in. Listening carefully shows that you respect the speaker.",
         "Second, express your ideas clearly. Don't use words that are too hard to understand. ____43____ For example, if you want to ask your classmate for help, you can say \"Could you please help me with my math homework?\" instead of \"I need your help.\"",
         "Third, pay attention to your body language. ____44____ A smile can make others feel warm, and an open posture (姿势) can show that you are friendly. On the contrary, crossing your arms may make people think you are angry.",
         "Always remember to be polite. Everyone has different opinions. When you disagree with someone, don't argue with them loudly. Instead, try to understand their ideas first and then explain yours calmly.",
@@ -1994,7 +1994,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "E",
           "text": "Body language can say more than words sometimes.",
-          "zh": "肢体语言有时比言语更能说明问题。"
+          "zh": "肢体语言有时能比话语表达得更多。"
         },
         {
           "key": "F",
@@ -2167,7 +2167,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "When someone is talking to you, look at them in the eye, nod your head sometimes and don't cut in.",
+          "en": "When someone is talking to you, look them in the eye, nod your head sometimes and don't cut in.",
           "zh": "当有人和你说话时，要看着对方的眼睛，不时点点头，并且不要打断对方。",
           "words": [
             {
@@ -2227,7 +2227,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "For example, if you want to ask your classmate for help, you can say \"Could you please help me with my math homework?\" instead of \"I need your help.\"",
-          "zh": "例如，如果你想请同学帮忙，你可以说“请你帮我看看数学作业好吗？”，而不是只说“我需要你的帮助。”",
+          "zh": "例如，如果你想请同学帮忙，你可以说“请你在数学作业上帮帮我，好吗？”，而不是说“我需要你的帮助。”",
           "words": [
             {
               "w": "instead of",
@@ -2256,13 +2256,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[44|Body language can say more than words sometimes.]]",
-          "zh": "肢体语言有时比言语更能说明问题。",
+          "zh": "肢体语言有时能比话语表达得更多。",
           "words": []
         },
         {
           "para": 4,
           "en": "A smile can make others feel warm, and an open posture (姿势) can show that you are friendly.",
-          "zh": "微笑能让别人感到温暖，舒展开放的姿势能表现出你的友善。",
+          "zh": "微笑能让别人感到温暖，开放的姿势能表现出你的友善。",
           "words": [
             {
               "w": "posture",
@@ -2309,7 +2309,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "When you disagree with someone, don't argue with them loudly.",
-          "zh": "当你和别人意见不合时，不要大声争吵。",
+          "zh": "当你和别人意见不合时，不要和他们大声争吵。",
           "words": [
             {
               "w": "disagree",
@@ -3591,7 +3591,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "That means a(n) [[64|old]] horse knows the way back.",
-          "zh": "意思就是老马识途。",
+          "zh": "那意思就是老马知道回去的路。",
           "words": []
         },
         {
@@ -3626,20 +3626,20 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "It is sure that we can have these friends for more years.",
-          "zh": "相信未来很多年我们都能拥有这些好朋友。",
+          "zh": "可以肯定的是，在未来更多的年月里，我们都能拥有这些朋友。",
           "words": []
         }
       ]
     },
     {
       "id": "sec-grammar-fill",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（伊索寓言：蚂蚁与蟋蟀）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空（伊索寓言：蚂蚁与蚱蜢）",
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读下面短文，在空白处填入一个适当的单词或括号内单词的正确形式。",
       "type": "fill",
       "visualId": "eng8a_cq_fin_26_fill",
       "passageTitle": "The Ant and the Grasshopper",
       "passage": [
-        "It was summertime. The ant and the grasshopper (蟋蟀) were in the farmer's field. The ant was busy collecting corn. The grasshopper was relaxing in the sun. He invited the ant ____66____ (take) a break and talk with him, but the ant refused.",
+        "It was summertime. The ant and the grasshopper (蚱蜢) were in the farmer's field. The ant was busy collecting corn. The grasshopper was relaxing in the sun. He invited the ant ____66____ (take) a break and talk with him, but the ant refused.",
         "\"No, thanks. I have to take this corn home. I'm preparing ____67____ the winter.\"",
         "A few weeks later, summer was almost at an end. The ant continued to take corn home every day, but the grasshopper just played his violin and ____68____ (dance) around.",
         "\"Come on, Ant!\" said the grasshopper. \"Dance with me!\"",
@@ -3688,7 +3688,7 @@ window.JINAN_PAPERS.push({
               "take a break 休息一下"
             ]
           },
-          "stemZh": "他邀请蚂蚁______ (take) 休息一下并和他聊聊天，但蚂蚁拒绝了。"
+          "stemZh": "他邀请蚂蚁______ (take) 休息一下并和他聊天，但蚂蚁拒绝了。"
         },
         {
           "id": "67",
@@ -3727,7 +3727,7 @@ window.JINAN_PAPERS.push({
               "dance around 四处跳舞"
             ]
           },
-          "stemZh": "蚂蚁每天继续把玉米搬回家，而蟋蟀只是拉着小提琴，四处______ (dance)。"
+          "stemZh": "蚂蚁每天继续把玉米搬回家，而蚱蜢只是拉着小提琴，四处______ (dance)。"
         },
         {
           "id": "69",
@@ -3765,7 +3765,7 @@ window.JINAN_PAPERS.push({
               "have a picnic 去野餐"
             ]
           },
-          "stemZh": "咱们去野餐吧！"
+          "stemZh": "咱们来______次野餐吧！"
         },
         {
           "id": "71",
@@ -3785,7 +3785,7 @@ window.JINAN_PAPERS.push({
               "happily adv. 开心地"
             ]
           },
-          "stemZh": "蟋蟀沉默了一会儿，但随后他又______ (happy) 跳着舞走开了。"
+          "stemZh": "蚱蜢沉默了一会儿，但随后他______ (happy) 跳着舞走开了。"
         },
         {
           "id": "72",
@@ -3823,7 +3823,7 @@ window.JINAN_PAPERS.push({
               "windy adj. 多风的；刮风的"
             ]
           },
-          "stemZh": "秋天到了，天气变得凉爽且______ (wind)。"
+          "stemZh": "秋天来了，天气变得凉爽而______ (wind)。"
         },
         {
           "id": "74",
@@ -3843,7 +3843,7 @@ window.JINAN_PAPERS.push({
               "than ever 比以往任何时候"
             ]
           },
-          "stemZh": "她想收集比以往______ (much) 木柴。"
+          "stemZh": "她想收集比以往______ (much) 的木柴。"
         },
         {
           "id": "75",
@@ -3882,8 +3882,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "The ant and the grasshopper (蟋蟀) were in the farmer's field.",
-          "zh": "蚂蚁和蟋蟀在农夫的田地里。",
+          "en": "The ant and the grasshopper (蚱蜢) were in the farmer's field.",
+          "zh": "蚂蚁和蚱蜢在农夫的田地里。",
           "words": [
             {
               "w": "field",
@@ -3912,13 +3912,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The grasshopper was relaxing in the sun.",
-          "zh": "蟋蟀则在太阳下悠闲地休息。",
+          "zh": "蚱蜢在太阳下放松。",
           "words": []
         },
         {
           "para": 1,
           "en": "He invited the ant [[66|to take]] a break and talk with him, but the ant refused.",
-          "zh": "他邀请蚂蚁休息一下并陪他聊天，但蚂蚁拒绝了。",
+          "zh": "他邀请蚂蚁休息一下并和他聊天，但蚂蚁拒绝了。",
           "words": [
             {
               "w": "invite",
@@ -3959,7 +3959,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A few weeks later, summer was almost at an end.",
-          "zh": "几周后，夏天几乎快要结束了。",
+          "zh": "几周后，夏天快要结束了。",
           "words": [
             {
               "w": "at an end",
@@ -3971,7 +3971,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The ant continued to take corn home every day, but the grasshopper just played his violin and [[68|danced]] around.",
-          "zh": "蚂蚁每天继续把玉米搬回家，而蟋蟀只是拉着他的小提琴四处跳舞。",
+          "zh": "蚂蚁每天继续把玉米搬回家，而蚱蜢只是拉着他的小提琴四处跳舞。",
           "words": [
             {
               "w": "continue",
@@ -3988,7 +3988,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"Come on, Ant!\" said the grasshopper. \"Dance with me!\"",
-          "zh": "“来吧，蚂蚁！”蟋蟀说，“和我一起跳舞吧！”",
+          "zh": "“来吧，蚂蚁！”蚱蜢说，“和我一起跳舞吧！”",
           "words": []
         },
         {
@@ -4048,7 +4048,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "\"No, thanks, Grasshopper.",
-          "zh": "“不了，谢谢你，蟋蟀。",
+          "zh": "“不了，谢谢你，蚱蜢。",
           "words": []
         },
         {
@@ -4060,7 +4060,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "The grasshopper was silent for a while, but then he [[71|happily]] danced away.",
-          "zh": "蟋蟀沉默了一会儿，但随后他又开心地跳着舞走开了。",
+          "zh": "蚱蜢沉默了一会儿，但随后他开心地跳着舞走开了。",
           "words": [
             {
               "w": "silent",
@@ -4106,13 +4106,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "The grasshopper ran around the farm singing songs.",
-          "zh": "蟋蟀在农场里边跑边唱歌。",
+          "zh": "蚱蜢在农场里边跑边唱歌。",
           "words": []
         },
         {
           "para": 9,
           "en": "The poor ant had to fight her way through the wind.",
-          "zh": "可怜的蚂蚁不得不顶着寒风艰难前行。",
+          "zh": "可怜的蚂蚁不得不顶着风艰难前行。",
           "words": [
             {
               "w": "fight one's way",
@@ -4136,7 +4136,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "\"Ant, today is too windy to work!\" said the grasshopper. \"Come and have a rest with me!",
-          "zh": "“蚂蚁，今天风太大了没法干活！”蟋蟀说，“过来和我一起歇会儿吧！",
+          "zh": "“蚂蚁，今天风太大了没法干活！”蚱蜢说，“过来和我一起歇会儿吧！",
           "words": []
         },
         {
@@ -4148,13 +4148,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 11,
           "en": "\"No, thanks, Grasshopper.",
-          "zh": "“不了，谢谢你，蟋蟀。",
+          "zh": "“不了，谢谢你，蚱蜢。",
           "words": []
         },
         {
           "para": 11,
           "en": "If I rest and sing with you now, I [[75|will spend]] the winter with nothing but cold wind.\"",
-          "zh": "如果我现在和你一起休息唱歌，我就只能伴着寒风度过冬天了。”",
+          "zh": "如果我现在和你一起休息唱歌，我就会在只有寒风相伴的情况下度过这个冬天。”",
           "words": [
             {
               "w": "spend",
@@ -4189,7 +4189,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 12,
           "en": "The poor grasshopper died quietly in the cold, singing nothing any more.",
-          "zh": "可怜的蟋蟀在寒冷中悄然死去，再也唱不出任何歌了。",
+          "zh": "可怜的蚱蜢在寒冷中安静地死去，再也唱不出任何歌了。",
           "words": [
             {
               "w": "quietly",
@@ -4772,7 +4772,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "As for me, I have two resolutions of my own.",
-          "zh": "至于我，我也有两条自己的新年决心。",
+          "zh": "至于我，我有自己的两个决心。",
           "words": [
             {
               "w": "as for",
@@ -4818,7 +4818,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I believe if we stick to our plans, we will all become better in the coming year!",
-          "zh": "我相信只要我们坚持自己的计划，在新的一年里我们都会变得更好！",
+          "zh": "我相信如果我们坚持自己的计划，在即将到来的一年里我们都会变得更好！",
           "words": [
             {
               "w": "stick to",
@@ -5064,7 +5064,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "I believe if we stick to our plans, we will all become better in the coming year!",
-            "zh": "我相信只要我们坚持自己的计划，在新的一年里我们都会变得更好！",
+            "zh": "我相信如果我们坚持自己的计划，在即将到来的一年里我们都会变得更好！",
             "pattern": "I believe if + 一般现在时, 主语 + will + 动词原形",
             "note": "计划类、决心类作文的百搭收尾升华句。"
           }

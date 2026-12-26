@@ -43,19 +43,8 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Giant Panda Family Returning to China",
-          "zh": "旅美大熊猫一家归国档案",
-          "words": [
-            {
-              "w": "habitat",
-              "pos": "n.",
-              "zh": "栖息地"
-            },
-            {
-              "w": "miracle",
-              "pos": "n.",
-              "zh": "奇迹"
-            }
-          ]
+          "zh": "大熊猫一家返回中国",
+          "words": []
         },
         {
           "para": 1,
@@ -335,7 +324,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "小奇迹为什么喜欢它的名字？",
           "optionsZh": {
-            "A": "它既好听又有意义。",
+            "A": "它很好，也很有意义。",
             "B": "奇迹是最小的孩子。",
             "C": "它的意思是“小宝贝”。",
             "D": "它在网上获得了最多投票。"
@@ -379,12 +368,12 @@ window.JINAN_PAPERS.push({
             "A": "小奇迹可能在2024年到达中国。",
             "B": "这对熊猫父母有两个宝宝。",
             "C": "添添热爱环游世界。",
-            "D": "小奇迹是（文中介绍的）唯一熊猫宝宝。"
+            "D": "小奇迹是唯一的熊猫宝宝。"
           }
         },
         {
           "id": "25",
-          "stem": "Which can best describe the panda Tian tian?",
+          "stem": "Which can best describe the panda Tian Tian?",
           "options": [
             {
               "key": "A",
@@ -400,7 +389,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "An example for panda to learn from."
+              "text": "An example for pandas to learn from."
             }
           ],
           "answer": "B",
@@ -432,7 +421,7 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "B · The Little Stream and the Desert",
       "passage": [
-        "Little stream (小溪) ran down from a high mountain through many villages and forests. Then it reached a desert. \"I went through so many difficulties. I should have no problem crossing the desert,\" she thought. As she started, she found herself slowly disappearing into the sand. After many tries, she still failed.",
+        "A little stream (小溪) ran down from a high mountain through many villages and forests. Then it reached a desert. \"I went through so many difficulties. I should have no problem crossing the desert,\" she thought. As she started, she found herself slowly disappearing into the sand. After many tries, she still failed.",
         "\"Maybe I can't reach the ocean,\" she said sadly to herself.",
         "At this time, a deep voice said, \"If a breeze (微风) can cross the desert, so can a river.\" It was the voice of the desert. But the little stream answered, \"That's because a breeze can fly, but I cannot.\"",
         "\"That's because you can't give up what you are. Let yourself evaporate (蒸发) into the breeze, and it can take you across,\" said the desert. \"Give up what I am now? No! No!\" The little stream could not accept this idea. \"The breeze can carry the vapor (水蒸气) across the desert and let it leave as rain. The rain will form a river again,\" said the desert. \"And whether you're a river or vapor, your nature never changes.\" Hearing this, the little stream went into the open arms of the breeze. It carried her to the next stage of her life.",
@@ -459,7 +448,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Little stream (小溪) ran down from a high mountain through many villages and forests.",
+          "en": "A little stream (小溪) ran down from a high mountain through many villages and forests.",
           "zh": "一条小溪从高山上流下来，穿过许多村庄和森林。",
           "words": [
             {
@@ -532,7 +521,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"Maybe I can't reach the ocean,\" she said sadly to herself.",
-          "zh": "“也许我永远到不了大海了，”她伤心地自言自语。",
+          "zh": "“也许我到不了大海，”她伤心地自言自语。",
           "words": [
             {
               "w": "say to oneself",
@@ -657,7 +646,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"And whether you're a river or vapor, your nature never changes.\"",
-          "zh": "“而且无论你是河流还是水蒸气，你的本质从未改变。”",
+          "zh": "“而且无论你是河流还是水蒸气，你的本质永远不会改变。”",
           "words": [
             {
               "w": "whether... or...",
@@ -686,7 +675,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It carried her to the next stage of her life.",
-          "zh": "微风带着她进入了人生的下一个阶段。",
+          "zh": "微风带着她进入了她生命的下一个阶段。",
           "words": [
             {
               "w": "stage",
@@ -715,7 +704,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "If you want to go through difficulties in your life to head for success, you should also change the way you are.",
-          "zh": "如果你想克服人生中的困难迈向成功，你也应该改变自己固有的方式。",
+          "zh": "如果你想闯过人生中的困难，走向成功，你也应该改变自己现在的样子。",
           "words": [
             {
               "w": "head for",
@@ -904,7 +893,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "Little stream and the desert."
+              "text": "The little stream and the desert."
             },
             {
               "key": "D",
@@ -928,7 +917,7 @@ window.JINAN_PAPERS.push({
             "A": "放弃你所拥有的。",
             "B": "如何穿越沙漠。",
             "C": "小溪与沙漠。",
-            "D": "改变带来成功。"
+            "D": "改变意味着成功。"
           }
         }
       ]
@@ -957,18 +946,13 @@ window.JINAN_PAPERS.push({
               "w": "screen time",
               "pos": "phr.",
               "zh": "屏幕使用时间"
-            },
-            {
-              "w": "harmful",
-              "pos": "adj.",
-              "zh": "有害的"
             }
           ]
         },
         {
           "para": 1,
           "en": "It might be fun to use your smartphone, but be careful.",
-          "zh": "使用智能手机可能很有趣，但一定要小心。",
+          "zh": "使用智能手机可能很有趣，但要小心。",
           "words": [
             {
               "w": "smartphone",
@@ -1115,7 +1099,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Third, using screens too much will affect your sleep.",
-          "zh": "第三，过度使用屏幕还会影响你的睡眠。",
+          "zh": "第三，过度使用屏幕会影响你的睡眠。",
           "words": []
         },
         {
@@ -1192,7 +1176,7 @@ window.JINAN_PAPERS.push({
       "questions": [
         {
           "id": "31",
-          "stem": "What can not the blue light from your screens cause?",
+          "stem": "What can the blue light from your screens not cause?",
           "options": [
             {
               "key": "A",
@@ -1228,7 +1212,7 @@ window.JINAN_PAPERS.push({
             "A": "眼疲劳。",
             "B": "头痛。",
             "C": "眼睛干涩。",
-            "D": "眼睛清澈明亮。"
+            "D": "清澈的眼睛。"
           }
         },
         {
@@ -1406,7 +1390,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "D · China Braille Library (CBL)",
       "passage": [
         "If you have never been to China Braille (盲文) Library (CBL), you cannot imagine what it is like.",
-        "It is open to the 17 million blind people in China. The borrowers can make phone calls or send WeChat messages or emails (电子邮件) to the library, asking for the books they are looking for. The library then finds out these books, puts them into the mailing bag, fills in the address (地址) of the borrower on the other side of the card and waits for a postman to pick up the bag. Whenever the borrower finishes reading, he or she needs to put the books back into the bag, turn the address card around and put it into a postbox so that the books can be returned to the library. It is quite convenient (方便的) for blind people to borrow and return books.",
+        "It is open to the 17 million blind people in China. The borrowers can make phone calls or send WeChat messages or emails (电子邮件) to the library, asking for the books they are looking for. The library then finds these books, puts them into the mailing bag, fills in the address (地址) of the borrower on the other side of the card and waits for a postman to pick up the bag. Whenever the borrower finishes reading, he or she needs to put the books back into the bag, turn the address card around and put it into a postbox so that the books can be returned to the library. It is quite convenient (方便的) for blind people to borrow and return books.",
         "On the third floor, there are several big reading rooms with large windows. On the fifth floor, there is a museum. At the door, one can borrow earphones (耳机) to listen to recorded voices of guides who will take the listener all the way, from the historical wonders of ancient China to the history of Traditional Chinese Medicine, and ancient technological achievements.",
         "CBL also has a 20-square-meter room called \"Try Darkness\". Here all the lights are turned off and the door is fully closed not to let in any light so there is nothing but darkness in this room. It helps people understand how a blind person feels. Although it takes just about 10 minutes, it feels like an hour-long journey."
       ],
@@ -1421,11 +1405,6 @@ window.JINAN_PAPERS.push({
               "w": "Braille",
               "pos": "n.",
               "zh": "盲文"
-            },
-            {
-              "w": "blind",
-              "pos": "adj.",
-              "zh": "失明的"
             }
           ]
         },
@@ -1450,6 +1429,11 @@ window.JINAN_PAPERS.push({
               "w": "be open to",
               "pos": "phr.",
               "zh": "向……开放"
+            },
+            {
+              "w": "blind",
+              "pos": "adj.",
+              "zh": "失明的；盲的"
             }
           ]
         },
@@ -1472,7 +1456,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The library then finds out these books, puts them into the mailing bag, fills in the address (地址) of the borrower on the other side of the card and waits for a postman to pick up the bag.",
+          "en": "The library then finds these books, puts them into the mailing bag, fills in the address (地址) of the borrower on the other side of the card and waits for a postman to pick up the bag.",
           "zh": "随后，图书馆会找出这些书，把它们放进邮寄袋，在卡片另一面填好借阅者的地址，并等待邮递员上门取走邮袋。",
           "words": [
             {
@@ -1495,7 +1479,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Whenever the borrower finishes reading, he or she needs to put the books back into the bag, turn the address card around and put it into a postbox so that the books can be returned to the library.",
-          "zh": "每当借阅者读完书时，他或她只需把书放回袋子里，把地址卡片翻转过来，再投入邮筒，这样书就能寄回图书馆了。",
+          "zh": "每当借阅者读完书时，他或她需要把书放回袋子里，把地址卡片翻转过来，再投入邮筒，这样书就能寄回图书馆了。",
           "words": [
             {
               "w": "turn... around",
@@ -1512,7 +1496,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It is quite convenient (方便的) for blind people to borrow and return books.",
-          "zh": "这对盲人借书和还书来说非常方便。",
+          "zh": "这对盲人借书和还书来说相当方便。",
           "words": [
             {
               "w": "convenient",
@@ -1542,7 +1526,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "At the door, one can borrow earphones (耳机) to listen to recorded voices of guides who will take the listener all the way, from the historical wonders of ancient China to the history of Traditional Chinese Medicine, and ancient technological achievements.",
-          "zh": "在门口，人们可以借用耳机，收听讲解员录制的语音导览，一路领略从中国古代历史奇观到中医药历史以及古代科技成就的精彩内容。",
+          "zh": "在门口，人们可以借用耳机，收听讲解员的录音，讲解员会一路带着听的人，从古代中国的历史奇观，到中医药的历史，再到古代的科技成就。",
           "words": [
             {
               "w": "earphone",
@@ -1653,7 +1637,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "37",
-          "stem": "What does the borrower need to do when finishing reading?\n①find out these books.    ②put the card into a postbox.\n③turn the address card around.    ④put the books back into the bag.\n⑤wait for a postman to pick up the bag.    ⑥fill in the address of the borrower.",
+          "stem": "What does the borrower need to do when finishing reading?\n①find these books.    ②put the card into a postbox.\n③turn the address card around.    ④put the books back into the bag.\n⑤wait for a postman to pick up the bag.    ⑥fill in the address of the borrower.",
           "options": [
             {
               "key": "A",
@@ -1684,7 +1668,7 @@ window.JINAN_PAPERS.push({
               "postbox n. 邮筒"
             ]
           },
-          "stemZh": "借阅者读完书后需要做什么？\n①找出这些书。 ②把卡片（和书袋）投入邮筒。 ③把地址卡片翻过来。 ④把书放回袋子里。 ⑤等待邮递员取袋。 ⑥填写借阅者地址。",
+          "stemZh": "借阅者读完书后需要做什么？\n①找出这些书。 ②把卡片投入邮筒。 ③把地址卡片翻过来。 ④把书放回袋子里。 ⑤等待邮递员取袋。 ⑥填写借阅者地址。",
           "optionsZh": {
             "A": "①②③",
             "B": "④③②",
@@ -1814,7 +1798,7 @@ window.JINAN_PAPERS.push({
             "A": "待在“体验黑暗”室里很轻松。",
             "B": "黑暗中的旅程令人兴奋。",
             "C": "在“体验黑暗”室里要花一小时。",
-            "D": "失明的体验非常艰难。"
+            "D": "失明的体验是艰难的。"
           }
         }
       ]
@@ -1844,11 +1828,6 @@ window.JINAN_PAPERS.push({
               "w": "oracle bone inscription",
               "pos": "phr.",
               "zh": "甲骨文"
-            },
-            {
-              "w": "dynasty",
-              "pos": "n.",
-              "zh": "朝代"
             }
           ]
         },
@@ -1897,6 +1876,11 @@ window.JINAN_PAPERS.push({
               "w": "fortune teller",
               "pos": "phr.",
               "zh": "占卜师"
+            },
+            {
+              "w": "dynasty",
+              "pos": "n.",
+              "zh": "朝代"
             }
           ]
         },
@@ -1927,7 +1911,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The fortune teller would write the question on an oracle bone, heat it up, and then read the cracks (裂纹) in it to find an answer.",
-          "zh": "占卜师会把问题刻在甲骨上，用火烘烤，然后通过解读上面的裂纹来寻找答案。",
+          "zh": "占卜师会把问题写在甲骨上，把它加热，然后通过解读上面的裂纹来寻找答案。",
           "words": [
             {
               "w": "heat up",
@@ -1980,7 +1964,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "What's more, the oracle bones are key to understanding the growth and development of the written form of the Chinese language.",
-          "zh": "此外，甲骨文是理解汉语书面形式成长与发展的关键。",
+          "zh": "此外，这些甲骨是理解汉语书面形式成长与发展的关键。",
           "words": [
             {
               "w": "what's more",
@@ -1997,7 +1981,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[44|Many of the characters we use today are similar to those used 3,000 years ago.]]",
-          "zh": "我们今天使用的许多汉字都与三千年前使用的汉字十分相似。",
+          "zh": "我们今天使用的许多汉字都与三千年前使用的汉字相似。",
           "words": [
             {
               "w": "character",
@@ -2014,7 +1998,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "They show us how our ancestors (祖先) created Chinese writing characters.",
-          "zh": "它们向我们展示了我们的祖先是如何创造出汉字书写文字的。",
+          "zh": "它们向我们展示了我们的祖先是如何创造出汉字的。",
           "words": [
             {
               "w": "ancestor",
@@ -2106,7 +2090,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "E",
           "text": "Many of the characters we use today are similar to those used 3,000 years ago.",
-          "zh": "我们今天使用的许多汉字都与三千年前使用的汉字十分相似。"
+          "zh": "我们今天使用的许多汉字都与三千年前使用的汉字相似。"
         },
         {
           "key": "F",
@@ -2116,7 +2100,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "The oracle bones tell us the history of Chinese characters.",
-          "zh": "甲骨文向我们讲述了汉字的历史。"
+          "zh": "这些甲骨向我们讲述了汉字的历史。"
         }
       ],
       "questions": [
@@ -2228,14 +2212,8 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Talking About Favorite Books",
-          "zh": "畅谈喜爱的书籍",
-          "words": [
-            {
-              "w": "classical novel",
-              "pos": "phr.",
-              "zh": "古典小说"
-            }
-          ]
+          "zh": "谈论最喜爱的书",
+          "words": []
         },
         {
           "para": 1,
@@ -2574,7 +2552,7 @@ window.JINAN_PAPERS.push({
         "John asked his cousin to draw a cute Mickey Mouse on the shirt. Soon it was sold to a little girl. She loved the ___60___ very much and she gave him $25.",
         "When John got home, his father handed him another old shirt and asked ___61___ he could sell it at $200. Surprisingly, John took the shirt ___62___ hesitation (犹豫).",
         "A famous movie star came to New York. John made his way ___63___ the crowd and asked her to sign on the shirt. Very quickly, a businessman bought the shirt at $1200.",
-        "Hearing the news, his father was ___64___ and asked, \"My boy, what did you learn from selling these old shirts?\" John answered, \"Our value depends ___65___ we add to it.\""
+        "Hearing the news, his father was ___64___ and asked, \"My boy, what did you learn from selling these old shirts?\" John answered, \"Our value depends on ___65___ we add to it.\""
       ],
       "translation": [
         {
@@ -2587,11 +2565,6 @@ window.JINAN_PAPERS.push({
               "w": "value",
               "pos": "n.",
               "zh": "价值"
-            },
-            {
-              "w": "hesitation",
-              "pos": "n.",
-              "zh": "犹豫"
             }
           ]
         },
@@ -2882,7 +2855,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 14,
-          "en": "John answered, \"Our value depends [[65|how much]] we add to it.\"",
+          "en": "John answered, \"Our value depends on [[65|how much]] we add to it.\"",
           "zh": "约翰回答说：“我们的价值取决于我们为它增添了多少（附加值）。”",
           "words": [
             {
@@ -3249,7 +3222,7 @@ window.JINAN_PAPERS.push({
           },
           "optionsZh": {
             "A": "问题",
-            "B": "方式；方法（No way 绝不可能）",
+            "B": "方式；方法",
             "C": "怀疑",
             "D": "借口"
           }
@@ -3368,7 +3341,7 @@ window.JINAN_PAPERS.push({
             ]
           },
           "optionsZh": {
-            "A": "没有（without hesitation 毫不犹豫）",
+            "A": "没有；不",
             "B": "通过",
             "C": "为了",
             "D": "在……上"
@@ -3506,9 +3479,9 @@ window.JINAN_PAPERS.push({
         "The next morning Lisa (68) ______ (wake) and looked around, \"Mom, if you die, grandparents die and I die, too, how about this room? Will it be empty?\"",
         "\"Your baby can live in it,\" said her mother.",
         "Lisa seemed (69) ______ (understand), \"Oh, I see. After my baby dies, my baby's baby can live on in!\" She felt a sense of relief as her mother forced a smile.",
-        "Lisa grew (70) ______ (happy) as if she had forgotten this subject. At five, she continued that talk. One night, she asked her mother in the bed, \"Where will people go after they die?\"",
-        "\"All of (71) ______ (they) will go to the heaven.\"",
-        "\"Mom, after you die, you'll go to the heaven. And after I die, I'll go to the heaven, too. We'll both become white (72) ______ (cloud), and we'll play in the sky together!\"",
+        "Lisa grew (70) ______ (happy) as if she had forgotten this subject. At five, she continued that talk. One night, she asked her mother in bed, \"Where will people go after they die?\"",
+        "\"All of (71) ______ (they) will go to heaven.\"",
+        "\"Mom, after you die, you'll go to heaven. And after I die, I'll go to heaven, too. We'll both become white (72) ______ (cloud), and we'll play in the sky together!\"",
         "\"But (73) ______ can you find me?\"",
         "\"I will knock at one cloud after another, asking, 'Are you my mom?'. If you hear my voice, you will find me!\"",
         "\"Oh, that's good...\" her mother didn't know what to say. But the little girl went (74) ______ saying, \"Mom, or, I'll become a white cloud and you may become the sky. If so, I'll rush into your arms as soon as I (75) ______ (get) up there!\"",
@@ -3520,18 +3493,7 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "A White Cloud and the Sky",
           "zh": "一朵白云与天空",
-          "words": [
-            {
-              "w": "comfort",
-              "pos": "v.",
-              "zh": "安慰"
-            },
-            {
-              "w": "relief",
-              "pos": "n.",
-              "zh": "宽慰；安心"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -3565,7 +3527,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Her mother was [[67|surprised]] first and then turned to comfort her, \"It will be quite a long time before that happens!\"",
-          "zh": "妈妈先是一惊，接着转过身安慰她：“那还要很久很久以后才会发生呢！”",
+          "zh": "妈妈起初很惊讶，接着转过身安慰她：“那还要很久很久以后才会发生呢！”",
           "words": [
             {
               "w": "surprised",
@@ -3686,13 +3648,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "One night, she asked her mother in the bed, \"Where will people go after they die?\"",
+          "en": "One night, she asked her mother in bed, \"Where will people go after they die?\"",
           "zh": "一天晚上，她在床上问妈妈：“人们去世后都会去哪里呢？”",
           "words": []
         },
         {
           "para": 6,
-          "en": "\"All of [[71|them]] will go to the heaven.\"",
+          "en": "\"All of [[71|them]] will go to heaven.\"",
           "zh": "“他们全都会去天堂。”",
           "words": [
             {
@@ -3704,20 +3666,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "\"Mom, after you die, you'll go to the heaven.",
+          "en": "\"Mom, after you die, you'll go to heaven.",
           "zh": "“妈妈，等你去世后，你会去天堂。",
           "words": []
         },
         {
           "para": 7,
-          "en": "And after I die, I'll go to the heaven, too.",
+          "en": "And after I die, I'll go to heaven, too.",
           "zh": "等我去世后，我也会去天堂。",
           "words": []
         },
         {
           "para": 7,
           "en": "We'll both become white [[72|clouds]], and we'll play in the sky together!\"",
-          "zh": "我们都会变成洁白的云朵，一起在天空里玩耍！”",
+          "zh": "我们俩都会变成洁白的云朵，一起在天空里玩耍！”",
           "words": [
             {
               "w": "cloud",
@@ -3735,7 +3697,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "\"I will knock at one cloud after another, asking, 'Are you my mom?'.",
-          "zh": "“我会一朵云接一朵云地去敲门，问：‘你是我的妈妈吗？’。",
+          "zh": "“我会一朵云接一朵云地去敲门，问：‘你是我的妈妈吗？’",
           "words": [
             {
               "w": "knock at",
@@ -3860,7 +3822,7 @@ window.JINAN_PAPERS.push({
               "comfort v. 安慰"
             ]
           },
-          "stemZh": "她的妈妈起初感到______ (surprise)，随后转身安慰她：“那还要很久才会发生呢！”"
+          "stemZh": "妈妈起初很______ (surprise)，接着转过身安慰她：“那还要很久很久以后才会发生呢！”"
         },
         {
           "id": "68",
@@ -3880,7 +3842,7 @@ window.JINAN_PAPERS.push({
               "look around 环顾四周"
             ]
           },
-          "stemZh": "第二天早上，丽莎______ (wake) 后环顾四周问道：“妈妈，如果你去世了，爷爷奶奶去世了，我也去世了，这间屋子怎么办呢？它会空着吗？”"
+          "stemZh": "第二天早上，丽莎______ (wake) 环顾四周问道：“妈妈，如果你去世了，爷爷奶奶去世了，我也去世了，那这间屋子怎么办呢？它会空下来吗？”"
         },
         {
           "id": "69",
@@ -3924,7 +3886,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "71",
-          "stem": "\"All of ______ (they) will go to the heaven.\"",
+          "stem": "\"All of ______ (they) will go to heaven.\"",
           "answer": "them",
           "accept": [
             "them"
@@ -3959,7 +3921,7 @@ window.JINAN_PAPERS.push({
               "cloud n. 云；云朵"
             ]
           },
-          "stemZh": "我们俩都会变成洁白的______ (cloud)，一起在天空中玩耍！"
+          "stemZh": "我们俩都会变成洁白的______ (cloud)，一起在天空里玩耍！"
         },
         {
           "id": "73",
@@ -3998,7 +3960,7 @@ window.JINAN_PAPERS.push({
               "go on doing sth. 继续做某事"
             ]
           },
-          "stemZh": "但小女孩继续______说道：“妈妈，或者，我变成一朵白云，你可以变成天空。”"
+          "stemZh": "但小女孩______说道：“妈妈，或者，我变成一朵白云，你可以变成天空。”"
         },
         {
           "id": "75",
@@ -4533,7 +4495,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "First, communicate openly with our parents and listen patiently.",
-          "zh": "首先，与父母坦诚交流，并耐心倾听他们的心声。",
+          "zh": "首先，与父母坦诚交流，并耐心倾听。",
           "words": [
             {
               "w": "communicate with",
@@ -4550,7 +4512,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Second, share housework like sweeping the floor.",
-          "zh": "其次，主动分担像扫地这样的家务。",
+          "zh": "其次，分担像扫地这样的家务。",
           "words": [
             {
               "w": "housework",

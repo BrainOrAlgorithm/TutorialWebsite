@@ -163,7 +163,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Address: No.137 Xizhimenwai Street · For more information, you can call 010-683×××74 or go on the Internet (www.beijingzoo.com).",
-          "zh": "地址：西直门外大街 137 号。欲了解更多信息，可拨打 010-683×××74 或登录官网（www.beijingzoo.com）。",
+          "zh": "地址：西直门外大街 137 号。欲了解更多信息，可拨打 010-683×××74 或上网（www.beijingzoo.com）查询。",
           "words": [
             {
               "w": "address",
@@ -502,7 +502,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It’s a habit that many people of her age seem to have.",
-          "zh": "她那一代的许多人似乎都有这种习惯。",
+          "zh": "和她同龄的许多人似乎都有这种习惯。",
           "words": []
         },
         {
@@ -514,7 +514,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "We would sit together and read books, go to the swimming pool, watch some travel programs or documentaries on TV, do some gardening, try some board games, and then do it all again the next day.",
-          "zh": "我们会坐在一起看书、去游泳池游泳、看电视上的旅游节目或纪录片、打理园艺、玩桌游，第二天再把这些乐事重温一遍。",
+          "zh": "我们会坐在一起看书、去游泳池游泳、看电视上的旅游节目或纪录片、打理园艺、玩桌游，第二天再把这些事全都做一遍。",
           "words": [
             {
               "w": "documentary",
@@ -601,7 +601,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "As for getting older and wiser, Solveig keeps an adventurous mindset (思维模式).",
-          "zh": "至于随着年岁增长变得更加睿智，索尔维格始终保持着敢于探索的新奇心态。",
+          "zh": "至于随着年岁增长变得更加睿智，索尔维格保持着敢于冒险的心态。",
           "words": [
             {
               "w": "adventurous",
@@ -630,7 +630,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "I’m excited because I’ll get to learn all about old people!” she said.",
-          "zh": "我可兴奋了，因为我能借机好好了解一下老年人！”她笑着说。",
+          "zh": "我可兴奋了，因为我将有机会了解关于老年人的一切！”她说。",
           "words": []
         }
       ],
@@ -871,7 +871,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "C · How the Teenage Brain Grows Up",
       "passage": [
         "When you were a teenager, did you do wild, even dangerous things? It was thought to be the “foolishness of youth”. Now scientists have discovered a new idea of why teens act that way.",
-        "Recently, scientists discovered that our brains are far from fully developed though they are almost at their full size at the age of six. Only during adolescence(青春期) do our brains truly “grow up”. During this time, they go through great changes until age twenty-five. But a still developing brain isn’t good at dealing with such kind of situation. That <b><u>contributes to</u></b> some bad results.",
+        "Recently, scientists discovered that our brains are far from fully developed though they are almost at their full size at the age of six. Only during adolescence(青春期) do our brains truly “grow up”. During this time, they go through great changes until age twenty-five. But a still developing brain isn’t good at dealing with this kind of situation. That <b><u>contributes to</u></b> some bad results.",
         "As brain scientist B. J. Casey points out, the teen’s brain inspires(激发) such behavior in order to help teens prepare for adult life. The brain does this by changing the way teens measure risk and reward. When teens think about rewards, their brains give out the chemicals that create more pleasure than an adult brain would. This makes teens feel the excitement of new experiences more keenly(敏锐地) than adults do. Their brains are really fast.",
         "Research also found it makes social connections seem especially rewarding. So they suggest that teens should make new friends. Teens are also encouraged to have a wide circle of friends, which may make them more successful in life. Unluckily, it can sometimes lead teens to make bad decisions. However, it also means teens are less afraid to try new things or to be independent. The scientists’ findings suggest that the impulses(冲动行事) of the teen brain can help teens leave their parents’ care and live their own lives successfully."
       ],
@@ -902,7 +902,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Now scientists have discovered a new idea of why teens act that way.",
-          "zh": "如今，科学家对青少年为何会如此行事提出了全新见解。",
+          "zh": "如今，科学家对青少年为何会如此行事有了新的看法。",
           "words": [
             {
               "w": "discover",
@@ -926,7 +926,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Only during adolescence(青春期) do our brains truly “grow up”.",
-          "zh": "只有在青春期，大脑才真正开始“成长”。",
+          "zh": "只有在青春期，我们的大脑才真正“长大”。",
           "words": [
             {
               "w": "adolescence",
@@ -949,8 +949,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "But a still developing brain isn’t good at dealing with such kind of situation. That <u>contributes to</u> some bad results.",
-          "zh": "然而，尚在发育中的大脑并不擅长应对这类剧烈变化，这就导致了一些不良后果。",
+          "en": "But a still developing brain isn’t good at dealing with this kind of situation. That <u>contributes to</u> some bad results.",
+          "zh": "然而，尚在发育中的大脑并不擅长应对这类情况，这就导致了一些不良后果。",
           "words": [
             {
               "w": "deal with",
@@ -1084,7 +1084,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The scientists’ findings suggest that the impulses(冲动行事) of the teen brain can help teens leave their parents’ care and live their own lives successfully.",
-          "zh": "科学家的研究结果表明，青春期大脑的冲动行事能够帮助青少年走出父母的庇护，成功开启自己独立的人生。",
+          "zh": "科学家的研究结果表明，青春期大脑的冲动行事能够帮助青少年走出父母的庇护，成功地过上自己的生活。",
           "words": [
             {
               "w": "impulse",
@@ -1098,7 +1098,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "11",
           "stem": "When are our brains almost at their full size according to scientists?",
-          "stemZh": "根据科学家的说法，我们的大脑在几岁时体积几乎达到完全大小？",
+          "stemZh": "根据科学家的说法，我们的大脑在几岁时体积几乎长到成人大小？",
           "options": [
             {
               "key": "A",
@@ -1167,7 +1167,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "词义猜测 · 前后因果逻辑（contribute to = cause / lead to）",
-          "analysis": "联系第二段末两句：前句指出“尚在发育中的大脑不擅长处理这种剧烈变化（isn't good at dealing with such kind of situation）”，紧接说 <b>That contributes to some bad results.</b>（这会……一些不好的结果）。结合因果关系可知，不擅长应对变化自然会<b>导致、引发（Cause）</b>不良后果。Reduce（减少）、Recover（恢复）、Finish（完成）均不符合句意。答案：C。",
+          "analysis": "联系第二段末两句：前句指出“尚在发育中的大脑不擅长处理这种剧烈变化（isn't good at dealing with this kind of situation）”，紧接说 <b>That contributes to some bad results.</b>（这会……一些不好的结果）。结合因果关系可知，不擅长应对变化自然会<b>导致、引发（Cause）</b>不良后果。Reduce（减少）、Recover（恢复）、Finish（完成）均不符合句意。答案：C。",
           "handout": {
             "core": "不擅长应对变化 → 导致/促成（contribute to = cause）不好的结果（C）。",
             "trap": "contribute to 既可表示积极的“为……作贡献”，在搭配 bad results 等中性/消极宾语时也常表示“导致；造成”。",
@@ -1331,7 +1331,7 @@ window.JINAN_PAPERS.push({
         "We often find that weekends and holidays feel so short while classes and work feel so long. Actually, though, we know that this is not true. But we still wonder where that strange feeling comes from.",
         "In fact, this is one of the ways that we’re tricked by time, according to the website All That Is Interesting. The website lists several wrong impressions we often have about time. Let’s have a look.",
         "First of all, emotions affect our time-keeping abilities. Negative emotions, especially anxiety and boredom, make time seem longer because they make us concentrate more on the passage of time. However, when we are enjoying ourselves, we pay more attention to what we are doing and are likely to lose track of (失去对……的意识) time.",
-        "Here is another example. In 2007, a group of scientists carried out a test. In the test, people fell 50 meters into a safety net and were then asked about their experience. Although the experience took shorter than 3 seconds, the people thought it was much longer than it actually was.",
+        "Here is another example. In 2007, a group of scientists carried out a test. In the test, people fell 50 meters into a safety net and were then asked about their experience. Although the experience took less than 3 seconds, the people thought it was much longer than it actually was.",
         "This is because of the way our bodies reply to danger, according to the scientists. Our bodies produce a chemical called adrenaline (肾上腺素) when we are faced with danger. It allows us to concentrate better so that we can stay alive. As a result, we are able to remember far more details (细节) over a short period of time, which makes it seem like time is going more slowly.",
         "Another situation when we make mistakes about time is when we take afternoon naps (午觉). Have you ever had trouble telling what time it is after a long nap? That’s because the best amount of time for a nap is 20 minutes. After 20 minutes, you enter a new stage of sleep called slow-wave sleep. If you wake up mid-way in this stage, it will take a while before you can correctly perceive (感知) time again.",
         "Yes, time can be mysterious and there is no way to control it. So, perhaps the best thing to do is to make good use of every minute."
@@ -1340,7 +1340,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "We often find that weekends and holidays feel so short while classes and work feel so long.",
-          "zh": "我们常常觉得周末和假期过得飞快，而上课和工作却显得格外漫长。",
+          "zh": "我们常常发现，周末和假期感觉那么短，而上课和工作感觉那么长。",
           "words": []
         },
         {
@@ -1358,7 +1358,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "But we still wonder where that strange feeling comes from.",
-          "zh": "可我们仍然好奇，这种奇妙的感觉究竟从何而来。",
+          "zh": "可我们仍然好奇，这种奇怪的感觉究竟从何而来。",
           "words": [
             {
               "w": "wonder",
@@ -1475,7 +1475,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Although the experience took shorter than 3 seconds, the people thought it was much longer than it actually was.",
+          "en": "Although the experience took less than 3 seconds, the people thought it was much longer than it actually was.",
           "zh": "尽管整个坠落过程不到 3 秒，受试者却觉得比实际漫长得多。",
           "words": []
         },
@@ -1522,7 +1522,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "As a result, we are able to remember far more details (细节) over a short period of time, which makes it seem like time is going more slowly.",
-          "zh": "结果，我们能在极短的时间内记住多得多的细节，这就让人感觉时间仿佛变慢了。",
+          "zh": "结果，我们能在一段很短的时间内记住多得多的细节，这就让人感觉时间仿佛变慢了。",
           "words": [
             {
               "w": "detail",
@@ -1653,7 +1653,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "17",
-          "stem": "Which is NOT the wrong impressions that we often have about time according to the the website listing?",
+          "stem": "Which does NOT cause the wrong impressions that we often have about time according to the website listing?",
           "stemZh": "根据该网站列举的内容，下列哪一项不属于引发我们对时间产生错觉的因素？",
           "options": [
             {
@@ -1719,7 +1719,7 @@ window.JINAN_PAPERS.push({
             "A": "试卷上还有很多题没做完，但时间已经到了。",
             "B": "从高处坠落时进行数学考试。",
             "C": "睡了一顿长午觉后，我们可能分不清现在是几点。",
-            "D": "工作日常规乘坐校车去上学。"
+            "D": "我们在工作日像往常一样乘校车去上学。"
           },
           "answer": "C",
           "score": 2,
@@ -1869,7 +1869,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "But you won’t know unless you open the door.",
-          "zh": "但除非你打开那扇门，否则你永远不会知道。"
+          "zh": "但除非你打开那扇门，否则你不会知道。"
         },
         {
           "key": "E",
@@ -1957,7 +1957,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[22|But you won’t know unless you open the door.]]",
-          "zh": "但除非你打开那扇门，否则你永远不会知道。",
+          "zh": "但除非你打开那扇门，否则你不会知道。",
           "words": []
         },
         {
@@ -1991,7 +1991,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "That’s why we also say, “Opportunity knocks but once. ” We use these expressions to ask people to act quickly and to take an opportunity when it comes.",
-          "zh": "这就是为什么我们还会说：“机不可失，时不再来（机会只敲一次门）。”我们用这些表达来提醒人们行动要快，机会来临时要果断把握。",
+          "zh": "这就是为什么我们还会说：“机不可失，时不再来（机会只敲一次门）。”我们用这些表达来提醒人们行动要快，机会来临时要抓住它。",
           "words": []
         },
         {
@@ -2470,7 +2470,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "你觉得它怎么样？",
-            "B": "你是和妹妹一起去的吗？",
+            "B": "你是和你的姐姐/妹妹一起去的吗？",
             "C": "你在哪里找到它们的？",
             "D": "最美丽的地方是哪里？"
           },
@@ -2593,7 +2593,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "Cloze · The Huaxia Ancient Music Orchestra",
       "passage": [
         "Ancient Chinese music has “traveled through time” and is amazing modern people, thanks to an ancient music orchestra (管弦乐队) from Zhengzhou, Henan Province.",
-        "Since its ____31____ in 2000, the Huaxia Ancient Music Orchestra of the Henan Museum has reproduced and repaired more than 1, 000 ancient Chinese musical ____32____ . And it has ____33____ and performed nearly 200 ancient Chinese songs.",
+        "Since its ____31____ in 2000, the Huaxia Ancient Music Orchestra of the Henan Museum has reproduced and repaired more than 1,000 ancient Chinese musical ____32____ . And it has ____33____ and performed nearly 200 ancient Chinese songs.",
         "With the instruments and scores (总谱), most orchestras ____34____ perform at any time. However, the Huaxia Ancient Music Orchestra has to make ____35____ instruments first, as the ancient instruments they need are cultural ____36____ and cannot be used.",
         "Yuan Jiayin, a musician of the orchestra, often ____37____ an ancient Chinese folk song on Se, an ancient traditional Chinese musical instrument. ____38____ it has long been lost in China, Yuan has to do a lot to answer questions about the truth of the instrument. “We try to ____39____ everything about Se. We also explain ____40____ we repair and recreate the instrument, ” Yuan said.",
         "Besides performing ancient Chinese music, the orchestra is ____41____ trying other music styles. For example, by playing pop music and classical music with ancient instruments, it tries to combine (结合) the ancient and the ____42____ , as well as the Chinese and the Western. The orchestra ____43____ twice a day and three times on holidays at the Henan Museum. Lots of people enjoy it. It plays to a ____44____ house almost every time. “Culture ____45____ promotion (提升) to stay alive. We want visitors to learn culture through not only eyes, but also ears, ” said Huo Kun, head of the orchestra."
@@ -2663,7 +2663,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "However, the Huaxia Ancient Music Orchestra has to make [[35|its]] instruments first, as the ancient instruments they need are cultural [[36|treasures]] and cannot be used.",
-          "zh": "然而，华夏古乐团却不得不先亲手制作自己的乐器，因为他们所需的古代乐器属于文化瑰宝，不能直接拿来使用。",
+          "zh": "然而，华夏古乐团却不得不先制作自己的乐器，因为他们所需的古代乐器属于文化瑰宝，不能直接拿来使用。",
           "words": [
             {
               "w": "cultural treasure",
@@ -2692,7 +2692,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[38|Because]] it has long been lost in China, Yuan has to do a lot to answer questions about the truth of the instrument.",
-          "zh": "由于“瑟”在中国早已失传，袁家银需要做大量工作来解答观众关于这件乐器真实性的疑问。",
+          "zh": "由于“瑟”在中国早已失传，袁家银需要做大量工作来解答关于这件乐器真实性的疑问。",
           "words": [
             {
               "w": "truth",
@@ -2740,7 +2740,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "For example, by playing pop music and classical music with ancient instruments, it tries to combine (结合) the ancient and the [[42|modern]] , as well as the Chinese and the Western.",
-          "zh": "例如，通过用古代乐器演奏流行音乐和古典音乐，乐团力图将古代与现代、中国与西方融为一体。",
+          "zh": "例如，通过用古代乐器演奏流行音乐和古典音乐，乐团力图将古代与现代、中国与西方结合起来。",
           "words": [
             {
               "w": "combine",
@@ -2763,7 +2763,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Lots of people enjoy it. It plays to a [[44|full]] house almost every time.",
-          "zh": "许多观众非常喜爱他们的演出，几乎场场座无虚席。",
+          "zh": "很多人都喜欢它。它几乎每场演出，全场都是满的（座无虚席）。",
           "words": [
             {
               "w": "play to a full house",
@@ -2792,7 +2792,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "We want visitors to learn culture through not only eyes, but also ears, ” said Huo Kun, head of the orchestra.",
-          "zh": "我们希望观众不仅用眼睛，也能用耳朵来了解文化。”乐团团长霍锟说。",
+          "zh": "我们希望参观者不仅用眼睛，也能用耳朵来了解文化。”乐团团长霍锟说。",
           "words": []
         }
       ],
@@ -2839,7 +2839,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "32",
-          "stem": "...has reproduced and repaired more than 1, 000 ancient Chinese musical ______.",
+          "stem": "...has reproduced and repaired more than 1,000 ancient Chinese musical ______.",
           "stemZh": "……已经复制并修复了 1000 多件中国古代______。",
           "options": [
             {
@@ -2922,7 +2922,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "34",
           "stem": "With the instruments and scores (总谱), most orchestras ______ perform at any time.",
-          "stemZh": "有了乐器和总谱，大多数乐团______随时演出。",
+          "stemZh": "只要有了乐器和总谱，大多数乐团随时都______登台演出。",
           "options": [
             {
               "key": "A",
@@ -2963,7 +2963,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "35",
           "stem": "However, the Huaxia Ancient Music Orchestra has to make ______ instruments first...",
-          "stemZh": "然而，华夏古乐团必须先制作______乐器……",
+          "stemZh": "然而，华夏古乐团却不得不先制作______乐器……",
           "options": [
             {
               "key": "A",
@@ -3003,7 +3003,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "36",
           "stem": "...as the ancient instruments they need are cultural ______ and cannot be used.",
-          "stemZh": "……因为他们需要的古代乐器是文化______，不能被直接使用。",
+          "stemZh": "……因为他们所需的古代乐器属于文化______，不能直接拿来使用。",
           "options": [
             {
               "key": "A",
@@ -3043,7 +3043,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "37",
           "stem": "Yuan Jiayin, a musician of the orchestra, often ______ an ancient Chinese folk song on Se...",
-          "stemZh": "乐团音乐家袁家银经常用中国古代传统乐器“瑟”______一首中国古代民歌……",
+          "stemZh": "乐团音乐家袁家银常常使用中国古代传统乐器“瑟”______一首中国古代民歌……",
           "options": [
             {
               "key": "A",
@@ -3083,7 +3083,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "38",
           "stem": "______ it has long been lost in China, Yuan has to do a lot to answer questions about the truth of the instrument.",
-          "stemZh": "______“瑟”在中国早已失传，袁家银不得不做大量工作来解答关于这件乐器真实性的疑问。",
+          "stemZh": "______“瑟”在中国早已失传，袁家银需要做大量工作来解答关于这件乐器真实性的疑问。",
           "options": [
             {
               "key": "A",
@@ -3124,7 +3124,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "39",
           "stem": "“We try to ______ everything about Se. We also explain ...”",
-          "stemZh": "“我们努力______关于瑟的一切。我们还会解释……”",
+          "stemZh": "“我们努力______关于瑟的一切。我们还会讲解……”",
           "options": [
             {
               "key": "A",
@@ -3164,7 +3164,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "40",
           "stem": "We also explain ______ we repair and recreate the instrument...",
-          "stemZh": "我们也会解释我们______修复和再造这件乐器……",
+          "stemZh": "我们还会讲解我们是______修复和复原这件乐器的……",
           "options": [
             {
               "key": "A",
@@ -3204,7 +3204,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "41",
           "stem": "Besides performing ancient Chinese music, the orchestra is ______ trying other music styles.",
-          "stemZh": "除了演奏中国古乐之外，乐团______在尝试其他音乐风格。",
+          "stemZh": "除了演奏中国古乐，乐团______在尝试其他音乐风格。",
           "options": [
             {
               "key": "A",
@@ -3245,7 +3245,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "42",
           "stem": "...it tries to combine (结合) the ancient and the ______, as well as the Chinese and the Western.",
-          "stemZh": "……它力图将古代与______、中国与西方结合起来。",
+          "stemZh": "……乐团力图将古代与______、中国与西方结合起来。",
           "options": [
             {
               "key": "A",
@@ -3286,7 +3286,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "43",
           "stem": "The orchestra ______ twice a day and three times on holidays at the Henan Museum.",
-          "stemZh": "该乐团在河南博物院每天______两场，节假日三场。",
+          "stemZh": "乐团在河南博物院每天______两场，节假日三场。",
           "options": [
             {
               "key": "A",
@@ -3327,7 +3327,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "44",
           "stem": "Lots of people enjoy it. It plays to a ______ house almost every time.",
-          "stemZh": "许多人都非常喜爱。它几乎每次演出都座无虚席（全场爆满）。",
+          "stemZh": "很多人都喜欢它。它几乎每场演出，全场都是______的。",
           "options": [
             {
               "key": "A",
@@ -3459,7 +3459,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In English, “Where [[47|are]] the restrooms?” and “Could you please tell me where the restrooms are?” are similar requests, but the first could sound [[48|impolite]].",
-          "zh": "在英语中，“洗手间在哪里？”和“请问你能告诉我洗手间在哪里吗？”是意思相近的请求，但第一种说法听起来可能不够礼貌。",
+          "zh": "在英语中，“洗手间在哪里？”和“请问你能告诉我洗手间在哪里吗？”是意思相近的请求，但第一种说法听起来可能不礼貌。",
           "words": [
             {
               "w": "restroom",
@@ -3517,7 +3517,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[52|On]] the other hand, it might be all right to say “Where is [[53|my]] book?” in some situations, perhaps with people you know well.",
-          "zh": "另一方面，在某些场合——比如和很熟悉的人说话时——直接问“我的书在哪儿？”或许是可以的。",
+          "zh": "另一方面，在某些场合，也许是和你很熟悉的人说话时，说“我的书在哪儿？”或许是没问题的。",
           "words": [
             {
               "w": "on the other hand",
@@ -3540,7 +3540,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "To order [[54|directly]] like this can sound rude in English.",
-          "zh": "在英语里，像这样直接下命令听起来会很没礼貌。",
+          "zh": "在英语里，像这样直接下命令听起来可能会很无礼。",
           "words": [
             {
               "w": "order",
@@ -3557,7 +3557,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Usually, in English polite questions are longer and include the extra language, such as “Could you please …?” or “Can I ask …?”",
-          "zh": "通常，英语中礼貌的问句更长，并且包含额外的客套用语，例如“请问您能……吗？”或“我可以问一下……吗？”",
+          "zh": "通常，英语中礼貌的问句更长，并且包含额外的用语，例如“请问您能……吗？”或“我可以问一下……吗？”",
           "words": [
             {
               "w": "include",
@@ -3574,13 +3574,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It sounds more polite to say, “Peter, could you please lend me your pen?”",
-          "zh": "说“彼得，请问你能把你的笔借给我吗？”",
+          "zh": "说“彼得，请问你能把你的笔借给我吗？”听起来更礼貌。",
           "words": []
         },
         {
           "para": 4,
           "en": "Sometimes we might even need to spend some time [[55|leading]] into a question or a request.",
-          "zh": "听起来就礼貌多了。有时我们甚至可能需要花一点时间来引入一个问题或请求。",
+          "zh": "有时我们甚至可能需要花一点时间来引入一个问题或请求。",
           "words": [
             {
               "w": "spend time doing sth.",
@@ -3612,7 +3612,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "make requests 提出请求"
             ]
-          }
+          },
+          "stemZh": "……在提出______ (request) 时，我们还需要学会如何保持礼貌。"
         },
         {
           "id": "47",
@@ -3630,7 +3631,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "restroom n. 洗手间（常用复数）"
             ]
-          }
+          },
+          "stemZh": "在英语中，“洗手间______ (be) 哪里？”和“请问你能告诉我洗手间在哪里吗？”是意思相近的请求……"
         },
         {
           "id": "48",
@@ -3648,7 +3650,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "impolite adj. 不礼貌的"
             ]
-          }
+          },
+          "stemZh": "……是意思相近的请求，但第一种说法听起来可能______ (polite)。"
         },
         {
           "id": "49",
@@ -3666,7 +3669,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "the way we speak 我们说话的方式"
             ]
-          }
+          },
+          "stemZh": "在英语里，就像在汉语中一样，与不同的人交谈时我们会改变______说话的方式。"
         },
         {
           "id": "50",
@@ -3684,7 +3688,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "rude adj. 粗鲁的；无礼的"
             ]
-          }
+          },
+          "stemZh": "如果你对老师说“我的书在哪儿？”，这听起来会很无礼。______如果你说：“打扰一下，韦斯特先生。请问您知道我的书在哪里吗？”……"
         },
         {
           "id": "51",
@@ -3702,7 +3707,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "sound v. 听起来（系动词）"
             ]
-          }
+          },
+          "stemZh": "……如果你说：“打扰一下，韦斯特先生。请问您知道我的书在哪里吗？”，你的问题______ (sound) 礼貌得多。"
         },
         {
           "id": "52",
@@ -3720,7 +3726,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "on the other hand 另一方面"
             ]
-          }
+          },
+          "stemZh": "______另一方面，在某些场合，说“我的书在哪儿？”或许是没问题的……"
         },
         {
           "id": "53",
@@ -3738,7 +3745,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "in some situations 在某些情况下"
             ]
-          }
+          },
+          "stemZh": "……在某些场合，也许是和你很熟悉的人说话时，说“______ (I) 书在哪儿？”或许是没问题的。"
         },
         {
           "id": "54",
@@ -3757,7 +3765,8 @@ window.JINAN_PAPERS.push({
               "order v. 命令",
               "directly adv. 直接地"
             ]
-          }
+          },
+          "stemZh": "在英语里，像这样______ (direct) 下命令听起来可能会很无礼。"
         },
         {
           "id": "55",
@@ -3776,7 +3785,8 @@ window.JINAN_PAPERS.push({
               "spend time doing sth. 花时间做某事",
               "lead into 引入；导入"
             ]
-          }
+          },
+          "stemZh": "有时我们甚至可能需要花一点时间来______ (lead) 一个问题或请求。"
         }
       ],
       "handout": {
@@ -4454,25 +4464,25 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "Second, some people burn rubbish without following the rules, which makes the air even worse.",
-            "zh": "其次，一些人不遵守规定焚烧垃圾，这让空气变得更糟。",
+            "zh": "其次，一些人不遵守规定焚烧垃圾，这使得空气状况变得更糟。",
             "pattern": "完整句子, which makes + 宾语 + 形容词比较级",
             "note": "非限制性定语从句指代前面整件事，makes 用第三人称单数，非常适合用来补充说明污染后果。"
           },
           {
             "en": "We can choose public transport or ride bikes instead of driving cars.",
-            "zh": "我们可以选择公共交通或骑自行车，而不是开车。",
+            "zh": "我们可以选择公共交通工具或骑自行车，而不是开车。",
             "pattern": "We can ... instead of doing sth.",
             "note": "提环保建议最实用的对比句式，注意 of 后动词加 -ing。"
           },
           {
             "en": "Moreover, planting more trees and sorting waste properly can help clean the air.",
-            "zh": "此外，多植树以及规范地进行垃圾分类有助于净化空气。",
+            "zh": "而且，多植树和规范地进行垃圾分类有助于净化空气。",
             "pattern": "Doing A and doing B can help do sth.",
             "note": "动名词短语作主语能让句子结构脱离千篇一律的 We should...。"
           },
           {
             "en": "If we work together, we will enjoy clear blue skies again.",
-            "zh": "如果我们齐心协力，就能再次享受到澄澈的蓝天。",
+            "zh": "如果我们携手努力，就能重新享受到澄澈的蓝天。",
             "pattern": "If + 一般现在时, 主语 + will + 动词原形",
             "note": "经典环保类作文结尾升华句，简短有力、符合主将从现原则。"
           }

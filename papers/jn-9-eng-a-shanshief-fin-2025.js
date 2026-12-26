@@ -854,7 +854,7 @@ window.JINAN_PAPERS.push({
               "social platform 社交平台"
             ]
           },
-          "stemZh": "中国历史电影《长津湖》已成为社交平台上最热门的话题之一。",
+          "stemZh": "《长津湖》是______中国历史电影，已成为社交平台上______最热门的话题之一。",
           "optionsZh": {
             "A": "an（元音音素前）; the（特指/最高级）",
             "B": "a（辅音音素前）; the（特指/最高级）",
@@ -1024,7 +1024,7 @@ window.JINAN_PAPERS.push({
               "save ... from hunger 使……免于饥饿"
             ]
           },
-          "stemZh": "——你能给我讲讲袁隆平的事迹吗？\n——他被称为“杂交水稻之父”，他帮助拯救了______中国______世界免受饥饿。",
+          "stemZh": "——你能给我讲讲关于袁隆平的一些事吗？\n——他被称为“杂交水稻之父”，他帮助拯救了______中国______世界免受饥饿。",
           "optionsZh": {
             "A": "不仅……而且……",
             "B": "或者……或者……",
@@ -1151,7 +1151,7 @@ window.JINAN_PAPERS.push({
               "national treasure 国宝"
             ]
           },
-          "stemZh": "阿炳的《二泉映月》是一首已成为中国国宝之一的乐曲。",
+          "stemZh": "阿炳的《二泉映月》是一首乐曲，______已成为中国国宝之一。",
           "optionsZh": {
             "A": "who（指人，作主语/宾语）",
             "B": "whose（表所属，作定语）",
@@ -1236,7 +1236,7 @@ window.JINAN_PAPERS.push({
               "be thankful to sb. 感谢某人"
             ]
           },
-          "stemZh": "——辛迪，你喜欢这个礼物吗？\n——哦，我一直渴望得到这样一本词典。我真的很感谢你。",
+          "stemZh": "——辛迪，你喜欢这个礼物吗？\n——哦，我一直渴望______这样一本词典。我真的很感谢你。",
           "optionsZh": {
             "A": "for（be thirsty for 渴望）",
             "B": "with",
@@ -1278,7 +1278,7 @@ window.JINAN_PAPERS.push({
               "receive vaccinations 接种疫苗"
             ]
           },
-          "stemZh": "——我想知道李华是否______去医院接种疫苗。\n——我确定只要他有时间，他会去的。",
+          "stemZh": "——我想知道李华是否______ 医院接种疫苗。\n——我确定如果他有时间，他会去的。",
           "optionsZh": {
             "A": "去（一般现在时）",
             "B": "将会去（一般将来时）",
@@ -1321,7 +1321,7 @@ window.JINAN_PAPERS.push({
               "attend a speech 参加演讲"
             ]
           },
-          "stemZh": "关于“双减”政策的这场演讲很值得______。请告诉约翰不要迟到。",
+          "stemZh": "关于“双减”政策的这场演讲值得______。请告诉约翰不要迟到。",
           "optionsZh": {
             "A": "参加（原形）",
             "B": "去参加（不定式）",
@@ -1404,7 +1404,7 @@ window.JINAN_PAPERS.push({
               "believe in yourself 相信你自己"
             ]
           },
-          "stemZh": "——期末考试快到了。我们所有人都在非常努力地复习。\n——______。只要相信自己就好。",
+          "stemZh": "——期末考试快到了。我们所有人都非常努力。\n——______。只要相信自己就好。",
           "optionsZh": {
             "A": "放轻松；别紧张",
             "B": "祝贺你",
@@ -1472,7 +1472,6 @@ window.JINAN_PAPERS.push({
         "\"I am sorry I was so ____45____,\" replied Turkey.",
         "\"I think we should have another dance party!\" said Fox, so they went towards Fox's home together."
       ],
-      "passageZh": "火鸡很为自己的外表感到骄傲。每次从其他动物身边走过时，他都会炫耀自己的羽毛说：“我太美了，快给我让开！”\n\n其他动物觉得火鸡太骄傲了。他们决定给他一个教训，于是狐狸写了张纸条邀请火鸡参加舞会。火鸡开心极了。太阳落山时，他来到狐狸家。一见到火鸡，所有动物都鞠躬欢呼起来。\n\n就在那时，一只美丽的孔雀出现了。看到孔雀华丽的羽毛，火鸡说不出话来。其他动物笑了起来。“我看起来像个傻瓜，”火鸡想。他以最快的速度跑出了屋子。\n\n那之后，好几天没人见到火鸡。大家开始为自己的所作所为感到内疚。他们到处寻找火鸡。他们只是想教他学会谦虚，并不想伤害他的感情。最后，他们在一棵老树上找到了火鸡。他看起来非常难过。\n\n孔雀飞到火鸡身边说：“你的朋友们都很担心你，他们为你感到抱歉。”\n\n“火鸡，我们为对你开的玩笑道歉，”动物们说。\n\n“对不起，我之前太骄傲了，”火鸡回答道。\n\n“我想我们应该再办一场舞会！”狐狸说，于是大家一起朝狐狸家走去。",
       "handout": {
         "title": "完形填空专题讲义 · 寓言故事《骄傲的火鸡》情感起伏与高频词组固定搭配",
         "corePoints": [
@@ -1901,7 +1900,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Turkey was proud of his looks.",
-          "zh": "火鸡很为自己的外表感到骄傲。",
+          "zh": "火鸡为自己的外表感到骄傲。",
           "words": [
             {
               "w": "be proud of",
@@ -1913,7 +1912,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Every time he walked past the other animals, he would show off his feathers (羽毛) and say, \"I am so beautiful. Move out of my way!\"",
-          "zh": "每次从其他动物身边走过时，他都会炫耀自己的羽毛说：“我太美了，快给我让开！”",
+          "zh": "每次从其他动物身边走过时，他都会炫耀自己的羽毛说：“我太美了，给我让开！”",
           "words": [
             {
               "w": "show off",
@@ -1989,7 +1988,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "When Turkey saw the beautiful feathers of the peacock, he became speechless.",
-          "zh": "当火鸡看到孔雀华丽的羽毛时，他说不出话来。",
+          "zh": "当火鸡看到孔雀美丽的羽毛时，他说不出话来。",
           "words": [
             {
               "w": "speechless",
@@ -2078,7 +2077,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Peacock flew to Turkey and said, \"Your friends are worried about you. They feel sorry for you.\"",
-          "zh": "孔雀飞到火鸡身边说：“你的朋友们都很担心你，他们为你感到抱歉。”",
+          "zh": "孔雀飞到火鸡身边说：“你的朋友们都很担心你，他们为你感到难过。”",
           "words": []
         },
         {
@@ -2118,9 +2117,8 @@ window.JINAN_PAPERS.push({
         "<b>A Book on Embroidery (刺绣)</b>\nThe book *Xun Xiu Ji* has been named China's most beautiful book. Zhang Shulin is the writer of it. We have invited Fan Deng to introduce it to us. For more information, call Linda at 679-8871, please.\nTime: 14:00~15:30 Jan. 30th, 2023\nPlace: School Hall",
         "<b>Volunteers</b>\nTo keep away from infectious diseases, we'd better get vaccinated (接种疫苗). But many people in our community are afraid of it. Please work for our community to tell them the importance of getting vaccinated and help to reduce (减少) the worries.\nTime: 13:30~15:00 Feb. 15th~24th, 2023\nPlace: Community Office",
         "<b>Paintings</b>\nGreat changes have taken place in China in the past years. To show love for our great country, 100 students from different schools will use their brushes to show you the great changes.\nTime: 10:00~15:00 Feb. 1st~15th, 2023\nClosed on Mondays\nPlace: Achievement Hall",
-        "<b>Inventions</b>\nTo memorize Yuan Longping, Father of Hybrid Rice, people in our city will show you their greatest inventions on saving food. In the show, you can see a lot of new inventions from people at different ages. Guides will stay with you from the beginning to the end.\nTime: 13:30~16:00 Jan. 10th~11th, 2023\nPlace: Sunshine Hall"
+        "<b>Inventions</b>\nTo remember Yuan Longping, Father of Hybrid Rice, people in our city will show you their greatest inventions on saving food. In the show, you can see a lot of new inventions from people of different ages. Guides will stay with you from the beginning to the end.\nTime: 13:30~16:00 Jan. 10th~11th, 2023\nPlace: Sunshine Hall"
       ],
-      "passageZh": "寒假即将到来。以下本市举办的活动可以帮助你度过一个丰富多彩的假期。\n\n**关于刺绣的书**\n《寻绣记》一书被评为中国最美的书。张书林是该书的作者。我们邀请了樊登来为我们介绍这本书。如需了解更多信息，请致电琳达：679-8871。\n时间：2023年1月30日 14:00~15:30\n地点：学校礼堂\n\n**志愿者**\n为了远离传染病，我们最好接种疫苗。但我们社区里的很多人对此感到害怕。请为我们的社区服务，告诉他们接种疫苗的重要性并帮助减少他们的担忧。\n时间：2023年2月15日~24日 13:30~15:00\n地点：社区办公室\n\n**绘画展**\n过去几年中国发生了巨大变化。为了表达对伟大祖国的热爱，来自不同学校的100名学生将用画笔向你展示这些巨变。\n时间：2023年2月1日~15日 10:00~15:00（周一闭馆）\n地点：成就馆\n\n**发明展**\n为了纪念“杂交水稻之父”袁隆平，我市市民将向大家展示他们在节约粮食方面最出色的发明。在展览上，你可以看到来自不同年龄段人们的许多新发明。导览员将全程陪伴你。\n时间：2023年1月10日~11日 13:30~16:00\n地点：阳光厅",
       "handout": {
         "title": "阅读理解 A 篇专题讲义 · 寒假活动公告栏“地点—人物—日期”精准查表法",
         "corePoints": [
@@ -2212,7 +2210,7 @@ window.JINAN_PAPERS.push({
               "introduce ... to ... 向……介绍……"
             ]
           },
-          "stemZh": "1月30日谁将向你介绍《寻绣记》这本书？",
+          "stemZh": "2022年1月30日，谁将向你介绍《寻绣记》这本书？",
           "optionsZh": {
             "A": "张书林。",
             "B": "琳达。",
@@ -2223,7 +2221,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "48",
           "num": 48,
-          "stem": "What kind of inventions can you see on the invention show?",
+          "stem": "What kind of inventions can you see at the invention show?",
           "options": [
             {
               "key": "A",
@@ -2245,7 +2243,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 3,
           "knowledgePoint": "细节理解 · 活动主题原词定位",
-          "analysis": "定位 **Inventions** 一栏首句：“To memorize Yuan Longping, Father of Hybrid Rice, people in our city will show you **their greatest inventions on saving food**.”（展示关于节约粮食的杰出发明）。切勿因看到 Yuan Longping 和 Hybrid Rice 就误选 B 或 C。参考答案：A。",
+          "analysis": "定位 **Inventions** 一栏首句：“To remember Yuan Longping, Father of Hybrid Rice, people in our city will show you **their greatest inventions on saving food**.”（展示关于节约粮食的杰出发明）。切勿因看到 Yuan Longping 和 Hybrid Rice 就误选 B 或 C。参考答案：A。",
           "handout": {
             "core": "原文直述：greatest inventions on saving food → On saving food（A）。",
             "trap": "B、C 项借“袁隆平/杂交水稻”设干扰，实际展品主题是“节约粮食（on saving food）”。",
@@ -2257,7 +2255,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "关于节约粮食的。",
             "B": "关于种植水稻的。",
-            "C": "关于研发杂交水稻的。",
+            "C": "关于发明杂交水稻的。",
             "D": "关于烹饪美食的。"
           }
         },
@@ -2301,7 +2299,7 @@ window.JINAN_PAPERS.push({
             "A": "他应该去接种疫苗。",
             "B": "他应该帮助人们减少担忧。",
             "C": "他应该发明新东西来节约粮食。",
-            "D": "他应该布展100名学生的画作。"
+            "D": "他应该摆放展出100名学生的画作。"
           }
         },
         {
@@ -2338,7 +2336,7 @@ window.JINAN_PAPERS.push({
               "work n. 作品（可数名词）"
             ]
           },
-          "stemZh": "格林一家将于2月10日来到你的城市。他们能看到什么？",
+          "stemZh": "格林一家将于2022年2月10日来到你的城市。他们能看到什么？",
           "optionsZh": {
             "A": "刺绣作品。",
             "B": "绘画作品。",
@@ -2351,13 +2349,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Your winter vacation is coming.",
-          "zh": "寒假即将到来。",
+          "zh": "你的寒假就要到了。",
           "words": []
         },
         {
           "para": 1,
           "en": "The following activities in your city can help you to have a colorful vacation.",
-          "zh": "以下本市举办的活动可以帮助你度过一个丰富多彩的假期。",
+          "zh": "下面这些你所在城市的活动可以帮助你度过一个丰富多彩的假期。",
           "words": [
             {
               "w": "colorful",
@@ -2375,11 +2373,6 @@ window.JINAN_PAPERS.push({
               "w": "be named",
               "pos": "phr.",
               "zh": "被评为；被命名为"
-            },
-            {
-              "w": "embroidery",
-              "pos": "n.",
-              "zh": "刺绣"
             }
           ]
         },
@@ -2422,7 +2415,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Please work for our community to tell them the importance of getting vaccinated and help to reduce (减少) the worries.",
-          "zh": "请为社区服务，告诉他们接种疫苗的重要性，并帮助减少担忧。",
+          "zh": "请为我们的社区服务，告诉他们接种疫苗的重要性，并帮助减少担忧。",
           "words": [
             {
               "w": "reduce",
@@ -2457,8 +2450,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "To memorize Yuan Longping, Father of Hybrid Rice, people in our city will show you their greatest inventions on saving food.",
-          "zh": "为了纪念“杂交水稻之父”袁隆平，我市市民将向大家展示他们在节约粮食方面最出色的发明。",
+          "en": "To remember Yuan Longping, Father of Hybrid Rice, people in our city will show you their greatest inventions on saving food.",
+          "zh": "为了纪念“杂交水稻之父”袁隆平，我市市民将向你展示他们在节约粮食方面最出色的发明。",
           "words": [
             {
               "w": "memorize",
@@ -2469,8 +2462,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "In the show, you can see a lot of new inventions from people at different ages. Guides will stay with you from the beginning to the end.",
-          "zh": "展览上你可以看到各年龄段人们的许多新发明，导览员将全程陪伴。",
+          "en": "In the show, you can see a lot of new inventions from people of different ages. Guides will stay with you from the beginning to the end.",
+          "zh": "展览上你可以看到各年龄段人们的许多新发明，导览员会从头到尾陪着你。",
           "words": [
             {
               "w": "guide",
@@ -2495,7 +2488,6 @@ window.JINAN_PAPERS.push({
         "What can parents do to change this situation? You may have already heard of things like peaceful parenting (育儿) and gentle parenting. These focus on the relationship between parent and child through building trust and love. So, instead of starting a \"time out\", try something called \"time in\". A \"time in\" needs both parent and child to stay close until both get calm. After that, the parent and child can discuss what happened and solve the problem together. If the child can make changes, everyone can then move on.",
         "As we all know, punishment and violence (暴力) seldom work and will never teach the children what the right way to act is. A \"time in\" can be the great time for the children to learn through mistakes. Kids learn how to build their emotional and social skills through difficult situations. So, instead of punishing them for acting their age, we can use chances to teach and guide them to a place of learning. A \"time in\" may take more time, but it does work."
       ],
-      "passageZh": "从我们记事起，父母惩罚孩子最常见的方式之一就是“暂停反思（time out）”。\n\n这听起来似乎是个好主意：孩子独自坐着反思自己做过的事。然后时间到了，他/她就会道歉并从错误中吸取教训。\n\n然而，仅仅因为这种做法沿用了很多年，并不意味着它就是正确的。事实上，很多时候孩子并不会乖乖坐着思考自己做错了什么。相反，他们需要被一次次（甚至很多次）提醒回到原位并保持安静。他们根本没有反思自己为什么被罚“time out”。十有八九，他们只是非常生气，父母也同样如此。最终，父母和孩子只会彼此不快，甚至大动肝火。\n\n父母该怎么做才能改变这种局面呢？你可能早就听说过“平和育儿”和“温和育儿”。这些理念注重通过建立信任与爱来维系亲子关系。因此，与其让孩子“time out”，不如试试被称为“陪伴沟通（time in）”的方法。“time in”需要父母和孩子待在一起，直到双方都冷静下来。之后，父母和孩子就可以讨论发生了什么并共同解决问题。如果孩子能够做出改变，大家便可以继续向前看。\n\n众所周知，惩罚和暴力很少奏效，也永远无法教会孩子什么是正确的行为方式。“time in”可以成为孩子从错误中学习的绝佳时机。孩子们在困难情境中学会培养情绪管理与社交能力。因此，与其因孩子表现出符合年龄的举动而惩罚他们，不如把握机会引导他们走向学习成长。“time in”或许会花更多时间，但它确实行之有效。",
       "handout": {
         "title": "阅读理解 B 篇专题讲义 · 议论文“破旧立新”结构解析（Time out → Time in）",
         "corePoints": [
@@ -2634,7 +2626,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "当孩子做错了事时，作者建议______。",
           "optionsZh": {
             "A": "老师和家长共同讨论如何解决问题",
-            "B": "父母尝试“time in”而不是“time out”",
+            "B": "父母尝试一种叫作“time in”的做法，而不是“time out”",
             "C": "孩子向父母道歉并从错误中学习",
             "D": "孩子待在家里反思直到不再犯错"
           }
@@ -2769,7 +2761,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "In fact, very often, children don't sit nicely and think about what they've done. Instead, they need to be told a few (or many) times to go back to their places and stay quiet.",
-          "zh": "事实上，很多时候孩子并不会乖乖坐着反思，反而需要被提醒几次甚至很多次才肯回到原位保持安静。",
+          "zh": "事实上，很多时候孩子并不会乖乖坐着思考自己做过的事。相反，他们需要被告诉几次（或很多次），要回到自己的位置上并保持安静。",
           "words": [
             {
               "w": "stay quiet",
@@ -2781,13 +2773,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They're not reflecting on why they are in the \"time out\" at all.",
-          "zh": "他们根本没有反思为什么自己要接受“time out”。",
+          "zh": "他们根本没有在反思自己为什么会在“time out”中。",
           "words": []
         },
         {
           "para": 3,
           "en": "More likely than not, they're probably just really angry, and \"so\" are the parents.",
-          "zh": "十有八九，他们只是非常生气，父母也同样如此。",
+          "zh": "十有八九，他们可能只是真的很生气，父母也一样。",
           "words": [
             {
               "w": "more likely than not",
@@ -2799,13 +2791,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "In the end, both the parents and the children make each other unhappy, or even angry.",
-          "zh": "最终，父母和孩子只会彼此不快，甚至大发脾气。",
+          "zh": "最后，父母和孩子都让对方不高兴，甚至生气。",
           "words": []
         },
         {
           "para": 4,
           "en": "What can parents do to change this situation?",
           "zh": "父母可以做些什么来改变这种局面？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "You may have already heard of things like peaceful parenting (育儿) and gentle parenting.",
+          "zh": "你可能已经听说过像“平和育儿”和“温和育儿”这样的做法。",
           "words": [
             {
               "w": "parenting",
@@ -2813,12 +2811,6 @@ window.JINAN_PAPERS.push({
               "zh": "育儿；养育方式"
             }
           ]
-        },
-        {
-          "para": 4,
-          "en": "You may have already heard of things like peaceful parenting (育儿) and gentle parenting.",
-          "zh": "你可能听说过“平和育儿”和“温和育儿”。",
-          "words": []
         },
         {
           "para": 4,
@@ -2835,13 +2827,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "So, instead of starting a \"time out\", try something called \"time in\".",
-          "zh": "因此，与其开启“time out”，不如试试“time in”。",
+          "zh": "因此，与其开启“time out”，不如试试一种叫作“time in”的做法。",
           "words": []
         },
         {
           "para": 4,
           "en": "A \"time in\" needs both parent and child to stay close until both get calm. After that, the parent and child can discuss what happened and solve the problem together.",
-          "zh": "“time in”需要父母与孩子待在一起直到双方平静下来，然后共同讨论经过并解决问题。",
+          "zh": "“time in”需要父母和孩子待在一起，直到双方都平静下来。之后，父母和孩子可以讨论发生了什么，并一起解决问题。",
           "words": [
             {
               "w": "get calm",
@@ -2853,7 +2845,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "If the child can make changes, everyone can then move on.",
-          "zh": "只要孩子能做出改变，大家就能继续前行。",
+          "zh": "如果孩子能做出改变，那么每个人都能继续前行。",
           "words": [
             {
               "w": "move on",
@@ -2865,7 +2857,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "As we all know, punishment and violence (暴力) seldom work and will never teach the children what the right way to act is.",
-          "zh": "众所周知，惩罚和暴力很少奏效，也永远无法教会孩子正确的处事之道。",
+          "zh": "众所周知，惩罚和暴力很少奏效，也永远不会教会孩子什么才是正确的行为方式。",
           "words": [
             {
               "w": "violence",
@@ -2877,13 +2869,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "A \"time in\" can be the great time for the children to learn through mistakes.",
-          "zh": "“time in”则是孩子从错误中学习的绝佳契机。",
+          "zh": "“time in”可以是孩子们从错误中学习的好时机。",
           "words": []
         },
         {
           "para": 5,
           "en": "Kids learn how to build their emotional and social skills through difficult situations.",
-          "zh": "孩子们在困难情境中学习培养情绪与社交能力。",
+          "zh": "孩子们通过困难的情境，学习如何培养自己的情绪和社交技能。",
           "words": [
             {
               "w": "emotional",
@@ -2895,7 +2887,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "So, instead of punishing them for acting their age, we can use chances to teach and guide them to a place of learning.",
-          "zh": "因此，与其因孩子表现出符合年龄的举动而惩罚他们，不如把握机会去教导和引导他们学习。",
+          "zh": "因此，与其因孩子表现出符合年龄的举动而惩罚他们，我们不如利用机会去教导和引导他们学习。",
           "words": [
             {
               "w": "guide",
@@ -2926,7 +2918,6 @@ window.JINAN_PAPERS.push({
         "The 11 students went to many restaurants and told people the ____63____ (important) of saving food. \"Excuse me, do you know that a large number of people around the world still ____64____ (not get) enough to eat so far?\" They would say that hundreds of times every day.",
         "To reduce food waste is a big task, and it needs time. It's important for everyone to do their bit, just like Li. And we should ask ____65____ (us) the same question, \"Did you finish your meals today?\""
       ],
-      "passageZh": "我们都热爱美食。但当你吃不完饭菜时，你是什么感受呢？你可能会认为浪费一点点食物没什么大不了。\n\n然而，当一整所学校开始在食堂节约粮食时，巨大的改变便发生了。在湖南省衡阳市第一中学，学生们被要求按需取餐、不超出食量。过去食堂每天有100公斤食物浪费，但现在浪费量迅速下降了75%。\n\n在中国，人们每年浪费3500万吨食物，这足以养活整个韩国一整年！\n\n初一学生李涛在刚刚过去的寒假里格外忙碌，而且不只是忙于作业。李涛和他的10位同学一起成立了一个志愿者小组，号召人们参与“光盘行动”，“请不要浪费食物！”是他们的呼吁。\n\n这11名学生走访了许多餐馆，向人们讲述节约粮食的重要性。“打扰一下，您知道至今世界上仍有大量人口吃不饱饭吗？”这句话他们每天都要重复几百遍。\n\n减少食物浪费是一项艰巨的任务，需要时间。每个人都像李涛那样尽自己的一份力非常重要。我们也应该问自己同样的问题：“你今天光盘了吗？”",
       "handout": {
         "title": "词汇应用专题讲义 · 动词六维变形 + 词性/数词/反身代词转换",
         "corePoints": [
@@ -2963,7 +2954,7 @@ window.JINAN_PAPERS.push({
               "a big deal 大事"
             ]
           },
-          "stemZh": "你可能会认为浪费一点点食物没什么大不了。"
+          "stemZh": "你可能会觉得______ (waste) 一点点食物算不上大事。"
         },
         {
           "id": "57",
@@ -2984,7 +2975,7 @@ window.JINAN_PAPERS.push({
               "no more ... than ... 不超过……"
             ]
           },
-          "stemZh": "在湖南省衡阳市第一中学，学生们被告知不要拿超过自己需要量的食物。"
+          "stemZh": "在湖南省衡阳市第一中学，学生们______ (tell)，拿的食物不要超过自己需要的量。"
         },
         {
           "id": "58",
@@ -3005,7 +2996,7 @@ window.JINAN_PAPERS.push({
               "be down by 下降了……"
             ]
           },
-          "stemZh": "但现在，浪费的数量迅速下降了75%。"
+          "stemZh": "但现在，浪费的数量______ (quick) 下降了75%。"
         },
         {
           "id": "59",
@@ -3026,7 +3017,7 @@ window.JINAN_PAPERS.push({
               "ton n. 吨"
             ]
           },
-          "stemZh": "在中国，人们每年浪费3500万吨食物。"
+          "stemZh": "在中国，人们每年浪费 35 ______ (million) 吨食物。"
         },
         {
           "id": "60",
@@ -3047,7 +3038,7 @@ window.JINAN_PAPERS.push({
               "feed v. 养活；喂养"
             ]
           },
-          "stemZh": "这足以养活整个韩国一整年！"
+          "stemZh": "这足以______ (feed) 整个韩国一整年！"
         },
         {
           "id": "61",
@@ -3069,7 +3060,7 @@ window.JINAN_PAPERS.push({
               "call on 号召"
             ]
           },
-          "stemZh": "李涛和他的10位同学一起组建了一个志愿者小组，号召人们加入“光盘行动”。"
+          "stemZh": "李涛和他的10位同学一起______ (make) 一个志愿者小组，号召人们加入“光盘行动”。"
         },
         {
           "id": "62",
@@ -3090,7 +3081,7 @@ window.JINAN_PAPERS.push({
               "appeal n. 呼吁；号召"
             ]
           },
-          "stemZh": "而且“请不要浪费食物！”是他们的呼吁。"
+          "stemZh": "而且“请______ (not waste) 食物！”是他们的呼吁。"
         },
         {
           "id": "63",
@@ -3110,7 +3101,7 @@ window.JINAN_PAPERS.push({
               "the importance of ... ……的重要性"
             ]
           },
-          "stemZh": "这11名学生去了许多餐馆，告诉人们节约粮食的重要性。"
+          "stemZh": "这11名学生去了许多餐馆，告诉人们节约粮食的______ (important)。"
         },
         {
           "id": "64",
@@ -3134,7 +3125,7 @@ window.JINAN_PAPERS.push({
               "so far 到目前为止"
             ]
           },
-          "stemZh": "“打扰一下，您知道至今世界上仍有大量的人没有足够的食物吃吗？”"
+          "stemZh": "“打扰一下，您知道至今世界上仍有大量的人______ (not get) 足够的食物吃吗？”"
         },
         {
           "id": "65",
@@ -3155,14 +3146,14 @@ window.JINAN_PAPERS.push({
               "finish one's meals 吃完饭"
             ]
           },
-          "stemZh": "而且我们也应该问自己同样的问题：“你今天吃完饭了吗？”"
+          "stemZh": "而且我们应该问______ (us) 同样的问题：“你今天吃完饭了吗？”"
         }
       ],
       "translation": [
         {
           "para": 1,
           "en": "We all love food.",
-          "zh": "我们都热爱美食。",
+          "zh": "我们都热爱食物。",
           "words": []
         },
         {
@@ -3198,13 +3189,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "At Hengyang No. 1 Middle School in Hunan Province, students [[57|are told]] to take no more food than they need.",
-          "zh": "在湖南省衡阳市第一中学，学生们被要求取餐不超过自己所需。",
+          "zh": "在湖南省衡阳市第一中学，学生们被告知，拿的食物不要超过自己需要的量。",
           "words": []
         },
         {
           "para": 2,
           "en": "There used to be 100 kg of food waste every day. But now, the amount (数量) of waste is down [[58|quickly]] by 75 percent.",
-          "zh": "过去那里每天会产生100公斤食物浪费，而现在浪费量迅速减少了75%。",
+          "zh": "过去那里每天会产生100公斤食物浪费，但现在，浪费的数量迅速下降了75%。",
           "words": [
             {
               "w": "the amount of",
@@ -3228,7 +3219,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Li Tao, a Junior 1 student, was quite busy over the past winter vacation but not just with homework. Li, together with his 10 classmates [[61|made]] a volunteer group to call on people to join in the \"Clean Your Plate Campaign\" (光盘行动) and \"Please [[62|don't waste]] food!\" is their appeal (呼吁).",
-          "zh": "初一学生李涛在过去的寒假里很忙，而且不只是忙于作业。他和10位同学组建了一个志愿者小组，号召大家加入“光盘行动”，“请不要浪费食物！”是他们的呼吁。",
+          "zh": "初一学生李涛在过去的寒假里很忙，而且不只是忙于作业。李涛和他的10位同学一起组建了一个志愿者小组，号召人们加入“光盘行动”，而且“请不要浪费食物！”是他们的呼吁。",
           "words": [
             {
               "w": "call on",
@@ -3245,13 +3236,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The 11 students went to many restaurants and told people the [[63|importance]] of saving food.",
-          "zh": "这11名学生走访了许多餐馆，告诉人们节约粮食的重要性。",
+          "zh": "这11名学生去了许多餐馆，告诉人们节约粮食的重要性。",
           "words": []
         },
         {
           "para": 5,
           "en": "\"Excuse me, do you know that a large number of people around the world still [[64|haven't got]] enough to eat so far?\" They would say that hundreds of times every day.",
-          "zh": "“打扰一下，您知道至今世界上仍有大量人口没有足够食物吃吗？”他们每天都会把这句话说上几百遍。",
+          "zh": "“打扰一下，您知道至今世界上仍有大量的人没有足够的食物吃吗？”他们每天都会把这句话说上几百遍。",
           "words": [
             {
               "w": "a large number of",
@@ -3268,7 +3259,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "To reduce food waste is a big task, and it needs time.",
-          "zh": "减少食物浪费是一项艰巨的任务，需要时间。",
+          "zh": "减少食物浪费是一项很大的任务，而且它需要时间。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "It's important for everyone to do their bit, just like Li.",
+          "zh": "每个人都尽自己的一份力很重要，就像李涛一样。",
           "words": [
             {
               "w": "do one's bit",
@@ -3279,14 +3276,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "It's important for everyone to do their bit, just like Li.",
-          "zh": "像李涛一样每个人都尽自己的一份力非常重要。",
-          "words": []
-        },
-        {
-          "para": 6,
           "en": "And we should ask [[65|ourselves]] the same question, \"Did you finish your meals today?\"",
-          "zh": "我们也应该问自己同样的问题：“你今天吃完饭了吗？”",
+          "zh": "而且我们应该问自己同样的问题：“你今天吃完饭了吗？”",
           "words": []
         }
       ]
@@ -3333,7 +3324,8 @@ window.JINAN_PAPERS.push({
               "pull together 齐心协力",
               "a brighter future 更美好的未来"
             ]
-          }
+          },
+          "stemZh": "把这个英语句子译成汉语。（句子的意思就是本题答案，这里不写出来）"
         },
         {
           "id": "67",
@@ -3354,7 +3346,8 @@ window.JINAN_PAPERS.push({
               "feel at home 感到宾至如归；自在舒适",
               "volunteer n. 志愿者"
             ]
-          }
+          },
+          "stemZh": "把这个英语句子译成汉语。（句子的意思就是本题答案，这里不写出来）"
         },
         {
           "id": "68",
@@ -3381,7 +3374,8 @@ window.JINAN_PAPERS.push({
               "have trouble (in) doing sth. 做某事有困难",
               "follow the game rules 遵守游戏规则"
             ]
-          }
+          },
+          "stemZh": "把汉语句子译成英语：很多孩子在遵守游戏规则时遇到了麻烦。(have trouble)"
         },
         {
           "id": "69",
@@ -3405,7 +3399,8 @@ window.JINAN_PAPERS.push({
               "cut down 减少；削减",
               "on weekends 在周末"
             ]
-          }
+          },
+          "stemZh": "把汉语句子译成英语：为了孩子们的发展，应该减少他们周末的学习课程。(cut down)"
         },
         {
           "id": "70",
@@ -3426,7 +3421,8 @@ window.JINAN_PAPERS.push({
               "necessary adj. 必要的",
               "protect wild animals 保护野生动物"
             ]
-          }
+          },
+          "stemZh": "把汉语句子译成英语：保护野生动物是多么有必要啊！(how)"
         }
       ]
     },
@@ -3441,7 +3437,6 @@ window.JINAN_PAPERS.push({
         "Wang's space dream started in 2003, when China sent its first astronaut Yang Liwei into space. She told herself, \"China now has a man astronaut. When will there be a woman one?\" At that time, Wang was a pilot in the Chinese army. In order to be an astronaut, she pushed herself hard and got the same training as men. \"The space environment won't change because you are a woman,\" she told Xinhua. That strong spirit finally led to realizing her dream in 2013. She joined the team for the Shenzhou X mission (任务). Wang said that as astronauts, women have their own advantages. \"Women might be more patient and can better deal with loneliness. Women's hearts are also easier to adapt to (适应) the weightless environment, making them more suitable for long-term missions.\"",
         "NASA astronaut Coleman sent a greeting to Wang before the Shenzhou XIII trip. She said: \"When you look out of the window and see the stars and the earth, billions of women will be looking out that window with you.\" Wang carries the spirit of every young woman who dreams of something big."
       ],
-      "passageZh": "2021年10月16日，挥别5岁的女儿，王亚平与翟志刚、叶光富一同搭乘神舟十三号进入太空。在为期六个月的驻留期间，他们将开展科学实验并安装机械臂。2021年11月17日，王亚平完成了太空行走，成为中国历史上首位在太空行走的女性。\n\n王亚平的航天梦始于2003年，那一年中国将首位航天员杨利伟送入太空。她暗自问自己：“中国现在有了男航天员，什么时候会有女航天员呢？”当时王亚平是中国军队的一名飞行员。为了成为航天员，她刻苦磨砺自己，接受与男航天员同样严苛的训练。“太空环境不会因为你是女性而改变，”她对新华社说道。这种坚韧的精神最终使她在2013年圆梦，加入了神舟十号飞行乘组。王亚平表示，作为航天员，女性有自身的独特优势：“女性可能更有耐心，也更善于应对孤独；女性的心脏也更容易适应失重环境，这使她们更适合长期飞行任务。”\n\n美国国家航空航天局（NASA）宇航员科尔曼在神舟十三号启程前向王亚平发来祝福：“当你望向舷窗外的星辰与地球时，数十亿女性都将与你一同仰望星空。”王亚平承载着每一位怀揣远大梦想的年轻女性的精神力量。",
       "handout": {
         "title": "任务型阅读专题讲义 · 人物报道“时间推算 + 细节定位 + 开放评价”答题规范",
         "corePoints": [
@@ -3674,7 +3669,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "That strong spirit finally led to realizing her dream in 2013. She joined the team for the Shenzhou X mission (任务).",
-          "zh": "这种坚韧精神最终让她在2013年圆梦，加入了神舟十号飞行乘组。",
+          "zh": "这种坚强的精神最终让她在2013年实现了梦想。她加入了神舟十号任务的团队。",
           "words": [
             {
               "w": "lead to",
@@ -3727,7 +3722,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "NASA astronaut Coleman sent a greeting to Wang before the Shenzhou XIII trip. She said: \"When you look out of the window and see the stars and the earth, billions of women will be looking out that window with you.\"",
-          "zh": "NASA宇航员科尔曼在神舟十三号启程前向王亚平发来问候：“当你望向窗外的星辰与地球时，数十亿女性正与你一同眺望。”",
+          "zh": "NASA宇航员科尔曼在神舟十三号启程前向王亚平发来问候：“当你向窗外望去，看到星星和地球时，数十亿女性将会和你一起从那扇窗户向外看。”",
           "words": [
             {
               "w": "greeting",
@@ -3805,7 +3800,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "First, her voice sounds sweet, making me feel relaxed whenever I listen to her program.",
-          "zh": "首先，她的声音听起来很甜美，每当我收听她的节目时，都会感到非常放松。",
+          "zh": "首先，她的声音听起来很甜美，每当我收听她的节目时，都会让我感到放松。",
           "words": [
             {
               "w": "relaxed",
@@ -3851,7 +3846,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Second, it would be helpful to share useful ways to learn English.",
-          "zh": "第二，如果能分享一些实用的英语学习方法，那将非常有帮助。",
+          "zh": "第二，如果能分享实用的英语学习方法，那会有帮助。",
           "words": [
             {
               "w": "helpful",
@@ -3863,7 +3858,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "All in all, I hope our English programs will become better and better.",
-          "zh": "总而言之，我希望我们的英语节目越办越好。",
+          "zh": "总而言之，我希望我们的英语节目会变得越来越好。",
           "words": [
             {
               "w": "all in all",
@@ -4053,7 +4048,7 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "First, her voice sounds sweet, making me feel relaxed whenever I listen to her program.",
-            "zh": "首先，她的声音听起来很甜美，每当我收听她的节目时，都会感到非常放松。",
+            "zh": "首先，她的声音听起来很甜美，每当我收听她的节目时，都会让我感到放松。",
             "pattern": "主句, making me feel + adj. whenever ...",
             "note": "现在分词作结果状语叠加 whenever 从句，句式紧凑优雅。"
           },
@@ -4065,7 +4060,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "It would be helpful to share useful ways to learn English.",
-            "zh": "如果能分享实用的英语学习方法，那会很有帮助。",
+            "zh": "如果能分享实用的英语学习方法，那会有帮助。",
             "pattern": "It would be helpful to do sth.",
             "note": "书信与建议类作文中极礼貌得体的万能建议句型。"
           }

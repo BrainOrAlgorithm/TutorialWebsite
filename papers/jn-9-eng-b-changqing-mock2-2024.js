@@ -472,7 +472,7 @@ window.JINAN_PAPERS.push({
               "classmate n. 同班同学"
             ]
           },
-          "stemZh": "这两位说话者是什么关系？",
+          "stemZh": "这两位说话者是谁？",
           "optionsZh": {
             "A": "老同学。",
             "B": "兄妹/姐弟。",
@@ -827,7 +827,7 @@ window.JINAN_PAPERS.push({
               "have the ability to do 有能力做某事"
             ]
           },
-          "stemZh": "史蒂文向他的祖父母介绍了什么？",
+          "stemZh": "史蒂文告诉了他的祖父母什么？",
           "optionsZh": {
             "A": "天气。",
             "B": "食物。",
@@ -844,7 +844,6 @@ window.JINAN_PAPERS.push({
       "visualId": "jn-9-eng-b-changqing-mock2-2024|read_a",
       "passageTitle": "You are wanted!",
       "passage": "**You are wanted!**\n\n**Tutors (Full time/Part-time) — HAPPY CLASSROOM**\nJob duties (工作职责):\n① Teaching primary school students Chinese, English, and Mathematics\n② Preparing teaching materials\n③ Answering parents' and students' questions\nLocation: City Centre\nRequirement: University graduate\nPlease contact Miss Cheng at 331-538526 on or before 16 August.\n\n**Fashion Designer — KIDS' WORLD**\nResponsibilities:\n◇ Designing kids' clothing\n◇ Doing research on the latest fashion styles\n◇ Communicating with customers\nJob requirements:\n◇ At least three years' experience in the fashion industry\n◇ Creative and hard-working\nIf you are interested, you may send your resume (简历) to:\nMr. Zhang\nRoom 402, Sunshine Building, 17 Green Road\n\n**Secret Corner Cafe**\nAre you cheerful, polite, detail-minded and responsible? If yes, join us!\nWe are located in Seaside Town. Our customers love the peaceful and relaxing environment here. We are now looking for a shopkeeper, who needs to help keep the cafe clean and tidy, keep good relationships with our customers and sell our food and drinks. Working on public holidays is required.\nWould you like to work with us? Please send an email to Mr. Li at sccafe@gmail.com",
-      "passageZh": "诚聘英才！\n\n【辅导教师（全职/兼职）—— 快乐课堂】\n工作职责：① 教授小学生语文、英语和数学；② 准备教学资料；③ 解答家长与学生的问题。地点：市中心。任职要求：大学毕业生。请于 8 月 16 日或之前致电 331-538526 联系程小姐。\n\n【服装设计师 —— 儿童世界】\n岗位职责：◇ 设计童装；◇ 研究最新时尚款式；◇ 与顾客沟通。任职要求：◇ 至少三年时尚行业经验；◇ 富有创意且勤奋努力。如有意向，请将简历寄给张先生，地址：格林路 17 号阳光大厦 402 室。\n\n【秘密角落咖啡馆】\n你是一个开朗、懂礼貌、细心且有责任心的人吗？如果是，加入我们吧！我们位于海滨小镇，顾客十分喜爱这里宁静惬意的环境。我们现招聘店长一名，需要协助保持咖啡馆干净整洁、与顾客保持良好关系并售卖店内的食物和饮品。需在公共节假日工作。想和我们共事吗？请发电子邮件至 sccafe@gmail.com 联系李先生。",
       "handout": {
         "title": "阅读 A 篇讲义 · 招聘公告类应用文信息检索与辨析",
         "corePoints": [
@@ -866,12 +865,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "You are wanted!",
-          "zh": "诚聘英才！",
+          "zh": "我们需要你！（招聘启事）",
           "words": [
             {
               "w": "wanted",
               "pos": "adj.",
-              "zh": "受招募的；诚聘的"
+              "zh": "（招聘时）需要的；被需要的"
             }
           ]
         },
@@ -929,7 +928,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Fashion Designer — KIDS' WORLD · Responsibilities:",
-          "zh": "服装设计师 —— 儿童世界。",
+          "zh": "服装设计师 —— 儿童世界。职责：",
           "words": [
             {
               "w": "designer",
@@ -946,7 +945,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "◇ Designing kids' clothing ◇ · Doing research on the latest fashion styles ◇ · Communicating with customers",
-          "zh": "岗位职责：设计童装；研究最新时尚潮流；与顾客沟通交流。",
+          "zh": "设计童装；研究最新的时尚风格；与顾客沟通交流。",
           "words": []
         },
         {
@@ -1005,7 +1004,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "We are now looking for a shopkeeper, who needs to help keep the cafe clean and tidy, keep good relationships with our customers and sell our food and drinks.",
-          "zh": "现招聘一名店长，需负责保持咖啡馆整洁、与顾客维系良好关系并售卖食品与饮品。",
+          "zh": "现招聘一名店长，需要帮忙保持咖啡馆干净整洁、与我们的顾客保持良好关系，并售卖我们的食物和饮品。",
           "words": [
             {
               "w": "shopkeeper",
@@ -1076,7 +1075,7 @@ window.JINAN_PAPERS.push({
               "tutor n. 辅导老师"
             ]
           },
-          "stemZh": "杰森的姐姐想教英语。她可能会给______打电话。",
+          "stemZh": "杰森的姐姐想教英语。她大概可以给______打电话。",
           "optionsZh": {
             "A": "李先生",
             "B": "程小姐",
@@ -1120,7 +1119,7 @@ window.JINAN_PAPERS.push({
               "fashionable adj. 时尚的"
             ]
           },
-          "stemZh": "在 KIDS' WORLD 你能买到什么？",
+          "stemZh": "在“儿童世界”你能买到什么？",
           "optionsZh": {
             "A": "美味的海鲜和饮品",
             "B": "不同的教学资料",
@@ -1168,7 +1167,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "保持咖啡馆干净整洁。",
             "B": "与顾客友好相处。",
-            "C": "在公共节假日上班。",
+            "C": "在法定节假日上班。",
             "D": "售卖食物和饮品。"
           }
         },
@@ -1270,7 +1269,6 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "Volunteering and Kids' Mental Health",
       "passage": "Is there a connection between volunteering and health? Could volunteering offer a way to improve kids' mental (心理的) health?\n\nAccording to a new study, kids who volunteer aren't just helping their community. They might be helping themselves as well. Scientists found that volunteering in schools or communities is connected with better health among children and teens.\n\nThe study compared kids who took part in community service with those who didn't. Kids who volunteered were 66% more likely to grow up healthily or doing well. And kids aged 12 and older who volunteered were 25% less likely to have anxiety (焦虑). The findings come from a survey provided by the parents of some 50,000 kids in the United States aged 6 to 17. The result shows that volunteering has a positive effect to raise higher levels of happiness, life-satisfaction, a sense of control over life and mental health.\n\nThe study comes at an important time. In another report, more than 40% of high school students said that they had ever felt sad or hopeless. Therefore, there's a clear need to improve students' mental health. Giving back to the community may be one method. Serving the community seems to help people feel a sense of purpose. And it makes them feel connected to those around them. So, kids, give it a try, for your health and happiness.",
-      "passageZh": "志愿服务与健康之间有联系吗？志愿服务能否提供一种改善青少年心理健康的方法呢？\n\n根据一项新研究，参加志愿活动的孩子不仅仅是在帮助社区，他们可能也在帮助自己。科学家发现，在学校或社区做志愿服务与儿童和青少年更好的健康状况息息相关。\n\n这项研究对比了参加社区服务和未参加社区服务的孩子。做志愿服务的孩子健康成长或表现良好的可能性高出 66%。而 12 岁及以上的志愿服务青少年出现焦虑的可能性低 25%。这些发现来自美国约 5 万名 6 至 17 岁孩子家长提供的一项调查。结果表明，志愿服务对提升幸福感、生活满意度、对生活的掌控感以及心理健康水平都有积极影响。\n\n这项研究来得正是时候。在另一份报告中，超过 40% 的高中生表示自己曾感到悲伤或绝望。因此，改善学生的心理健康有着明确的需求。回馈社区或许是一个办法。服务社区似乎能帮助人们获得目标感，也能让他们觉得自己与周围的人紧密相连。所以，孩子们，为了你们的健康和快乐，去试一试吧！",
       "handout": {
         "title": "阅读 B 篇讲义 · 调查研究类说明文的引入方式、段意归纳与细节核对",
         "corePoints": [
@@ -1351,7 +1349,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Scientists found that volunteering in schools or communities is connected with better health among children and teens.",
-          "zh": "科学家发现，在学校或社区做志愿服务与儿童和青少年更好的健康状况息息相关。",
+          "zh": "科学家发现，在学校或社区做志愿服务与儿童和青少年更健康有关。",
           "words": [
             {
               "w": "be connected with",
@@ -1438,7 +1436,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The study comes at an important time.",
-          "zh": "这项研究来得正逢关键时期。",
+          "zh": "这项研究来得正是重要的时候。",
           "words": []
         },
         {
@@ -1693,7 +1691,7 @@ window.JINAN_PAPERS.push({
             "A": "在学校做志愿服务有益于身体健康。",
             "B": "在社区做志愿服务的孩子能取得更好的成绩。",
             "C": "调查结果显示志愿服务对提升幸福感毫无用处。",
-            "D": "做志愿服务的孩子更有机会良好地成长发展。"
+            "D": "做志愿服务的孩子更有机会成功地成长发展。"
           }
         },
         {
@@ -1748,8 +1746,7 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。阅读记叙文，从每题所给的A、B、C、D四个选项中选出最佳选项。",
       "type": "mcq",
       "passageTitle": "\"Beautiful\" Life",
-      "passage": "I'm Nancy. Do you remember the name of your kindergarten (幼儿园) teacher? I do. Her name was Mrs. White. And I remember I thought she must be a sister of Snow White, because she had the same bright blue eyes, short dark hair and fair skin as her.\n\nI don't remember much about what we learned in her class, but my mother once told me that <u>we</u> used to write a lot. And I would bring back what I wrote and she would look at it and see there were so many mistakes. But no red corrections (改正), and always a star. Sometimes even a Good, which would make me fly with happiness. So one day when my mother went to meet Mrs. White for one of those parent-teacher meetings, she asked her why she never corrected my mistakes in the right spellings of words or pointed out grammatical mistakes.\n\n\"The children are just beginning to get excited about using words and forming (形成) sentences. I don't want my students to lose interest because of red ink (墨水). Spelling and grammar can wait, the wonder of words won't.\" Mrs. White said.\n\nLater I knew that if Mrs. White had used her red pen often, I probably wouldn't be telling you about this now. I look back now and think she must have been a rather unusual teacher to use as less red pen as possible.\n\nI used to misspell (拼错) \"beautiful\" a lot, and could never remember that the \"e\" goes before the \"a\". It made my teacher in high school angry. She asked me to use \"pretty\" when I was writing. I didn't listen to her. To my eyes, \"pretty\" is easier to spell, but it doesn't hold as much as we mean sometimes.\n\nAnd thanks to Mrs. White, I never worried about writing what I meant even if I couldn't quite spell it out, because life isn't \"pretty\". It's \"beautiful\".",
-      "passageZh": "我是南希。你还记得你幼儿园老师的名字吗？我记得。她姓怀特。我还记得我当时觉得她一定是白雪公主的妹妹，因为她和白雪公主一样，有着明亮的蓝眼睛、乌黑的短发和白皙的皮肤。\n\n我在她班上学过什么，大多已经记不清了，但我妈妈曾告诉我，我们以前经常写东西。每次我把自己写的东西拿回家，妈妈一看总能发现好多错误。可纸上没有红笔改正的痕迹，总是画着一颗星星，有时甚至写着一个“Good”，那会让我开心得飞起来。于是有一天，妈妈去参加家长会见到怀特老师时，便问她为什么从不帮我改正单词拼写或指出语法错误。\n\n“孩子们才刚刚对用词和造句产生兴趣。我不想让红墨水磨灭了学生们的兴致。拼写和语法可以等等，但文字带来的奇妙感受等不得。”怀特老师说。\n\n后来我明白了，如果怀特老师当时经常用红笔批改，今天我大概就不会在这里给你讲这件事了。现在回想起来，我觉得她一定是一位非常与众不同的老师，才会尽可能少用红笔。\n\n我以前常常拼错“beautiful”，总记不住“e”在“a”前面。这让我高中的老师很生气，她叫我写作时改用“pretty”。我没听她的。在我看来，“pretty”确实更容易拼写，但有时它承载不了我们真正想表达的分量。\n\n多亏了怀特老师，即便有时拼不完全，我也从未担心过把心中所想写出来——因为生活不是“pretty（漂亮）”，而是“beautiful（美好）”。",
+      "passage": "I'm Nancy. Do you remember the name of your kindergarten (幼儿园) teacher? I do. Her name was Mrs. White. And I remember I thought she must be a sister of Snow White, because she had the same bright blue eyes, short dark hair and fair skin as her.\n\nI don't remember much about what we learned in her class, but my mother once told me that <u>we</u> used to write a lot. And I would bring back what I wrote and she would look at it and see there were so many mistakes. But no red corrections (改正), and always a star. Sometimes even a Good, which would make me fly with happiness. So one day when my mother went to meet Mrs. White for one of those parent-teacher meetings, she asked her why she never corrected my mistakes in the right spellings of words or pointed out grammatical mistakes.\n\n\"The children are just beginning to get excited about using words and forming (形成) sentences. I don't want my students to lose interest because of red ink (墨水). Spelling and grammar can wait, the wonder of words won't.\" Mrs. White said.\n\nLater I knew that if Mrs. White had used her red pen often, I probably wouldn't be telling you about this now. I look back now and think she must have been a rather unusual teacher to use as little red pen as possible.\n\nI used to misspell (拼错) \"beautiful\" a lot, and could never remember that the \"e\" goes before the \"a\". It made my teacher in high school angry. She asked me to use \"pretty\" when I was writing. I didn't listen to her. To my eyes, \"pretty\" is easier to spell, but it doesn't hold as much as we mean sometimes.\n\nAnd thanks to Mrs. White, I never worried about writing what I meant even if I couldn't quite spell it out, because life isn't \"pretty\". It's \"beautiful\".",
       "handout": {
         "title": "阅读 C 篇讲义 · 记叙文代词指代、情绪推理与标题提炼",
         "corePoints": [
@@ -1795,13 +1792,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Her name was Mrs. White.",
-          "zh": "她的名字叫怀特夫人。",
+          "zh": "她叫怀特老师。",
           "words": []
         },
         {
           "para": 1,
           "en": "And I remember I thought she must be a sister of Snow White, because she had the same bright blue eyes, short dark hair and fair skin as her.",
-          "zh": "我记得我当时觉得她一定是白雪公主的妹妹，因为她和白雪公主一样有着明亮的蓝眼睛、短黑发和白皙的皮肤。",
+          "zh": "我记得我当时觉得她一定是白雪公主的姐妹，因为她和白雪公主一样有着明亮的蓝眼睛、短黑发和白皙的皮肤。",
           "words": [
             {
               "w": "fair skin",
@@ -1924,7 +1921,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "I look back now and think she must have been a rather unusual teacher to use as less red pen as possible.",
+          "en": "I look back now and think she must have been a rather unusual teacher to use as little red pen as possible.",
           "zh": "现在回想起来，我觉得她一定是一位相当与众不同的老师，才会尽可能少用红笔。",
           "words": [
             {
@@ -1942,7 +1939,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "I used to misspell (拼错) \"beautiful\" a lot, and could never remember that the \"e\" goes before the \"a\".",
-          "zh": "我以前经常拼错“beautiful”，总记不住“e”在“a”前面。",
+          "zh": "我以前经常拼错“beautiful”（美丽的），总记不住“e”在“a”前面。",
           "words": [
             {
               "w": "misspell",
@@ -1960,7 +1957,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "She asked me to use \"pretty\" when I was writing.",
-          "zh": "她让我写作时用“pretty”。",
+          "zh": "她让我写作时用“pretty”（漂亮的）。",
           "words": []
         },
         {
@@ -2221,7 +2218,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "这篇文章的最佳标题是什么？",
           "optionsZh": {
             "A": "母爱",
-            "B": "“美好”的人生",
+            "B": "“美好”的生活",
             "C": "我的老师",
             "D": "童年记忆"
           }
@@ -2234,8 +2231,7 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。阅读前沿科技说明文，从每题所给的A、B、C、D四个选项中选出最佳选项。",
       "type": "mcq",
       "passageTitle": "Using Lasers to Guide Lightning",
-      "passage": "Scientists in Switzerland have used lasers (激光) to change the path of a lightning strike (雷击的路径). The experiment suggests that in the future, lasers might be useful for protecting large buildings from lightning.\n\nLightning can be extremely powerful and cause serious problems on the ground. Lightning strike can cause fires, destroy buildings, and even kill people. The damage from lightning costs billions of dollars every year. In the US, lightning strikes killed close to 450 people between 2006 and 2021.\n\nScientists have been trying to find a way to protect buildings from lightning for a long time. Now the best way is by putting metal rods (金属竿) on the buildings. These rods are connected to the ground. The lightning is attracted to the rods, which safely guide the electricity into the ground. But lightning rods can only protect a small area. Some buildings—such as airports are so large that it's difficult to protect the whole building using lightning rods.\n\nAnother idea is to use lasers to guide lightning. Scientists had been working on the idea for over 20 years. They have successfully guided lightning with lasers inside a lab. But until the summer of 2021, scientists could guide lightning with lasers outside. Using a powerful laser, scientists in Switzerland were able to guide lightning for meters.\n\nThe heat from the laser creates a path of air that is less thick than the air around it. The path also has a special charge (电荷). The lightning can follow this path almost as if it were a lightning rod. Scientist Matteo Clerici said, \"The fact that we managed to do it in an outdoor environment is a very big step.\"\n\nBut the laser still didn't guide the lightning as far as the scientists would like. Besides, the laser is also very expensive. The scientists say it cost about $2 billion. It will probably take 10 or more years before a laser like this is truly able to protect large buildings.",
-      "passageZh": "瑞士科学家利用激光改变了雷击的路径。这项实验表明，未来激光或许可用于保护大型建筑物免遭雷击。\n\n闪电的威力极其强大，会在地面引发严重问题。雷击可能引发火灾、摧毁建筑物，甚至致人死亡。闪电造成的损失每年高达数十亿美元。在美国，2006 年至 2021 年间雷击造成近 450 人死亡。\n\n长期以来，科学家一直在寻找保护建筑物免受雷击的方法。目前最好的方法是在建筑物上安装金属竿（避雷针）。这些金属竿与地面相连，闪电被吸引到金属竿上，由金属竿安全地将电流导入地下。但避雷针只能保护很小一片区域。有些建筑——例如机场——实在太大了，很难用避雷针保护整座建筑。\n\n另一个构想是用激光来引导闪电。科学家对这一想法已经研究了 20 多年。他们此前已在实验室内成功用激光引导了闪电。但直到 2021 年夏天，科学家才得以在户外用激光引导闪电。借助一台高功率激光器，瑞士科学家成功将闪电引导了数米。\n\n激光产生的热量会形成一条比周围空气更稀薄的空气通道，这条通道还带有特殊电荷。闪电几乎可以像顺着避雷针一样沿着这条通道行进。科学家马泰奥·克莱里奇说：“我们成功在户外环境中做到这一点，是非常重要的一大步。”\n\n不过，激光引导闪电的距离仍未达到科学家期望的那么远。此外，这种激光器也非常昂贵。科学家表示，它的造价约达 20 亿美元。恐怕还需要 10 年甚至更长时间，这样的激光器才能真正用于保护大型建筑。",
+      "passage": "Scientists in Switzerland have used lasers (激光) to change the path of a lightning strike (雷击的路径). The experiment suggests that in the future, lasers might be useful for protecting large buildings from lightning.\n\nLightning can be extremely powerful and cause serious problems on the ground. Lightning strike can cause fires, destroy buildings, and even kill people. The damage from lightning costs billions of dollars every year. In the US, lightning strikes killed close to 450 people between 2006 and 2021.\n\nScientists have been trying to find a way to protect buildings from lightning for a long time. Now the best way is by putting metal rods (金属竿) on the buildings. These rods are connected to the ground. The lightning is attracted to the rods, which safely guide the electricity into the ground. But lightning rods can only protect a small area. Some buildings—such as airports are so large that it's difficult to protect the whole building using lightning rods.\n\nAnother idea is to use lasers to guide lightning. Scientists had been working on the idea for over 20 years. They have successfully guided lightning with lasers inside a lab. But it was not until the summer of 2021 that scientists could guide lightning with lasers outside. Using a powerful laser, scientists in Switzerland were able to guide lightning for meters.\n\nThe heat from the laser creates a path of air that is less thick than the air around it. The path also has a special charge (电荷). The lightning can follow this path almost as if it were a lightning rod. Scientist Matteo Clerici said, \"The fact that we managed to do it in an outdoor environment is a very big step.\"\n\nBut the laser still didn't guide the lightning as far as the scientists would like. Besides, the laser is also very expensive. The scientists say it cost about $2 billion. It will probably take 10 or more years before a laser like this is truly able to protect large buildings.",
       "handout": {
         "title": "阅读 D 篇讲义 · 科技说明文的段落定位、因果分析与合理推断",
         "corePoints": [
@@ -2311,7 +2307,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The damage from lightning costs billions of dollars every year.",
-          "zh": "闪电造成的损失每年花费数十亿美元。",
+          "zh": "闪电造成的破坏每年要花费数十亿美元。",
           "words": [
             {
               "w": "damage",
@@ -2434,7 +2430,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "But until the summer of 2021, scientists could guide lightning with lasers outside.",
+          "en": "But it was not until the summer of 2021 that scientists could guide lightning with lasers outside.",
           "zh": "但直到 2021 年夏天，科学家才得以在户外用激光引导闪电。",
           "words": []
         },
@@ -2723,7 +2719,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "科学家仍需更努力工作以取得更大成功。",
             "B": "科学家在户外用激光引导闪电并不容易。",
-            "C": "科学家需要在下次实验中改变工作环境。",
+            "C": "科学家需要在接下来的实验中改变工作环境。",
             "D": "科学家在户外用激光引导闪电是一项巨大进步。"
           }
         },
@@ -2780,7 +2776,6 @@ window.JINAN_PAPERS.push({
       "type": "gap75",
       "passageTitle": "Birdwatching and Wildlife Protection",
       "passage": "Birdwatching is a fun hobby for many people. Birdwatchers like to look at birds in the wild. They take photos and record the birds' sounds to learn about their behavior.\n\n\"I feel my heart beating, my eyes widen and almost automatically (自动地), I start to smile,\" Prayitno Goenarto said. ____41____\n\nGoenarto is a birdwatcher and wildlife photographer from Indonesia. He is now 31 years old. When he became sick in college, his doctor asked him to go out more often for sunlight, exercise and fresh air. ____42____\n\nA birdwatcher needs to know a lot and be brave and strong. Goenarto spends most of his time working in the wild. He knows where and when to find different kinds of birds. Sometimes he has to go deep into the forest to find the shy birds. ____43____ He might get lost. He has to look out for snakes and some big animals. Once, Goenarto went to a faraway island to look for some rare birds. It rained heavily every day. He worked in wet clothes for the whole trip.\n\nGoenarto loves his work. Birdwatching helps him stay healthy and he can make friends with other birdwatchers. ____44____ This helps more people learn about birds and take action to protect them. That's the best part of the job!\n\n____45____ They study and protect the rare birds. Terry Townshend is a British birdwatcher in China. He has studied Beijing swifts for over ten years. Xu Zhuo protects red-crowned cranes in Heilongjiang. Her father, aunt and grandparents also spent their lifetime looking after the birds. Now the young girl has the job.",
-      "passageZh": "观鸟对许多人来说是一项有趣的爱好。观鸟者喜欢在野外观察鸟类，他们拍照并录下鸟鸣声，以了解它们的行为习性。\n\n“我感到心跳加速、睁大双眼，几乎不由自主地露出微笑，”普拉伊特诺·戈纳托说。【41】这就是他看到一种新鸟类时的感受。\n\n戈纳托是一位来自印度尼西亚的观鸟者和野生动物摄影师，现年 31 岁。大学时生病期间，医生嘱咐他多到户外晒太阳、锻炼并呼吸新鲜空气。【42】他就是从那时开始观鸟的。\n\n一名观鸟者需要懂得很多知识，还要勇敢而强壮。戈纳托大部分时间都在野外工作，他知道在何时何地能找到不同种类的鸟。有时他不得不深入密林去寻找害羞的鸟儿。【43】这可能会很危险。他可能会迷路，还得提防蛇和一些大型动物。有一次，戈纳托去一座遥远的岛屿寻找珍稀鸟类，每天都下着大雨，他整个行程都穿着湿衣服工作。\n\n戈纳托热爱自己的工作。观鸟不仅让他保持健康，还能结识其他观鸟同好。【44】此外，他还捕捉鸟类的精彩瞬间。这能帮助更多人了解鸟类并采取行动保护它们。这是这份工作最棒的部分！\n\n【45】在中国，有很多像戈纳托一样的观鸟者。他们研究并保护珍稀鸟类。特里·汤森是一位身在中国的英国观鸟者，他研究北京雨燕已有十余年。徐卓在黑龙江保护丹顶鹤，她的父亲、姑姑和祖父母也倾尽一生照看这些鸟儿，如今这位年轻姑娘接过了这份事业。",
       "sharedOptions": [
         {
           "key": "A",
@@ -2885,7 +2880,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"I feel my heart beating, my eyes widen and almost automatically (自动地), I start to smile,\" Prayitno Goenarto said.",
-          "zh": "“我感到心跳加速，双眼睁大，几乎不由自主地露出微笑，”普拉伊特诺·戈纳托说。",
+          "zh": "“我感到自己的心在跳动，双眼睁大，几乎不由自主地露出微笑，”普拉伊特诺·戈纳托说。",
           "words": [
             {
               "w": "automatically",
@@ -3015,7 +3010,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Once, Goenarto went to a faraway island to look for some rare birds.",
-          "zh": "有一次，戈纳托去一座遥远的岛屿寻找珍稀鸟类。",
+          "zh": "有一次，戈纳托去一座遥远的岛屿寻找一些珍稀的鸟类。",
           "words": [
             {
               "w": "faraway",
@@ -3397,7 +3392,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题A、B、C、D四个选项中选出一个最佳答案完成对话。",
       "type": "mcq",
       "passage": "Lucy: Hi, Tony. Do you have any plans for tomorrow?\nTony: No. Any suggestions?\nLucy: ____46____ One of them is named Meng Lan. He is a star at the zoo and good at doing sports.\nTony: Good idea. ____47____\nLucy: How about 8 o'clock at the zoo gate?\nTony: Sounds great. ____48____\nLucy: I'll ride my bike. What about you?\nTony: The zoo is a little far from my home. ____49____\nLucy: OK. ____50____\nTony: Wonderful! We can take photos with Meng Lan together.",
-      "passageZh": "露西：嗨，托尼。你明天有什么计划吗？\n托尼：没有。有什么建议吗？\n露西：【46】我们去看大熊猫吧。其中一只叫萌兰，它是动物园的明星，还很擅长运动呢。\n托尼：好主意。【47】我们什么时候、在哪里见面？\n露西：8 点在动物园门口怎么样？\n托尼：听起来很棒。【48】你打算怎么去那里？\n露西：我骑自行车去。你呢？\n托尼：动物园离我家有点远。【49】也许我会坐公交车去。\n露西：好的。【50】那我带上我的相机。\n托尼：太棒了！我们可以一起和萌兰合影。",
       "handout": {
         "title": "补全对话讲义 · 约伴出行话题的“问—答”配对法则",
         "corePoints": [
@@ -3627,6 +3621,109 @@ window.JINAN_PAPERS.push({
             "D": "那我带上我的相机。"
           }
         }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "en": "Lucy: Hi, Tony. Do you have any plans for tomorrow?",
+          "zh": "露西：嗨，托尼。你明天有什么计划吗？",
+          "words": [
+            {
+              "w": "plan",
+              "pos": "n.",
+              "zh": "计划"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Tony: No. Any suggestions?",
+          "zh": "托尼：没有。有什么建议吗？",
+          "words": [
+            {
+              "w": "suggestion",
+              "pos": "n.",
+              "zh": "建议"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Lucy: [[46|Let's go to see the pandas.]] One of them is named Meng Lan. He is a star at the zoo and good at doing sports.",
+          "zh": "露西：我们去看大熊猫吧。其中一只叫萌兰。它是动物园里的明星，而且擅长做运动。",
+          "words": [
+            {
+              "w": "named",
+              "pos": "adj.",
+              "zh": "名叫……的"
+            },
+            {
+              "w": "be good at",
+              "pos": "phr.",
+              "zh": "擅长"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Tony: Good idea. [[47|When and where shall we meet?]]",
+          "zh": "托尼：好主意。我们什么时候、在哪里见面？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Lucy: How about 8 o'clock at the zoo gate?",
+          "zh": "露西：8 点在动物园大门口怎么样？",
+          "words": [
+            {
+              "w": "gate",
+              "pos": "n.",
+              "zh": "大门"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Tony: Sounds great. [[48|How are you going there?]]",
+          "zh": "托尼：听起来很棒。你打算怎么去那里？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Lucy: I'll ride my bike. What about you?",
+          "zh": "露西：我会骑我的自行车。你呢？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Tony: The zoo is a little far from my home. [[49|Maybe I'll take a bus.]]",
+          "zh": "托尼：动物园离我家有一点儿远。也许我会坐公交车去。",
+          "words": [
+            {
+              "w": "be far from",
+              "pos": "phr.",
+              "zh": "离……远"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Lucy: OK. [[50|Then I'll take my camera.]]",
+          "zh": "露西：好的。那我带上我的相机。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Tony: Wonderful! We can take photos with Meng Lan together.",
+          "zh": "托尼：太棒了！我们可以一起和萌兰拍照。",
+          "words": [
+            {
+              "w": "take photos",
+              "pos": "phr.",
+              "zh": "拍照"
+            }
+          ]
+        }
       ]
     },
     {
@@ -3636,7 +3733,6 @@ window.JINAN_PAPERS.push({
       "type": "cloze",
       "passageTitle": "Raising Baby Elephants Back to the Wild",
       "passage": "Mishak rubs (擦) his eyes when he prepares warm milk. Like other people looking after babies, he is ____51____. It is 5:30 a.m., and he hasn't had much sleep. Mishak sits next to the baby elephant, smiles and makes sure she finishes the breakfast.\n\nMishak is a ____52____ from an elephant rescue (救援) center. ____53____, many elephants meet problems, so they need rescuing here. For one thing, hunters ____54____ elephants for their ivory. For another, people build homes and plant fields where ____55____ used to live. Hungry elephants walk into the villages and fields to look for food. They often cause serious damage (破坏), so farmers kill ____56____. As a result, adult elephants often leave their babies behind.\n\nWhen a baby elephant ____57____ its mother, it's also in great danger. This is because it needs its mother's milk for about four years. ____58____ this milk, the baby has little chance to live. Research shows that elephants, like people, have ____59____. If the mother elephant dies, the baby elephant often becomes sad and ill.\n\nThe center's job is to raise these baby elephants and send them back to the ____60____ step by step. First, keepers take turns looking after the baby elephants ____61____ they don't want an elephant to depend on one of the keepers too much. Then keepers take the elephants into the forest. This is a(n) ____62____ part of the process because the elephants learn how to eat in the wild and communicate with others. When an elephant is four and no longer needs ____63____, keepers move it to the wild. This makes elephants become ____64____. It often takes them eight to ten years to get used to the wild.\n\nAt bedtime, Mishak has to lie down and ____65____ with his baby elephant. Mishak says that when he leaves the babies, they cry. Does he need an alarm to wake up? \"Oh, no,\" he says. \"The elephants are our alarms.\"",
-      "passageZh": "米沙克一边准备温奶，一边揉着眼睛。和所有照料宝宝的人一样，他很疲惫。此时才凌晨 5 点半，他没睡多久。米沙克坐在小象身旁，微笑着确保她把早餐喝完。\n\n米沙克是一家大象救援中心的饲养员。不幸的是，许多大象遇到了麻烦，因此需要在这里接受救援。一方面，偷猎者为了获取象牙而猎杀大象；另一方面，人们在曾经是大象栖息地的地方建房耕地。饥饿的大象走进村庄和田地觅食，常造成严重破坏，于是农民会捕杀它们。结果，成年大象常常丢下它们的幼崽。\n\n当小象失去母亲时，它也处于极大危险之中。因为它大约需要喝母乳四年。没有这种奶，小象几乎没有存活的机会。研究表明，大象像人类一样拥有感情。如果母象死去，小象往往会变得悲伤生病。\n\n救援中心的工作是抚养这些小象，并一步步把它们送回野外。首先，饲养员们轮流照顾小象，因为他们不想让小象过度依赖某一位饲养员。接着，饲养员带大象进入森林。这是整个过程中重要的一步，因为大象会学习如何在野外觅食以及与同伴交流。当一头大象满四岁、不再需要喝奶时，饲养员便将它转移到野外。这会让大象变得勇敢。它们通常需要八到十年才能适应野外生活。\n\n到了睡觉时间，米沙克得躺下来陪着他的小象一起睡。米沙克说，只要他离开小象，它们就会哭。他需要闹钟叫自己起床吗？“哦，不需要，”他说，“大象就是我们的闹钟。”",
       "handout": {
         "title": "完形填空讲义 · 动物保护记叙文的上下文复现与因果逻辑",
         "corePoints": [
@@ -3729,7 +3825,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "For one thing, hunters [[54|kill]] elephants for their ivory.",
-          "zh": "一方面，偷猎者为了象牙而猎杀大象。",
+          "zh": "一方面，猎人为了象牙而杀死大象。",
           "words": [
             {
               "w": "for one thing",
@@ -3764,7 +3860,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They often cause serious damage (破坏), so farmers kill [[56|them]].",
-          "zh": "它们常常造成严重破坏，所以农民会捕杀它们。",
+          "zh": "它们常常造成严重破坏，所以农民会杀死它们。",
           "words": [
             {
               "w": "damage",
@@ -4253,7 +4349,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "save"
+              "text": "saves"
             },
             {
               "key": "D",
@@ -4263,7 +4359,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "knowledgePoint": "动词辨析 · 上下文因果衔接（loses）",
           "keyPoint": "动词辨析 · 上下文因果衔接（loses）",
-          "analysis": "上段末尾提到成年大象遇害抛下幼崽，本段紧承“当小象______它的妈妈时，它也处于极大危险中”，后句又说“如果母象死去（If the mother elephant dies）”，故填**失去（loses）**；且主语 a baby elephant 为第三人称单数，C 项 save 形式也不对。官方答案：A。",
+          "analysis": "上段末尾提到成年大象遇害抛下幼崽，本段紧承“当小象______它的妈妈时，它也处于极大危险中”，后句又说“如果母象死去（If the mother elephant dies）”，故填**失去（loses）**。官方答案：A。",
           "handout": {
             "core": "母象遇害留下幼崽 + 处于极大危险 → loses its mother（A）。",
             "trap": "无。",
@@ -4631,7 +4727,6 @@ window.JINAN_PAPERS.push({
       "type": "fill",
       "passageTitle": "Zang Chaiyuan and Traditional Shandong Huabobo",
       "passage": "Every year before Spring Festival, Zang Chaiyuan is really busy. (66)______ 26-year-old pastry chef (面点师) from Shandong works from morning to night as people from across the country order her huabobo. Huabobo has been a treat at many folk activities, such as celebrations and (67)______ (festival).\n\nThis year, Zang's huabobo, in the shape of a rabbit dressed in a lion-dance costume is one of (68)______ (popular) products. It is soft and cute.\n\nWith her own money, Zang opened her small huabobo shop in Yantai. (69)______ her parents were against her decision, she stood her ground. \"I loved huabobo in my childhood. My grandmother used to make huabobo for me (70)______ all kinds of shapes, which were very beautiful,\" Zang said.\n\nZang first (71)______ (learn) the basic skills from an experienced huabobo master and then practiced over and over again on her own. After many tries, she (72)______ (final) learned the skill.\n\nShe brings out new products from time to time. (73)______ (she) products have made their way to customers from cities including Beijing, Shanghai and Hangzhou. The huabobo has also earned her about 100 million views online. To let more people learn about huabobo, Zang (74)______ (hold) training classes at her shops and shot a video recently. \"Many have shown great interest in picking up huabobo skills, especially women who have just become mothers,\" she says. \"I love traditional Chinese culture and I believe that this art work is worth (75)______ (spread).\"",
-      "passageZh": "每年春节前，臧钗媛都非常忙碌。这位来自山东的 26 岁面点师从早忙到晚，因为全国各地的人们都在订购她的花饽饽。花饽饽一直是许多民俗活动中的美味点心，比如庆典和节日。\n\n今年，臧钗媛制作的身穿舞狮服装的兔子造型花饽饽是最受欢迎的产品之一，它松软又可爱。\n\n臧钗媛用自己的积蓄在烟台开了一家小小的花饽饽店。尽管父母反对她的决定，她依然坚持自己的想法。“我童年时就很爱吃花饽饽，奶奶过去常给我做各种形状的花饽饽，非常漂亮。”臧钗媛说。\n\n臧钗媛先是向一位经验丰富的花饽饽师傅学习基本功，随后自己一遍又一遍地练习。经过多次尝试，她终于掌握了这门手艺。\n\n她不时推出新产品。她的产品已经销往北京、上海、杭州等城市的顾客手中。花饽饽也在网上为她赢得了约 1 亿次浏览量。为了让更多人了解花饽饽，臧钗媛最近在店里举办了培训班，还拍摄了视频。“很多人对学习花饽饽手艺表现出浓厚兴趣，尤其是刚当妈妈的女性，”她说，“我热爱中国传统文化，我相信这门艺术品值得传播。”",
       "handout": {
         "title": "阅读填空讲义 · 无提示词（冠/连/介）与有提示词（名/形/副/代/动）十题全解",
         "corePoints": [
@@ -4763,7 +4858,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Zang first [[71|learned]] the basic skills from an experienced huabobo master and then practiced over and over again on her own.",
-          "zh": "臧钗媛起初向一位经验丰富的花饽饽师傅学习基本功，然后自己一遍又一遍地练习。",
+          "zh": "臧钗媛先向一位经验丰富的花饽饽师傅学习了基本功，然后自己一遍又一遍地练习。",
           "words": [
             {
               "w": "experienced",
@@ -4809,7 +4904,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[73|Her]] products have made their way to customers from cities including Beijing, Shanghai and Hangzhou.",
-          "zh": "她的产品已经走进北京、上海和杭州等城市的顾客手中。",
+          "zh": "她的产品已经来到北京、上海和杭州等城市的顾客手中。",
           "words": [
             {
               "w": "make one's way to",
@@ -4862,7 +4957,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"I love traditional Chinese culture and I believe that this art work is worth [[75|spreading]].\"",
-          "zh": "“我热爱中国传统文化，我相信这件艺术作品值得传播。”",
+          "zh": "“我热爱中国传统文化，我相信这种艺术作品值得传播。”",
           "words": [
             {
               "w": "traditional",
@@ -4921,7 +5016,7 @@ window.JINAN_PAPERS.push({
               "folk activity 民俗活动"
             ]
           },
-          "stemZh": "花饽饽一直是许多民俗活动中的美食，比如庆典和______。"
+          "stemZh": "花饽饽一直是许多民俗活动中的美味点心，比如庆典和______ (festival)。"
         },
         {
           "id": "68",
@@ -4943,7 +5038,7 @@ window.JINAN_PAPERS.push({
               "one of the most popular 最受欢迎的……之一"
             ]
           },
-          "stemZh": "今年，臧钗媛做的身穿舞狮服的小兔造型花饽饽是______产品之一。"
+          "stemZh": "今年，臧钗媛做的穿舞狮服装的小兔造型花饽饽是______ (popular) 产品之一。"
         },
         {
           "id": "69",
@@ -4967,7 +5062,7 @@ window.JINAN_PAPERS.push({
               "stand one's ground 坚持立场"
             ]
           },
-          "stemZh": "______她的父母反对她的决定，她依然坚持了自己的想法。"
+          "stemZh": "______父母反对她的决定，她依然坚持了自己的立场。"
         },
         {
           "id": "70",
@@ -4989,7 +5084,7 @@ window.JINAN_PAPERS.push({
               "in all kinds of shapes 呈各种形状"
             ]
           },
-          "stemZh": "奶奶过去常给我做______各种形状的花饽饽，非常漂亮。"
+          "stemZh": "奶奶过去常给我做______各种形状的花饽饽，它们非常漂亮。"
         },
         {
           "id": "71",
@@ -5013,7 +5108,7 @@ window.JINAN_PAPERS.push({
               "over and over again 一遍又一遍地"
             ]
           },
-          "stemZh": "臧钗媛起初向一位经验丰富的花饽饽师傅______了基本功，然后自己一遍又一遍地练习。"
+          "stemZh": "臧钗媛先向一位经验丰富的花饽饽师傅______ (learn) 了基本功，然后自己一遍又一遍地练习。"
         },
         {
           "id": "72",
@@ -5035,7 +5130,7 @@ window.JINAN_PAPERS.push({
               "finally adv. 终于；最终"
             ]
           },
-          "stemZh": "经过多次尝试，她______掌握了这门手艺。"
+          "stemZh": "经过多次尝试，她______ (final) 掌握了这门手艺。"
         },
         {
           "id": "73",
@@ -5057,7 +5152,7 @@ window.JINAN_PAPERS.push({
               "make one's way to 进入；前往"
             ]
           },
-          "stemZh": "______产品已经销往北京、上海、杭州等城市的顾客手中。"
+          "stemZh": "______ (she) 产品已经来到北京、上海和杭州等城市的顾客手中。"
         },
         {
           "id": "74",
@@ -5080,7 +5175,7 @@ window.JINAN_PAPERS.push({
               "recently adv. 最近"
             ]
           },
-          "stemZh": "为了让更多人了解花饽饽，臧钗媛最近在店里______了培训班并拍摄了一段视频。"
+          "stemZh": "为了让更多人了解花饽饽，臧钗媛最近在店里______ (hold) 了培训班并拍摄了一段视频。"
         },
         {
           "id": "75",
@@ -5103,7 +5198,7 @@ window.JINAN_PAPERS.push({
               "spread v. 传播"
             ]
           },
-          "stemZh": "我热爱中国传统文化，我相信这件艺术作品值得______。"
+          "stemZh": "我热爱中国传统文化，我相信这种艺术作品值得______ (spread)。"
         }
       ]
     },
@@ -5284,7 +5379,7 @@ window.JINAN_PAPERS.push({
               "have breakfast 吃早饭"
             ]
           },
-          "stemZh": "A：现在是上午 8 点。你弟弟正在做什么？\nB：______。",
+          "stemZh": "A：现在是上午 8 点。你的哥哥（或弟弟）正在做什么？\nB：______。",
           "sit": {
             "en": "He is eating breakfast.",
             "zh": "他正在吃早饭。",
@@ -5513,7 +5608,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I'm writing to you about the problem I'm facing at the moment. As a Grade 9 student, I feel really stressed these days.",
-          "zh": "我写信是想向您倾诉我目前面临的困扰。作为一名九年级学生，我近来感到压力很大。",
+          "zh": "我写信是想跟您说说我目前面临的问题。作为一名九年级学生，我近来感到压力很大。",
           "words": [
             {
               "w": "stressed",
@@ -5525,7 +5620,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "First, with the final exams coming soon, I have too much homework to do every night, so I can hardly get enough sleep and often feel tired in class.",
-          "zh": "首先，随着期末考试临近，我每晚都有太多作业要做，几乎睡不够，课堂上也常常感到疲倦。",
+          "zh": "首先，随着期末考试临近，我每晚都有太多作业要做，几乎睡不够，课堂上也常常感到疲惫。",
           "words": [
             {
               "w": "hardly",
@@ -5537,7 +5632,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Second, my parents care so much about my grades that they don't allow me to play basketball or hang out with my friends on weekends.",
-          "zh": "其次，父母过于在意我的成绩，周末不允许我打篮球或和朋友出去放松。",
+          "zh": "其次，父母非常在意我的成绩，以至于周末不允许我打篮球或和朋友出去玩。",
           "words": [
             {
               "w": "allow sb. to do",
@@ -5571,7 +5666,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I truly want to improve my study while keeping a good relationship with my parents. Could you please give me some practical advice?",
-          "zh": "我真心希望能提高学习成绩，同时与父母保持融洽的关系。您能给我一些切实可行的建议吗？",
+          "zh": "我真心想改进我的学习，同时与父母保持良好的关系。您能给我一些实用的建议吗？",
           "words": [
             {
               "w": "relationship",
@@ -5789,13 +5884,13 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Second, my parents care so much about my grades that they don't allow me to play basketball or hang out with my friends on weekends.",
-            "zh": "其次，父母非常在意我的成绩，以至于周末不允许我打篮球或和朋友外出放松。",
+            "zh": "其次，父母非常在意我的成绩，以至于周末不允许我打篮球或和朋友出去玩。",
             "pattern": "主语 + 动词 + so much about ... that + 结果从句.",
             "note": "经典 so...that... 结果状语从句，精准呈现父母期待与孩子受限的因果联系。"
           },
           {
             "en": "I truly want to improve my study while keeping a good relationship with my parents. Could you please give me some practical advice?",
-            "zh": "我真心想提高成绩，同时与父母保持融洽关系。您能给我一些实用建议吗？",
+            "zh": "我真心想改进我的学习，同时与父母保持良好的关系。您能给我一些实用的建议吗？",
             "pattern": "I truly want to do A while doing B. Could you please give me some practical advice?",
             "note": "求助信高分收尾组合，既体现积极态度又礼貌得体。"
           }

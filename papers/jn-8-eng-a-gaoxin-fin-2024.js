@@ -237,7 +237,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "选出你所听到的句子。",
           "optionsZh": {
-            "A": "她不喜欢看新闻。",
+            "A": "她不喜欢新闻。",
             "B": "他不能来参加我的派对。",
             "C": "我不想当司机。"
           }
@@ -479,7 +479,7 @@ window.JINAN_PAPERS.push({
           "num": 12,
           "points": 1.5,
           "score": 1.5,
-          "stem": "How many cities did Jimmy go?",
+          "stem": "How many cities did Jimmy go to?",
           "options": [
             {
               "key": "A",
@@ -831,12 +831,11 @@ window.JINAN_PAPERS.push({
       "passage": [
         "This July, my family and I visited a museum about ____21____ called MUCHO Museo de Chocolate in Mexico City.",
         "When we first ____22____ at the museum, we were greeted by our tour guide, the only person who ____23____ English at the place. She told us chocolate is made of cacao beans (可可豆). Then she let us ____24____ real cacao beans. They were different from normal chocolate, because they were not ____25____.",
-        "The museum was divided into different rooms. In the first one, we learned that the Mayans saw cacao as a magical thing that fed the mind, body, and spirit. They would ground the beans into powder and mix it ____26____ ingredients (食材) to create a bitter drink. It was ____27____ poured from different heights to create foam (泡沫). This played a big role in their ____28____.",
+        "The museum was divided into different rooms. In the first one, we learned that the Mayans saw cacao as a magical thing that fed the mind, body, and spirit. They would grind the beans into powder and mix it ____26____ ingredients (食材) to create a bitter drink. It was ____27____ poured from different heights to create foam (泡沫). This played a big role in their ____28____.",
         "Then we got to learn about the beginnings of chocolate, see dried cacao tree leaves, and smell the other ingredients ____29____. I also took photos ____30____ a wall covered with more than 2,000 pieces of chocolate!",
         "One of my favorite rooms ____31____ many different pots, cups, and kettles (壶) from all over the world. ____32____ were used to hold chocolate or chocolate powder. There was even one from China!",
         "The visit to the chocolate museum was ____33____, but I sure did learn a lot about a very popular treat. I was very ____34____ at how cultures from ancient times could influence our modern lives in such a way and how communications between different cultures could influence each other. I highly recommend (推荐) it as a stop for any ____35____ who loves chocolate and even those who don't."
       ],
-      "passageZh": "今年七月，我和家人参观了墨西哥城一家名为“MUCHO 巧克力博物馆”的巧克力主题博物馆。\n我们刚抵达博物馆时，导游热情地迎接了我们，她是那里唯一会说英语的人。她告诉我们巧克力是由可可豆制成的。接着她让我们品尝了真正的可可豆。它们与普通巧克力不同，因为并不甜。\n博物馆被划分为不同的展厅。在第一个展厅里，我们了解到玛雅人将可可豆视作滋养头脑、身体和精神的神奇之物。他们会把可可豆磨成粉末，并与食材混合制成苦味饮品，随后再从不同高度倾倒以产生泡沫。这在他们的文化中起到了重要作用。\n接着我们了解了巧克力的起源，看到了晒干的可可树叶，并仔细闻了其他食材的气味。我还在铺满两千多块巧克力的墙壁前拍了照！\n我最喜欢的展厅之一陈列着来自世界各地的各式罐子、杯子和水壶。它们被用来盛放巧克力或巧克力粉，甚至还有一件来自中国！\n这次巧克力博物馆之旅虽然短暂，但我确实对这种深受喜爱的美食学到了很多知识。令我十分惊讶的是，古代文化竟能以这样的方式影响我们的现代生活，不同文化之间的交流也能彼此影响。我强烈推荐每一位喜欢巧克力——甚至不喜欢巧克力——的游客把这里作为一站。",
       "handout": {
         "title": "完形填空专题讲义 · 游记科普文“固定搭配 + 感官逻辑 + 文化主题闭环”",
         "corePoints": [
@@ -1592,7 +1591,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "They would ground the beans into powder and mix it [[26|with]] ingredients (食材) to create a bitter drink.",
+          "en": "They would grind the beans into powder and mix it [[26|with]] ingredients (食材) to create a bitter drink.",
           "zh": "他们会把豆子磨成粉末，并与食材混合制成一种苦味饮品。",
           "words": [
             {
@@ -1669,7 +1668,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[32|They]] were used to hold chocolate or chocolate powder.",
-          "zh": "它们用来盛放巧克力或巧克力粉。",
+          "zh": "它们过去用来盛放巧克力或巧克力粉。",
           "words": [
             {
               "w": "be used to do",
@@ -1687,7 +1686,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "The visit to the chocolate museum was [[33|short]], but I sure did learn a lot about a very popular treat.",
-          "zh": "这次巧克力博物馆之行很短暂，但我确实对这种广受欢迎的美味学到了很多。",
+          "zh": "这次巧克力博物馆之行很短暂，但关于这种非常受欢迎的美食，我确实学到了很多。",
           "words": [
             {
               "w": "treat",
@@ -1738,7 +1737,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题A、B、C、D四个选项中，选出一个最佳答案完成对话。",
       "type": "mcq",
       "passage": "Mark: Hello. Mark speaking.\nKevin: Hello. ____36____\nMark: Hi, Kevin! What are you going to do for the New Year's party?\nKevin: ____37____ You know I'm good at singing.\nMark: Yeah! Good voice. I don't know what to do for the party. ____38____\nKevin: Sure. How about playing the piano?\nMark: I haven't practiced it for a while. ____39____\nKevin: I can help you practice it.\nMark: Thanks. By the way, I will visit the City Wall this Sunday. Would you like to go with me?\nKevin: Sure, I'd love to. ____40____\nMark: Let's meet at 9:00 a.m. on Sunday at Keji Road subway station.\nKevin: OK. See you then.",
-      "passageZh": "马克：你好，我是马克。\n凯文：你好，我是凯文。\n马克：嗨，凯文！你打算为新年派对准备什么节目？\n凯文：我打算唱一首歌。你知道我擅长唱歌。\n马克：对呀！你的嗓音很棒。我不知道为派对准备什么，你能给我一些建议吗？\n凯文：当然可以。弹钢琴怎么样？\n马克：我有一阵子没练习了，但我觉得我可以试一试。\n凯文：我可以帮你一起练习。\n马克：谢谢。顺便说一句，我这周日要去参观城墙，你愿意和我一起去吗？\n凯文：当然，我很乐意。我们什么时候、在哪里见面呢？\n马克：咱们周日上午9点在科技路地铁站见吧。\n凯文：好的，到时候见。",
       "handout": {
         "title": "补全对话专题讲义 · 电话交际规范 + 征求建议与约见问答",
         "corePoints": [
@@ -1793,10 +1791,10 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "选出最适合填入第36空的句子。",
           "optionsZh": {
-            "A": "我是凯文。（非电话用语）",
-            "B": "我是凯文。（电话用语）",
+            "A": "我是凯文。",
+            "B": "这边是凯文。",
             "C": "你是谁？",
-            "D": "你是马克吗？"
+            "D": "那边是马克吗？"
           }
         },
         {
@@ -1924,7 +1922,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "选出最适合填入第39空的句子。",
           "optionsZh": {
             "A": "派对什么时候开始？",
-            "B": "而且我怎么去那里？",
+            "B": "那我怎么去那里呢？",
             "C": "他们住在哪里？",
             "D": "但我觉得我可以试一试。"
           }
@@ -1946,7 +1944,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "How will the weather be like?"
+              "text": "What will the weather be like?"
             },
             {
               "key": "D",
@@ -1989,7 +1987,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Kevin: Hello. [[36|This is Kevin.]]",
-          "zh": "凯文：你好。我是凯文。",
+          "zh": "凯文：你好。这边是凯文。",
           "words": []
         },
         {
@@ -2019,7 +2017,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Mark: Yeah! Good voice. I don't know what to do for the party. [[38|Can you give me some advice?]]",
-          "zh": "马克：对呀！好嗓音。我不知道派对上做什么节目。你能给我些建议吗？",
+          "zh": "马克：对呀！好嗓音。我不知道要为派对做什么。你能给我些建议吗？",
           "words": [
             {
               "w": "give sb. some advice",
@@ -2066,7 +2064,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "Mark: Thanks. By the way, I will visit the City Wall this Sunday. Would you like to go with me?",
-          "zh": "马克：谢谢。顺便问一下，我这周日要去参观城墙。你愿意和我一起去吗？",
+          "zh": "马克：谢谢。顺便说一下，我这周日要去参观城墙。你愿意和我一起去吗？",
           "words": [
             {
               "w": "by the way",
@@ -2078,7 +2076,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "Kevin: Sure, I'd love to. [[40|When and where shall we meet?]]",
-          "zh": "凯文：当然，我很乐意。我们什么时候在哪里见面呢？",
+          "zh": "凯文：当然，我很乐意。我们什么时候、在哪里见面？",
           "words": []
         },
         {
@@ -2115,7 +2113,6 @@ window.JINAN_PAPERS.push({
         "<b>Workshop 3</b>\nSing and dance in our workshop. You will have a lot of fun.\n<b>Date:</b> January 11 / 13 / 15\n<b>Time:</b> 2:00 p.m.—4:00 p.m.\n<b>Price:</b> $90",
         "<b>Workshop 4</b>\nMake puppets (木偶) with socks (短袜) and tennis balls.\n<b>Date:</b> January 16\n<b>Time:</b> 3:00 p.m.—5:00 p.m.\n<b>Price:</b> $76"
       ],
-      "passageZh": "儿童工作坊：寒假期间你能做些什么？快来加入我们的工作坊，尽情享受乐趣吧！\n工作坊 1：亲手制作属于你的特别贺卡，向他人表达爱意。日期：1月10日；时间：上午10:00—11:30；价格：15美元。\n工作坊 2：加入我们的工作坊，把你的旧衣服改造成新物件！日期：1月12日；时间：下午2:00—3:30；价格：22美元；*请从家中带一些旧衣服。\n工作坊 3：在我们的工作坊里唱歌跳舞，你会玩得很开心。日期：1月11日 / 13日 / 15日；时间：下午2:00—4:00；价格：90美元。\n工作坊 4：用短袜和网球制作木偶。日期：1月16日；时间：下午3:00—5:00；价格：76美元。",
       "handout": {
         "title": "阅读理解 A 篇专题讲义 · 寒假儿童工作坊海报“时间计算 + 星号备注 + 细节逐条核查”",
         "corePoints": [
@@ -2381,7 +2378,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Workshop 1 · Make your own special greeting cards (贺卡) to show your love to others.",
-          "zh": "工作坊 1：亲手制作特别的贺卡向他人表达爱意。",
+          "zh": "工作坊 1：亲手制作属于你自己的特别贺卡，向他人表达爱意。",
           "words": [
             {
               "w": "greeting card",
@@ -2399,7 +2396,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Workshop 2 · Join our workshop and turn your old clothes into new things! Date: January 12 · Time: 2:00 p.m.—3:30 p.m. Price: $22 · Bring some old clothes from your home.",
-          "zh": "工作坊 2：加入工作坊，把旧衣服变成新物品！日期：1月12日；时间：下午2:00—3:30；价格：22美元；*从家里带一些旧衣服。",
+          "zh": "工作坊 2：加入我们的工作坊，把你的旧衣服变成新物品！日期：1月12日；时间：下午2:00—3:30；价格：22美元；从家里带一些旧衣服。",
           "words": [
             {
               "w": "turn ... into ...",
@@ -2472,7 +2469,6 @@ window.JINAN_PAPERS.push({
         "The next morning at school, something surprising happened. Grace told me about a new act. She also planned to go by herself! After class, we played tennis, my favorite sport, instead of ping-pong!",
         "The talent show was a month ago. Grace and I are still good friends. I am happy that I spoke up for myself."
       ],
-      "passageZh": "学校才艺表演快到了。我有个好主意——我打算和我的猫咪咪米一起登台表演！\n然而，我最好的朋友格蕾丝出现了：“凯莉，我们应该一起演个节目！”\n我正准备告诉她我的想法，她却迅速打断了我。\n“放学后我们再讨论节目，”她说，“6点练乒乓球时见。”\n我们总是按格蕾丝的想法行事：她挑我们玩的运动，因为她喜欢喜剧我们就看喜剧。有时我对我们这段友谊的相处方式感到不开心，可格蕾丝总是显得那么笃定，让我什么都说不出口。\n放学后，格蕾丝对自己的计划兴致勃勃：“我是从电视节目里学来的，我们可以一起表演魔术。”\n“太棒了，”我说，“你觉得我们能把咪米加入节目里吗？”\n“凯莉，你知道我不擅长应付动物。”格蕾丝说。\n回到家后，妈妈问我为什么这么沉默，我便把才艺表演的事告诉了她。\n“凯莉，你不能总是围着朋友转。”妈妈微笑着说，“格蕾丝是个很好的朋友，但你应该做你自己，并让朋友看到真实的你。”\n那天晚上，我给格蕾丝打电话，告诉她我真的很想和咪米一起表演。挂断电话后，我一整晚都在担心这可能会终结我们的友谊。\n第二天早上在学校，令人惊讶的事发生了。格蕾丝告诉我她准备了一个新节目，而且也打算独自登台！下课后，我们打了我最喜欢的网球，而不是乒乓球！\n才艺表演已经过去一个月了，我和格蕾丝依然是好朋友。我很高兴自己为自己勇敢发声。",
       "handout": {
         "title": "阅读理解 B 篇专题讲义 · 成长记叙文“词义猜测 + 友谊困扰剖析 + 标题主旨归纳”",
         "corePoints": [
@@ -2573,7 +2569,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "画线词“interrupted”的意思可能是______。",
           "optionsZh": {
             "A": "喜欢和某人分享某物",
-            "B": "阻止某人继续说正在说的话（打断）",
+            "B": "阻止某人继续说正在说的话",
             "C": "向某人道别",
             "D": "邀请某人加入对话"
           }
@@ -2616,7 +2612,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "凯莉对她们的友谊感到不开心是因为______。",
           "optionsZh": {
-            "A": "格蕾丝替她们俩做所有决定",
+            "A": "格蕾丝替她们俩做决定",
             "B": "凯莉不能对格蕾丝说任何话",
             "C": "凯莉根本不喜欢喜剧",
             "D": "格蕾丝不擅长和她的猫相处"
@@ -2725,7 +2721,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "And I had a good idea—I planned to put on a show with my cat, Mimi!",
-          "zh": "我有一个好主意——我计划和我的猫咪咪米一起表演节目！",
+          "zh": "而且我有一个好主意——我计划和我的猫“咪米”一起表演节目！",
           "words": [
             {
               "w": "put on a show",
@@ -2772,7 +2768,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "She picked the sport we played. We watched comedies because she liked them.",
-          "zh": "她挑选我们玩的运动，因为她喜欢我们就看喜剧。",
+          "zh": "她挑选我们玩的运动，我们看喜剧，是因为她喜欢喜剧。",
           "words": [
             {
               "w": "comedy",
@@ -2862,7 +2858,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "After I hung up, I spent the night worrying it could be the end of our friendship.",
-          "zh": "挂断电话后，我整晚都在担心这会是我们友谊的终点。",
+          "zh": "挂断电话后，我整晚都在担心这可能会是我们友谊的终点。",
           "words": [
             {
               "w": "hang up",
@@ -2916,7 +2912,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "I am happy that I spoke up for myself.",
-          "zh": "我很高兴自己为自己说出了心里话。",
+          "zh": "我很高兴我为自己发声了。",
           "words": [
             {
               "w": "speak up for oneself",
@@ -2941,7 +2937,6 @@ window.JINAN_PAPERS.push({
         "Oxfam says that if everyone in the UK gave away all the clothes they had not worn in the past year to charity shops, as much as 4.9 million tonnes of carbon dioxide could be stopped from getting into the Earth's air. That is the same as the waste from a plane flying round the world more than 6,600 times.",
         "\"Choosing second-hand gives people a way to take action,\" said Lorna Fallon. \"Shopping this way sends a clear message that people want and expect things to change.\""
       ],
-      "passageZh": "慈善机构乐施会（Oxfam）发布数据显示，2023年英国人购买的二手服装数量比2018年增长了32%。\n该慈善机构在启动一年一度的“二手九月”活动时公布了这一发现，该活动鼓励人们购买二手衣物而非新衣。乐施会还希望更多人捐出不需要的旧衣物以便重复利用，并修补已有衣物以延长使用寿命。有些人甚至给自己定下九月不买任何新衣服的挑战。\n购买二手衣服在英国正日渐流行。除慈善商店外，还有出售复古服饰的实体店以及 Depop、Vinted 等线上平台。Depop 表示其90%的用户年龄在26岁以下。\n购买二手服装有益于地球，因为生产和销售新衣是气候变化的原因之一。部分原因在于获取合适布料及制作服装本身会消耗大量能源和水资源；此外，新衣往往要运往世界各地的商店销售，卡车、飞机和轮船会排放二氧化碳等“温室气体”，将太阳的热量滞留在地球大气中并导致气温上升。\n乐施会指出，如果英国每个人把过去一年没穿过的衣物全部捐赠给慈善商店，就能减少高达490万吨二氧化碳进入大气，相当于一架飞机绕地球飞行6600多圈产生的废气。\n“选择二手衣物为人们提供了采取行动的途径，”洛娜·法伦说，“以这种方式购物传递出一个清晰信号：人们渴望并期待现状发生改变。”",
       "handout": {
         "title": "阅读理解 C 篇专题讲义 · 环保科普说明文“数据举证目的 + 因果链路 + 标题提炼”",
         "corePoints": [
@@ -3009,7 +3004,7 @@ window.JINAN_PAPERS.push({
           "num": 52,
           "points": 2,
           "score": 2,
-          "stem": "The writer mention (提及) that 90% users of Depop are under 26 to ______.",
+          "stem": "The writer mentions (提及) that 90% users of Depop are under 26 to ______.",
           "options": [
             {
               "key": "A",
@@ -3247,7 +3242,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Besides charity shops, there are stores selling old clothing that shows past fashion, as well as online shops such as Depop and Vinted.",
-          "zh": "除了慈善商店，还有销售复古时尚旧衣的店铺，以及 Depop 和 Vinted 等网店。",
+          "zh": "除了慈善商店，还有出售能体现过去时尚的旧衣服的商店，以及 Depop 和 Vinted 等网店。",
           "words": [
             {
               "w": "as well as",
@@ -3306,7 +3301,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Oxfam says that if everyone in the UK gave away all the clothes they had not worn in the past year to charity shops, as much as 4.9 million tonnes of carbon dioxide could be stopped from getting into the Earth's air.",
-          "zh": "乐施会称，如果英国每个人都将过去一年未穿过的衣物捐给慈善商店，多达490万吨二氧化碳将被阻止进入地球大气。",
+          "zh": "乐施会称，如果英国每个人都将过去一年未穿过的衣物捐给慈善商店，多达490万吨二氧化碳就可以被阻止进入地球大气。",
           "words": [
             {
               "w": "stop ... from doing",
@@ -3324,7 +3319,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "\"Choosing second-hand gives people a way to take action,\" said Lorna Fallon. \"Shopping this way sends a clear message that people want and expect things to change.\"",
-          "zh": "“选择二手衣物给了人们采取行动的方式，”洛娜·法伦说，“以这种方式购物传递了一个明确信息：人们希望并期待改变。”",
+          "zh": "“选择二手衣物给了人们采取行动的方式，”洛娜·法伦说，“以这种方式购物传递了一个明确信息：人们希望并期待情况发生改变。”",
           "words": [
             {
               "w": "take action",
@@ -3348,7 +3343,6 @@ window.JINAN_PAPERS.push({
         "The head of the French animal show organization, William worries that the circus workers will lose their jobs. And it is not good for the development of society. So the state will offer more than 8 million euros to help circuses change into new business models. In this way, <u>unemployment</u> will be under control.",
         "In any case, wild animals shouldn't be kept by humans. They belong to nature, and they are also members of the earth. And it is meaningful that people can live in peace with animals."
       ],
-      "passageZh": "法国宣布将禁止野生动物表演。一位发言人表示：“这项新规将影响许多马戏团和动物园。”\n如果野生动物长期被人类圈养，它们就会出现健康问题。对海洋动物而言，水池太小，无法满足它们所需的游泳空间，这会导致严重的心理问题。即便世界上最好的动物园也无法真正让野生动物过上适宜的自然生活，它们本应自由生活。\n事实上，大约20个欧洲国家已经禁止了野生动物表演。随着野生动物数量减少，越来越多人开始重视野生动物保护的重要性。动物权益保护组织声明：“目前许多野生动物被圈养并用来牟利，我们将放归它们，并为它们提供良好的生存环境。”\n法国动物表演协会负责人威廉担心马戏团员工会失业，这不利于社会发展。因此国家将提供超过800万欧元的资金，帮助马戏团转型为新的商业模式，如此一来失业问题就能得到控制。\n无论如何，野生动物都不应被人类圈养。它们属于大自然，也是地球的一员，人类与动物和谐共处极具意义。",
       "handout": {
         "title": "阅读理解 D 篇专题讲义 · 动物保护新闻议论文“段落主旨 + 构词猜词 + 写作意图”",
         "corePoints": [
@@ -3495,7 +3489,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "喜欢看动物表演的人",
             "B": "国家提供的资金",
-            "C": "失去工作的人数（失业）",
+            "C": "失去工作的人数",
             "D": "想在马戏团工作的人"
           }
         },
@@ -3708,7 +3702,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The head of the French animal show organization, William worries that the circus workers will lose their jobs. And it is not good for the development of society.",
-          "zh": "法国动物表演协会负责人威廉担心马戏团工人会失去工作，这对社会发展不利。",
+          "zh": "法国动物表演协会负责人威廉担心马戏团工人会失去工作，而且这对社会发展不利。",
           "words": []
         },
         {
@@ -3755,7 +3749,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "And it is meaningful that people can live in peace with animals.",
-          "zh": "人类能与动物和平共处是很有意义的。",
+          "zh": "而且，人类能与动物和平共处是很有意义的。",
           "words": [
             {
               "w": "live in peace with",
@@ -3774,11 +3768,10 @@ window.JINAN_PAPERS.push({
       "passageTitle": "A Baby Boy Named \"Google\"",
       "passage": [
         "All the parents want their children to be great and famous when they grow up. Some of them even think it important to name their children ____61____ (different). So they may spend a long time ____62____ (pick) special names for them.",
-        "Mother Ella Karin and Father Andi Cahya Saputra, welcome their ____63____ (two) child in November. Father Andi would like to give their son a special name because he wanted him to be different ____64____ others. At first, inspired by technology (受科技的启发), he ____65____ (plan) to choose a name among \"Windows, iPhone, Microsoft and iOS\". But finally, the father decided to name his son \"Google\".",
+        "Mother Ella Karin and Father Andi Cahya Saputra welcomed their ____63____ (two) child in November. Father Andi would like to give their son a special name because he wanted him to be different ____64____ others. At first, inspired by technology (受科技的启发), he ____65____ (plan) to choose a name among \"Windows, iPhone, Microsoft and iOS\". But finally, the father decided to name his son \"Google\".",
         "It really took almost everyone in this family a long time to get used to (习惯) the name. For Mother Ella, she would tell people the ____66____ (boy) name was \"baby boy\" when they asked her during the first three ____67____ (month) after his birth. Father Andi said the name Google had ____68____ important meaning—he hoped his son could \"help\" lots of people and \"be ____69____ (use)\" one day, just like the search engine (搜索引擎). And Andi added that he refused ____70____ (give) his son a family name because that would make the name Google become less meaningful.",
         "How interesting the name and the parents were!"
       ],
-      "passageZh": "所有父母都希望孩子长大后成为伟大而有名的人。有些父母甚至认为给孩子起个与众不同的名字很重要，因此可能会花很长时间为他们挑选特别的名字。\n母亲埃拉·卡琳和父亲安迪·察亚·萨普特拉在11月迎来了他们的第二个孩子。父亲安迪想给儿子起个特别的名字，因为他希望孩子与众不同。起初，受到科技的启发，他打算从“Windows、iPhone、Microsoft 和 iOS”中挑选一个名字。但最终，这位父亲决定给儿子取名为“Google”。\n这家人几乎所有成员都花了很长时间才习惯这个名字。对母亲埃拉来说，在宝宝出生后的头三个月里，每当别人问起，她都说男孩的名字叫“男宝宝”。父亲安迪表示“Google”这个名字有着重要含义——他希望儿子有朝一日能像搜索引擎一样“帮助”很多人并成为“有用”的人。安迪还补充说，他拒绝给儿子加姓氏，因为那样会让“Google”这个名字失去部分意义。\n多么有趣的名字和父母啊！",
       "handout": {
         "title": "阅读填空专题讲义 · 印度尼西亚父母给孩子起名“Google”——词性转换 + 序数词 + 动词变形全覆盖",
         "corePoints": [
@@ -3816,7 +3809,7 @@ window.JINAN_PAPERS.push({
               "differently adv. 不同地；有差异地"
             ]
           },
-          "stemZh": "他们中有些人甚至认为给孩子起与众不同的名字很重要。"
+          "stemZh": "其中一些父母甚至认为给孩子取______ (different) 名字很重要。"
         },
         {
           "id": "62",
@@ -3839,14 +3832,14 @@ window.JINAN_PAPERS.push({
               "pick v. 挑选"
             ]
           },
-          "stemZh": "因此他们可能会花很长时间为孩子挑选特别的名字。"
+          "stemZh": "因此可能会花很长时间为他们______ (pick) 特别的名字。"
         },
         {
           "id": "63",
           "num": 63,
           "points": 1.5,
           "score": 1.5,
-          "stem": "Mother Ella Karin and Father Andi Cahya Saputra, welcome their ______ (two) child in November.",
+          "stem": "Mother Ella Karin and Father Andi Cahya Saputra welcomed their ______ (two) child in November.",
           "answer": "second",
           "accept": [
             "second"
@@ -3861,7 +3854,7 @@ window.JINAN_PAPERS.push({
               "second num. 第二"
             ]
           },
-          "stemZh": "母亲埃拉·卡琳和父亲安迪·察亚·萨普特拉在11月迎来了他们的第二个孩子。"
+          "stemZh": "母亲埃拉·卡琳和父亲安迪·察亚·萨普特拉在11月迎来了他们的______ (two) 个孩子。"
         },
         {
           "id": "64",
@@ -3883,7 +3876,7 @@ window.JINAN_PAPERS.push({
               "be different from 与……不同"
             ]
           },
-          "stemZh": "父亲安迪想给儿子起个特别的名字，因为他希望孩子与众不同。"
+          "stemZh": "父亲安迪想给儿子起个特别的名字，因为他希望儿子______别人不同。"
         },
         {
           "id": "65",
@@ -3905,7 +3898,7 @@ window.JINAN_PAPERS.push({
               "plan to do sth. 计划做某事"
             ]
           },
-          "stemZh": "起初受到科技的启发，他打算从“Windows、iPhone、Microsoft 和 iOS”中挑选一个名字。"
+          "stemZh": "起初受科技启发，他______ (plan) 在“Windows、iPhone、Microsoft 和 iOS”里选一个名字。"
         },
         {
           "id": "66",
@@ -3927,7 +3920,7 @@ window.JINAN_PAPERS.push({
               "the boy's name 这个男孩的名字"
             ]
           },
-          "stemZh": "对母亲埃拉来说，当别人问起时她会告诉大家男孩的名字叫“男宝宝”。"
+          "stemZh": "对母亲埃拉来说，别人问起时她会说______ (boy) 名字是“男宝宝”……"
         },
         {
           "id": "67",
@@ -3950,7 +3943,7 @@ window.JINAN_PAPERS.push({
               "birth n. 出生"
             ]
           },
-          "stemZh": "……在孩子出生后的头三个月里，每当别人问起她时。"
+          "stemZh": "……在孩子出生后的头三个______ (month) 里，别人问起她时。"
         },
         {
           "id": "68",
@@ -3972,7 +3965,7 @@ window.JINAN_PAPERS.push({
               "important meaning 重要含义"
             ]
           },
-          "stemZh": "父亲安迪说“Google”这个名字有着一个重要含义……"
+          "stemZh": "父亲安迪说“Google”这个名字有着______重要含义……"
         },
         {
           "id": "69",
@@ -3995,7 +3988,7 @@ window.JINAN_PAPERS.push({
               "search engine 搜索引擎"
             ]
           },
-          "stemZh": "……他希望儿子有朝一日能像搜索引擎一样“帮助”很多人并成为“有用的”人。"
+          "stemZh": "……他希望儿子有朝一日能像搜索引擎一样“帮助”许多人并成为“______ (use)”的人。"
         },
         {
           "id": "70",
@@ -4018,7 +4011,7 @@ window.JINAN_PAPERS.push({
               "family name 姓氏"
             ]
           },
-          "stemZh": "安迪还补充说，他拒绝给儿子加姓氏，因为那样会让 Google 这个名字变得不那么有意义。"
+          "stemZh": "安迪还补充说他拒绝______ (give) 儿子加姓氏，因为那样会让 Google 这个名字变得不那么有意义。"
         }
       ],
       "translation": [
@@ -4031,7 +4024,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Some of them even think it important to name their children [[61|differently]]. So they may spend a long time [[62|picking]] special names for them.",
-          "zh": "其中一些父母甚至认为给孩子起不同的名字很重要，因此可能会花很长时间为他们挑选特别的名字。",
+          "zh": "其中一些父母甚至认为给孩子取与众不同的名字很重要，因此可能会花很长时间为他们挑选特别的名字。",
           "words": [
             {
               "w": "differently",
@@ -4047,14 +4040,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Mother Ella Karin and Father Andi Cahya Saputra, welcome their [[63|second]] child in November.",
+          "en": "Mother Ella Karin and Father Andi Cahya Saputra welcomed their [[63|second]] child in November.",
           "zh": "母亲埃拉·卡琳和父亲安迪·察亚·萨普特拉在11月迎来了他们的第二个孩子。",
           "words": []
         },
         {
           "para": 2,
           "en": "Father Andi would like to give their son a special name because he wanted him to be different [[64|from]] others.",
-          "zh": "父亲安迪想给儿子起个特别的名字，因为他希望他与别人不同。",
+          "zh": "父亲安迪想给儿子起个特别的名字，因为他希望儿子与别人不同。",
           "words": [
             {
               "w": "be different from",
@@ -4084,7 +4077,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It really took almost everyone in this family a long time to get used to (习惯) the name.",
-          "zh": "家里几乎所有人都花了很长时间才习惯这个名字。",
+          "zh": "家里几乎所有人真的都花了很长时间才习惯这个名字。",
           "words": [
             {
               "w": "get used to",
@@ -4151,9 +4144,8 @@ window.JINAN_PAPERS.push({
         "You have already known that doing exercise is good for you. It helps you become stronger and thinner. That's important. ____71____",
         "**Exercise makes you happy.**\nScientists have just found that exercise doesn't only help you with your physical health, it also helps with your mental (心理的) health. Walking for a mile and a half a day can help you feel much better about yourself. And that won't take you more than 20 minutes. ____72____",
         "**Exercise is good for your memory (记忆力).**\n____73____ You have all heard that people get dementia (痴呆) when they become older. Dementia means that you can't remember facts and faces anymore. A person who got dementia forgets everything. ____74____ Now the good news is that exercise helps to keep the brain strong as we get older.",
-        "____75____\nExercise give you a healthy heart, so you should exercise. If you do, you will have fewer chances of dying from a heart disease. Exercise is one of the most important things to remember. So do exercise often."
+        "____75____\nExercise gives you a healthy heart, so you should exercise. If you do, you will have fewer chances of dying from a heart disease. Exercise is one of the most important things to remember. So do exercise often."
       ],
-      "passageZh": "你早就知道做运动对你有好处。它能帮助你变得更强壮、更苗条，这很重要。这里还有另外三个你或许知道的原因。\n**运动使你快乐。**\n科学家刚刚发现，运动不仅有益于身体健康，也有益于心理健康。每天步行一英里半能让你对自己感觉好得多，而且这花不了你超过20分钟。所以，运动能帮助你成为一个快乐的人。\n**运动有益于你的记忆力。**\n如果你想记性好，就经常做运动。大家都听说过人变老后会得痴呆症。痴呆症意味着你再也记不住事实和面孔，患病者会忘掉一切，甚至不再记得自己家里的亲人。现在的好消息是，运动有助于在我们变老时保持大脑强健。\n**运动对你的心脏有益。**\n运动能给你一颗健康的心脏，因此你应该坚持锻炼。如果这样做，你死于心脏病的几率会降低。运动是最值得牢记的重要事情之一，所以要经常锻炼。",
       "sharedOptions": [
         {
           "key": "A",
@@ -4173,12 +4165,12 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "So, exercise helps you to become a happy person.",
-          "zh": "所以，运动能帮助你成为一个快乐的人。"
+          "zh": "所以，运动帮助你成为一个快乐的人。"
         },
         {
           "key": "E",
-          "text": "Here are another three reasons that you might you know.",
-          "zh": "这里还有另外三个你或许了解的原因。"
+          "text": "Here are another three reasons that you might not know.",
+          "zh": "这里还有另外三个你可能不知道的原因。"
         },
         {
           "key": "F",
@@ -4248,7 +4240,7 @@ window.JINAN_PAPERS.push({
           "answer": "E",
           "knowledgePoint": "七选五 · 首段末尾总领下文三点原因",
           "keyPoint": "七选五 · 首段末尾总领下文三点原因",
-          "analysis": "首段先说运动能让人更强壮、更苗条，紧接着后文依次用三个独立小节介绍运动带来的**另外三个好处**（让人快乐、有益记忆力、有益心脏）。E 项“Here are **another three reasons** that you might you know.”精准引出下文三大分论点。官方答案：E。",
+          "analysis": "首段先说运动能让人更强壮、更苗条，紧接着后文依次用三个独立小节介绍运动带来的**另外三个好处**（让人快乐、有益记忆力、有益心脏）。E 项“Here are **another three reasons** that you might not know.”精准引出下文三大分论点。官方答案：E。",
           "handout": {
             "core": "下文分三段讲述运动的另外三个益处 → another three reasons（E）。",
             "trap": "无。",
@@ -4456,13 +4448,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "You have already known that doing exercise is good for you. It helps you become stronger and thinner.",
-          "zh": "你已经知道运动对你有好处，它能让你更强壮、更苗条，这很重要。",
+          "zh": "你已经知道运动对你有好处，它能让你更强壮、更苗条。",
           "words": []
         },
         {
           "para": 1,
-          "en": "That's important. [[71|Here are another three reasons that you might you know.]]",
-          "zh": "这里还有另外三个你或许了解的原因。",
+          "en": "That's important. [[71|Here are another three reasons that you might not know.]]",
+          "zh": "这很重要。这里还有另外三个你可能不知道的原因。",
           "words": [
             {
               "w": "reason",
@@ -4527,7 +4519,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[73|If you want to remember well, do exercise often.]]",
-          "zh": "如果你想记性好，就要经常锻炼。",
+          "zh": "如果你想记性好，就要经常做运动。",
           "words": []
         },
         {
@@ -4562,14 +4554,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Exercise give you a healthy heart, so you should exercise.",
+          "en": "Exercise gives you a healthy heart, so you should exercise.",
           "zh": "运动给你一颗健康的心脏，所以你应该锻炼。",
           "words": []
         },
         {
           "para": 4,
           "en": "If you do, you will have fewer chances of dying from a heart disease.",
-          "zh": "如果这样做，你死于心脏病的机会就会更少。",
+          "zh": "如果这样做，你死于心脏病的可能性就会更小。",
           "words": [
             {
               "w": "die from",
@@ -5033,7 +5025,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Only 13% of students do eye exercises every day, 38% do them 4 to 6 times a week, and 49% do them 1 to 3 times a week.",
-          "zh": "只有13%的学生每天做眼保健操，38%每周做4到6次，49%每周只做1到3次。",
+          "zh": "只有13%的学生每天做眼保健操，38%每周做4到6次，49%每周做1到3次。",
           "words": [
             {
               "w": "do eye exercises",

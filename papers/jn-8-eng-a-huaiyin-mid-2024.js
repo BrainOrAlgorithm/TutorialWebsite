@@ -75,7 +75,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "20:30 Teen Dreams — Listen to 15 teenagers from different places in Asia talking about their dreams for the future.",
-          "zh": "20:30 《青少年梦想》—— 倾听来自亚洲不同地区的 15 名青少年畅谈他们对未来的梦想。",
+          "zh": "20:30 《青少年梦想》—— 倾听来自亚洲不同地区的 15 名青少年谈论他们对未来的梦想。",
           "words": [
             {
               "w": "teenager",
@@ -103,7 +103,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "21:10 Play for Today — Today's play is about a young Chinese who doesn't know how to choose between following his heart to become a pop star and following his parents who are both doctors.",
-          "zh": "21:10 《今日剧场》—— 今天的广播剧讲述了一位中国年轻人的故事，他不知道该如何在追随内心成为流行歌星和听从同为医生的父母之间做出选择。",
+          "zh": "21:10 《今日剧场》—— 今天的广播剧讲述了一位中国年轻人的故事，他不知道该如何在追随内心成为流行歌星和追随同为医生的父母之间做出选择。",
           "words": [
             {
               "w": "choose between ... and ...",
@@ -125,7 +125,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "21:40 Problem—What Problem? — Phone in to ask Aunt Vera for advice if you have a problem with your parents, friends or love.",
-          "zh": "21:40 《烦恼——什么烦恼？》—— 如果你与父母、朋友或感情方面遇到困扰，可以打进电话向维拉阿姨寻求建议。",
+          "zh": "21:40 《烦恼——什么烦恼？》—— 如果你在父母、朋友或感情方面遇到困扰，可以打进电话向维拉阿姨寻求建议。",
           "words": [
             {
               "w": "phone in",
@@ -160,7 +160,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "22:50 Sports News — Bring you news, stories and results of games from all over the world.",
-          "zh": "22:50 《体育新闻》—— 为你带来世界各地的体育新闻、故事和比赛结果。",
+          "zh": "22:50 《体育新闻》—— 为你带来世界各地的新闻、故事和比赛结果。",
           "words": [
             {
               "w": "result",
@@ -177,7 +177,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "23:00 Talk Talk — Yuko Tucker talks with three movie stars about their lives.",
-          "zh": "23:00 《侃侃而谈》—— 优子·塔克与三位电影明星畅聊他们的生活。",
+          "zh": "23:00 《侃侃而谈》—— 优子·塔克与三位电影明星谈论他们的生活。",
           "words": [
             {
               "w": "movie star",
@@ -280,7 +280,7 @@ window.JINAN_PAPERS.push({
           "score": 2,
           "points": 2,
           "stem": "Which program can help you to work out some problems?",
-          "stemZh": "哪档节目能帮助你解决一些烦恼与问题？",
+          "stemZh": "哪档节目能帮助你解决一些问题？",
           "options": [
             {
               "key": "A",
@@ -386,7 +386,7 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "维拉阿姨和她父母之间有很多矛盾。",
+            "A": "维拉阿姨和她父母之间有很多问题。",
             "B": "你可以在 22:30 到 23:00 之间收听《体育新闻》。",
             "C": "如果你想听电影明星的故事，就不得不熬夜。",
             "D": "你可以在《青少年梦想》里了解 15 个孩子如何实现梦想。"
@@ -420,7 +420,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Saving My Neighbor from a Fire",
-          "zh": "火场救邻",
+          "zh": "从火灾中救出我的邻居",
           "words": [
             {
               "w": "neighbor",
@@ -699,7 +699,7 @@ window.JINAN_PAPERS.push({
           "score": 2,
           "points": 2,
           "stem": "Why does the writer ask questions in paragraph 1?",
-          "stemZh": "作者为什么在第 1 段中连续提出几个问题？",
+          "stemZh": "作者为什么在第 1 段中提出问题？",
           "options": [
             {
               "key": "A",
@@ -719,8 +719,8 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "为了引出下文的救火故事。",
-            "B": "为了得到读者的回答。",
+            "A": "为了引出故事。",
+            "B": "为了得到答案。",
             "C": "为了给出信息。",
             "D": "为了表达情感。"
           },
@@ -921,24 +921,19 @@ window.JINAN_PAPERS.push({
         "The car they invented is called Stella Terra. There are solar panels (太阳板) on the top of the car. Most solar panels are only about 20% efficient (有效的). That means they waste about 80% of the sunlight they get. But the Stella Terra's solar panels are 97% efficient. They waste far less sunlight than even the best solar panels you can buy.",
         "Like most electric cars, Stella Terra stores energy (能量) in a battery (电池). Thanks to its powerful solar panels and its battery, when it's sunny, the car can run for 710 kilometers a day.",
         "The team recently took the car on its biggest test—a challenging 1,000-kilometer test drive across Morocco. It had to drive across desert sand and up mountain roads. The car succeeded in doing all without ever stopping at a charging station.",
-        "Although they get the success, the students think it will take 5 to 10 years before car factories are able to build a similar car. \"We are making the improvement of technology (科技) and we believe that Stella Terra shows the future way that new energy cars will go to,\" said Wisse Bos, one student from the team."
+        "Although they have succeeded, the students think it will take 5 to 10 years before car factories are able to build a similar car. \"We are making the improvement of technology (科技) and we believe that Stella Terra shows the future way that new energy cars will go to,\" said Wisse Bos, one student from the team."
       ],
       "translation": [
         {
           "para": 1,
           "heading": true,
           "en": "Stella Terra: A Strong Solar-Powered Car",
-          "zh": "高效太阳能越野车 Stella Terra",
+          "zh": "Stella Terra：一辆强劲的太阳能汽车",
           "words": [
             {
               "w": "solar-powered",
               "pos": "adj.",
               "zh": "太阳能驱动的"
-            },
-            {
-              "w": "charging station",
-              "pos": "n.",
-              "zh": "充电站"
             }
           ]
         },
@@ -1043,7 +1038,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They waste far less sunlight than even the best solar panels you can buy.",
-          "zh": "相比市面上能买到的最好的太阳能板，它们浪费的阳光要少得多。",
+          "zh": "即使和你能买到的最好的太阳能板相比，它们浪费的阳光也要少得多。",
           "words": [
             {
               "w": "far less",
@@ -1111,7 +1106,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It had to drive across desert sand and up mountain roads.",
-          "zh": "它必须穿越沙漠沙地并爬上蜿蜒山路。",
+          "zh": "它必须穿越沙漠沙地并爬上山路。",
           "words": [
             {
               "w": "desert",
@@ -1134,7 +1129,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Although they get the success, the students think it will take 5 to 10 years before car factories are able to build a similar car.",
+          "en": "Although they have succeeded, the students think it will take 5 to 10 years before car factories are able to build a similar car.",
           "zh": "尽管取得了成功，学生们认为汽车工厂还需要 5 到 10 年才能制造出类似的汽车。",
           "words": [
             {
@@ -1277,8 +1272,8 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "展示 Stella Terra 如何储存能量。",
             "B": "告诉我们 Stella Terra 为什么跑不远。",
-            "C": "说明充电站对 Stella Terra 毫无用处。",
-            "D": "证明 Stella Terra 拥有强大的太阳能板。"
+            "C": "说明充电站对 Stella Terra 没有用。",
+            "D": "说明 Stella Terra 拥有强大的太阳能板。"
           },
           "answer": "D",
           "knowledgePoint": "段落意图 · 举例验证前文核心性能（摩洛哥 1000 公里路测印证强劲太阳能系统）",
@@ -1342,7 +1337,7 @@ window.JINAN_PAPERS.push({
           "score": 2,
           "points": 2,
           "stem": "What can be a suitable title (标题) for the text?",
-          "stemZh": "哪一项最适合作为本文标题？",
+          "stemZh": "哪一项适合作为本文的标题？",
           "options": [
             {
               "key": "A",
@@ -1392,8 +1387,8 @@ window.JINAN_PAPERS.push({
         "No one knows who made the first set of glasses. However, it's sure that they were first made in the 13th century. By the 14th century, eyeglasses had spread (传播) across Europe, becoming a symbol of being rich. They were still made by hand and quite expensive. Glasses appeared around the same time in Italy and China. Early glasses weren't made of glass. Most glass at that time was not clear, so it couldn't work well for glasses.",
         "Glasses didn't look much like modern (现代的) glasses until the 1700s. That's when people put ear stems (耳柄) to keep glasses on their faces. Around this time, reading and writing became more popular.",
         "People didn't start seeing eye doctors for glasses before the 1800s. At that time, they just tried on different pairs of glasses before they found a better one. Then eye doctors appeared and changed that. They gave an eye test for people to tell which pair they needed.",
-        "★ One big change was bifocal (双光眼镜) in 1784. This made glasses help people see things that are both far away and very near. Sunglasses are about as old as glasses. People in China started wearing sunglasses in the 12th century. Today, many people also wear contact lenses (隐形眼镜). However, you should always take your contact lenses out at night.",
-        "Today, eyeglasses have become more than tools for seeing more clearly. And some people wear glasses with no lenses at all. This is called fashion glasses. They come in many colors and sizes to meet anyone's personal need.",
+        "★ One big change was bifocals (双光眼镜) in 1784. This made glasses help people see things that are both far away and very near. Sunglasses are about as old as glasses. People in China started wearing sunglasses in the 12th century. Today, many people also wear contact lenses (隐形眼镜). However, you should always take your contact lenses out at night.",
+        "Today, eyeglasses have become more than tools for seeing more clearly. And some people wear glasses with no lenses at all. These are called fashion glasses. They come in many colors and sizes to meet anyone's personal need.",
         "A short and colorful road goes through the history of eyeglasses, from their easy beginnings to their modern-day changes. Isn't it wonderful how a simple pair of glasses has helped us to see the world so clearly?"
       ],
       "translation": [
@@ -1401,7 +1396,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "The History of Glasses",
-          "zh": "眼镜的发展史",
+          "zh": "眼镜的历史",
           "words": [
             {
               "w": "glasses",
@@ -1430,7 +1425,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "No one knows who made the first set of glasses.",
-          "zh": "没有人知道第一副眼镜是谁发明的。",
+          "zh": "没有人知道第一副眼镜是谁制作的。",
           "words": [
             {
               "w": "set",
@@ -1566,7 +1561,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "At that time, they just tried on different pairs of glasses before they found a better one.",
-          "zh": "那时，他们只是不断试戴不同副眼镜，直到找到比较合适的一副。",
+          "zh": "那时，他们只是试戴不同的眼镜，直到找到更好的一副。",
           "words": [
             {
               "w": "try on",
@@ -1595,11 +1590,11 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "One big change was bifocal (双光眼镜) in 1784.",
+          "en": "One big change was bifocals (双光眼镜) in 1784.",
           "zh": "★ 一项重大变化是 1784 年出现的双光眼镜。",
           "words": [
             {
-              "w": "bifocal",
+              "w": "bifocals",
               "pos": "n.",
               "zh": "双光眼镜"
             }
@@ -1650,7 +1645,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "However, you should always take your contact lenses out at night.",
-          "zh": "不过，晚上睡觉时一定要把隐形眼镜取下来。",
+          "zh": "不过，你晚上应该总是把隐形眼镜取下来。",
           "words": [
             {
               "w": "take ... out",
@@ -1679,7 +1674,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "And some people wear glasses with no lenses at all.",
-          "zh": "有些人甚至会戴根本没有镜片的眼镜。",
+          "zh": "而且，有些人戴的眼镜根本没有镜片。",
           "words": [
             {
               "w": "lens",
@@ -1690,7 +1685,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "This is called fashion glasses.",
+          "en": "These are called fashion glasses.",
           "zh": "这种被称为时尚眼镜。",
           "words": [
             {
@@ -1715,7 +1710,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "A short and colorful road goes through the history of eyeglasses, from their easy beginnings to their modern-day changes.",
-          "zh": "眼镜从最初简陋的起点一路走到现代的种种演变，历程虽短却丰富多彩。",
+          "zh": "眼镜从最初简单的起点一路走到现代的种种演变，历程虽短却丰富多彩。",
           "words": [
             {
               "w": "colorful",
@@ -1727,7 +1722,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Isn't it wonderful how a simple pair of glasses has helped us to see the world so clearly?",
-          "zh": "一副小小的眼镜帮助我们如此清晰地看世界，这难道不奇妙吗？",
+          "zh": "一副简单的眼镜帮助我们如此清晰地看世界，这难道不奇妙吗？",
           "words": [
             {
               "w": "simple",
@@ -1814,12 +1809,12 @@ window.JINAN_PAPERS.push({
           },
           "answer": "C",
           "knowledgePoint": "细节理解与时间比对 · 锁定最早出现的眼镜（Sunglasses — 12th century）",
-          "analysis": "回原文逐一核对四种眼镜的出现时间：A 项双光眼镜（bifocal）出现于 1784 年（18 世纪）；B 项时尚眼镜（fashion glasses）和 D 项隐形眼镜（contact lenses）均为现代（Today）产物；而 C 项太阳镜（Sunglasses）在第 5 段明确提到“People in China started wearing sunglasses in the **12th century**.”（中国人在 12 世纪就开始戴太阳镜了），比其他三项早得多，故选 C。",
+          "analysis": "回原文逐一核对四种眼镜的出现时间：A 项双光眼镜（bifocals）出现于 1784 年（18 世纪）；B 项时尚眼镜（fashion glasses）和 D 项隐形眼镜（contact lenses）均为现代（Today）产物；而 C 项太阳镜（Sunglasses）在第 5 段明确提到“People in China started wearing sunglasses in the **12th century**.”（中国人在 12 世纪就开始戴太阳镜了），比其他三项早得多，故选 C。",
           "handout": {
             "core": "Bifocal (1784) / Sunglasses (12th century) / Contact lenses & Fashion glasses (Today) → 太阳镜最早（选 C）。",
             "trap": "注意 12th century 是 12 世纪（1101–1200 年），比普通眼镜的 13 世纪和双光眼镜的 1784 年都更早。",
             "vocab": [
-              "bifocal n. 双光眼镜",
+              "bifocals n. 双光眼镜",
               "sunglasses n. 太阳镜",
               "contact lenses 隐形眼镜"
             ]
@@ -1901,9 +1896,9 @@ window.JINAN_PAPERS.push({
           },
           "answer": "D",
           "knowledgePoint": "段落首句还原 · 紧扣后句同词复现（One big change ↔ Glasses changed a lot）",
-          "analysis": "定位 ★ 所在的第 5 段，空后紧接“**One big change** was bifocal (双光眼镜) in 1784... Sunglasses... Today, many people also wear contact lenses...”（一项重大变化是 1784 年的双光眼镜……太阳镜……如今的隐形眼镜……）。整段跨越从 12 世纪、1784 年到今天的漫长时期，列举眼镜自身的种种演变，与 D 项“Glasses **changed a lot** for a long time.”在词义与结构上严密衔接。",
+          "analysis": "定位 ★ 所在的第 5 段，空后紧接“**One big change** was bifocals (双光眼镜) in 1784... Sunglasses... Today, many people also wear contact lenses...”（一项重大变化是 1784 年的双光眼镜……太阳镜……如今的隐形眼镜……）。整段跨越从 12 世纪、1784 年到今天的漫长时期，列举眼镜自身的种种演变，与 D 项“Glasses **changed a lot** for a long time.”在词义与结构上严密衔接。",
           "handout": {
-            "core": "空后紧接 One big change was bifocal in 1784... → 段首总起 Glasses changed a lot for a long time.（选 D）。",
+            "core": "空后紧接 One big change was bifocals in 1784... → 段首总起 Glasses changed a lot for a long time.（选 D）。",
             "trap": "A 项说“改变生活”，但后句 One big change 说的是“眼镜本身的重大变化（双光镜、太阳镜、隐形眼镜）”，锁定 D。",
             "vocab": [
               "come out 问世；出版",
@@ -1964,7 +1959,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "The Ship of the Desert: Camels",
       "passage": [
         "The camel (骆驼) is one of the most interesting animals in the world. Camels are big. ___41___ They can run up to 40 miles per hour. They are called \"the ship of the desert (沙漠)\".",
-        "___42___ It has special feet helping it walk in the desert. To fight with blowing sand, a camel's ears have fur (毛皮). Its eyelashes may look long, but they really protect their eyes.",
+        "___42___ It has special feet helping it walk in the desert. To fight with blowing sand, a camel's ears have fur (毛皮). Its eyelashes may look long, but they really protect its eyes.",
         "People all over North Africa and West Asia need camels. Even today, they ride camels and use them to carry things. ___43___",
         "On a desert trip, a camel can live on very little food and water. Its special body part keeps fat so it can go without eating for days. Also, its body temperature (温度) can go up by more than 10 °F before it has sweat (汗). In this way, the camel doesn't lose as much water from sweat as a horse or a person would. ___44___ When the weather is cool, camels can go for as long as several months without water. During the summer, when temperatures are higher, they can live without water for up to ten days.",
         "To become fresh from a long desert trip, a camel drinks as much as 21 gallons of water in ten minutes. ___45___ But too much water or too little doesn't hurt a camel. After a few days' rest, the camel is ready to cross the desert again!"
@@ -2050,7 +2045,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[42|A camel's body is right for desert life.]]",
-          "zh": "骆驼的身体天生适合沙漠生活。",
+          "zh": "骆驼的身体适合沙漠生活。",
           "words": [
             {
               "w": "be right for",
@@ -2074,7 +2069,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "To fight with blowing sand, a camel's ears have fur (毛皮).",
-          "zh": "为了抵御漫天风沙，骆驼的耳朵里长着毛皮。",
+          "zh": "为了抵御被风吹来的沙子，骆驼的耳朵里长着毛皮。",
           "words": [
             {
               "w": "fight with",
@@ -2090,8 +2085,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Its eyelashes may look long, but they really protect their eyes.",
-          "zh": "它的睫毛看上去很长，但确实能很好地保护眼睛。",
+          "en": "Its eyelashes may look long, but they really protect its eyes.",
+          "zh": "它的睫毛可能看上去很长，但它们确实能保护眼睛。",
           "words": [
             {
               "w": "eyelash",
@@ -2195,7 +2190,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "In this way, the camel doesn't lose as much water from sweat as a horse or a person would.",
-          "zh": "这样一来，骆驼就不会像马或人那样通过出汗流失大量水分。",
+          "zh": "这样一来，骆驼就不会像马或人那样通过出汗流失那么多水分。",
           "words": [
             {
               "w": "in this way",
@@ -2286,7 +2281,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "A",
           "text": "A camel's body is right for desert life.",
-          "zh": "骆驼的身体天生适合沙漠生活。"
+          "zh": "骆驼的身体适合沙漠生活。"
         },
         {
           "key": "B",
@@ -2425,7 +2420,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "Completing the Dialogue · Going to the Movies",
       "passage": [
         "A: Jim, what do you plan to do after work?",
-        "B: I plan to go to movies after work.",
+        "B: I plan to go to the movies after work.",
         "A: ___46___",
         "B: I want to watch a movie with my brother.",
         "A: ___47___",
@@ -2470,11 +2465,11 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "B: I plan to go to movies after work.",
+          "en": "B: I plan to go to the movies after work.",
           "zh": "B：我下班后打算去看电影。",
           "words": [
             {
-              "w": "go to movies",
+              "w": "go to the movies",
               "pos": "phr.",
               "zh": "去看电影"
             }
@@ -2564,7 +2559,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "B: [[49|How much is the ticket?]]",
-          "zh": "B：那里的电影票多少钱？",
+          "zh": "B：电影票多少钱？",
           "words": [
             {
               "w": "ticket",
@@ -2832,24 +2827,19 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Cloze · Sit With Us: A Simple App That Makes a Difference",
-          "zh": "Sit With Us：让校园午餐不再孤单的小软件",
+          "zh": "Sit With Us：一款能带来改变的简单应用程序",
           "words": [
             {
               "w": "app",
               "pos": "n.",
               "zh": "应用程序"
-            },
-            {
-              "w": "make all the difference",
-              "pos": "phr.",
-              "zh": "大不相同；起重要作用"
             }
           ]
         },
         {
           "para": 1,
           "en": "You're at your new school.",
-          "zh": "你刚来到一所新学校。",
+          "zh": "你在你的新学校里。",
           "words": []
         },
         {
@@ -2907,7 +2897,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "She knows what it feels like to be alone (独自的) at a new school.",
-          "zh": "她深知在新学校里孤身一人的滋味。",
+          "zh": "她知道在新学校里孤身一人的滋味。",
           "words": [
             {
               "w": "alone",
@@ -2972,7 +2962,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The app called Sit With Us is [[57|simple]].",
-          "zh": "这款名为《Sit With Us》的应用非常简单。",
+          "zh": "这款名为 Sit With Us 的应用程序很简单。",
           "words": [
             {
               "w": "simple",
@@ -2984,7 +2974,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "If a student is having lunch in the afternoon, he or she can make an invitation (邀请).",
-          "zh": "如果某位学生中午要吃午饭，他或她可以发出一条邀请。",
+          "zh": "如果某位学生下午要吃午饭，他或她可以发出一条邀请。",
           "words": [
             {
               "w": "invitation",
@@ -3025,7 +3015,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This helps students to make [[59|plans]] online.",
-          "zh": "这帮助学生们在网上提前做好计划。",
+          "zh": "这帮助学生们在网上制定计划。",
           "words": [
             {
               "w": "make plans",
@@ -3059,7 +3049,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Natalie is [[61|happy]] to see that more people like her app, especially those who are having [[62|no]] friends to have lunch together with.",
-          "zh": "娜塔莉很高兴看到越来越多人喜欢她的软件，尤其是那些没有朋友一起吃午饭的人。",
+          "zh": "娜塔莉很高兴看到更多的人喜欢她的软件，尤其是那些没有朋友一起吃午饭的人。",
           "words": [
             {
               "w": "especially",
@@ -3112,7 +3102,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "In her [[64|talk]], Natalie wanted people to know that you don't have to do something [[65|big]] to change lives.",
-          "zh": "在她的演讲中，娜塔莉想让人们明白：你不必非得做什么惊天动地的大事才能改变生活。",
+          "zh": "在她的演讲中，娜塔莉想让人们明白：你不必非得做什么大事才能改变生活。",
           "words": [
             {
               "w": "talk",
@@ -3124,7 +3114,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Sometimes, a simple thing—like having a friend to enjoy lunch with—can make all the difference.",
-          "zh": "有时候，一件简单的事——比如有一位朋友一起愉快地吃午饭——就能带来天壤之别。",
+          "zh": "有时候，一件简单的事——比如有一位朋友一起愉快地吃午饭——就能带来很大的不同。",
           "words": [
             {
               "w": "make all the difference",
@@ -3768,7 +3758,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "Cao Chong Weighs an Elephant",
       "passage": [
         "Long long ago, there was a smart boy called Cao Chong. He was the (66) ______ (young) son of Cao Cao.",
-        "Once, one of Cao Cao's friends sent him a big elephant. Cao Cao was very happy and (67) ______ (thank) him. He said to his friends, \"What a big and heavy elephant! Can you tell me (68) ______ to weigh (称重) it?\" They thought carefully, (69) ______ nobody could think of a good way. Just for that moment, Cao Chong was playing games with brothers. As soon as they heard this, they stopped (70) ______ (play). They all tried (71) ______ (they) best to come up with a way. After a while, Cao Chong got a great idea. He told a man (72) ______ (take) the elephant into a boat, and then marked (作记号) a line where the water went up. After that the man took the elephant out of the boat. Cao Chong asked other persons to put some stones (73) ______ the boat instead of the elephant. When the water went up to the marked line, they weighed all the stones. In this way, he could know how heavy the elephant was. All of Cao Cao's friends jumped (74) ______ (happy). They thought he would be somebody when he grew up.",
+        "Once, one of Cao Cao's friends sent him a big elephant. Cao Cao was very happy and (67) ______ (thank) him. He said to his friends, \"What a big and heavy elephant! Can you tell me (68) ______ to weigh (称重) it?\" They thought carefully, (69) ______ nobody could think of a good way. Just at that moment, Cao Chong was playing games with brothers. As soon as they heard this, they stopped (70) ______ (play). They all tried (71) ______ (they) best to come up with a way. After a while, Cao Chong got a great idea. He told a man (72) ______ (take) the elephant into a boat, and then marked (作记号) a line where the water went up. After that the man took the elephant out of the boat. Cao Chong asked other people to put some stones (73) ______ the boat instead of the elephant. When the water went up to the marked line, they weighed all the stones. In this way, he could know how heavy the elephant was. All of Cao Cao's friends jumped (74) ______ (happy). They thought he would be somebody when he grew up.",
         "What (75) ______ interesting story!"
       ],
       "translation": [
@@ -3782,11 +3772,6 @@ window.JINAN_PAPERS.push({
               "w": "weigh",
               "pos": "v.",
               "zh": "称重"
-            },
-            {
-              "w": "mark",
-              "pos": "v.",
-              "zh": "作记号"
             }
           ]
         },
@@ -3864,7 +3849,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Just for that moment, Cao Chong was playing games with brothers.",
+          "en": "Just at that moment, Cao Chong was playing games with brothers.",
           "zh": "就在那时，曹冲正在和兄弟们做游戏。",
           "words": []
         },
@@ -3945,7 +3930,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Cao Chong asked other persons to put some stones [[73|into]] the boat instead of the elephant.",
+          "en": "Cao Chong asked other people to put some stones [[73|into]] the boat instead of the elephant.",
           "zh": "曹冲让其他人往船里放了一些石头来代替大象。",
           "words": [
             {
@@ -3993,7 +3978,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They thought he would be somebody when he grew up.",
-          "zh": "他们认为他长大以后一定会成为一个了不起的人物。",
+          "zh": "他们认为他长大以后会成为一个了不起的人物。",
           "words": [
             {
               "w": "somebody",
@@ -4186,7 +4171,7 @@ window.JINAN_PAPERS.push({
           "num": 73,
           "score": 1.5,
           "points": 1.5,
-          "stem": "Cao Chong asked other persons to put some stones ______ the boat instead of the elephant.",
+          "stem": "Cao Chong asked other people to put some stones ______ the boat instead of the elephant.",
           "stemZh": "曹冲让其他人把一些石头放______船里来代替大象。",
           "answer": "into",
           "accept": [
@@ -4476,7 +4461,7 @@ window.JINAN_PAPERS.push({
           "score": 2,
           "points": 2,
           "stem": "A: Why do you like Town Cinema best?\nB: ____________________________________________.",
-          "stemZh": "A：你为什么最喜欢城市影院？\nB：______。",
+          "stemZh": "A：你为什么最喜欢城镇影院？\nB：______。",
           "visual": "eng8a_hy_mid24_q79",
           "answer": "Because it has the most comfortable seats.",
           "accept": [

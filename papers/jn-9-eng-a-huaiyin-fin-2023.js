@@ -21,7 +21,7 @@ window.JINAN_PAPERS.push({
   "duration": 120,
   "examTime": "120 分钟（含听力，满分 150 分）",
   "listeningAudio": "audio/l/jn-9-eng-a-huaiyin-fin-2023.opus",
-  "summary": "完整收录《2022-2023学年济南市槐荫区九年级上学期期末英语试题》（全卷150分、120分钟）及原卷原声听力录音、逐句校对完整听力原文与参考答案：第一部分听力测试（1–20题，含句子辨听、5段日常短对话、Tom与同学交流九年级学习与约打网球长对话、中国风筝历史与潍坊风筝节短文，已据原声录音订正第18题网传答案勘误）；第二部分完形填空（小查理在父母启发下一点一滴铲出雪中路径的成长哲理故事）；第三部分补全对话（Sally街头问路与乘5路公交车前往警察局）；第四部分阅读理解4篇（A篇芝加哥儿童博物馆展项与开放时间表、B篇冬奥滑雪冠军徐梦桃二十年追梦历程、C篇山脚夫妇四十载共享苹果派的暖心默契、D篇好奇心的实用益处与培养方法）；第五部分阅读填空（中西方起名寓意与文化探源）；第六部分阅读理解七选五（网络短视频的优势、隐忧与理性看待）；第七部分情境运用5幅看图写话及《槐荫英语日报》“My School Life”英语征文。配齐6幅高清矢量图卡、全卷专题讲义、逐题精析、双语精译与高分写作指导。",
+  "summary": "完整收录《2022-2023学年济南市槐荫区九年级上学期期末英语试题》（全卷150分、120分钟）及原卷原声听力录音、逐句校对完整听力原文与参考答案：第一部分听力测试（1–20题，含句子辨听、5段日常短对话、Tom与同学交流九年级学习与约打网球长对话、中国风筝历史与潍坊风筝节短文）；第二部分完形填空（小查理在父母启发下一点一滴铲出雪中路径的成长哲理故事）；第三部分补全对话（Sally街头问路与乘5路公交车前往警察局）；第四部分阅读理解4篇（A篇芝加哥儿童博物馆展项与开放时间表、B篇冬奥滑雪冠军徐梦桃二十年追梦历程、C篇山脚夫妇四十载共享苹果派的暖心默契、D篇好奇心的实用益处与培养方法）；第五部分阅读填空（中西方起名寓意与文化探源）；第六部分阅读理解七选五（网络短视频的优势、隐忧与理性看待）；第七部分情境运用5幅看图写话及《槐荫英语日报》“My School Life”英语征文。配齐6幅高清矢量图卡、全卷专题讲义、逐题精析、双语精译与高分写作指导。",
   "sourceNote": "济南市槐荫区 2022–2023 学年度第一学期九年级期末质量检测英语真题卷（2023.01，共10页原卷 + 原声听力音频 + 参考答案及解析）",
   "sections": [
     {
@@ -730,7 +730,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "knowledgePoint": "短文理解 · 制作材料与绘制图案区分（paint animals and lively characters）",
           "keyPoint": "短文理解 · 制作材料与绘制图案区分（paint animals and lively characters）",
-          "analysis": "短文先介绍风筝材质：“They are usually made of bamboo, paper or cloth.”（通常由竹子、纸或布制成），紧接着说明彩绘图案：“People often **paint pictures of animals and lively characters** on the kites.”（人们常在风筝上画动物和生动的人物形象）。题干问的是 **paint on the kites**（画在风筝上的内容），故应选 C。（注：部分网传参考答案误印为 A，核对原声录音确为 C。）",
+          "analysis": "短文先介绍风筝材质：“They are usually made of bamboo, paper or cloth.”（通常由竹子、纸或布制成），紧接着说明彩绘图案：“People often **paint pictures of animals and lively characters** on the kites.”（人们常在风筝上画动物和生动的人物形象）。题干问的是 **paint on the kites**（画在风筝上的内容），故应选 C。",
           "handout": {
             "core": "paint pictures of animals and lively characters → Animals and characters（C）。",
             "trap": "A 项 Bamboo 是风筝骨架材料（made of），而非绘制图案（paint on），切勿混淆！",
@@ -839,13 +839,6 @@ window.JINAN_PAPERS.push({
         "\"How? ____27____ doing it little by little,\" said his father as he ____28____ for his office. After saying goodbye to his father, Charley got the snow shovel (铲子) and ____29____ to work. He threw up one shovel of snow and then ____30____, but it was slow work. \"I don't think I can do it, mom,\" he said. \"A shovel of snow is so little, and there is such a ____31____ pile (堆) of snow.\"",
         "\"Little by little, Charley,\" repeated his mother. \"That snow ____32____ on the ground flake by flake (一片一片). ____33____, you see what a great pile it has made.\" \"Yes, mom. I see,\" said Charley. \"If I throw it away little by little, it will soon be gone.\"",
         "Don't think much about what you are trying to do. Just ____34____ it little by little. Be ____35____, and you'll realize that your small steps can make a big difference."
-      ],
-      "passageZh": [
-        "一天早晨，查理醒来后向窗外望去，看见地面被厚厚的积雪覆盖着。在房子靠近厨房的一侧，台阶上的雪甚至比查理的头还要高。",
-        "“我们需要在这片雪地里铲出一条小路，”他爸爸说，“要是我有时间，我就会自己铲一条，但我今早必须早点到办公室。儿子，你觉得你能铲出这条小路吗？”他问小查理。“我？雪比我的头还高呢！我怎么可能穿过那片积雪铲出一条路呢？”",
-        "“怎么铲？一点一点地去做，”爸爸一边说，一边动身去办公室了。向爸爸道别后，查理拿来雪铲开始干活。他扬起一铲雪，接着又铲起另一铲，但进展很慢。“妈妈，我觉得我做不到，”他说，“一铲雪这么少，而雪堆却这么大。”",
-        "“一点一点来，查理，”妈妈重复道，“那些雪也是一片一片落到地上的。然而，你看它们却堆成了多大的一堆啊。”“是的，妈妈，我明白了，”查理说，“如果我一点一点把雪铲走，它很快就会被清理干净的。”",
-        "不要把你想做的事想得过于畏难，只需一点一滴去做。保持耐心，你就会明白，迈出的每一小步都能带来巨大的改变。"
       ],
       "handout": {
         "title": "完形填空专题讲义 · 成长哲理记叙文“原词复现 + 固定搭配 + 逻辑衔接”",
@@ -1569,13 +1562,7 @@ window.JINAN_PAPERS.push({
           "para": 3,
           "en": "\"How?",
           "zh": "“怎么铲？",
-          "words": [
-            {
-              "w": "leave for",
-              "pos": "phr.",
-              "zh": "动身去某地"
-            }
-          ]
+          "words": []
         },
         {
           "para": 3,
@@ -1586,6 +1573,11 @@ window.JINAN_PAPERS.push({
               "w": "little by little",
               "pos": "phr.",
               "zh": "一点一点地；逐渐地"
+            },
+            {
+              "w": "leave for",
+              "pos": "phr.",
+              "zh": "动身去某地"
             }
           ]
         },
@@ -1616,7 +1608,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"Little by little, Charley,\" repeated his mother. \"That snow [[32|fell]] on the ground flake by flake (一片一片).",
-          "zh": "“一点一点来，查理，”妈妈重复道，“那些雪也是一片一片落到地上的。",
+          "zh": "“一点一点来，查理，”妈妈重复道，“那些雪是一片一片落到地上的。",
           "words": [
             {
               "w": "repeat",
@@ -1633,7 +1625,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[33|However]], you see what a great pile it has made.\" \"Yes, mom.",
-          "zh": "然而，你看它们却堆成了多大的一堆啊。”",
+          "zh": "然而，你看它们堆成了多大的一堆啊。”“是的，妈妈。",
           "words": [
             {
               "w": "pile",
@@ -1645,13 +1637,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I see,\" said Charley. \"If I throw it away little by little, it will soon be gone.\"",
-          "zh": "“是的，妈妈，我明白了，”查理说，“如果我一点一点把雪铲走，它很快就会被清理干净的。”",
+          "zh": "我明白了，”查理说，“如果我一点一点地把雪扔掉，它很快就会没有了。”",
           "words": []
         },
         {
           "para": 5,
           "en": "Don't think much about what you are trying to do. Just [[34|do]] it little by little.",
-          "zh": "不要把你想做的事想得过于畏难，只需一点一滴去做。",
+          "zh": "对你正努力做的事，不要想太多。只要一点一点地去做就行。",
           "words": []
         },
         {
@@ -1679,7 +1671,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题A、B、C、D四个选项中，选出一个最佳答案完成对话。",
       "type": "mcq",
       "passage": "Sally: Excuse me, Sir. Could you tell me the way to the police station?\nJames: Sure. ____36____ You'll find the police station at the end of the road.\nSally: ____37____\nJames: It is about five kilometers away.\nSally: Oh, that's too far. I think I should take the bus. ____38____\nJames: Yes, there is one just across the street.\nSally: ____39____\nJames: Take Bus No. 5 and it will take you right there.\nSally: Thank you.\nJames: ____40____",
-      "passageZh": "萨莉：打扰一下，先生。您能告诉我去警察局的路吗？\n詹姆斯：当然可以。沿着这条路走然后右转。你会在路的尽头找到警察局。\n萨莉：它有多远？\n詹姆斯：大约五公里远。\n萨莉：哦，那太远了。我想我应该坐公交车。这附近有公交车站吗？\n詹姆斯：有的，就在街对面有一个。\n萨莉：我应该乘坐哪路公交车？\n詹姆斯：乘坐5路公交车，它能直接把你送到那里。\n萨莉：谢谢您。\n詹姆斯：不客气。",
       "handout": {
         "title": "补全对话专题讲义 · 街头问路与乘车指引“答语反推问句法”",
         "corePoints": [
@@ -1863,7 +1854,7 @@ window.JINAN_PAPERS.push({
           },
           "optionsZh": {
             "A": "我应该坐哪路公交车？",
-            "B": "公交车站在哪里？",
+            "B": "汽车站在哪里？",
             "C": "我什么时候可以坐公交车？",
             "D": "你为什么迟到？"
           }
@@ -1910,6 +1901,108 @@ window.JINAN_PAPERS.push({
             "D": "我没事。"
           }
         }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "en": "Sally: Excuse me, Sir. Could you tell me the way to the police station?",
+          "zh": "萨莉：打扰一下，先生。您能告诉我去警察局的路吗？",
+          "words": [
+            {
+              "w": "the way to",
+              "pos": "phr.",
+              "zh": "去……的路"
+            },
+            {
+              "w": "police station",
+              "pos": "phr.",
+              "zh": "警察局"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "James: Sure. [[36|Go down this road and turn right.]] You'll find the police station at the end of the road.",
+          "zh": "詹姆斯：当然可以。沿着这条路走然后右转。您会在这条路的尽头找到警察局。",
+          "words": [
+            {
+              "w": "turn right",
+              "pos": "phr.",
+              "zh": "向右转"
+            },
+            {
+              "w": "at the end of",
+              "pos": "phr.",
+              "zh": "在……的尽头"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Sally: [[37|How far is it?]]",
+          "zh": "萨莉：它有多远？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "James: It is about five kilometers away.",
+          "zh": "詹姆斯：它离这里大约五千米远。",
+          "words": [
+            {
+              "w": "be … away",
+              "pos": "phr.",
+              "zh": "离（这里）……远"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Sally: Oh, that's too far. I think I should take the bus. [[38|Is there a bus stop near here?]]",
+          "zh": "萨莉：噢，那太远了。我想我应该坐公交车。这附近有公交车站吗？",
+          "words": [
+            {
+              "w": "take the bus",
+              "pos": "phr.",
+              "zh": "坐公交车"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "James: Yes, there is one just across the street.",
+          "zh": "詹姆斯：是的，街对面就有一个。",
+          "words": [
+            {
+              "w": "across",
+              "pos": "prep.",
+              "zh": "在……对面；穿过"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Sally: [[39|Which bus should I take?]]",
+          "zh": "萨莉：我应该坐哪路公交车？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "James: Take Bus No. 5 and it will take you right there.",
+          "zh": "詹姆斯：乘坐 5 路公交车，它会直接把您带到那里。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Sally: Thank you.",
+          "zh": "萨莉：谢谢您。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "James: [[40|You're welcome.]]",
+          "zh": "詹姆斯：不客气。",
+          "words": []
+        }
       ]
     },
     {
@@ -1925,14 +2018,6 @@ window.JINAN_PAPERS.push({
         "<b>Museum Hours:</b>\nFrom Sunday to Wednesday & Friday: 10:00 a.m.— 5:00 p.m.\nThursday: 10:00 a.m.— 8:00 p.m.\nSaturday: 10:00 a.m.— 8:00 p.m.",
         "<b>Special Hours:</b>\nDecember 18th: 10:00 a.m.— 4:00 p.m.\nDecember 24th: 10:00 a.m.— 2:00 p.m.\nDecember 26th — 30th: 10:00 a.m.— 8:00 p.m.\nJanuary 1st: noon — 8:00 p.m.\nJanuary 2nd — 5th: 10:00 a.m.— 8:00 p.m.\nJanuary 12th: 10:00 a.m.— 5:00 p.m.",
         "<b>Free Time:</b>\nThe first Monday of every month: free admission for children aged 15 and under 15."
-      ],
-      "passageZh": [
-        "芝加哥儿童博物馆",
-        "没有孩子想错过芝加哥儿童博物馆。它是美国最受欢迎的儿童博物馆之一。",
-        "展览项目包括：发明实验室、恐龙展区、手工艺术工作室、树屋步道、水路乐园、游乐迷宫、我的博物馆、大后院、安全游玩区、攀爬帆船、小小飞行家和天际线。",
-        "常规开放时间：\n周日至周三及周五：上午10:00—下午5:00\n周四：上午10:00—晚上8:00\n周六：上午10:00—晚上8:00",
-        "特殊节假日开放时间：\n12月18日：上午10:00—下午4:00\n12月24日：上午10:00—下午2:00\n12月26日—30日：上午10:00—晚上8:00\n1月1日：中午12:00—晚上8:00\n1月2日—5日：上午10:00—晚上8:00\n1月12日：上午10:00—下午5:00",
-        "免费开放时段：\n每月第一个周一：15岁及15岁以下儿童免费入场。"
       ],
       "handout": {
         "title": "阅读理解 A 篇专题讲义 · 博物馆参观指南“信息栏位精定位 + 区间核对”",
@@ -2225,7 +2310,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Museum Hours: From Sunday to Wednesday & Friday: 10:00 a.m.— 5:00 p.m. Thursday: 10:00 a.m.— 8:00 p.m. Saturday: 10:00 a.m.— 8:00 p.m.",
-          "zh": "常规开放时间：周日至周三及周五：上午10:00—下午5:00 · 周四：上午10:00—晚上8:00 · 周六：上午10:00—晚上8:00",
+          "zh": "博物馆开放时间：周日至周三及周五：上午10:00—下午5:00 · 周四：上午10:00—晚上8:00 · 周六：上午10:00—晚上8:00",
           "words": [
             {
               "w": "Museum Hours",
@@ -2237,7 +2322,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Special Hours: December 18th: 10:00 a.m.— 4:00 p.m. December 24th: 10:00 a.m.— 2:00 p.m. December 26th — 30th: 10:00 a.m.— 8:00 p.m. January 1st: noon — 8:00 p.m. January 2nd — 5th: 10:00 a.m.— 8:00 p.m. January 12th: 10:00 a.m.— 5:00 p.m.",
-          "zh": "特殊节假日开放时间：12月18日：上午10:00—下午4:00 · 12月24日：上午10:00—下午2:00 · 12月26日—30日：上午10:00—晚上8:00 · 1月1日：中午12:00—晚上8:00 · 1月2日—5日：上午10:00—晚上8:00 · 1月12日：上午10:00—下午5:00",
+          "zh": "特殊开放时间：12月18日：上午10:00—下午4:00 · 12月24日：上午10:00—下午2:00 · 12月26日—30日：上午10:00—晚上8:00 · 1月1日：中午12:00—晚上8:00 · 1月2日—5日：上午10:00—晚上8:00 · 1月12日：上午10:00—下午5:00",
           "words": [
             {
               "w": "Special Hours",
@@ -2282,16 +2367,8 @@ window.JINAN_PAPERS.push({
         "At the age of 12, Xu Mengtao fell in love with skiing. She dreamed of being an Olympic winner.",
         "After fighting for it for 20 years, she made it at the Beijing 2022 Winter Olympics.",
         "Getting there was not easy. Xu took part in the Winter Olympics for the first time in 2010. She finished sixth. Four years later, she took home silver. Then 2018 seemed to be the time for her to win gold, but she finished ninth.",
-        "Even so, Xu didn't give up. \"I have got a lot of support from many people, and that encouraged me,\" Xu told to the reporter.",
+        "Even so, Xu didn't give up. \"I have got a lot of support from many people, and that encouraged me,\" Xu told the reporter.",
         "Finally, she made her dream come true in 2022. The win is not only thanks to her hard work, she said, but also the progress in Chinese winter sports. \"We are latecomers (后来者) to winter sports in the world, but we have grown fast in this great age,\" said Xu."
-      ],
-      "passageZh": [
-        "徐梦桃的父亲是一名体育迷。成为一名运动员并站上奥运舞台是他毕生的梦想。当他发现女儿极佳的运动天赋后，便全身心投入，把她培养成了一名滑雪运动员。",
-        "12岁时，徐梦桃爱上了滑雪。她梦想着成为一名奥运冠军。",
-        "为此拼搏20年后，她在2022年北京冬奥会上圆梦成功。",
-        "通往梦想的道路绝非易事。2010年，徐梦桃首次参加冬奥会，获得第六名。四年后，她捧回了一枚银牌。到了2018年，原本似乎轮到她夺金了，但她只获得了第九名。",
-        "即便如此，徐梦桃也没有放弃。“我得到了来自许多人的大力支持，这给了我莫大的鼓舞。”徐梦桃告诉记者。",
-        "最终，她在2022年实现了自己的梦想。她说，这场胜利不仅归功于她的刻苦努力，也得益于中国冰雪运动的蓬勃发展。“在世界冰雪运动领域我们是后来者，但在这个伟大的时代我们成长得非常迅速。”徐梦桃说。"
       ],
       "handout": {
         "title": "阅读理解 B 篇专题讲义 · 体育人物传记“参赛计数 + 因果细辨 + 最佳标题”",
@@ -2358,7 +2435,7 @@ window.JINAN_PAPERS.push({
           "num": 47,
           "points": 2,
           "score": 2,
-          "stem": "How many times have Xu Mengtao taken part in the Olympics?",
+          "stem": "How many times has Xu Mengtao taken part in the Olympics?",
           "options": [
             {
               "key": "A",
@@ -2423,7 +2500,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "knowledgePoint": "细节理解 · 坚持不放弃的原因定位",
           "keyPoint": "细节理解 · 坚持不放弃的原因定位",
-          "analysis": "定位第五段：“Even so, Xu didn't give up. 'I have **got a lot of support from many people**, and that encouraged me,' Xu told to the reporter.”。由此可知她没有放弃是因为得到了许多人的大力支持与鼓励。故选 B。",
+          "analysis": "定位第五段：“Even so, Xu didn't give up. 'I have **got a lot of support from many people**, and that encouraged me,' Xu told the reporter.”。由此可知她没有放弃是因为得到了许多人的大力支持与鼓励。故选 B。",
           "handout": {
             "core": "didn't give up → got a lot of support from many people（B）。",
             "trap": "C 项只提及教练，以偏概全；原文是 many people。",
@@ -2479,7 +2556,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "据徐梦桃所说，她为什么能在2022年北京冬奥会上赢得金牌？",
           "optionsZh": {
             "A": "因为她的刻苦努力以及中国冰雪运动的进步。",
-            "B": "因为她得到了许多人的支持和鼓励。",
+            "B": "因为她得到了许多人的大力支持，这鼓励了她。",
             "C": "因为在这个伟大时代的快速成长。",
             "D": "因为她从12岁起就开始学习滑雪。"
           }
@@ -2550,7 +2627,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "When he discovered his daughter's good talent, he devoted (献身) himself to training her to become a skier.",
-          "zh": "当他发现女儿极佳的运动天赋后，便全身心投入，把她培养成了一名滑雪运动员。",
+          "zh": "当他发现女儿很有天赋后，便全身心地投入到训练她成为滑雪运动员的事情中。",
           "words": [
             {
               "w": "devote oneself to doing",
@@ -2580,7 +2657,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "After fighting for it for 20 years, she made it at the Beijing 2022 Winter Olympics.",
-          "zh": "为此拼搏20年后，她在2022年北京冬奥会上圆梦成功。",
+          "zh": "为此拼搏20年后，她在2022年北京冬奥会上获得了成功。",
           "words": [
             {
               "w": "fight for",
@@ -2597,7 +2674,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Getting there was not easy.",
-          "zh": "通往梦想的道路绝非易事。",
+          "zh": "走到那一步并不容易。",
           "words": []
         },
         {
@@ -2644,8 +2721,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"I have got a lot of support from many people, and that encouraged me,\" Xu told to the reporter.",
-          "zh": "“我得到了来自许多人的大力支持，这给了我莫大的鼓舞。”徐梦桃告诉记者。",
+          "en": "\"I have got a lot of support from many people, and that encouraged me,\" Xu told the reporter.",
+          "zh": "“我得到了许多人的大力支持，这鼓励了我。”徐梦桃告诉记者。",
           "words": [
             {
               "w": "support",
@@ -2663,7 +2740,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "The win is not only thanks to her hard work, she said, but also the progress in Chinese winter sports.",
-          "zh": "她说，这场胜利不仅归功于她的刻苦努力，也得益于中国冰雪运动的蓬勃发展。",
+          "zh": "她说，这场胜利不仅归功于她的刻苦努力，也得益于中国冰雪运动的进步。",
           "words": [
             {
               "w": "thanks to",
@@ -2680,7 +2757,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "\"We are latecomers (后来者) to winter sports in the world, but we have grown fast in this great age,\" said Xu.",
-          "zh": "“在世界冰雪运动领域我们是后来者，但在这个伟大的时代我们成长得非常迅速。”徐梦桃说。",
+          "zh": "“在世界冰雪运动领域我们是后来者，但在这个伟大的时代我们成长得很快。”徐梦桃说。",
           "words": []
         }
       ]
@@ -2696,12 +2773,6 @@ window.JINAN_PAPERS.push({
         "Once a week, the couple sat in front of the fireplace and shared a piece of apple pie. Eating the pie was the only luxury(奢侈的事) for them, and they mostly spent these best times sharing stories, joking and having a good laugh. The husband only ate the crust(酥皮) of the pie while the wife only loved the warm filling. So they divided the pie happily.",
         "One winter, the man fell seriously ill. The wife sat by his side as he said something to her. Taking her hand, the man said there was a lie that he had kept from her all the time. The woman listened to her husband. Then her husband smiled and said that he never liked the crust of pies. The woman said nothing at first but asked why he always ate the crust. The husband said it gave him great joy to give her what she liked.",
         "Hearing this, the woman smiled. She told her husband that they truly were a pair. All those years that they were together, she also tried to make him happy by choosing the filling while in fact, she preferred the crust."
-      ],
-      "passageZh": [
-        "一对夫妇在山脚下生活了四十多年。他们过着简朴的生活，平日大多以面包和蔬菜为食。但他们对自己所拥有的一切心怀感恩。",
-        "每周一次，夫妇俩会坐在壁炉前共同分享一块苹果派。吃苹果派是他们生活中唯一的奢侈享受，他们大都在这些最美好的时光里聊故事、开玩笑、欢声笑语。丈夫只吃苹果派的酥皮，而妻子只爱吃温热的馅料。于是两人总是开心地把派分着吃。",
-        "有一年冬天，丈夫病重卧床。妻子坐在他身旁，听着他对她说些心里话。丈夫握住妻子的手说，有一个谎言他一直瞒着她。妻子静静地听着。随后丈夫微笑着说，其实他从来都不喜欢吃派的酥皮。妻子起初一言未发，接着问他为什么总是吃酥皮。丈夫说，把她喜欢的东西留给她，能带给自己莫大的快乐。",
-        "听到这番话，妻子笑了。她告诉丈夫，他们真是天生一对。在一起的这么多年里，她也一直在通过挑选馅料来让他开心，而实际上，她自己更偏爱吃酥皮。"
       ],
       "handout": {
         "title": "阅读理解 C 篇专题讲义 · 温情故事类“人物行为梳理 + 弦外之音推断”",
@@ -2947,11 +3018,6 @@ window.JINAN_PAPERS.push({
               "w": "at the foot of",
               "pos": "phr.",
               "zh": "在……脚下"
-            },
-            {
-              "w": "be thankful for",
-              "pos": "phr.",
-              "zh": "对……心存感激"
             }
           ]
         },
@@ -2965,7 +3031,13 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "en": "But they were thankful for what they had.",
           "zh": "但他们对自己所拥有的一切心怀感恩。",
-          "words": []
+          "words": [
+            {
+              "w": "be thankful for",
+              "pos": "phr.",
+              "zh": "对……心存感激"
+            }
+          ]
         },
         {
           "para": 2,
@@ -3005,19 +3077,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "So they divided the pie happily.",
-          "zh": "于是两人总是开心地把派分着吃。",
+          "zh": "于是他们开心地把派分着吃。",
           "words": []
         },
         {
           "para": 3,
           "en": "One winter, the man fell seriously ill.",
-          "zh": "有一年冬天，丈夫病重卧床。",
+          "zh": "有一年冬天，丈夫病得很重。",
           "words": []
         },
         {
           "para": 3,
           "en": "The wife sat by his side as he said something to her.",
-          "zh": "妻子坐在他身旁，听着他对她说些心里话。",
+          "zh": "妻子坐在他身旁，他对她说了一些话。",
           "words": []
         },
         {
@@ -3035,13 +3107,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The woman listened to her husband.",
-          "zh": "妻子静静地听着。",
+          "zh": "妻子听着丈夫说话。",
           "words": []
         },
         {
           "para": 3,
           "en": "Then her husband smiled and said that he never liked the crust of pies.",
-          "zh": "随后丈夫微笑着说，其实他从来都不喜欢吃派的酥皮。",
+          "zh": "随后丈夫微笑着说，他从来都不喜欢吃派的酥皮。",
           "words": []
         },
         {
@@ -3102,17 +3174,10 @@ window.JINAN_PAPERS.push({
       "passageTitle": "D · Curiosity and How to Improve It",
       "passage": [
         "Curiosity (好奇心) is part of human nature. Children are famous for wanting answers to tons of questions. Books and TV shows often depend on curiosity. People keep reading or watching them because they want to find out what happens. Curiosity also provides many practical benefits (益处).",
-        "Many greatest discoveries in history were made by curious people. People wondered how processes worked or how certain tasks could be done more quickly. Thanks to their curiosity, people now know far more about the world and have useful technology to help them.",
+        "Many of the greatest discoveries in history were made by curious people. People wondered how processes worked or how certain tasks could be done more quickly. Thanks to their curiosity, people now know far more about the world and have useful technology to help them.",
         "Even if you don't plan to be an inventor or a researcher, curiosity can still help you in the classroom. If you develop the curiosity of learning, classes will become more fun. And you'll be good at it because you will enjoy the process of learning. Even if you're no longer a student, curiosity will make you an able worker.",
         "What will you do if you're not curious? Luckily, curiosity is a skill that can be improved. If you act like you're curious, you'll quickly start to feel curious. Often, the more you learn about a topic, the more interesting it becomes. As you learn about a topic, get information from as many sources (来源) as possible. Read all kinds of books, watch or listen to speeches and ask questions. Don't always get your information from the same source. Instead, learn to understand the facts that different people know and different opinions that they express.",
         "Don't <u>assume</u> you already know everything. Instead, search for other possible facts and opinions. Remember, everyone knows something that you don't know. Find out what it is, and ask about it. This lets you learn something and makes the other people happy by letting them show off their knowledge."
-      ],
-      "passageZh": [
-        "好奇心是人类天性的一部分。孩子们以对无数问题刨根问底而闻名。书籍和电视节目也常常依靠好奇心来吸引受众，人们之所以不断读下去或看下去，是因为想知道接下来会发生什么。好奇心还带来许多实际益处。",
-        "历史上许多最伟大的发现都是由充满好奇心的人做出的。人们想知道事物的运作过程，或者某些任务怎样才能完成得更快。正得益于他们的好奇心，人类如今对世界有了深入得多的了解，并拥有了实用的科技来帮助自己。",
-        "即便你不打算成为发明家或研究员，好奇心在课堂上依然能帮到你。如果你培养起对学习的好奇心，课堂会变得更加有趣。而且你会擅长学习，因为你会享受学习的过程。即使你不再是学生，好奇心也能让你成为一名得力的工作者。",
-        "如果你不够有好奇心该怎么办呢？幸运的是，好奇心是一种可以提升的技能。如果你表现得充满好奇，你很快就会真正感到好奇。通常，你对某个话题了解得越多，它就会变得越有趣。当你了解一个话题时，要尽可能从多个来源获取信息。阅读各类书籍、观看或聆听演讲并提出问题。不要总是从同一渠道获取信息，相反，要学会去理解不同人所掌握的事实以及他们所表达的不同观点。",
-        "不要自以为你已经无所不知。相反，要去探寻其他可能的事实与观点。请记住，每个人都知道一些你不知道的事情。找出它是什么，并虚心请教。这样做既能让你学到新知识，又能通过让别人展示自己的学识而令对方感到开心。"
       ],
       "handout": {
         "title": "阅读理解 D 篇专题讲义 · 议论说明文“总—分结构 + 语境猜词 + 主旨概括”",
@@ -3373,7 +3438,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Books and TV shows often depend on curiosity. People keep reading or watching them because they want to find out what happens.",
-          "zh": "书籍和电视节目也常常依靠好奇心来吸引受众，人们之所以不断读下去或看下去，是因为想知道接下来会发生什么。",
+          "zh": "书籍和电视节目常常依靠好奇心。人们不断地读下去或看下去，是因为他们想弄清楚会发生什么。",
           "words": []
         },
         {
@@ -3390,7 +3455,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Many greatest discoveries in history were made by curious people.",
+          "en": "Many of the greatest discoveries in history were made by curious people.",
           "zh": "历史上许多最伟大的发现都是由充满好奇心的人做出的。",
           "words": [
             {
@@ -3415,7 +3480,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Thanks to their curiosity, people now know far more about the world and have useful technology to help them.",
-          "zh": "正得益于他们的好奇心，人类如今对世界有了深入得多的了解，并拥有了实用的科技来帮助自己。",
+          "zh": "正得益于他们的好奇心，人们如今对世界的了解多得多，并有了有用的科技来帮助自己。",
           "words": []
         },
         {
@@ -3457,7 +3522,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "What will you do if you're not curious?",
-          "zh": "如果你不够有好奇心该怎么办呢？",
+          "zh": "如果你没有好奇心，你会怎么做？",
           "words": []
         },
         {
@@ -3535,7 +3600,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Find out what it is, and ask about it.",
-          "zh": "找出它是什么，并虚心请教。",
+          "zh": "找出它是什么，并去问一问。",
           "words": []
         },
         {
@@ -3563,12 +3628,6 @@ window.JINAN_PAPERS.push({
         "In China, if ___63___ girl is called \"Mei\", we know it means \"beautiful\". If a boy is called \"Wu\", we know it means \"like a soldier\". Just according to the names that people choose for the little boy or girl, we can guess the parents' wishes to their children ___64___ (easy). In the West, it is also common for the parents ___65___ (pick) their children's names for their meanings. ___66___ is a girl called \"Joy\"? Maybe just because her parents want her to be happy and to bring others happiness.",
         "But in western countries, sometimes boys and girls are given names for other reasons. For example, the sound is very important. Parents call a girl Jasmine, probably ___67___ they like the sound of it. Other times names ___68___ (choose) by parents because they have traditional meanings.",
         "Parents often choose a name as it also ___69___ (belong) to a famous person, such as a pop star, an actor, or a footballer. Since 1996 with that wonderful goal, many parents ___70___ (call) their sons \"David\" after the footballer David Beckham."
-      ],
-      "passageZh": [
-        "中国人的名字富含寓意，这是中华文化的一部分。外国人的名字则略有不同。让我们一起来看看这些名字背后的一些缘由。",
-        "在中国，如果一个女孩叫“美”，我们知道它的意思是“美丽”。如果一个男孩叫“武”，我们知道它的意思是“像战士一样”。仅仅根据人们给小男孩或小女孩挑选的名字，我们就能轻易猜出父母对孩子的期盼。在西方，父母根据寓意为孩子取名同样很常见。为什么一个女孩会叫“Joy（喜悦）”？或许正是因为她的父母希望她幸福快乐，也能把快乐带给他人。",
-        "不过在西方国家，有时给男孩女孩取名还有其他原因。例如，读音非常重要。父母给女孩取名 Jasmine，很可能是因为他们喜欢这个名字的读音。另一些时候，名字被父母选中是因为它们承载着传统含义。",
-        "父母常常也会因为某个名字属于名人——比如流行歌星、演员或足球运动员——而选用它。自从1996年那记精彩进球之后，许多父母都以足球运动员大卫·贝克汉姆的名字给儿子取名为“大卫”。"
       ],
       "handout": {
         "title": "阅读填空专题讲义 · 中西方取名文化“词性转换 + 虚词三空 + 时态语态”",
@@ -3607,7 +3666,7 @@ window.JINAN_PAPERS.push({
               "difference n. 差异 → different adj. 不同的"
             ]
           },
-          "stemZh": "外国人的名字略有不同。"
+          "stemZh": "外国人的名字有点儿______ (difference)。"
         },
         {
           "id": "62",
@@ -3629,7 +3688,7 @@ window.JINAN_PAPERS.push({
               "reason n. 原因；理由"
             ]
           },
-          "stemZh": "让我们一起来看看这些名字背后的一些原因。"
+          "stemZh": "让我们来看看这些名字背后的一些______ (reason)。"
         },
         {
           "id": "63",
@@ -3651,7 +3710,7 @@ window.JINAN_PAPERS.push({
               "be called 被称作；名叫"
             ]
           },
-          "stemZh": "在中国，如果一个女孩叫“美”，我们知道它的意思是“美丽”。"
+          "stemZh": "在中国，如果______女孩叫“美”，我们知道它的意思是“美丽”。"
         },
         {
           "id": "64",
@@ -3673,7 +3732,7 @@ window.JINAN_PAPERS.push({
               "easy adj. 容易的 → easily adv. 容易地"
             ]
           },
-          "stemZh": "仅仅根据人们给孩子起的名字，我们就能轻易猜出父母对孩子的期盼。"
+          "stemZh": "仅仅根据人们给小男孩或小女孩挑选的名字，我们就能______ (easy) 猜出父母对孩子的期盼。"
         },
         {
           "id": "65",
@@ -3695,7 +3754,7 @@ window.JINAN_PAPERS.push({
               "pick v. 挑选；选择"
             ]
           },
-          "stemZh": "在西方，父母根据寓意为孩子挑名字同样很常见。"
+          "stemZh": "在西方，父母为了名字的含义而______ (pick) 孩子的名字，这也很常见。"
         },
         {
           "id": "66",
@@ -3717,7 +3776,7 @@ window.JINAN_PAPERS.push({
               "joy n. 喜悦；快乐"
             ]
           },
-          "stemZh": "为什么一个女孩叫“Joy”？"
+          "stemZh": "______一个女孩会叫“Joy（喜悦）”？"
         },
         {
           "id": "67",
@@ -3739,7 +3798,7 @@ window.JINAN_PAPERS.push({
               "probably adv. 可能；大概"
             ]
           },
-          "stemZh": "父母给女孩取名 Jasmine，很可能是因为他们喜欢它的读音。"
+          "stemZh": "父母给女孩取名 Jasmine，很可能______他们喜欢这个名字的读音。"
         },
         {
           "id": "68",
@@ -3762,7 +3821,7 @@ window.JINAN_PAPERS.push({
               "choose v. 选择"
             ]
           },
-          "stemZh": "另一些时候，名字被父母选中是因为它们具有传统含义。"
+          "stemZh": "另一些时候，名字由父母______ (choose)，因为它们有传统的含义。"
         },
         {
           "id": "69",
@@ -3784,7 +3843,7 @@ window.JINAN_PAPERS.push({
               "belong to 属于"
             ]
           },
-          "stemZh": "父母常常选择一个名字，因为它也属于某位名人，比如流行歌星、演员或足球运动员。"
+          "stemZh": "父母常常选择一个名字，因为它也______ (belong) 某位名人，比如流行歌星、演员或足球运动员。"
         },
         {
           "id": "70",
@@ -3807,7 +3866,7 @@ window.JINAN_PAPERS.push({
               "goal n. 进球得分；目标"
             ]
           },
-          "stemZh": "自从1996年那记精彩进球之后，许多父母都以足球运动员大卫·贝克汉姆的名字给儿子取名为“大卫”。"
+          "stemZh": "自从1996年那记精彩进球以来，许多父母都______ (call) 儿子“大卫”，用的是足球运动员大卫·贝克汉姆的名字。"
         }
       ],
       "translation": [
@@ -3826,13 +3885,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Foreign people's names are a little [[61|different]].",
-          "zh": "外国人的名字则略有不同。",
+          "zh": "外国人的名字有点儿不同。",
           "words": []
         },
         {
           "para": 1,
           "en": "Let's look at some of the [[62|reasons]] behind the names.",
-          "zh": "让我们一起来看看这些名字背后的一些缘由。",
+          "zh": "让我们来看看这些名字背后的一些原因。",
           "words": [
             {
               "w": "reason",
@@ -3873,7 +3932,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In the West, it is also common for the parents [[65|to pick]] their children's names for their meanings.",
-          "zh": "在西方，父母根据寓意为孩子取名同样很常见。",
+          "zh": "在西方，父母为了名字的含义而挑选孩子的名字，这也很常见。",
           "words": [
             {
               "w": "pick",
@@ -3891,7 +3950,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Maybe just because her parents want her to be happy and to bring others happiness.",
-          "zh": "或许正是因为她的父母希望她幸福快乐，也能把快乐带给他人。",
+          "zh": "或许只是因为她的父母希望她快乐，并把快乐带给别人。",
           "words": []
         },
         {
@@ -3921,7 +3980,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Other times names [[68|are chosen]] by parents because they have traditional meanings.",
-          "zh": "另一些时候，名字被父母选中是因为它们承载着传统含义。",
+          "zh": "另一些时候，名字由父母选定，因为它们有传统的含义。",
           "words": [
             {
               "w": "traditional",
@@ -3933,7 +3992,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Parents often choose a name as it also [[69|belongs]] to a famous person, such as a pop star, an actor, or a footballer.",
-          "zh": "父母常常也会因为某个名字属于名人——比如流行歌星、演员或足球运动员——而选用它。",
+          "zh": "父母常常选择一个名字，因为它也属于某位名人，比如流行歌星、演员或足球运动员。",
           "words": [
             {
               "w": "belong to",
@@ -3945,7 +4004,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Since 1996 with that wonderful goal, many parents [[70|have called]] their sons \"David\" after the footballer David Beckham.",
-          "zh": "自从1996年那记精彩进球之后，许多父母都以足球运动员大卫·贝克汉姆的名字给儿子取名为“大卫”。",
+          "zh": "自从1996年那记精彩进球以来，许多父母都叫儿子“大卫”，用的是足球运动员大卫·贝克汉姆的名字。",
           "words": [
             {
               "w": "call ... after ...",
@@ -3970,14 +4029,6 @@ window.JINAN_PAPERS.push({
         "___74___ Many teenagers, and even adults, have lost themselves in them and taken them as their big part of life. This has affected (影响) the way kids communicate with their parents. They hardly have time to talk with their parents. Also, spending too much time on the videos takes time away from studying, working and other important things.",
         "In my opinion, short videos can help teenagers have closer relationships with the rest of the world. ___75___ All in all, we still have a long way to go for improving the situation."
       ],
-      "passageZh": [
-        "周二，中国一家短视频平台首次公布了其用户数量，11月活跃用户超过1.5亿。",
-        "抖音、哔哩哔哩等众多媒体平台上的网络短视频，已成为传播不同思想与信息的新方式。有些短视频大约五分钟长（原卷写作 log），另一些甚至更短。人们不仅喜欢刷短视频，也对拍摄短视频很感兴趣，因为这并不需要太多专业技能。",
-        "短视频有一些优点。一方面，它们能帮助人们轻松快速地学习新事物。由于视频短小有趣，人们更容易集中注意力。另一方面，短视频内容丰富多样，各年龄段的人都能从中获得乐趣。人们可以借此开阔眼界，了解并学习许多新鲜事物。",
-        "短视频甚至还能帮助人们赚钱。例如，乡村小镇或山区的人们可以借助短视频在网上销售土特产，让更多人了解它们。短视频在这方面能够发挥巨大作用。",
-        "然而，这些短视频也存在一些缺点。许多青少年甚至成年人都沉迷其中，把刷短视频当成了生活的重要组成部分。这影响了孩子与父母的沟通方式，他们几乎没有时间和父母聊天。此外，在视频上花太多时间还会挤占学习、工作和其他重要事务的时间。",
-        "在我看来，短视频可以帮助青少年与外部世界建立更紧密的联系。但我们同样需要对从互联网上获取的信息保持谨慎。总而言之，要改善这一现状，我们还有很长的路要走。"
-      ],
       "sharedOptions": [
         {
           "key": "A",
@@ -4001,8 +4052,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "key": "E",
-          "text": "Some are about five minutes log (记录), and others are even shorter.",
-          "zh": "有些大约五分钟（记录/时长），另一些则更短。"
+          "text": "Some are about five minutes long, and others are even shorter.",
+          "zh": "有些大约五分钟长，另一些甚至更短。"
         },
         {
           "key": "F",
@@ -4310,8 +4361,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "[[71|Some are about five minutes log (记录), and others are even shorter.]]",
-          "zh": "有些短视频大约五分钟长（原卷写作 log），另一些甚至更短。",
+          "en": "[[71|Some are about five minutes long, and others are even shorter.]]",
+          "zh": "有些短视频大约五分钟长，另一些甚至更短。",
           "words": []
         },
         {
@@ -4347,13 +4398,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "People can pay more attention to these videos because they are short and interesting.",
-          "zh": "由于视频短小有趣，人们更容易集中注意力。",
+          "zh": "人们能对这些视频更加专注，因为它们又短又有趣。",
           "words": []
         },
         {
           "para": 3,
           "en": "For another thing, the short videos are different, so people of all ages can have fun watching them.",
-          "zh": "另一方面，短视频内容丰富多样，各年龄段的人都能从中获得乐趣。",
+          "zh": "另一方面，这些短视频各不相同，所以各个年龄段的人都能看得很开心。",
           "words": []
         },
         {
@@ -4377,7 +4428,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "For example, people in a country town or mountain area can sell their goods online by using short videos to let more people know them.",
-          "zh": "例如，乡村小镇或山区的人们可以借助短视频在网上销售土特产，让更多人了解它们。",
+          "zh": "例如，乡村小镇或山区的人们可以在网上卖他们的商品，用短视频让更多人了解这些商品。",
           "words": [
             {
               "w": "goods",
@@ -4389,7 +4440,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Short videos can make a big difference in this way.",
-          "zh": "短视频在这方面能够发挥巨大作用。",
+          "zh": "通过这种方式，短视频能发挥很大的作用。",
           "words": [
             {
               "w": "make a big difference",
@@ -4456,6 +4507,12 @@ window.JINAN_PAPERS.push({
           "para": 6,
           "en": "[[75|But we also need to be careful about the information we get from the Internet.]]",
           "zh": "但我们同样需要对从互联网上获取的信息保持谨慎。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "All in all, we still have a long way to go for improving the situation.",
+          "zh": "总而言之，要改善这一现状，我们还有很长的路要走。",
           "words": [
             {
               "w": "all in all",
@@ -4463,12 +4520,6 @@ window.JINAN_PAPERS.push({
               "zh": "总而言之"
             }
           ]
-        },
-        {
-          "para": 6,
-          "en": "All in all, we still have a long way to go for improving the situation.",
-          "zh": "总而言之，要改善这一现状，我们还有很长的路要走。",
-          "words": []
         }
       ]
     },

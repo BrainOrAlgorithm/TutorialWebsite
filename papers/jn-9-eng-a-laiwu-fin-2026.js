@@ -669,7 +669,7 @@ window.JINAN_PAPERS.push({
             "A": "它们在五个城市举办。",
             "B": "它们全都聚焦于现代运动。",
             "C": "它们全都是为成年人举办的。",
-            "D": "它们全都在2025年发生于中国。"
+            "D": "它们全都于2025年在中国举行。"
           }
         },
         {
@@ -1136,7 +1136,7 @@ window.JINAN_PAPERS.push({
             "A": "一场冒险。",
             "B": "学习礼仪。",
             "C": "逛餐馆。",
-            "D": "吃中国食物。"
+            "D": "吃中国菜。"
           }
         },
         {
@@ -1939,7 +1939,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "But when they are deeply asleep, they simply begin to fall, spinning (快速旋转) in a circle \"like a falling leaf\".",
-          "zh": "但当它们熟睡后，就会直接开始下坠，像“一片落叶一样”转着圈快速旋转。",
+          "zh": "但当它们熟睡后，就会直接开始下坠，“像一片落叶一样”转着圈快速旋转。",
           "words": [
             {
               "w": "asleep",
@@ -2026,7 +2026,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "The scientists hope that their work will help to protect the places where elephant seals sleep when they're on land.",
-          "zh": "科学家们希望他们的研究能帮助保护象海豹在陆地上睡觉的栖息地。",
+          "zh": "科学家们希望他们的研究能帮助保护象海豹在陆地上睡觉的地方。",
           "words": [
             {
               "w": "protect",
@@ -2103,7 +2103,7 @@ window.JINAN_PAPERS.push({
               "choice n. 选择"
             ]
           },
-          "stemZh": "Google Cardboard是什么？",
+          "stemZh": "谷歌纸盒（Google Cardboard）是什么？",
           "optionsZh": {
             "A": "一部智能手机。",
             "B": "一种头戴设备。",
@@ -2328,7 +2328,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The cheapest choice, Google Cardboard, can cost less than $15.",
-          "zh": "最便宜的选择是谷歌纸盒眼镜，价格不到15美元。",
+          "zh": "最便宜的选择是谷歌纸盒（Google Cardboard），价格不到15美元。",
           "words": [
             {
               "w": "cost",
@@ -2380,7 +2380,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "A coat makes it feel like you are moving up and down.",
-          "zh": "一件特制外套能让你感觉自己在上下移动。",
+          "zh": "一件外套能让你感觉自己在上下移动。",
           "words": []
         },
         {
@@ -2463,7 +2463,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "You might feel pain, heat and cold.",
-          "zh": "你甚至可能会感受到疼痛、炎热和寒冷。",
+          "zh": "你可能会感受到疼痛、炎热和寒冷。",
           "words": [
             {
               "w": "pain",
@@ -2475,7 +2475,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "A bodysuit with VR and haptic feedback lets a person feel things all over the body.",
-          "zh": "配有VR和触觉反馈的全身传感服能让人全身都感受到触觉刺激。",
+          "zh": "配有VR和触觉反馈的全身传感服能让人全身都感觉到东西。",
           "words": [
             {
               "w": "all over",
@@ -2487,7 +2487,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The army uses these suits for training now.",
-          "zh": "军队目前使用这些装备来进行训练。",
+          "zh": "军队目前使用这种全身传感服来进行训练。",
           "words": [
             {
               "w": "army",
@@ -2973,7 +2973,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "And there's no need to worry that food will be less tasty in the future.",
-          "zh": "而且没必要担心食物以后会变淡不好吃。",
+          "zh": "而且没必要担心食物以后会没那么好吃。",
           "words": [
             {
               "w": "tasty",
@@ -2985,7 +2985,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "A study in the US found that it's easy for people to cut down their salt intake.",
-          "zh": "美国的一项研究发现，人们减少盐摄入量其实很容易。",
+          "zh": "美国的一项研究发现，人们减少盐摄入量很容易。",
           "words": [
             {
               "w": "cut down",
@@ -2997,7 +2997,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Although you may think your food is not salty enough at first, your taste buds (味蕾) will slowly get used to it and you will feel that your food tastes the same as it did before.",
-          "zh": "虽然一开始你可能会觉得食物不够咸，但你的味蕾会慢慢适应，你会觉得食物尝起来和以前一样美味。",
+          "zh": "虽然一开始你可能会觉得食物不够咸，但你的味蕾会慢慢适应，你会觉得食物尝起来和以前一样。",
           "words": [
             {
               "w": "salty",
@@ -3283,7 +3283,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Julie: We're planting sunflowers and some vegetables.",
-          "zh": "朱莉：我们正在种向日葵和一些蔬菜。",
+          "zh": "朱莉：我们要种向日葵和一些蔬菜。",
           "words": [
             {
               "w": "sunflower",
@@ -4107,7 +4107,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "You may also develop [[55|closer]] relationships with your classmates and teachers.",
-          "zh": "你还可以与同学和老师发展出更亲密的关系。",
+          "zh": "你还可能与同学和老师发展出更亲密的关系。",
           "words": [
             {
               "w": "develop",
@@ -4224,7 +4224,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"It's okay to feel both excited and worried.",
-          "zh": "“同时感到兴奋和担心是很正常的。”",
+          "zh": "“同时感到兴奋和担心是没关系的。”",
           "words": []
         },
         {
@@ -4242,7 +4242,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Ask for help, [[61|and]] adults are always there to support you.\"",
-          "zh": "“主动求助，大人们总会随时支持你。”",
+          "zh": "“去寻求帮助吧，大人们总会随时支持你。”",
           "words": [
             {
               "w": "support",
@@ -4312,7 +4312,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Going on a school trip is not only about having fun with others, but also about learning, [[65|growing]], and making friends.",
-          "zh": "参加学校旅行不仅是为了和大家玩得开心，更是为了学习、成长和交朋友。",
+          "zh": "参加学校旅行不仅是为了和大家玩得开心，也是为了学习、成长和交朋友。",
           "words": [
             {
               "w": "not only ... but also ...",
@@ -4384,7 +4384,7 @@ window.JINAN_PAPERS.push({
               "board game 棋盘游戏"
             ]
           },
-          "stemZh": "中国象棋，又称“象棋”，______ (be) 一种传承数个世纪的传统棋盘游戏。"
+          "stemZh": "中国象棋，又称“象棋”，______ (be) 一种数百年来一直受人喜爱的传统棋盘游戏。"
         },
         {
           "id": "67",
@@ -4487,7 +4487,7 @@ window.JINAN_PAPERS.push({
               "lose the game 输掉比赛"
             ]
           },
-          "stemZh": "“帅”或“将”是双方最重要的棋子，______“帅”或“将”被吃掉的一方输掉比赛。"
+          "stemZh": "“帅”或“将”是双方最重要的棋子，______“帅”或“将”被吃掉的一方会输掉比赛。"
         },
         {
           "id": "72",
@@ -4508,7 +4508,7 @@ window.JINAN_PAPERS.push({
               "excellent adj. 优秀的；杰出的"
             ]
           },
-          "stemZh": "纵观历史，一直有一些非常优秀的______ (player) 能下好象棋。"
+          "stemZh": "纵观历史，一直都有一些象棋下得很好的优秀______ (player)。"
         },
         {
           "id": "73",
@@ -4528,7 +4528,7 @@ window.JINAN_PAPERS.push({
               "master n. 大师；能手"
             ]
           },
-          "stemZh": "当代中国象棋特级大师胡荣华就是______ (they) 中的一员。"
+          "stemZh": "现代中国一位了不起的大师胡荣华就是______ (they) 中的一员。"
         },
         {
           "id": "74",
@@ -4577,7 +4577,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Chinese chess, also known as xiangqi, [[66|is]] a traditional board game that has been enjoyed for centuries.",
-          "zh": "中国象棋，又称“象棋”，是一种传承了数个世纪的传统棋盘游戏。",
+          "zh": "中国象棋，又称“象棋”，是一种数百年来一直受人喜爱的传统棋盘游戏。",
           "words": [
             {
               "w": "be known as",
@@ -4711,7 +4711,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Hu Ronghua, a great master in modern China, is one of [[73|them]].",
-          "zh": "当代中国特级大师胡荣华就是他们中的一员。",
+          "zh": "现代中国一位了不起的大师胡荣华就是他们中的一员。",
           "words": [
             {
               "w": "master",
@@ -4723,7 +4723,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He was born in Shanghai in 1945, and he [[74|won]] the 14th national Championship in 2000.",
-          "zh": "他1945年出生于上海，并于2000年赢得了第14次全国象棋冠军。",
+          "zh": "他1945年出生于上海，并于2000年第14次赢得全国象棋冠军。",
           "words": [
             {
               "w": "championship",
@@ -5316,7 +5316,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "After a long day of study, running or playing basketball helps me clear my mind and reduce stress.",
-          "zh": "经过一整天的学习之后，跑步或打篮球帮助我清空思绪、减轻压力。",
+          "zh": "经过漫长的一天的学习之后，跑步或打篮球帮助我清空思绪、减轻压力。",
           "words": [
             {
               "w": "clear one's mind",
@@ -5552,7 +5552,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "After a long day of study, running or playing basketball helps me clear my mind and reduce stress.",
-            "zh": "经过一整天的学习之后，跑步或打篮球帮助我清空思绪、减轻压力。",
+            "zh": "经过漫长的一天的学习之后，跑步或打篮球帮助我清空思绪、减轻压力。",
             "pattern": "After a long day of study, doing A or doing B helps me ...",
             "note": "动名词短语用 or 连接作主语，谓语动词用第三人称单数 helps。"
           }

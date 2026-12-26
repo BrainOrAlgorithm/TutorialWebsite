@@ -245,7 +245,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Four Amazing Museums for Summer Vacation",
-          "zh": "暑期四大精彩博物馆游览指南",
+          "zh": "暑假可以去的四座精彩博物馆",
           "words": [
             {
               "w": "museum",
@@ -334,7 +334,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "If you are brave enough, try to swim underwater to see the sea life clearly.",
-          "zh": "如果你足够勇敢，可以试着潜入水下清楚地观赏海洋生物。",
+          "zh": "如果你足够勇敢，可以试着在水下游泳，清楚地观赏海洋生物。",
           "words": [
             {
               "w": "sea life",
@@ -376,7 +376,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It has very old cameras and you can learn a lot about the history of them.",
-          "zh": "馆内珍藏着非常古老的相机，你可以深入了解它们的历史。",
+          "zh": "馆内有非常古老的相机，你可以了解到很多关于它们的历史。",
           "words": []
         },
         {
@@ -470,7 +470,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "You may learn something about the space and increase your science knowledge.",
-          "zh": "你可以学习一些太空知识，增长科学见识。",
+          "zh": "你可以学习一些太空知识，增长科学知识。",
           "words": [
             {
               "w": "increase",
@@ -549,7 +549,7 @@ window.JINAN_PAPERS.push({
           },
           "answer": "B",
           "score": 2,
-          "knowledgePoint": "段落大意概括 · 提炼首段人物履历核心（famous climber / 7,800 miles / Adventure of the Year）",
+          "knowledgePoint": "段落大意概括 · 提炼首段人物履历核心（famous climber / 7,800 miles / Adventurer of the Year）",
           "analysis": "第 1 段依次介绍了杰里作为世界知名登山家所取得的辉煌成绩：攀登过世界多座高峰、2015 年起耗时两年完成 7800 英里南美探险、2018 年荣获知名地理杂志“年度探险人物”称号，且第 2 段首句直接呼应“Although Jerry had achieved great success”。由此可见第 1 段主要介绍杰里的成就，对应 B 项。官方答案：B。",
           "handout": {
             "core": "攀登多座高峰 + 7800 英里南美探险 + 获杂志年度荣誉 + 第 2 段首句 achieved great success → 杰里的成就（选 B）。",
@@ -603,7 +603,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "28",
-          "stem": "Why did Jerry set a team of top adventures?",
+          "stem": "Why did Jerry set up a team of top adventurers?",
           "stemZh": "杰里为什么要组建一支顶尖探险团队？",
           "options": [
             {
@@ -632,7 +632,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "细节理解 · 精准定位动作目的（collect samples for scientists）",
-          "analysis": "定位第 3 段原句：“Jerry thought himself could do something to help. He then came up with an idea. He set up a team of top adventures to collect samples for scientists.”（他组建了一支顶尖探险团队来为科学家采集样本）。可见他的目的是帮助科学家（To help scientists），研究植物是科学家拿到样本后做的事（排除 C）。官方答案：B。",
+          "analysis": "定位第 3 段原句：“Jerry thought he himself could do something to help. He then came up with an idea. He set up a team of top adventurers to collect samples for scientists.”（他组建了一支顶尖探险团队来为科学家采集样本）。可见他的目的是帮助科学家（To help scientists），研究植物是科学家拿到样本后做的事（排除 C）。官方答案：B。",
           "handout": {
             "core": "定位第 3 段“set up a team ... to collect samples for scientists”→ 选 B（To help scientists）。",
             "trap": "区分分工：探险队负责 collect samples（采集样本），科学家负责 study plants（研究植物），不要误选 C。",
@@ -667,7 +667,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "他们的爱好",
             "B": "他们的友谊",
-            "C": "他们对生活的理解",
+            "C": "他们对人生的理解",
             "D": "他们的生活条件"
           },
           "answer": "C",
@@ -690,7 +690,7 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "Dangerous Mountains Climbing."
+              "text": "Dangerous Mountain Climbing."
             },
             {
               "key": "B",
@@ -709,7 +709,7 @@ window.JINAN_PAPERS.push({
             "A": "危险的登山运动。",
             "B": "重要的科学发现。",
             "C": "在高山上发现的植物。",
-            "D": "升华为更伟大事业的探险。"
+            "D": "变成了更伟大的事情的探险。"
           },
           "answer": "D",
           "score": 2,
@@ -771,7 +771,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "He was even named Adventure of the Year by a famous geography magazine in 2018.",
+          "en": "He was even named Adventurer of the Year by a famous geography magazine in 2018.",
           "zh": "2018 年，他甚至被一家著名的地理杂志评为“年度探险人物”。",
           "words": [
             {
@@ -842,7 +842,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But scientists can't get there themselves as such places are hard to reach—only the bravest adventurers can make it.",
-          "zh": "但科学家们自己无法到达那些地方，因为那里人迹罕至——只有最勇敢的探险家才能抵达。",
+          "zh": "但科学家们自己无法到达那些地方，因为那样的地方很难到达——只有最勇敢的探险家才能抵达。",
           "words": [
             {
               "w": "make it",
@@ -853,7 +853,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Jerry thought himself could do something to help.",
+          "en": "Jerry thought he himself could do something to help.",
           "zh": "杰里觉得自己可以帮上忙。",
           "words": []
         },
@@ -871,7 +871,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "He set up a team of top adventures to collect samples for scientists.",
+          "en": "He set up a team of top adventurers to collect samples for scientists.",
           "zh": "他组建了一支由顶尖探险者组成的团队，为科学家们采集样本。",
           "words": [
             {
@@ -895,7 +895,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Recently Jerry and his adventurer friends have discovered a special plant life of Mountain Qomolangma.",
-          "zh": "最近，杰里和他的探险家朋友们在珠穆朗玛峰发现了一种特殊的植物生命。",
+          "zh": "最近，杰里和他的探险家朋友们在珠穆朗玛峰发现了一种特殊的植物。",
           "words": [
             {
               "w": "discover",
@@ -906,7 +906,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The samples they brought back have helped scientists how plants live in extreme (极端的) conditions.",
+          "en": "The samples they brought back have helped scientists learn how plants live in extreme (极端的) conditions.",
           "zh": "他们带回的样本帮助科学家了解了植物如何在极端环境下生存。",
           "words": [
             {
@@ -959,10 +959,10 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "Jerry is a world famous mountain climber. He has climbed many high mountains in the world. Starting in 2015, he and his friends spent two years on an adventure (探险) in South America, covering 7,800 miles. He was even named Adventure of the Year by a famous geography magazine in 2018.",
+        "Jerry is a world famous mountain climber. He has climbed many high mountains in the world. Starting in 2015, he and his friends spent two years on an adventure (探险) in South America, covering 7,800 miles. He was even named Adventurer of the Year by a famous geography magazine in 2018.",
         "Although Jerry had achieved great success, he didn't feel <u>fulfilled</u>. He asked himself, \"Is it enough to climb the highest mountains? Am I doing something helpful? How can I turn my adventures into something that can help the world?\"",
-        "Jerry learned that scientists need plants, rocks and water samples (样本) from the places far away to do research. But scientists can't get there themselves as such places are hard to reach—only the bravest adventurers can make it. Jerry thought himself could do something to help. He then came up with an idea. He set up a team of top adventures to collect samples for scientists. By studying the samples, scientists could know more about the earth and find ways to protect it.",
-        "Recently Jerry and his adventurer friends have discovered a special plant life of Mountain Qomolangma. The samples they brought back have helped scientists how plants live in extreme (极端的) conditions.",
+        "Jerry learned that scientists need plants, rocks and water samples (样本) from the places far away to do research. But scientists can't get there themselves as such places are hard to reach—only the bravest adventurers can make it. Jerry thought he himself could do something to help. He then came up with an idea. He set up a team of top adventurers to collect samples for scientists. By studying the samples, scientists could know more about the earth and find ways to protect it.",
+        "Recently Jerry and his adventurer friends have discovered a special plant life of Mountain Qomolangma. The samples they brought back have helped scientists learn how plants live in extreme (极端的) conditions.",
         "For Jerry, this kind of adventure is most satisfying. \"Such adventures had made us see life in a different way. Now, being the best climber isn't important for me, what matters is doing something helpful while climbing the mountains. There is still much more we can do.\" Jerry said to a newspaper."
       ]
     },
@@ -1038,7 +1038,7 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "它们会唱真正的歌剧。",
+            "A": "它们会唱歌剧。",
             "B": "它们会重复有趣的声音。",
             "C": "它们能够通过清晰的声音模式进行交流。",
             "D": "它们能够与歌剧演唱家交换信息。"
@@ -1197,7 +1197,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The top-selling album (唱片), Songs of the Humpback Whale, was made public in 1970.",
-          "zh": "畅销唱片《座头鲸之歌》于 1970 年公开发行。",
+          "zh": "最畅销的唱片《座头鲸之歌》于 1970 年公开发行。",
           "words": [
             {
               "w": "top-selling",
@@ -1342,7 +1342,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The time when the album came out, whales were often caught, killed and traded for money.",
+          "en": "At the time when the album came out, whales were often caught, killed and traded for money.",
           "zh": "在这张唱片问世之际，鲸鱼常常遭到捕捞、猎杀并被当作商品买卖。",
           "words": [
             {
@@ -1384,7 +1384,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The album led people to take action to save whales.",
-          "zh": "这张唱片促使人们采取行动保护鲸鱼。",
+          "zh": "这张唱片促使人们采取行动拯救鲸鱼。",
           "words": [
             {
               "w": "lead sb. to do sth.",
@@ -1396,13 +1396,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Musicians began using whale songs in their music, and whales were included in movies and television shows.",
-          "zh": "音乐人开始在作品中融入鲸歌，鲸鱼也出现在电影和电视节目中。",
+          "zh": "音乐人开始在自己的音乐中使用鲸鱼的歌声，电影和电视节目里也出现了鲸鱼。",
           "words": []
         },
         {
           "para": 5,
           "en": "In 1982, a ban to stop deep-sea whaling was made.",
-          "zh": "1982 年，一项禁止深海捕鲸的禁令正式出台。",
+          "zh": "1982 年，人们制定了一项禁止深海捕鲸的禁令。",
           "words": [
             {
               "w": "ban",
@@ -1431,13 +1431,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "It might seem impossible that just one album could help save the lives of so many whales.",
-          "zh": "仅仅一张唱片就能拯救这么多鲸鱼的生命，这听起来似乎不可思议。",
+          "zh": "仅仅一张唱片就能帮助拯救这么多鲸鱼的生命，这也许看起来不可能。",
           "words": []
         },
         {
           "para": 6,
           "en": "But this album told people secrets about whales that had long been hidden under the sea.",
-          "zh": "但正是这张唱片向世人揭示了长久以来隐藏在深海之下的鲸鱼秘密。",
+          "zh": "但这张唱片告诉了人们一些关于鲸鱼的、长久以来一直藏在海底的秘密。",
           "words": [
             {
               "w": "hide",
@@ -1463,7 +1463,7 @@ window.JINAN_PAPERS.push({
         "The top-selling album (唱片), <i>Songs of the Humpback Whale</i>, was made public in 1970. This collection of nature recordings changed the way many people thought about whales, and it helped save thousands of whales' lives.",
         "The album might never have been made without a sound engineer named Frank Watlington. In the 1960s, Watlington was making underwater recordings when he noticed some strange, deep sounds. He realized they were coming from whales. Watlington played the recordings for a pair of scientists named Roger Payne and Katy Payne. When they listened, they fell in love with these beautiful voices at once.",
         "Katy Payne studied music as well as animals, and she was greatly surprised by how the whales communicated using sounds like an opera singer. She also noticed another interesting fact: the sounds had clear patterns. According to scientists, an animal sound with a repeating pattern is called a song. Some scientists even compared these singing animals to musicians.",
-        "The Paynes thought that other people should also hear the beauty of the whales' songs. So Roger made the recordings into an album. The time when the album came out, whales were often caught, killed and traded for money. Some kinds were even in danger of dying out. Most people had never thought that whales could communicate through songs. But after hearing the album, they began to think differently.",
+        "The Paynes thought that other people should also hear the beauty of the whales' songs. So Roger made the recordings into an album. At the time when the album came out, whales were often caught, killed and traded for money. Some kinds were even in danger of dying out. Most people had never thought that whales could communicate through songs. But after hearing the album, they began to think differently.",
         "The album led people to take action to save whales. Musicians began using whale songs in their music, and whales were included in movies and television shows. In 1982, a ban to stop deep-sea whaling was made. Before it, in the 1950s and 1960s, more than fifty thousand whales per year were killed. After it, the number went down below two thousand.",
         "It might seem impossible that just one album could help save the lives of so many whales. But this album told people secrets about whales that had long been hidden under the sea. It allowed whales to finally share their songs with the human world."
       ]
@@ -1623,9 +1623,9 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "研发过程。",
-            "B": "优势与益处。",
-            "C": "操作方法。",
-            "D": "基本简介。"
+            "B": "优点。",
+            "C": "方法。",
+            "D": "介绍。"
           },
           "answer": "B",
           "score": 2,
@@ -1698,8 +1698,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Recently, a research on how a new VR (虚拟现实) experience educated children about the fire disasters (灾害) was done.",
-          "zh": "最近，一项关于新型 VR（虚拟现实）体验如何向儿童普及火灾安全知识的研究完成了。",
+          "en": "Recently, research on how a new VR (虚拟现实) experience educated children about the fire disasters (灾害) was done.",
+          "zh": "最近，一项关于新型 VR（虚拟现实）体验如何教儿童了解火灾的研究完成了。",
           "words": [
             {
               "w": "disaster",
@@ -1735,7 +1735,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "In the situation, they are tasked to look after a friend's dog just before a fire event begins.",
-          "zh": "在这个情景中，他们接到任务，要在火灾即将发生前照看朋友的小狗。",
+          "zh": "在这个情景中，他们接到任务，要在火灾即将发生前照看朋友的狗。",
           "words": [
             {
               "w": "look after",
@@ -1747,7 +1747,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "They take part in a set of problem-solving activities to help save and protect themselves and the dog.",
-          "zh": "他们需要参与一系列解决问题的活动，以帮助拯救和保护自己及小狗。",
+          "zh": "他们需要参与一系列解决问题的活动，以帮助拯救和保护自己和狗。",
           "words": [
             {
               "w": "problem-solving",
@@ -1788,7 +1788,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Children thought it especially important and meaningful, because 91% of them didn't have knowledge of fires at the beginning, and 67% had said that they were too young to make safety decisions in a fire.",
-          "zh": "孩子们认为这项体验格外重要且有意义，因为起初 91% 的孩子没有火灾安全知识，还有 67% 的孩子曾表示自己年纪太小，无法在火灾中做出安全决策。",
+          "zh": "孩子们认为这项体验格外重要且有意义，因为起初 91% 的孩子没有关于火灾的知识，还有 67% 的孩子曾表示自己年纪太小，无法在火灾中做出安全决策。",
           "words": [
             {
               "w": "meaningful",
@@ -1822,7 +1822,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"As children born in modern times, they are interested in such technology and they can experience events in a real situation yet within the safe environment,\" said Delene Weber, one of the researchers.",
-          "zh": "其中一位研究人员德琳·韦伯说：“作为生于现代的孩子，他们对这类技术很感兴趣，并且能够在安全的环境里体验真实情景中的突发事件。”",
+          "zh": "其中一位研究人员德琳·韦伯说：“作为生于现代的孩子，他们对这类技术很感兴趣，并且能够在真实的情景中、却又在安全的环境里体验各种事件。”",
           "words": [
             {
               "w": "environment",
@@ -1846,7 +1846,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Meanwhile, because children have fewer life experiences, aren't as physically strong, and are less likely to have learned much about fire safety, they're often most at risk.",
-          "zh": "与此同时，由于孩子缺乏生活经验、体力较弱，而且不太可能学过很多消防安全知识，他们往往面临最大风险。",
+          "zh": "与此同时，由于孩子的生活经验较少、体力没有那么强，而且不太可能学过很多消防安全知识，他们往往面临最大风险。",
           "words": [
             {
               "w": "meanwhile",
@@ -1892,7 +1892,7 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "Recently, a research on how a new VR (虚拟现实) experience educated children about the fire disasters (灾害) was done. The new VR experience was developed by the University of South Australia, hoping to educate children to learn how to be safe in a fire. It presents a situation for children aged 10—12. In the situation, they are tasked to look after a friend's dog just before a fire event begins. They take part in a set of problem-solving activities to help save and protect themselves and the dog.",
+        "Recently, research on how a new VR (虚拟现实) experience educated children about the fire disasters (灾害) was done. The new VR experience was developed by the University of South Australia, hoping to educate children to learn how to be safe in a fire. It presents a situation for children aged 10—12. In the situation, they are tasked to look after a friend's dog just before a fire event begins. They take part in a set of problem-solving activities to help save and protect themselves and the dog.",
         "The findings showed that over 80% of the children could calmly tell the advantages and disadvantages of different choices. They also learned to make wise decisions to protect themselves from a fire. Children thought it especially important and meaningful, because 91% of them didn't have knowledge of fires at the beginning, and 67% had said that they were too young to make safety decisions in a fire.",
         "The researchers believed such VR experiences made it possible to <u>engage</u>, educate and empower the young. \"As children born in modern times, they are interested in such technology and they can experience events in a real situation yet within the safe environment,\" said Delene Weber, one of the researchers. \"Well-designed VR can provide children with surprisingly valuable learning tools.\" Meanwhile, because children have fewer life experiences, aren't as physically strong, and are less likely to have learned much about fire safety, they're often most at risk. However, the role that children play in the fire safety at their homes should not be underestimated (低估). \"Children don't need to be always waiting for help in disasters. With these VR experiences, we can make children understand the risks and realize they can help,\" said Weber."
       ]
@@ -2128,7 +2128,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In China, the dragon is an amazing animal.",
-          "zh": "在中国，龙是一种神奇而伟大的动物。",
+          "zh": "在中国，龙是一种神奇的动物。",
           "words": []
         },
         {
@@ -2401,7 +2401,7 @@ window.JINAN_PAPERS.push({
             "A": "祝你玩得开心！",
             "B": "当然！",
             "C": "让我们放手一搏吧！",
-            "D": "回头那里见！"
+            "D": "到时候那里见！"
           },
           "answer": "A",
           "score": 1,
@@ -3207,7 +3207,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "For Honesty, Yes",
-          "zh": "为了诚实，你可以留着它",
+          "zh": "为了诚实，可以",
           "words": [
             {
               "w": "honesty",
@@ -3243,7 +3243,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Also, Ms. Miller had promised to do a handstand if anyone got a perfect score.",
-          "zh": "而且，米勒老师曾许诺，只要有人考满分，她就表演倒立。",
+          "zh": "而且，米勒老师曾许诺，如果有人考满分，她就表演倒立。",
           "words": [
             {
               "w": "promise",
@@ -3295,7 +3295,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Then, as if she were an Olympic gymnast (体操运动员), Ms. Miller threw both her [[53|feet]] into the air.",
-          "zh": "接着，米勒老师仿佛一名奥运体操运动员，把双脚高高甩向空中倒立起来。",
+          "zh": "接着，米勒老师仿佛一名奥运体操运动员，把双脚甩向空中，倒立起来。",
           "words": [
             {
               "w": "as if",
@@ -3313,7 +3313,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "You did it!\" she announced while she was upside down.",
-          "zh": "你做到了！”她倒立着大声宣布。",
+          "zh": "你做到了！”她倒立着宣布。",
           "words": [
             {
               "w": "announce",
@@ -3330,7 +3330,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The whole class [[54|cheered]]!",
-          "zh": "全班顿时欢呼起来！",
+          "zh": "全班都欢呼起来！",
           "words": [
             {
               "w": "cheer",
@@ -3383,7 +3383,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Cathy was so happy that she lifted up her cat and said to him, \"Can you spell nicely, Jasper?",
-          "zh": "凯西高兴得抱起自己的小猫，对它说：“贾斯珀，你会拼 nicely 吗？",
+          "zh": "凯西高兴得抱起自己的猫，对它说：“贾斯珀，你会拼 nicely 吗？",
           "words": [
             {
               "w": "lift up",
@@ -3419,7 +3419,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "She thought to [[58|herself]] again and again, \"How could she tell the class she shouldn't have got the prize after all?",
-          "zh": "她一遍又一遍地暗自思忖：“她怎么能告诉全班同学，自己根本不该拿这个奖呢？”",
+          "zh": "她一遍又一遍地暗自思忖：“她怎么能告诉全班同学，自己其实不该得这个奖呢？”",
           "words": [
             {
               "w": "think to oneself",
@@ -3525,7 +3525,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 11,
           "en": "Cathy felt [[65|surprised]]. \"I get to keep this?",
-          "zh": "凯西感到非常惊讶：“我还能留着它？",
+          "zh": "凯西感到惊讶：“我还能留着它？",
           "words": [
             {
               "w": "surprised",
@@ -3543,7 +3543,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 12,
           "en": "\"For 'honestly', no.\" Ms. Miller smiled. \"But for honesty, yes.\"",
-          "zh": "“如果是为了单词 honestly，不行，”米勒老师微笑着说，“但为了诚实（honesty）的品质，完全可以。”",
+          "zh": "“如果是为了单词 honestly，不行，”米勒老师微笑着说，“但为了诚实（honesty），可以。”",
           "words": []
         }
       ],
@@ -3589,7 +3589,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "66",
           "stem": "As a young German, Wu Ming is ______ big fan of Chinese culture, such as the Shaolin kung fu.",
-          "stemZh": "作为一名年轻的德国人，无名是中华文化______忠实爱好者，比如少林功夫。",
+          "stemZh": "作为一名年轻的德国人，无名是______中华文化的忠实爱好者，比如少林功夫。",
           "answer": "a",
           "accept": [
             "a"
@@ -3608,7 +3608,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "67",
           "stem": "And he ______ (study) traditional Chinese medicine (TCM) for six years.",
-          "stemZh": "并且他已经______ (study) 中医六年了。",
+          "stemZh": "而且他已经______ (study) 中医（TCM）六年了。",
           "answer": "has studied",
           "accept": [
             "has studied"
@@ -3627,7 +3627,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "68",
           "stem": "He decided to study TCM because he thought some diseases (疾病) couldn't ______ (treat) completely with Western medicine.",
-          "stemZh": "他决定学习中医，因为他认为有些疾病无法单靠西医彻底______ (treat)。",
+          "stemZh": "他决定学习中医，因为他认为有些疾病无法用西医彻底______ (treat)。",
           "answer": "be treated",
           "accept": [
             "be treated"
@@ -3686,7 +3686,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "71",
           "stem": "To begin with, Wu would taste some Chinese herbal (草本的) medicine by ______ (he), just like Shen Nong who tasted most of the herbal medicine.",
-          "stemZh": "起初，无名会______ (he) 亲自品尝一些中草药，就像尝百草的神农一样。",
+          "stemZh": "起初，无名会______ (he) 品尝一些中草药，就像尝过大部分草药的神农一样。",
           "answer": "himself",
           "accept": [
             "himself"
@@ -3706,7 +3706,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "72",
           "stem": "He also learned the language well by practicing Chinese, especially the Henan dialect, with his teachers, schoolmates and even some ______ (patient).",
-          "stemZh": "他还通过与老师、同学甚至一些______ (patient) 练习汉语（尤其是河南方言）把中文学得很好。",
+          "stemZh": "他还通过与老师、同学甚至一些______ (patient) 练习汉语（尤其是河南方言），把中文学得很好。",
           "answer": "patients",
           "accept": [
             "patients"
@@ -3766,7 +3766,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "75",
           "stem": "He used to stay up late, but now he lives a much ______ (health) life, practicing good habits such as drinking tea and thinking in silence.",
-          "stemZh": "他过去常常熬夜，但现在他过着______ (health) 得多的生活，践行喝茶和静思等好习惯。",
+          "stemZh": "他过去常常熬夜，但现在过着______ (health) 得多的生活，践行着喝茶、静思等良好习惯。",
           "answer": "healthier",
           "accept": [
             "healthier"
@@ -3801,7 +3801,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "As a young German, Wu Ming is [[66|a]] big fan of Chinese culture, such as the Shaolin kung fu.",
-          "zh": "作为一名年轻的德国人，无名是中华文化的忠实爱好者，比如少林功夫。",
+          "zh": "作为一名年轻的德国人，无名是一名中华文化的忠实爱好者，比如少林功夫。",
           "words": [
             {
               "w": "German",
@@ -3813,7 +3813,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "And he [[67|has studied]] traditional Chinese medicine (TCM) for six years.",
-          "zh": "而且他学习中医（TCM）已经六年了。",
+          "zh": "而且他已经学习中医（TCM）六年了。",
           "words": [
             {
               "w": "medicine",
@@ -3825,7 +3825,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He decided to study TCM because he thought some diseases (疾病) couldn't [[68|be treated]] completely with Western medicine.",
-          "zh": "他决定学习中医，因为他认为有些疾病无法单靠西医彻底治愈。",
+          "zh": "他决定学习中医，因为他认为有些疾病无法用西医彻底治疗。",
           "words": [
             {
               "w": "disease",
@@ -3842,7 +3842,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In 2015, Wu came to Henan in the [[69|central]] part of China.",
-          "zh": "2015 年，无名来到了位于中国中部的河南。",
+          "zh": "2015 年，无名来到位于中国中部地区的河南。",
           "words": [
             {
               "w": "central",
@@ -3860,7 +3860,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "To begin with, Wu would taste some Chinese herbal (草本的) medicine by [[71|himself]], just like Shen Nong who tasted most of the herbal medicine.",
-          "zh": "起初，无名会像尝百草的神农一样，亲自品尝一些中草药。",
+          "zh": "起初，无名会亲自品尝一些中草药，就像尝过大部分草药的神农一样。",
           "words": [
             {
               "w": "to begin with",
@@ -3877,7 +3877,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He also learned the language well by practicing Chinese, especially the Henan dialect, with his teachers, schoolmates and even some [[72|patients]].",
-          "zh": "他还通过和老师、同学甚至一些病人练习汉语（特别是河南方言），把中文学得很出色。",
+          "zh": "他还通过与老师、同学甚至一些病人练习汉语（尤其是河南方言），把中文学得很好。",
           "words": [
             {
               "w": "dialect",
@@ -3894,7 +3894,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[73|Although]] sometimes he still has trouble telling the differences between Putonghua and the dialect, he can use both to communicate [[74|with]] others.",
-          "zh": "虽然有时他仍然很难分清普通话与方言的区别，但他能够运用这两种语言与他人交流。",
+          "zh": "虽然有时他仍然很难分清普通话和方言的区别，但他能用这两种语言与他人交流。",
           "words": [
             {
               "w": "tell the differences",
@@ -4419,7 +4419,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In my family, honesty has been passed down for generations, and one small event always stays in my heart.",
-          "zh": "在我家，诚实守信已经代代相传，有一件小事始终留在我的心底。",
+          "zh": "在我家，诚实已经代代相传，有一件小事始终留在我的心底。",
           "words": [
             {
               "w": "honesty",
@@ -4713,7 +4713,7 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "In my family, honesty has been passed down for generations, and one small event always stays in my heart.",
-            "zh": "在我家，诚实守信已经代代相传，有一件小事始终留在我的心底。",
+            "zh": "在我家，诚实已经代代相传，有一件小事始终留在我的心底。",
             "pattern": "In my family, ... has been passed down for generations",
             "note": "开篇直接点出家风核心词，顺势引出具体小事。"
           },

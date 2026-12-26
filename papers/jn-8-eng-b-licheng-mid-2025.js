@@ -386,7 +386,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "1. Turn the lid upside down and fill it with ice.",
-          "zh": "1. 把盖子倒扣过来，在里面装满冰块。",
+          "zh": "1. 把盖子翻过来，在里面装满冰块。",
           "words": [
             {
               "w": "upside down",
@@ -403,7 +403,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "2. Fill the jar about 1.5cm with very hot water.",
-          "zh": "2. 在玻璃罐里倒入约 1.5 厘米深的热水。",
+          "zh": "2. 在玻璃罐里倒入约 1.5 厘米深的很热的水。",
           "words": []
         },
         {
@@ -743,7 +743,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Tom lived with his grandfather, who is regarded as the wisest man in the village.",
-          "zh": "汤姆和他的爷爷住在一起，爷爷被公认为村里最明智的人。",
+          "zh": "汤姆和他的爷爷住在一起，爷爷被看作村里最明智的人。",
           "words": [
             {
               "w": "be regarded as",
@@ -878,7 +878,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Behind him were some hungry wolves, and he felt hopeless.",
-          "zh": "他身后有几只饥饿的狼，他感到绝望极了。",
+          "zh": "他身后有几只饥饿的狼，他感到绝望。",
           "words": [
             {
               "w": "wolf",
@@ -913,7 +913,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Seeing the puzzled look on Tom's face, grandfather said sincerely, \"When in difficulties, the more time it takes to hesitate, the higher price you'll have to pay.\"",
-          "zh": "看到汤姆脸上困惑的神情，爷爷语重心长地说：“身处困境时，你用来犹豫的时间越长，所要付出的代价就越高。”",
+          "zh": "看到汤姆脸上困惑的神情，爷爷真诚地说：“身处困境时，你用来犹豫的时间越长，所要付出的代价就越高。”",
           "words": [
             {
               "w": "puzzled",
@@ -1279,7 +1279,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They are believed to have to do with the power of emperors in the past.",
-          "zh": "人们相信它们在过去与帝王的权力息息相关。",
+          "zh": "人们相信它们与过去帝王的权力有关。",
           "words": [
             {
               "w": "have to do with",
@@ -1366,7 +1366,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "They fight with the rulers and can even beat them!",
-          "zh": "它们与统治者作对，甚至能打败他们！",
+          "zh": "它们与统治者打斗，甚至能打败他们！",
           "words": [
             {
               "w": "fight with",
@@ -1383,7 +1383,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "But as time passes, dragons lose their shine and heroes start killing them.",
-          "zh": "但随着时间流逝，西方龙失去了往日威风，英雄们开始斩杀它们。",
+          "zh": "但随着时间流逝，西方龙失去了光彩，英雄们开始斩杀它们。",
           "words": [
             {
               "w": "as time passes",
@@ -1401,7 +1401,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Since loongs represent (代表) power, they are seen as a symbol of the emperor and an important part of ceremonies and traditions.",
-          "zh": "由于中国龙代表力量，它们被视为帝王的象征，也是仪式与传统中不可或缺的一部分。",
+          "zh": "由于中国龙代表权力，它们被视为帝王的象征，也是仪式与传统中重要的一部分。",
           "words": [
             {
               "w": "represent",
@@ -1423,7 +1423,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Dragons, though, are bad news.",
-          "zh": "而西方龙则意味着厄运和坏消息。",
+          "zh": "不过，西方龙却是坏消息。",
           "words": []
         },
         {
@@ -1458,7 +1458,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Loongs are like a mix of animals, with heads like camels and necks like snakes.",
-          "zh": "中国龙像是多种动物的结合体，头似骆驼，颈如长蛇。",
+          "zh": "中国龙像是多种动物的结合体，头似骆驼，脖子像蛇。",
           "words": [
             {
               "w": "a mix of",
@@ -1487,7 +1487,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Dragons are more like snakes, living underground and causing problems.",
-          "zh": "西方龙则更像蛇，居住在地下并不断制造麻烦。",
+          "zh": "西方龙则更像蛇，居住在地下并制造麻烦。",
           "words": [
             {
               "w": "underground",
@@ -1499,7 +1499,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "They don't have wings either, but people add those to make them look more impressive.",
-          "zh": "它们原本也没有翅膀，但人们给它们添上了翅膀，让它们看起来更具威慑力。",
+          "zh": "它们原本也没有翅膀，但人们给它们添上了翅膀，让它们看起来更威风。",
           "words": [
             {
               "w": "impressive",
@@ -1613,7 +1613,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "understand better of"
+              "text": "understand better"
             },
             {
               "key": "C",
@@ -1627,9 +1627,9 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "词义猜测 · 依托因果前文推断短语含义",
-          "analysis": "定位第 3 段末三句：“When you walk backward, you need to **look more carefully at the things around you** to avoid (避免) accidents. By doing this, **your senses are sharpened (使敏捷)**. As a result, you **become more attuned to** your environment.”。因为你必须更仔细观察周围环境、感官变得更敏锐，所以结果就是你对周围环境感知更清晰、理解更透彻（understand better of）。A（更害怕）、C（更孤独）、D（更感兴趣）均与“感官更敏捷”的因果逻辑不符。官方答案：B。",
+          "analysis": "定位第 3 段末三句：“When you walk backward, you need to **look more carefully at the things around you** to avoid (避免) accidents. By doing this, **your senses are sharpened (使敏捷)**. As a result, you **become more attuned to** your environment.”。因为你必须更仔细观察周围环境、感官变得更敏锐，所以结果就是你对周围环境感知更清晰、理解更透彻（understand better）。A（更害怕）、C（更孤独）、D（更感兴趣）均与“感官更敏捷”的因果逻辑不符。官方答案：B。",
           "handout": {
-            "core": "look more carefully + senses are sharpened → 对环境感知理解更敏锐（understand better of，选 B）。",
+            "core": "look more carefully + senses are sharpened → 对环境感知理解更敏锐（understand better，选 B）。",
             "trap": "抓住因果连接词 As a result，顺着前两句正向感官变化推导词义。",
             "vocab": [
               "avoid v. 避免",
@@ -1640,7 +1640,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "第 3 段中短语“become more attuned to”的意思最接近于______。",
           "optionsZh": {
             "A": "变得更加害怕",
-            "B": "更好地理解与感知",
+            "B": "更好地了解",
             "C": "对……感到更孤独",
             "D": "对……变得更感兴趣"
           }
@@ -1660,7 +1660,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "Walking backward use less energy than walking forward."
+              "text": "Walking backward uses less energy than walking forward."
             },
             {
               "key": "D",
@@ -1757,7 +1757,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Is there a way to quickly remember things just before an exam?",
-          "zh": "有没有一种方法能在考试前迅速记住知识呢？",
+          "zh": "有没有一种方法，能在马上要考试的时候迅速记住东西呢？",
           "words": []
         },
         {
@@ -1927,7 +1927,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "As a result, you <u>become more attuned to</u> your environment.",
-          "zh": "因此，你对周围环境的感知和把握会更敏锐透彻。",
+          "zh": "因此，你对周围的环境会更加敏锐。",
           "words": [
             {
               "w": "as a result",
@@ -1956,7 +1956,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It's also good for the rest of our bodies.",
-          "zh": "它对我们身体的其余部位同样大有裨益。",
+          "zh": "它对我们身体的其余部位也有好处。",
           "words": [
             {
               "w": "the rest of",
@@ -2189,7 +2189,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "You'll see that time flies when you're reading something you love!",
-          "zh": "你会发现，读自己喜爱的书时时光飞逝！"
+          "zh": "你会发现，当你读着自己喜爱的书时，时光过得飞快！"
         },
         {
           "key": "D",
@@ -2204,12 +2204,12 @@ window.JINAN_PAPERS.push({
         {
           "key": "F",
           "text": "They tell stories using facts—but that doesn't mean they're boring.",
-          "zh": "它们基于事实讲故事——但这并不意味着它们枯燥无聊。"
+          "zh": "它们用事实讲故事——但这并不意味着它们枯燥无聊。"
         },
         {
           "key": "G",
           "text": "They may have similar styles and you can find favorite books by those writers, too.",
-          "zh": "他们可能有相似的风格，你也能找到那些作家写的喜爱之作。"
+          "zh": "他们可能有相似的风格，你也可以在那些作家写的书里找到自己特别喜欢的书。"
         }
       ],
       "translation": [
@@ -2241,7 +2241,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Follow these tips.",
-          "zh": "不妨照着下面这些小建议试试。",
+          "zh": "请照着下面这些建议做。",
           "words": [
             {
               "w": "tip",
@@ -2282,7 +2282,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[41|You can choose something you love to read, not for school.]]",
-          "zh": "你可以挑选自己喜欢读的内容，而不是为了应付学校任务。",
+          "zh": "你可以挑选自己喜欢读的东西，而不是为了应付学校任务。",
           "words": []
         },
         {
@@ -2357,7 +2357,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[42|They tell stories using facts—but that doesn't mean they're boring.]]",
-          "zh": "它们用真实事实讲故事——但这并不意味着它们枯燥无聊。",
+          "zh": "它们用事实讲故事——但这并不意味着它们枯燥无聊。",
           "words": [
             {
               "w": "fact",
@@ -2369,7 +2369,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Many of them are interesting from beginning to end.",
-          "zh": "其中许多书从头到尾都引人入胜。",
+          "zh": "其中许多书从头到尾都很有趣。",
           "words": [
             {
               "w": "from beginning to end",
@@ -2434,7 +2434,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[43|They may have similar styles and you can find favorite books by those writers, too.]]",
-          "zh": "他们可能有相似的写作风格，你也可以找到那些作家写的喜爱之作。",
+          "zh": "他们可能有相似的风格，你也可以在那些作家写的书里找到自己特别喜欢的书。",
           "words": [
             {
               "w": "similar",
@@ -2481,7 +2481,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Finally, you'll probably enjoy the book much more if you find a quiet place and make time for it.",
-          "zh": "最后，如果你找一个安静的地方并专门腾出阅读时间，你可能会更享受这本书。",
+          "zh": "最后，如果你找一个安静的地方并专门腾出阅读时间，你很可能会更加享受这本书。",
           "words": [
             {
               "w": "make time for",
@@ -2493,7 +2493,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Most reading is best enjoyed when you can focus on it.",
-          "zh": "当你能够全神贯注时，阅读的乐趣最为美妙。",
+          "zh": "大多数阅读，都是在你能够专注的时候才最有乐趣。",
           "words": [
             {
               "w": "focus on",
@@ -2748,7 +2748,7 @@ window.JINAN_PAPERS.push({
         "A: Terrible! I always feel upset.",
         "B: Oh, that's too bad. ___46___",
         "A: My parents always ask me to study hard before exams. However, ___47___",
-        "B: Don't worry. Why don't you log on the microblog to share your feelings with others?",
+        "B: Don't worry. Why don't you log on to the microblog to share your feelings with others?",
         "A: Really? ___48___",
         "B: Yes, I think so. It's very popular now. Many people can give you advice and it may make you feel better.",
         "A: But my mom doesn't let me use the Internet. ___49___",
@@ -2808,7 +2808,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "A: My parents always ask me to study hard before exams. However, [[47|it makes me nervous.]]",
-          "zh": "A：我父母考前总是让我拼命学习。可是，这让我非常紧张。",
+          "zh": "A：我父母考前总是让我努力学习。可是，这让我很紧张。",
           "words": [
             {
               "w": "nervous",
@@ -2819,7 +2819,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "B: Don't worry. Why don't you log on the microblog to share your feelings with others?",
+          "en": "B: Don't worry. Why don't you log on to the microblog to share your feelings with others?",
           "zh": "B：别担心。你为什么不登录微博和别人分享一下你的感受呢？",
           "words": [
             {
@@ -2849,7 +2849,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "B: Yes, I think so. It's very popular now. Many people can give you advice and it may make you feel better.",
-          "zh": "B：是的，我觉得有用。这现在很流行。很多人会给你提建议，这可能会让你感觉好受些。",
+          "zh": "B：是的，我觉得有用。这现在很流行。很多人可以给你提建议，这可能会让你感觉好受些。",
           "words": [
             {
               "w": "popular",
@@ -3557,7 +3557,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Last night, Frank had a dream about the coming math test, which troubled him very much these days.",
-          "zh": "昨晚，弗兰克做了一个关于即将到来的数学考试的梦，这场考试这几天一直困扰着他。",
+          "zh": "昨晚，弗兰克做了一个关于即将到来的数学考试的梦，这场考试这几天让他非常烦恼。",
           "words": [
             {
               "w": "coming",
@@ -3574,7 +3574,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "So he was in a [[51|bad]] mood (心情) when he woke up.",
-          "zh": "所以他醒来时心情非常糟糕。",
+          "zh": "所以他醒来时心情很糟糕。",
           "words": [
             {
               "w": "in a bad mood",
@@ -3808,13 +3808,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "I'm sorry, Andy.",
-          "zh": "对不起，安迪。”",
+          "zh": "对不起，安迪。",
           "words": []
         },
         {
           "para": 5,
           "en": "I really get mad [[64|when]] you take things without asking, but breaking your toy wasn't [[65|right]].",
-          "zh": "“当你不问一声就拿我东西时我真的很生气，但摔坏你的玩具是不对的。”",
+          "zh": "当你不问一声就拿我东西时，我真的很生气，但摔坏你的玩具是不对的。",
           "words": [
             {
               "w": "get mad",
@@ -3826,7 +3826,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "I will buy you a new one.\"",
-          "zh": "“我会给你买一个新的。”",
+          "zh": "我会给你买一个新的。”",
           "words": []
         },
         {
@@ -3844,7 +3844,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "\"OK, I'm sorry too,\" said Andy and they all smiled.",
-          "zh": "“好的，我也对不起，”安迪说着，大家都笑了起来。",
+          "zh": "“好的，我也要说对不起，”安迪说着，大家都笑了起来。",
           "words": []
         }
       ]
@@ -3875,7 +3875,7 @@ window.JINAN_PAPERS.push({
               "poor area 贫困地区"
             ]
           },
-          "stemZh": "我爸爸努力工作，好让我哥哥和我能去上学。"
+          "stemZh": "我爸爸努力______ (work)，好让我哥哥和我能够上学。"
         },
         {
           "id": "67",
@@ -3896,7 +3896,7 @@ window.JINAN_PAPERS.push({
               "help with the housework 帮忙做家务"
             ]
           },
-          "stemZh": "我们放学后总是直接回家帮忙做家务。"
+          "stemZh": "我们放学后也总是直接回家______ (help) 做家务。"
         },
         {
           "id": "68",
@@ -3917,7 +3917,7 @@ window.JINAN_PAPERS.push({
               "training n. 训练"
             ]
           },
-          "stemZh": "我爸爸想让我哥哥成为一名足球运动员，但他不喜欢训练。"
+          "stemZh": "我爸爸曾想让我哥哥成为______足球运动员，但他不喜欢训练。"
         },
         {
           "id": "69",
@@ -3938,7 +3938,7 @@ window.JINAN_PAPERS.push({
               "around prep. 在……周围"
             ]
           },
-          "stemZh": "我热爱足球，每当我踢球时我都感到很开心，忘却了身边的一切。"
+          "stemZh": "我热爱足球，每次踢球时我都感到很快乐，忘掉了______ (I) 身边的一切。"
         },
         {
           "id": "70",
@@ -3961,7 +3961,7 @@ window.JINAN_PAPERS.push({
               "get the chance to do 获得做某事的机会"
             ]
           },
-          "stemZh": "学校里的男生也不想和一个女孩一起踢球，但当他们看到我踢得很好时，我获得了加入他们的机会。"
+          "stemZh": "学校里的男生也不想______女生一起踢球，但当他们看到我踢得很好时，我就得到了加入他们的机会。"
         },
         {
           "id": "71",
@@ -3982,7 +3982,7 @@ window.JINAN_PAPERS.push({
               "team member 队员"
             ]
           },
-          "stemZh": "有一天，当我正在为足球训练做准备时，我的老师告诉我有一支专为女生组建的足球队正在招募队员。"
+          "stemZh": "有一天，当我______ (prepare) 足球训练时，老师告诉我有一支专为女孩组建的足球队正在招收队员。"
         },
         {
           "id": "72",
@@ -4003,7 +4003,7 @@ window.JINAN_PAPERS.push({
               "try one's hardest 尽最大努力"
             ]
           },
-          "stemZh": "我非常想成为球队的一员，并且决定竭尽全力去拼。"
+          "stemZh": "我______ (real) 想成为这支球队的一员，于是决定竭尽全力。"
         },
         {
           "id": "73",
@@ -4024,7 +4024,7 @@ window.JINAN_PAPERS.push({
               "sport n. 运动"
             ]
           },
-          "stemZh": "“这对你来说不会容易，因为足球是男孩子的运动，”她说。"
+          "stemZh": "“这对你来说不会轻松，______足球是男孩子的运动，”她说。"
         },
         {
           "id": "74",
@@ -4045,7 +4045,7 @@ window.JINAN_PAPERS.push({
               "month n. 月（复数 months）"
             ]
           },
-          "stemZh": "不过从那以后她什么也没再说，而我爸爸和哥哥连续七个月每天都陪我训练。"
+          "stemZh": "不过那之后她再也没说什么，爸爸和哥哥连续七个______ (month) 每天陪着我训练。"
         },
         {
           "id": "75",
@@ -4066,7 +4066,7 @@ window.JINAN_PAPERS.push({
               "confidence n. 自信；信心"
             ]
           },
-          "stemZh": "但更重要的是，我对自己产生了一种强烈的自信感。"
+          "stemZh": "但更重要的是，我对自己产生了一种强烈的自信的______ (feel)。"
         }
       ],
       "passage": [
@@ -4187,7 +4187,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The boys at school didn't want to play [[70|with]] a girl either, but when they saw I was good, I got the chance to join them.",
-          "zh": "学校里的男生起初也不想和女生一起踢球，但当他们看到我踢得很好时，我就得到了加入他们的机会。",
+          "zh": "学校里的男生也不想和女生一起踢球，但当他们看到我踢得很好时，我就得到了加入他们的机会。",
           "words": [
             {
               "w": "chance",
@@ -4239,7 +4239,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "My mum still didn't like the idea.",
-          "zh": "我妈妈依然不太赞同这个主意。",
+          "zh": "我妈妈依然不喜欢这个主意。",
           "words": []
         },
         {
@@ -4275,7 +4275,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "When I heard my name, I jumped in the air.",
-          "zh": "听到自己名字的那一刻，我高兴得一跃而起。",
+          "zh": "听到自己名字的那一刻，我跳了起来。",
           "words": [
             {
               "w": "jump in the air",
@@ -4850,7 +4850,8 @@ window.JINAN_PAPERS.push({
                 "冒险"
               ]
             ]
-          }
+          },
+          "stemZh": "汉译英：作为一名登山者，Aron 习惯于冒险。"
         },
         {
           "id": "83",

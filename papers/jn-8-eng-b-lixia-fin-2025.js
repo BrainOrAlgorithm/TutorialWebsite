@@ -36,7 +36,7 @@ window.JINAN_PAPERS.push({
         "**Where the World Turns Wild**: a search in the beauty and danger of nature\n352 pages\nWriter: Nicola Penfold\nLittle girl Juniper lives in a walled city and nature has been destroyed because of a deadly illness. While most people seem happy to live there, Juniper and Bear have often dreamed of running away from the city to where their mother is. So they go on a journey into the wild...",
         "**The Strangeworlds Travel Agency**: a magical adventure (冒险) in unknown worlds\n384 pages\nWriter: L. D. Lapinski\nWhen 12-year-old Flick gets into an old shop, she finds a fantastic secret (秘密): there are hundreds of other worlds that just step away from ours. With the owner Jonathan, she jumps into the right boxes to visit the different worlds...",
         "**Cloudburst**: the first book in the Jack Courtney series\n400 pages\nWriter: Wilbur Smith, Chris Wakling\nThis summer, Jack is going to Africa for an animal meeting with his parents. Things go wrong when they are missing in the rainforest. And 14-year-old Jack, together with two friends, needs to find out what has happened to save his parents...",
-        "**The Sea House**: a magical story of hope\n114 pages\nWriter: Lucy Owen\nCoral, aged 9, cries so much that one night she fills her house with tears and wakes to find a magical underwater world with exciting sea lives, right inside her own home! But some are scary too. Coral needs to be brave...",
+        "**The Sea House**: a magical story of hope\n114 pages\nWriter: Lucy Owen\nCoral, aged 9, cries so much that one night she fills her house with tears and wakes to find a magical underwater world with exciting sea life, right inside her own home! But some are scary too. Coral needs to be brave...",
         "For more information, please click https://www.readingzone.com."
       ],
       "questions": [
@@ -74,7 +74,7 @@ window.JINAN_PAPERS.push({
               "wild n. 荒野 adj. 野生的"
             ]
           },
-          "stemZh": "《Where the World Turns Wild》这本书是谁写的？",
+          "stemZh": "《当世界重归荒野》这本书是谁写的？",
           "optionsZh": {
             "A": "Wilbur Smith。",
             "B": "L. D. Lapinski。",
@@ -160,7 +160,7 @@ window.JINAN_PAPERS.push({
               "missing adj. 失踪的"
             ]
           },
-          "stemZh": "关于《Cloudburst》，以下哪一项是正确的？",
+          "stemZh": "关于《暴雨突袭》，以下哪一项是正确的？",
           "optionsZh": {
             "A": "它是 Lucy Owen 写的书。",
             "B": "它是四本书中最厚的一本。",
@@ -204,7 +204,7 @@ window.JINAN_PAPERS.push({
               "brave adj. 勇敢的"
             ]
           },
-          "stemZh": "《The Sea House》的主题是什么？",
+          "stemZh": "《海洋之屋》的主题是什么？",
           "optionsZh": {
             "A": "荒野中的冒险。",
             "B": "营救失踪的父母。",
@@ -215,7 +215,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "25",
           "num": 25,
-          "stem": "Which book can remind you to save the nature?",
+          "stem": "Which book can remind you to save nature?",
           "options": [
             {
               "key": "A",
@@ -237,7 +237,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "推理判断 · 依据环保主题线索匹配书目",
-          "analysis": "题干询问哪本书能提醒读者保护自然（save the nature）。定位第一栏《Where the World Turns Wild》，副标题为“a search in the beauty and danger of **nature**”，正文首句明确提到“**nature has been destroyed** because of a deadly illness”（自然因一场致命疾病而被摧毁），鲜明指向人与自然及保护自然主题。官方答案：A。",
+          "analysis": "题干询问哪本书能提醒读者保护自然（save nature）。定位第一栏《Where the World Turns Wild》，副标题为“a search in the beauty and danger of **nature**”，正文首句明确提到“**nature has been destroyed** because of a deadly illness”（自然因一场致命疾病而被摧毁），鲜明指向人与自然及保护自然主题。官方答案：A。",
           "handout": {
             "core": "beauty and danger of nature + nature has been destroyed → 《Where the World Turns Wild》（选 A）。",
             "trap": "无。",
@@ -249,10 +249,10 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "哪本书能提醒你保护自然？",
           "optionsZh": {
-            "A": "《Where the World Turns Wild》。",
-            "B": "《The Strangeworlds Travel Agency》。",
-            "C": "《Cloudburst》。",
-            "D": "《The Sea House》。"
+            "A": "《当世界重归荒野》。",
+            "B": "《奇异世界旅行社》。",
+            "C": "《暴雨突袭》。",
+            "D": "《海洋之屋》。"
           }
         }
       ],
@@ -261,7 +261,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Where the World Turns Wild: a search in the beauty and danger of nature",
-          "zh": "《当世界重归荒野》：一场探寻自然之美与危险的旅程",
+          "zh": "《当世界重归荒野》：一次对自然之美与危险的探寻",
           "words": [
             {
               "w": "search",
@@ -388,7 +388,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "With the owner Jonathan, she jumps into the right boxes to visit the different worlds...",
-          "zh": "在店主 Jonathan 的陪伴下，她跳进对应的箱子里，去造访一个个不同的世界……",
+          "zh": "在店主 Jonathan 的陪伴下，她跳进正确的箱子里，去造访一个个不同的世界……",
           "words": [
             {
               "w": "owner",
@@ -425,13 +425,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This summer, Jack is going to Africa for an animal meeting with his parents.",
-          "zh": "今年夏天，Jack 要和父母一起去非洲参加一场动物保护会议。",
+          "zh": "今年夏天，Jack 要和父母一起去非洲参加一场关于动物的会议。",
           "words": []
         },
         {
           "para": 3,
           "en": "Things go wrong when they are missing in the rainforest.",
-          "zh": "当父母在热带雨林中失踪时，情况急转直下。",
+          "zh": "当父母在热带雨林中失踪时，事情就出了问题。",
           "words": [
             {
               "w": "go wrong",
@@ -453,7 +453,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "And 14-year-old Jack, together with two friends, needs to find out what has happened to save his parents...",
-          "zh": "14 岁的 Jack 需要和两位朋友一起查明究竟发生了什么，从而救出他的父母……",
+          "zh": "而 14 岁的 Jack 需要和两位朋友一起查明究竟发生了什么，从而救出他的父母……",
           "words": [
             {
               "w": "find out",
@@ -483,8 +483,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Coral, aged 9, cries so much that one night she fills her house with tears and wakes to find a magical underwater world with exciting sea lives, right inside her own home!",
-          "zh": "9 岁的 Coral 哭得很伤心，一天夜里泪水灌满了她的房子，醒来后她竟然就在自己家里发现了一个充满奇妙海洋生物的奇幻海底世界！",
+          "en": "Coral, aged 9, cries so much that one night she fills her house with tears and wakes to find a magical underwater world with exciting sea life, right inside her own home!",
+          "zh": "9 岁的 Coral 哭得太多了，以至于一天夜里她的眼泪灌满了自己的房子；醒来后，她发现了一个奇幻的水下世界，里面有令人兴奋的海洋生物，而这一切就在她自己的家里！",
           "words": [
             {
               "w": "fill ... with",
@@ -513,7 +513,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Coral needs to be brave...",
-          "zh": "Coral 必须勇敢起来……",
+          "zh": "Coral 需要勇敢……",
           "words": [
             {
               "w": "brave",
@@ -795,7 +795,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Maybe it's because of all kinds of TV antique shows, or maybe it's because someone sold an ancient vase (花瓶) for 100,000 dollars.",
-          "zh": "也许是因为各种各样的电视鉴宝节目，又也许是因为有人把一只古花瓶卖出了 10 万美元的高价。",
+          "zh": "也许是因为各种各样的电视鉴宝节目，又也许是因为有人把一只古代花瓶卖了 10 万美元。",
           "words": [
             {
               "w": "all kinds of",
@@ -904,7 +904,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Finally, he bought an Indian vase, a Chinese tea set, a European painting and some Canadian coins.",
-          "zh": "最终，他买下了一只印度花瓶、一套中国茶具、一幅欧洲油画和几枚加拿大硬币。",
+          "zh": "最终，他买下了一只印度花瓶、一套中国茶具、一幅欧洲画和一些加拿大硬币。",
           "words": [
             {
               "w": "tea set",
@@ -944,7 +944,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "When he looked at Dean's treasures, he laughed and told Dean that five out of six of his objects were new. They were not antiques!",
-          "zh": "他看了看 Dean 的“宝贝”，笑着告诉 Dean，他的六件物品中有五件都是新的，根本不是古董！",
+          "zh": "他看了看 Dean 的“宝贝”，笑着告诉 Dean，他的六件物品中有五件都是新的，它们不是古董！",
           "words": [
             {
               "w": "out of",
@@ -968,7 +968,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It's the right knowledge and a pair of bright eyes that make one an antique collector.",
-          "zh": "正是扎实的知识和一双慧眼，才造就了一名真正的古董收藏家。",
+          "zh": "正是正确的知识和一双慧眼，才使一个人成为古董收藏家。",
           "words": []
         },
         {
@@ -986,7 +986,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It's never like the experience of shopping at a mall.",
-          "zh": "这绝不像在商场里购物那样简单。",
+          "zh": "这绝不像在商场里购物的体验。",
           "words": []
         },
         {
@@ -1206,7 +1206,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "根据短文，以下哪一项是正确的？",
           "optionsZh": {
             "A": "Kylie 害怕其他普通海豚。",
-            "B": "Kylie 与海豚类伙伴建立了友谊。",
+            "B": "Kylie 与海豚建立了友谊。",
             "C": "Kylie 对科学研究毫无影响。",
             "D": "科学家们已经放弃寻找 Kylie。"
           }
@@ -1453,7 +1453,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Nairn, a sea biologist, said, \"Kylie truly acts as a porpoise.",
-          "zh": "海洋生物学家 Nairn 说：“Kylie 的行为举止完全像一只鼠海豚。",
+          "zh": "海洋生物学家 Nairn 说：“Kylie 真的表现得像一只鼠海豚。",
           "words": [
             {
               "w": "biologist",
@@ -1470,13 +1470,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She's just like a porpoise now.\"",
-          "zh": "她现在简直就是一只鼠海豚了。”",
+          "zh": "她现在就像一只鼠海豚。”",
           "words": []
         },
         {
           "para": 3,
           "en": "The researchers also carefully studied thousands of clicks from the recordings.",
-          "zh": "研究人员还仔细研究了录音中成千上万条咔嗒声。",
+          "zh": "研究人员还仔细研究了录音中成千上万个咔嗒声。",
           "words": [
             {
               "w": "researcher",
@@ -1577,10 +1577,10 @@ window.JINAN_PAPERS.push({
       "passageTitle": "D · Wang Hanlin: Bringing Joy to Older People Through Music Therapy",
       "passage": [
         "2025 is Wang Hanlin's 11th year working with older people. Now, he works as a music therapist (治疗师) at an older people's home in Beijing.",
-        "Wang Hanlin chose \"music therapy\" at the university. During his second year at university, he learned about using music therapy for older people in a class. The first time he visited an older people's home, he knew it was the right job for him. \"I felt so comfortable being with older people. This feeling was something I never experienced when working with children or other groups of people.\" he said. After that, he continued learning how to help older people using music. He decided to work with older people after finishing his studies.",
+        "Wang Hanlin chose \"music therapy\" at the university. During his second year at university, he learned about using music therapy for older people in a class. The first time he visited an older people's home, he knew it was the right job for him. \"I felt so comfortable being with older people. This feeling was something I never experienced when working with children or other groups of people,\" he said. After that, he continued learning how to help older people using music. He decided to work with older people after finishing his studies.",
         "Working as a music therapist in an older people's home is very different from working in a hospital. Here, music therapists are not just helpers for health but also like social workers. Every week, Wang Hanlin teaches a \"relaxation class\" to help older people improve sleep health. After each <u>*session*</u>, many of them go into a relaxed condition, with some even falling asleep. They also do fun things like playing music together, forming music groups, and helping them sing and play instruments (乐器).",
         "Wang Hanlin also leads group music meetings, using songwriting to help older people who have memory problems. When he learned that some people were experiencing unhappiness, he encouraged them to write their uncomfortable feelings into a song, helping them let out and express their feelings. For many older people, the care provided by a music therapist holds an important and special meaning.",
-        "Wang Hanlin believes choosing music therapy means you truly want to help others. Without really loving this work, you might not do it well and you would also miss the joy it brings. \"Being with older people aged 60 and above, spending time with them in their later years, and making close relations push you go forward,\" he said. \"This kind of treasure is more important than money.\""
+        "Wang Hanlin believes choosing music therapy means you truly want to help others. Without really loving this work, you might not do it well and you would also miss the joy it brings. \"Being with older people aged 60 and above, spending time with them in their later years, and making close relations push you to go forward,\" he said. \"This kind of treasure is more important than money.\""
       ],
       "questions": [
         {
@@ -1735,10 +1735,10 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "观点态度 · 末段直接引语核心语义提炼",
-          "analysis": "定位第 5 段王汉林的原话：“'Being with older people aged 60 and above, spending time with them in their later years, and making close relations **push you go forward**,' he said. '**This kind of treasure is more important than money.**'”，与老人相伴不仅能推动自己不断前行成长（push you go forward），而且他将这种精神收获视作比金钱更珍贵的财富（treasure），精准对应 B 项“He treasures the personal growth of the job.”。A 成名、C 难以完成、D 更多了解音乐均与原话不符。官方答案：B。",
+          "analysis": "定位第 5 段王汉林的原话：“'Being with older people aged 60 and above, spending time with them in their later years, and making close relations **push you to go forward**,' he said. '**This kind of treasure is more important than money.**'”，与老人相伴不仅能推动自己不断前行成长（push you to go forward），而且他将这种精神收获视作比金钱更珍贵的财富（treasure），精准对应 B 项“He treasures the personal growth of the job.”。A 成名、C 难以完成、D 更多了解音乐均与原话不符。官方答案：B。",
           "handout": {
-            "core": "push you go forward + This kind of treasure is more important than money → 珍视工作带来的个人成长（选 B）。",
-            "trap": "准确理解隐喻词 treasure（此处作动词 treasure 表示“珍视”）与 push you go forward（个人成长）。",
+            "core": "push you to go forward + This kind of treasure is more important than money → 珍视工作带来的个人成长（选 B）。",
+            "trap": "准确理解隐喻词 treasure（此处作动词 treasure 表示“珍视”）与 push you to go forward（个人成长）。",
             "vocab": [
               "treasure v. 珍视 n. 财富",
               "personal growth 个人成长"
@@ -1790,7 +1790,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "解释为什么音乐治疗对我们很重要。",
             "B": "比较不同地方使用的音乐治疗方式。",
-            "C": "展示与老年人共事面临的挑战。",
+            "C": "展示和老年人打交道的工作有哪些挑战。",
             "D": "介绍音乐治疗如何帮助老年人。"
           }
         }
@@ -1800,7 +1800,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Wang Hanlin: Bringing Joy to Older People Through Music Therapy",
-          "zh": "王汉林：用音乐治疗为老年人带去温暖与喜悦",
+          "zh": "王汉林：用音乐治疗为老年人带去快乐",
           "words": []
         },
         {
@@ -1882,8 +1882,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "This feeling was something I never experienced when working with children or other groups of people.\" he said.",
-          "zh": "这种感觉是我在和孩子或其他群体相处时从未体验过的。”",
+          "en": "This feeling was something I never experienced when working with children or other groups of people,\" he said.",
+          "zh": "这种感觉是我在和孩子或其他群体一起工作时从未体验过的。”他说。",
           "words": [
             {
               "w": "experience",
@@ -1907,7 +1907,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He decided to work with older people after finishing his studies.",
-          "zh": "完成学业后，他决定投身于服务老年人的工作。",
+          "zh": "他决定，完成学业后要从事和老年人打交道的工作。",
           "words": []
         },
         {
@@ -1925,7 +1925,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Here, music therapists are not just helpers for health but also like social workers.",
-          "zh": "在这里，音乐治疗师不仅是健康帮手，还像社工一样陪伴老人。",
+          "zh": "在这里，音乐治疗师不仅是健康帮手，还像社会工作者。",
           "words": [
             {
               "w": "social worker",
@@ -1954,7 +1954,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "After each <u>session</u>, many of them go into a relaxed condition, with some even falling asleep.",
-          "zh": "每次活动课结束后，许多老人都会进入放松状态，有些人甚至会安然入睡。",
+          "zh": "每次活动课结束后，许多老人都会进入放松状态，有些人甚至会睡着。",
           "words": [
             {
               "w": "session",
@@ -1983,7 +1983,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Wang Hanlin also leads group music meetings, using songwriting to help older people who have memory problems.",
-          "zh": "王汉林还带领小组音乐会，通过歌曲创作帮助有记忆障碍的老年人。",
+          "zh": "王汉林还带领小组音乐聚会，通过歌曲创作帮助有记忆问题的老年人。",
           "words": [
             {
               "w": "songwriting",
@@ -2000,7 +2000,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "When he learned that some people were experiencing unhappiness, he encouraged them to write their uncomfortable feelings into a song, helping them let out and express their feelings.",
-          "zh": "当他得知有些老人正经历不愉快的情绪时，便鼓励他们把烦闷的感受写进歌里，帮助他们释放并表达内心情感。",
+          "zh": "当他得知有些老人正经历不愉快的情绪时，便鼓励他们把不舒服的感受写进歌里，帮助他们释放并表达内心情感。",
           "words": [
             {
               "w": "encourage",
@@ -2051,8 +2051,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"Being with older people aged 60 and above, spending time with them in their later years, and making close relations push you go forward,\" he said.",
-          "zh": "他说：“与 60 岁及以上的老人相处、陪伴他们度过晚年、建立亲密的情感纽带，这些都会推动你不断前行。”",
+          "en": "\"Being with older people aged 60 and above, spending time with them in their later years, and making close relations push you to go forward,\" he said.",
+          "zh": "他说：“与 60 岁及以上的老人相处、陪伴他们度过晚年、建立亲密的关系，这些都会推动你不断前行。”",
           "words": [
             {
               "w": "close relation",
@@ -2101,7 +2101,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "B",
           "text": "For example, young people enjoy spending the most on fun activities.",
-          "zh": "例如，年轻人最喜欢把钱花在有趣的活动上。"
+          "zh": "例如，年轻人喜欢把最多的钱花在有趣的活动上。"
         },
         {
           "key": "C",
@@ -2126,7 +2126,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "An object gets worse over time, while sweet memories always stay.",
-          "zh": "一件物品会随着时间推移变旧变差，而美好的回忆却会永远留存。"
+          "zh": "一件物品会随着时间推移变旧变差，而美好的回忆却永远留存。"
         }
       ],
       "questions": [
@@ -2259,7 +2259,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[41|For example, young people enjoy spending the most on fun activities.]]",
-          "zh": "例如，年轻人最喜欢把钱花在有趣的活动上。",
+          "zh": "例如，年轻人喜欢把最多的钱花在有趣的活动上。",
           "words": []
         },
         {
@@ -2288,7 +2288,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Professor Gilovich found that the happiness that objects provide can disappear quickly.",
-          "zh": "Gilovich 教授发现，物品所带来的快乐很快就会消失。",
+          "zh": "Gilovich 教授发现，物品所带来的快乐可能很快就会消失。",
           "words": [
             {
               "w": "provide",
@@ -2305,7 +2305,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "We are used to having new things, so instead of being something we are excited about, they just become our new normal.",
-          "zh": "我们很快就会习惯拥有新东西，因此它们不再让我们感到兴奋，而只是成了新的常态。",
+          "zh": "我们习惯了拥有新东西，因此它们不再让我们感到兴奋，而只是成了新的常态。",
           "words": [
             {
               "w": "be used to doing",
@@ -2364,7 +2364,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Waiting for something from online shopping may be boring, but waiting for an event brings great excitement.",
-          "zh": "等待网购的商品可能很无聊，但期待一场活动却会带来极大的兴奋。",
+          "zh": "等待网购的商品可能很无聊，但等待一场活动却会带来极大的兴奋。",
           "words": [
             {
               "w": "excitement",
@@ -2376,7 +2376,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Experiences are often shared, so we get joy from social events with other people.",
-          "zh": "经历常常是共同分享的，因此我们会从与他人的社交活动中收获喜悦。",
+          "zh": "体验常常是共同分享的，因此我们会从与他人的社交活动中收获喜悦。",
           "words": [
             {
               "w": "social",
@@ -2388,7 +2388,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Memories of our experiences become part of our life.",
-          "zh": "关于经历的记忆会成为我们生活的一部分。",
+          "zh": "关于我们体验的记忆会成为我们生活的一部分。",
           "words": []
         },
         {
@@ -2412,7 +2412,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Other studies have shown that happiness from experiences might depend on your personality (性格), and how many possessions you already have.",
-          "zh": "其他研究表明，从经历中获得的快乐可能取决于你的性格，以及你已经拥有多少物质财产。",
+          "zh": "其他研究表明，从体验中获得的快乐可能取决于你的性格，以及你已经拥有多少物质财产。",
           "words": [
             {
               "w": "depend on",
@@ -2441,7 +2441,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "However, for many of us, it could be that we'll be more likely to spend on something to do.",
-          "zh": "不过，对我们许多人来说，我们还是更有可能把钱花在“做点什么”上。",
+          "zh": "不过，对我们许多人来说，也许我们会更有可能把钱花在“做点什么”上。",
           "words": [
             {
               "w": "be likely to",
@@ -2635,7 +2635,7 @@ window.JINAN_PAPERS.push({
             "A": "你拥有它多久了？",
             "B": "你多久骑一次它？",
             "C": "到学校有多远？",
-            "D": "你什么时候买到这辆自行车的？"
+            "D": "你什么时候得到这辆自行车的？"
           }
         },
         {
@@ -3452,7 +3452,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Brainstorming a New Robot Navigation System",
-          "zh": "集思广益改进机器人导航系统",
+          "zh": "为新的机器人导航系统集思广益",
           "words": []
         },
         {
@@ -3643,7 +3643,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He pointed at the idea of using landmarks. \"What if we teach the robot to notice special marks and use [[61|them]] to move?\"",
-          "zh": "他指着利用地标的那个主意说：“如果我们教机器人识别特殊标记并借助它们来移动，怎么样？”",
+          "zh": "他指着利用地标的那个主意说：“如果我们教机器人注意特殊标记并借助它们来移动，怎么样？”",
           "words": [
             {
               "w": "mark",
@@ -3750,7 +3750,7 @@ window.JINAN_PAPERS.push({
               "for over 30 years 三十多年来"
             ]
           },
-          "stemZh": "手艺大师李先生制作这些小雕像已经三十多年了。"
+          "stemZh": "手艺大师李先生______ (make) 这些小塑像已经三十多年了。"
         },
         {
           "id": "67",
@@ -3771,7 +3771,7 @@ window.JINAN_PAPERS.push({
               "brush n. 画笔；刷子"
             ]
           },
-          "stemZh": "他向我们展示了小刀和刷子之类的工具。"
+          "stemZh": "他向我们展示了小______ (knife) 和刷子之类的工具。"
         },
         {
           "id": "68",
@@ -3792,7 +3792,7 @@ window.JINAN_PAPERS.push({
               "with pride 自豪地"
             ]
           },
-          "stemZh": "“每件工具都有它的用处，”他面带微笑说道，眼中闪烁着自豪的光芒。"
+          "stemZh": "“每件工具都有它的用处，”他______微笑地说，眼中闪耀着自豪的光芒。"
         },
         {
           "id": "69",
@@ -3813,7 +3813,7 @@ window.JINAN_PAPERS.push({
               "clay n. 黏土；陶土"
             ]
           },
-          "stemZh": "我们是来学习如何捏塑黏土的。"
+          "stemZh": "我们是来学习如何______ (shape) 黏土的。"
         },
         {
           "id": "70",
@@ -3834,7 +3834,7 @@ window.JINAN_PAPERS.push({
               "at first 起初"
             ]
           },
-          "stemZh": "捏塑黏土对我来说很难，所以我一开始就想放弃了。"
+          "stemZh": "捏塑黏土对我来说很难，______我起初想放弃。"
         },
         {
           "id": "71",
@@ -3855,7 +3855,7 @@ window.JINAN_PAPERS.push({
               "cute adj. 可爱的"
             ]
           },
-          "stemZh": "慢慢地，一只可爱的小兔子成形了。"
+          "stemZh": "慢慢地，______可爱的兔子成形了。"
         },
         {
           "id": "72",
@@ -3876,7 +3876,7 @@ window.JINAN_PAPERS.push({
               "creative adj. 有创意的"
             ]
           },
-          "stemZh": "我妹妹的作品和我的作品一样富有创意。"
+          "stemZh": "我妹妹的作品和______ (I) 一样富有创意。"
         },
         {
           "id": "73",
@@ -3897,7 +3897,7 @@ window.JINAN_PAPERS.push({
               "carry v. 承载；传递"
             ]
           },
-          "stemZh": "这次经历让我意识到面塑不只是玩具——它们承载着济南的故事和传统文化。"
+          "stemZh": "这次经历让我意识到面塑不只是玩具——它们承载着济南的故事和______ (tradition) 文化。"
         },
         {
           "id": "74",
@@ -3918,7 +3918,7 @@ window.JINAN_PAPERS.push({
               "a symbol of ……的象征"
             ]
           },
-          "stemZh": "我希望更多人将会了解济南的非物质文化遗产，因为它是我们城市的瑰宝，也是我们民族精湛技艺的象征。"
+          "stemZh": "我希望更多人______ (learn) 济南的非物质文化遗产，因为它是我们城市的瑰宝，也是我们民族精湛技艺的象征。"
         },
         {
           "id": "75",
@@ -3939,7 +3939,7 @@ window.JINAN_PAPERS.push({
               "beauty n. 美；美丽"
             ]
           },
-          "stemZh": "我们应当热爱这些传统并帮助弘扬它们，让世界看到我们文化之美。"
+          "stemZh": "我们应当热爱这些传统并帮助传承弘扬它们，这样世界就能看到我们文化的______ (beautiful)。"
         }
       ],
       "translation": [
@@ -3988,7 +3988,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The master, Mr. Li, [[66|has made]] these small figures for over 30 years.",
-          "zh": "手艺大师李先生制作这些小人偶已经三十多年了。",
+          "zh": "手艺大师李先生制作这些小塑像已经三十多年了。",
           "words": [
             {
               "w": "master",
@@ -4042,7 +4042,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Shaping the clay was difficult for me, [[70|so]] I wanted to give up at first.",
-          "zh": "捏塑黏土对我来说很难，所以我一开始就想放弃了。",
+          "zh": "捏塑黏土对我来说很难，所以我起初想放弃。",
           "words": [
             {
               "w": "give up",
@@ -4054,7 +4054,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "But Master Li said, \"Patience is the most important part — just like making these figurines, good things take time.\"",
-          "zh": "但李大师说：“耐心是最重要的部分——就像制作这些面塑一样，好东西都需要时间打磨。”",
+          "zh": "但李大师说：“耐心是最重要的部分——就像制作这些面塑一样，好东西都需要时间。”",
           "words": [
             {
               "w": "patience",
@@ -4072,7 +4072,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Slowly, [[71|a]] cute rabbit took shape.",
-          "zh": "慢慢地，一只可爱的小兔子成形了。",
+          "zh": "慢慢地，一只可爱的兔子成形了。",
           "words": [
             {
               "w": "take shape",
@@ -4113,7 +4113,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I hope more people [[74|will learn]] about Jinan's intangible cultural heritage (非物质文化遗产), because it's a treasure of our city and a symbol of the great craftsmanship (技艺) of our nation.",
-          "zh": "我希望更多人能了解济南的非物质文化遗产，因为它是我们城市的瑰宝，也是我们民族精湛技艺的象征。",
+          "zh": "我希望更多人会了解济南的非物质文化遗产，因为它是我们城市的瑰宝，也是我们民族精湛技艺的象征。",
           "words": [
             {
               "w": "treasure",
@@ -4130,7 +4130,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "We should love these traditions and help carry them forward, so the world can see the [[75|beauty]] of our culture.",
-          "zh": "我们应当热爱这些传统并帮助传承弘扬它们，让世界看到我们文化之美。",
+          "zh": "我们应当热爱这些传统并帮助传承弘扬它们，这样世界就能看到我们文化的美。",
           "words": [
             {
               "w": "carry forward",
@@ -4686,7 +4686,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He advised me to practice step by step and run for twenty minutes every evening.",
-          "zh": "他建议我一步步循序渐进地练习，每天晚上坚持跑二十分钟。",
+          "zh": "他建议我一步步循序渐进地练习，每天晚上跑二十分钟。",
           "words": [
             {
               "w": "advise sb. to do",
@@ -4720,7 +4720,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "With their help and my daily effort, I finally passed the test with a good grade.",
-          "zh": "在他们的帮助和我日复一日的努力下，我最终以优异的成绩通过了测试。",
+          "zh": "在他们的帮助和我日复一日的努力下，我最终以不错的成绩通过了测试。",
           "words": [
             {
               "w": "effort",
@@ -4966,7 +4966,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "My best friend also ran beside me and cheered me on whenever I felt tired.",
-            "zh": "我最好的朋友也陪在我身边跑，每当我感到疲惫时都为我加油鼓劲。",
+            "zh": "我最好的朋友也陪在我身边一起跑，每当我感到疲惫时都为我加油打气。",
             "pattern": "主语 + 动词1 + and + 动词2 + whenever ...",
             "note": "用 whenever（每当）写出持续的温暖陪伴，画面感强。"
           },

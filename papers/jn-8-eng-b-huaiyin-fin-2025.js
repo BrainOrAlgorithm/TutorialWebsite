@@ -301,7 +301,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "1st place: A bike and a dictionary",
-          "zh": "一等奖：一辆自行车和一本词典",
+          "zh": "第一名：一辆自行车和一本词典",
           "words": [
             {
               "w": "dictionary",
@@ -313,13 +313,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "2nd place: A watch and a dictionary",
-          "zh": "二等奖：一块手表和一本词典",
+          "zh": "第二名：一块手表和一本词典",
           "words": []
         },
         {
           "para": 2,
           "en": "3rd to 5th places: A schoolbag and a dictionary",
-          "zh": "三至五等奖：一个书包和一本词典",
+          "zh": "第三至第五名：一个书包和一本词典",
           "words": []
         },
         {
@@ -337,7 +337,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "◎ The competition is only for children aged between 13 and 16.",
-          "zh": "◎ 本次比赛仅面向 13 至 16 岁的青少年。",
+          "zh": "◎ 本次比赛仅面向 13 至 16 岁的孩子。",
           "words": [
             {
               "w": "aged",
@@ -361,7 +361,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "◎ Each video must be shorter than 5 minutes.",
-          "zh": "◎ 每个视频时长不得超过 5 分钟。",
+          "zh": "◎ 每个视频必须短于 5 分钟。",
           "words": [
             {
               "w": "shorter than",
@@ -835,7 +835,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "His legs were hurt badly, but he pushed himself to keep going.",
-          "zh": "他的双腿受了重伤，但他咬牙强迫自己继续前进。",
+          "zh": "他的双腿受了重伤，但他强迫自己继续前进。",
           "words": [
             {
               "w": "keep going",
@@ -882,7 +882,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Paul simply replied, \"I'm just glad you're all safe.\"",
-          "zh": "Paul 只是平静地回答：“我很高兴你们都平安无事。”",
+          "zh": "Paul 只是简单地回答：“我很高兴你们都平安无事。”",
           "words": [
             {
               "w": "reply",
@@ -1229,7 +1229,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Being overweight can easily lead to some illnesses, such as high blood pressure, diabetes, heart and blood vessel problems, and even some kinds of cancer.",
-          "zh": "超重很容易引发多种疾病，如高血压、糖尿病、心脑血管问题，甚至某些癌症。",
+          "zh": "超重很容易引发一些疾病，如高血压、糖尿病、心脏和血管问题，甚至某些癌症。",
           "words": [
             {
               "w": "lead to",
@@ -1350,7 +1350,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "It is suggested to eat until 70% full for long-term weight control.",
-          "zh": "为了长期控制体重，专家建议每餐吃到七分饱。",
+          "zh": "为了长期控制体重，建议吃到七分饱。",
           "words": [
             {
               "w": "long-term",
@@ -1471,7 +1471,7 @@ window.JINAN_PAPERS.push({
             "A": "写下。",
             "B": "阅读。",
             "C": "讨论。",
-            "D": "印刷并销售（出版）。"
+            "D": "印刷并销售。"
           }
         },
         {
@@ -1785,7 +1785,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "But Austen's leading heroines (女主角) were different.",
-          "zh": "但奥斯汀笔下的女主角们却截然不同。",
+          "zh": "但奥斯汀笔下的女主角们却不一样。",
           "words": [
             {
               "w": "leading heroine",
@@ -1882,7 +1882,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "There will be somebody watching over you.",
-          "zh": "会有人在旁边监督着你。"
+          "zh": "会有人监督着你。"
         },
         {
           "key": "D",
@@ -1892,7 +1892,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "E",
           "text": "However, the communication isn't always good.",
-          "zh": "然而，这种交流并不总是愉快的。"
+          "zh": "然而，这种交流并不总是好的。"
         },
         {
           "key": "F",
@@ -2089,7 +2089,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[42|There will be somebody watching over you.]]",
-          "zh": "会有人在旁边监督着你。",
+          "zh": "会有人监督着你。",
           "words": [
             {
               "w": "watch over",
@@ -2167,7 +2167,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[44|However, the communication isn't always good.]]",
-          "zh": "然而，这种交流并不总是愉快的。",
+          "zh": "然而，这种交流并不总是好的。",
           "words": [
             {
               "w": "communication",
@@ -2476,18 +2476,18 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Planning a Yard Sale",
-          "zh": "筹备庭院售卖",
+          "zh": "筹备庭院旧货售卖会",
           "words": []
         },
         {
           "para": 1,
           "en": "A: Hey, I heard you're planning a yard sale this weekend.",
-          "zh": "A：嘿，我听说你打算这个周末举办一场庭院拍卖会。",
+          "zh": "A：嘿，我听说你打算这个周末举办一场庭院旧货售卖会。",
           "words": [
             {
               "w": "yard sale",
               "pos": "phr.",
-              "zh": "庭院拍卖会"
+              "zh": "庭院旧货售卖会"
             }
           ]
         },
@@ -3264,7 +3264,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Love After a Terrible Tornado",
-          "zh": "龙卷风后的爱与守望",
+          "zh": "可怕的龙卷风过后的爱",
           "words": []
         },
         {
@@ -3293,7 +3293,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I felt [[51|scared]] after hearing the news and then rushed back home.",
-          "zh": "听到消息后我感到十分害怕，随即急忙赶回家。",
+          "zh": "听到消息后我感到害怕，随即急忙赶回家。",
           "words": [
             {
               "w": "scared",
@@ -3339,7 +3339,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Seeing the tears on her face, I walked up and tried to [[54|encourage]] her.",
-          "zh": "看着她脸上的泪水，我走上前去试着鼓励安慰她。",
+          "zh": "看着她脸上的泪水，我走上前去试着鼓励她。",
           "words": [
             {
               "w": "encourage",
@@ -3451,7 +3451,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It was more moving that I [[59|even]] got some books to read from her bag.",
-          "zh": "更让人感动的是，我甚至还从她的包里拿到了几本可以看书解闷的读物。",
+          "zh": "更让人感动的是，我甚至还从她的包里拿到了几本可以读的书。",
           "words": [
             {
               "w": "moving",
@@ -3604,7 +3604,7 @@ window.JINAN_PAPERS.push({
               "dynasty n. 朝代"
             ]
           },
-          "stemZh": "据说第一把扇子出现在商朝。"
+          "stemZh": "据说第一把扇子______ (appear) 在商朝。"
         },
         {
           "id": "67",
@@ -3625,7 +3625,7 @@ window.JINAN_PAPERS.push({
               "become v. 变得（过去分词 become）"
             ]
           },
-          "stemZh": "从那时起，扇子便流行了起来。"
+          "stemZh": "从那时起，扇子就______ (become) 流行了。"
         },
         {
           "id": "68",
@@ -3646,7 +3646,7 @@ window.JINAN_PAPERS.push({
               "square adj. 方形的"
             ]
           },
-          "stemZh": "它们中的一些是圆形的，另一些则是方形的。"
+          "stemZh": "______ (they) 中的一些是圆形的，另一些是方形的。"
         },
         {
           "id": "69",
@@ -3667,7 +3667,7 @@ window.JINAN_PAPERS.push({
               "drawing n. 画作；图画"
             ]
           },
-          "stemZh": "扇子上有许多种精美的画作。"
+          "stemZh": "扇面上有许多______ (kind) 精美的画作。"
         },
         {
           "id": "70",
@@ -3688,7 +3688,7 @@ window.JINAN_PAPERS.push({
               "taste n. 品味；鉴赏力"
             ]
           },
-          "stemZh": "扇子让人们得以展现自己良好的艺术品味。"
+          "stemZh": "扇子让人们得以______ (show) 自己良好的艺术品味。"
         },
         {
           "id": "71",
@@ -3710,7 +3710,7 @@ window.JINAN_PAPERS.push({
               "painter n. 画家"
             ]
           },
-          "stemZh": "此外，扇面收藏还包括名家作品，例如宋代诗人苏东坡和明代画家唐寅的作品。"
+          "stemZh": "此外，扇子收藏还包括著名艺术家的作品，比如宋代的一位诗人苏东坡和明代的______画家唐寅。"
         },
         {
           "id": "72",
@@ -3731,7 +3731,7 @@ window.JINAN_PAPERS.push({
               "cool v. 使凉爽"
             ]
           },
-          "stemZh": "如今，扇子不仅只是用来扇风纳凉，还成了最受欢迎的礼物之一。"
+          "stemZh": "如今，扇子不______ (simple) 用来扇凉，还成为最受欢迎的礼物之一。"
         },
         {
           "id": "73",
@@ -3752,7 +3752,7 @@ window.JINAN_PAPERS.push({
               "popular adj. 受欢迎的"
             ]
           },
-          "stemZh": "如今，扇子不仅只是用来纳凉，还成了最受欢迎的礼物之一。"
+          "stemZh": "如今，扇子不仅仅用来扇凉，还成为______ (popular) 礼物之一。"
         },
         {
           "id": "74",
@@ -3773,7 +3773,7 @@ window.JINAN_PAPERS.push({
               "opening ceremony 开幕式"
             ]
           },
-          "stemZh": "在 2008 年北京奥运会开幕式伊始，扇子被赠予各国领导人与政要。"
+          "stemZh": "______ 2008 年北京奥运会开幕式开始时，扇子被赠予其他国家的领导人和政要。"
         },
         {
           "id": "75",
@@ -3796,7 +3796,7 @@ window.JINAN_PAPERS.push({
               "official n. 官员；政要"
             ]
           },
-          "stemZh": "在 2008 年北京奥运会开幕式伊始，扇子被赠予各国领导人与政要，因为它们是中国文化中的重要瑰宝。"
+          "stemZh": "在 2008 年北京奥运会开幕式开始时，扇子被赠予其他国家的领导人和政要，______它们是中国文化中的重要瑰宝。"
         }
       ],
       "translation": [
@@ -3875,7 +3875,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Ever since then, fans [[67|have become]] popular.",
-          "zh": "从那时起，扇子便流行了起来。",
+          "zh": "从那时起，扇子就变得流行了。",
           "words": [
             {
               "w": "ever since then",
@@ -3952,7 +3952,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Artists liked to paint pretty things like flowers, birds, and mountains, as well as people from stories and poems.",
-          "zh": "画师们喜欢描绘花鸟山水等美好景物，也喜欢画故事与诗词中的人物。",
+          "zh": "艺术家们喜欢画漂亮的东西，比如花、鸟和山，也喜欢画故事与诗词中的人物。",
           "words": [
             {
               "w": "as well as",
@@ -3964,7 +3964,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Fans allow people [[70|to show]] their good taste in art.",
-          "zh": "扇子让人们得以展现自己高雅的艺术品味。",
+          "zh": "扇子让人们得以展现自己良好的艺术品味。",
           "words": [
             {
               "w": "allow sb. to do",
@@ -3981,7 +3981,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "If you like a certain drawing, it shows what you like.",
-          "zh": "如果你钟爱某一幅画，它便映照出你的喜好。",
+          "zh": "如果你喜欢某一幅画，它就能显示出你喜欢什么。",
           "words": [
             {
               "w": "certain",
@@ -3993,7 +3993,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Moreover, a fan collection includes works by famous artists, such as Su Dongpo, a poet of the Song Dynasty, and Tang Yin, [[71|a]] painter of the Ming Dynasty.",
-          "zh": "此外，扇面收藏还囊括了名家之作，比如宋代诗人苏东坡和明代画家唐寅的作品。",
+          "zh": "此外，扇子收藏还包括著名艺术家的作品，比如宋代的一位诗人苏东坡和明代的一位画家唐寅。",
           "words": [
             {
               "w": "include",
@@ -4010,13 +4010,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "These artists were very good at drawing, and their fans are still famous today.",
-          "zh": "这些艺术大师都极其擅长绘画，他们的扇面作品至今仍然闻名遐迩。",
+          "zh": "这些艺术家非常擅长绘画，他们的扇子今天仍然很有名。",
           "words": []
         },
         {
           "para": 3,
           "en": "Today, fans are not [[72|simply]] used to cool air, but also become one of the [[73|most popular]] gifts.",
-          "zh": "如今，扇子不仅只是用来扇风纳凉，还成了最受欢迎的礼物之一。",
+          "zh": "如今，扇子不仅仅用来扇凉，还成为最受欢迎的礼物之一。",
           "words": [
             {
               "w": "simply",
@@ -4040,7 +4040,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Fans were given to leaders and officials (政要) of other countries [[74|at]] the beginning of the opening ceremony of the 2008 Beijing Olympic Games, [[75|because]] they are an important treasure in Chinese culture.",
-          "zh": "在 2008 年北京奥运会开幕式之初，扇子被赠予各国领导人与政要，因为它们是中国文化中的重要瑰宝。",
+          "zh": "在 2008 年北京奥运会开幕式开始时，扇子被赠予其他国家的领导人和政要，因为它们是中国文化中的重要瑰宝。",
           "words": [
             {
               "w": "at the beginning of",
@@ -4635,7 +4635,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Over the past few years, great changes have taken place in Jinan.",
-          "zh": "在过去几年里，济南发生了翻天覆地的变化。",
+          "zh": "在过去几年里，济南发生了巨大的变化。",
           "words": [
             {
               "w": "take place",
@@ -4872,7 +4872,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Over the past few years, great changes have taken place in Jinan.",
-            "zh": "在过去几年里，济南发生了翻天覆地的变化。",
+            "zh": "在过去几年里，济南发生了巨大的变化。",
             "pattern": "Over the past few years, great changes have taken place in ...",
             "note": "描写家乡发展变化的经典现在完成时开段句。"
           },

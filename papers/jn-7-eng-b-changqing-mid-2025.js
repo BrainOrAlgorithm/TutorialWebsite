@@ -76,7 +76,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "22",
           "stem": "If Tina wants to go to the exhibition, how can she contact?",
-          "stemZh": "如果蒂娜想去看这次展览，她可以怎样联系主办方？",
+          "stemZh": "如果蒂娜想去看这次展览，她可以怎样联系？",
           "options": [
             {
               "key": "A",
@@ -98,7 +98,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "发送电子邮件",
             "B": "写信",
-            "C": "在上午 9:00 前来",
+            "C": "在上午 9:00 来",
             "D": "查看网站 www.lovebutterflies.com"
           },
           "answer": "D",
@@ -121,11 +121,11 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "People can get postcards for free on the exhibition."
+              "text": "People can get postcards for free at the exhibition."
             },
             {
               "key": "B",
-              "text": "People can see more than 2000 kinds of butterfly specimens on the exhibition."
+              "text": "People can see more than 2000 kinds of butterfly specimens at the exhibition."
             },
             {
               "key": "C",
@@ -145,9 +145,9 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2.5,
           "knowledgePoint": "细节判断 · 信息逐项比对（over = more than）",
-          "analysis": "逐项核对：A 项错误，明信片属于“Butterfly theme sales”（主题售卖），并非免费领取；B 项正确，原文开头说明“over 2000 kinds of butterflies specimens”（超过 2000 种蝴蝶标本），over 与 more than 意思一致；C 项错误，材料未给出电子邮箱；D 项错误，免费 5G 视频仅在下午 3:00 前播放（before 3:00 p.m.），且展馆下午 5:00 即闭馆。故选 B。",
+          "analysis": "逐项核对：A 项错误，明信片属于“Butterfly theme sales”（主题售卖），并非免费领取；B 项正确，原文开头说明“over 2000 kinds of butterfly specimens”（超过 2000 种蝴蝶标本），over 与 more than 意思一致；C 项错误，材料未给出电子邮箱；D 项错误，免费 5G 视频仅在下午 3:00 前播放（before 3:00 p.m.），且展馆下午 5:00 即闭馆。故选 B。",
           "handout": {
-            "core": "over 2000 kinds of butterflies specimens = more than 2000 kinds → 选 B。",
+            "core": "over 2000 kinds of butterfly specimens = more than 2000 kinds → 选 B。",
             "trap": "A 项把免费的展演和收费的 theme sales（明信片等售卖）混为一谈；D 项把 before 3:00 p.m. 错改成了 in the evening。",
             "vocab": [
               "over / more than 超过；多于",
@@ -175,7 +175,7 @@ window.JINAN_PAPERS.push({
         "tips": "阅读海报广告时先扫读加粗栏目标题（Date / Time / Place / Tickets / Activities / Contact），再带着题干关键词精准回查，又快又准。"
       },
       "passage": [
-        "How much do you know about butterflies? Did you see over 2000 kinds of butterflies specimens (标本) before? What are their living habits? Come to our exhibition and learn more about them.",
+        "How much do you know about butterflies? Did you see over 2000 kinds of butterfly specimens (标本) before? What are their living habits? Come to our exhibition and learn more about them.",
         "Date: 11th–15th July, 2023\nTime: 10:00 a.m.–5:00 p.m.\nPlace: Hall 3, the City Exhibition Center\nTickets: Free",
         "Activities:\n• Free Butterflies specimens show\n• Free Speeches on the living habits of butterflies\n• Free 5G videos before 3:00 p.m.\n• Butterfly theme sales (postcards, notebooks, T-shirts, toys...)",
         "Tell your family and friends about this exhibition. Come and have fun!\nContact (联系) us by: Tel: 322-8806 Or www.lovebutterflies.com"
@@ -213,7 +213,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Did you see over 2000 kinds of butterflies specimens (标本) before?",
+          "en": "Did you see over 2000 kinds of butterfly specimens (标本) before?",
           "zh": "你以前见过 2000 多种蝴蝶标本吗？",
           "words": [
             {
@@ -320,7 +320,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Free Speeches on the living habits of butterflies",
-          "zh": "免费蝴蝶生活习性专题讲座",
+          "zh": "免费蝴蝶生活习性讲座",
           "words": [
             {
               "w": "speech",
@@ -338,7 +338,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Butterfly theme sales (postcards, notebooks, T-shirts, toys...)",
-          "zh": "蝴蝶主题纪念品售卖（明信片、笔记本、T 恤衫、玩具等）",
+          "zh": "蝴蝶主题商品售卖（明信片、笔记本、T 恤衫、玩具等）",
           "words": [
             {
               "w": "theme",
@@ -452,7 +452,7 @@ window.JINAN_PAPERS.push({
             "A": "因为他不喜欢去上学。",
             "B": "因为他妈妈生他的气了。",
             "C": "因为他想去放风筝而不是去上学。",
-            "D": "因为他不喜欢布莱克老师。"
+            "D": "因为他不喜欢这位老师——布莱克老师。"
           },
           "answer": "C",
           "score": 2.5,
@@ -470,7 +470,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "26",
           "stem": "How many times does Miss Black ask Jack the question?",
-          "stemZh": "布莱克老师一共问了杰克几次这个问题？",
+          "stemZh": "布莱克老师问了杰克几次这个问题？",
           "options": [
             {
               "key": "A",
@@ -695,7 +695,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He's thinking about the kite.",
-          "zh": "他满脑子都在想着那只风筝。",
+          "zh": "他正在想着那只风筝。",
           "words": [
             {
               "w": "think about",
@@ -731,7 +731,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Jack doesn't hear what Miss Black says, so she asks him again.",
-          "zh": "杰克没听清布莱克老师说了什么，于是她又问了一遍。",
+          "zh": "杰克没听见布莱克老师说了什么，于是她又问了一遍。",
           "words": [
             {
               "w": "hear",
@@ -777,7 +777,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Jack knows he should listen to the teacher in class.",
-          "zh": "杰克明白了自己在课堂上应该认真听老师讲课。",
+          "zh": "杰克知道自己在课堂上应该听老师讲课。",
           "words": [
             {
               "w": "in class",
@@ -798,7 +798,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "28",
           "stem": "How many movies about Ne Zha are mentioned (提及) in Paragraph 1?",
-          "stemZh": "第一段中一共提到了几部关于哪吒的电影？",
+          "stemZh": "第一段中提到了几部关于哪吒的电影？",
           "options": [
             {
               "key": "A",
@@ -879,7 +879,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "30",
           "stem": "Which word can best describe (描述) the animation in *Ne Zha 2*?",
-          "stemZh": "哪个词最能描述《哪吒 2》的动画效果？",
+          "stemZh": "哪个词最能描述《哪吒 2》的动画？",
           "options": [
             {
               "key": "A",
@@ -907,7 +907,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2.5,
           "knowledgePoint": "细节定位 · 直接查找修饰 the animation 的形容词",
-          "analysis": "定位第 2 段末句：“The animation (动画) is colourful, making fun experience for everyone.”（动画色彩丰富，给每个人带来有趣的体验），直接对应 A 项 Colourful.，故选 A。",
+          "analysis": "定位第 2 段末句：“The animation (动画) is colourful, making a fun experience for everyone.”（动画色彩丰富，给每个人带来有趣的体验），直接对应 A 项 Colourful.，故选 A。",
           "handout": {
             "core": "The animation is colourful → 选 A。",
             "trap": "无。",
@@ -921,7 +921,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "31",
           "stem": "What spirits does Ne Zha build in the movie?",
-          "stemZh": "哪吒在电影中展现和塑造了哪些精神？",
+          "stemZh": "哪吒在电影中树立了哪些精神？",
           "options": [
             {
               "key": "A",
@@ -1022,14 +1022,14 @@ window.JINAN_PAPERS.push({
         "tips": "本篇是 2025 年济南多区期中卷热门时事语篇，牢记 courage、overcome、challenge、tradition、value、culture 等文化与成长高频词，对阅读和写作都大有帮助。"
       },
       "passage": [
-        "Do you see the film *Ne Zha 2*? It is so popular that many Chinese people love to see it! *Ne Zha 2* continues the story of the brave young hero who fights to protect his family and friends. In the first movie, Ne Zha overcame (克服) many challenges (挑战) and proved that he could change his destiny (命运). Now, in *Ne Zha 2*, he faces even greater dangers and learns more about his powers.",
-        "The movie is not only exciting but also teaches important lessons about courage, friends, and never giving up. Ne Zha's journey encourages young people to believe in themselves and work hard to achieve their dreams. The animation (动画) is colourful, making fun experience for everyone.",
+        "Have you seen the film *Ne Zha 2*? It is so popular that many Chinese people love to see it! *Ne Zha 2* continues the story of the brave young hero who fights to protect his family and friends. In the first movie, Ne Zha overcame (克服) many challenges (挑战) and proved that he could change his destiny (命运). Now, in *Ne Zha 2*, he faces even greater dangers and learns more about his powers.",
+        "The movie is not only exciting but also teaches important lessons about courage, friends, and never giving up. Ne Zha's journey encourages young people to believe in themselves and work hard to achieve their dreams. The animation (动画) is colourful, making a fun experience for everyone.",
         "*Ne Zha 2* is also a great way to learn about Chinese culture. The story is based on ancient (古代的) Chinese legends (传说), and the characters (角色) are well-known in Chinese history. Watching the movie can help students understand more about Chinese traditions and values (价值)."
       ],
       "translation": [
         {
           "para": 1,
-          "en": "Do you see the film Ne Zha 2?",
+          "en": "Have you seen the film Ne Zha 2?",
           "zh": "你看过电影《哪吒 2》吗？",
           "words": [
             {
@@ -1125,7 +1125,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The movie is not only exciting but also teaches important lessons about courage, friends, and never giving up.",
-          "zh": "这部电影不仅扣人心弦，还传递了关于勇气、朋友和永不放弃的重要道理。",
+          "zh": "这部电影不仅令人兴奋，还教给人们关于勇气、朋友和永不放弃的重要道理。",
           "words": [
             {
               "w": "not only ... but also ...",
@@ -1147,7 +1147,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Ne Zha's journey encourages young people to believe in themselves and work hard to achieve their dreams.",
-          "zh": "哪吒的成长历程鼓励年轻人相信自己，努力拼搏去实现梦想。",
+          "zh": "哪吒的历程鼓励年轻人相信自己，努力去实现自己的梦想。",
           "words": [
             {
               "w": "encourage",
@@ -1168,8 +1168,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The animation (动画) is colourful, making fun experience for everyone.",
-          "zh": "影片的动画色彩丰富，为每个人带来有趣的观影体验。",
+          "en": "The animation (动画) is colourful, making a fun experience for everyone.",
+          "zh": "影片的动画色彩丰富，为每个人带来有趣的体验。",
           "words": [
             {
               "w": "animation",
@@ -1494,7 +1494,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Look for small ways to walk more.",
-          "zh": "寻找各种小办法来多走动。",
+          "zh": "寻找一些小办法来多走路。",
           "words": [
             {
               "w": "look for",
@@ -1571,7 +1571,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "If you do housework regularly, your home will be cleaner and you will feel better.",
-          "zh": "如果你定期做家务，你的家会更干净，你也会感觉更舒畅。",
+          "zh": "如果你定期做家务，你的家会更干净，你也会感觉更好。",
           "words": [
             {
               "w": "regularly",
@@ -1632,7 +1632,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "B",
           "text": "My school days",
-          "zh": "我的校园生活"
+          "zh": "我的上学日"
         },
         {
           "key": "C",
@@ -1752,7 +1752,7 @@ window.JINAN_PAPERS.push({
       },
       "passage": [
         "___38___ Do you like animals? What animals do you like best? Today my parents and I go to the zoo together. There are many animals in it, but I like pandas best. I think they are really funny and cute.",
-        "___39___ How do you usually go to school? Do you enjoy your school trip? I usually walk to school. On my school way, I can talk with my classmates. I can also watch the scenery (风景) of the city. My school trip is very interesting.",
+        "___39___ How do you usually go to school? Do you enjoy your school trip? I usually walk to school. On my way to school, I can talk with my classmates. I can also watch the scenery (风景) of the city. My school trip is very interesting.",
         "___40___ Here is a picture of my family. We are all at home. I am doing my homework. My parents are watching TV in the living room. My sister is talking on the phone.",
         "___41___ I'm not happy because there are too many rules at home. Every morning, I have to get up at 6 o'clock. After school, I can't play with my friends or watch TV because I must do my homework. Rules! Rules! Rules!",
         "___42___ On weekdays, I often get up at 6:30 a.m. Then I eat a quick breakfast. In the morning, I have four classes. I eat lunch at school. In the afternoon, I have three classes. After school, I sometimes play basketball with my friends."
@@ -1797,7 +1797,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I think they are really funny and cute.",
-          "zh": "我觉得它们既有趣又可爱。",
+          "zh": "我觉得它们真的既有趣又可爱。",
           "words": []
         },
         {
@@ -1826,8 +1826,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "On my school way, I can talk with my classmates. I can also watch the scenery (风景) of the city.",
-          "zh": "在上学路上，我可以和同学们聊天，还可以欣赏城市的风景。",
+          "en": "On my way to school, I can talk with my classmates. I can also watch the scenery (风景) of the city.",
+          "zh": "在上学路上，我可以和同学们聊天。我还可以看城市的风景。",
           "words": [
             {
               "w": "scenery",
@@ -1934,13 +1934,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Rules!",
-          "zh": "全是规矩！",
+          "zh": "规矩！",
           "words": []
         },
         {
           "para": 5,
           "en": "[[42|My school days]] On weekdays, I often get up at 6:30 a.m. Then I eat a quick breakfast.",
-          "zh": "【我的校园生活】在工作日，我经常 6:30 起床，然后匆匆吃一顿早餐。",
+          "zh": "【我的上学日】在工作日，我经常早上 6:30 起床，然后匆匆吃一顿早餐。",
           "words": [
             {
               "w": "on weekdays",
@@ -2324,7 +2324,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "B: About 9:00 a.m. at my home. [[47|See you.]]",
-          "zh": "B：大约上午 9:00 在我家见面。到时候见。",
+          "zh": "B：大约上午 9:00 在我家见面。再见。",
           "words": []
         },
         {
@@ -2732,7 +2732,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Grandpa has three [[50|meals]] a day regularly (有规律地).",
-          "zh": "爷爷每天非常有规律地吃三顿饭。",
+          "zh": "爷爷每天有规律地吃三顿饭。",
           "words": [
             {
               "w": "meal",
@@ -2807,7 +2807,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "And before he goes to bed in the evening, he has a cup of milk.",
-          "zh": "晚上睡觉前，他会喝一杯牛奶。",
+          "zh": "而且晚上睡觉前，他会喝一杯牛奶。",
           "words": [
             {
               "w": "go to bed",
@@ -3284,7 +3284,7 @@ window.JINAN_PAPERS.push({
           "id": "61",
           "num": 61,
           "stem": "Pan Zhanle is my favourite ________ (swim). He is hard-working and outgoing.",
-          "stemZh": "潘展乐是我最喜欢的______（游泳运动员）。他既勤奋又开朗。",
+          "stemZh": "潘展乐是我最喜欢的______ (swim)。他既勤奋又开朗。",
           "answer": "swimmer",
           "accept": [
             "swimmer"
@@ -3343,7 +3343,7 @@ window.JINAN_PAPERS.push({
           "id": "62",
           "num": 62,
           "stem": "This pair of shoes is ________ (make) of leather (皮革).",
-          "stemZh": "这双鞋是由皮革______（制成）的。",
+          "stemZh": "这双鞋是由皮革______ (make) 的。",
           "answer": "made",
           "accept": [
             "made"
@@ -3402,7 +3402,7 @@ window.JINAN_PAPERS.push({
           "id": "63",
           "num": 63,
           "stem": "You have to wear a uniform because it ________ (build) school spirit.",
-          "stemZh": "你必须穿校服，因为它能______（树立）校园精神。",
+          "stemZh": "你必须穿校服，因为它______ (build) 校园精神。",
           "answer": "builds",
           "accept": [
             "builds"
@@ -3466,7 +3466,7 @@ window.JINAN_PAPERS.push({
           "id": "64",
           "num": 64,
           "stem": "To keep healthy, Sam does exercise at least ________ (two) a week.",
-          "stemZh": "为了保持健康，萨姆每周至少锻炼______（两次）。",
+          "stemZh": "为了保持健康，萨姆每周至少锻炼______ (two)。",
           "answer": "twice",
           "accept": [
             "twice"
@@ -3535,7 +3535,7 @@ window.JINAN_PAPERS.push({
           "id": "65",
           "num": 65,
           "stem": "What about ________ (jog) with me in the morning every day?",
-          "stemZh": "每天早上和我一起______（慢跑）怎么样？",
+          "stemZh": "每天早上和我一起______ (jog) 怎么样？",
           "answer": "jogging",
           "accept": [
             "jogging"
@@ -3594,7 +3594,7 @@ window.JINAN_PAPERS.push({
           "id": "66",
           "num": 66,
           "stem": "I'm thirsty. I'd like something ________ (drink).",
-          "stemZh": "我口渴了。我想要点______（喝的）东西。",
+          "stemZh": "我口渴了。我想要点东西______ (drink)。",
           "answer": "to drink",
           "accept": [
             "to drink"
@@ -4125,7 +4125,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "At school, I follow the rules. I am never late and always listen carefully in class.",
-          "zh": "在学校里，我遵守校规。我从不迟到，并且在课堂上总是认真听讲。",
+          "zh": "在学校里，我遵守规则。我从不迟到，并且在课堂上总是认真听讲。",
           "words": [
             {
               "w": "follow the rules",

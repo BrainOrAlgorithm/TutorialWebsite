@@ -524,7 +524,7 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "B · Helping a Lost Little Girl",
       "passage": [
-        "Glad to give a hand to a girl in a busy bus station, a little girl sits alone on a bench. She seems to be lost. A man walks up to her. He is a father himself, so he feels worried about this little girl. He asks, \"Are you alright? Are your parents here with you?\" The little girl does not even look up at him! But he sits down next to her and touches her shoulder (肩膀). The little girl lifts her head and he sees that she's crying.",
+        "In a busy bus station, a little girl sits alone on a bench. She seems to be lost. A man walks up to her. He is a father himself, so he feels worried about this little girl. He asks, \"Are you alright? Are your parents here with you?\" The little girl does not even look up at him! But he sits down next to her and touches her shoulder (肩膀). The little girl lifts her head and he sees that she's crying.",
         "He gives her a warm smile and holds out his hand. She looks scared, but she takes his hand. He takes her to the station's information desk and makes an announcement (广播) over the speakers. Minutes later, a woman comes in a hurry. As soon as she sees the little girl, she runs up to her and hugs her tightly.",
         "Then she turns to the man and says, \"Thank you so much. I was looking for her everywhere. I could not announce it here because she is deaf.\" Now the man understands why the little girl did not answer him at first. He just feels glad that he could help her."
       ],
@@ -706,7 +706,7 @@ window.JINAN_PAPERS.push({
               "hug tightly 紧紧拥抱"
             ]
           },
-          "stemZh": "下列事件的正确顺序是什么？\na. 男士把女孩带到服务台。\nb. 女孩抬起头，男士看到她在哭。\nc. 一位女士赶来抱住了女孩。\nd. 男士在女孩旁边坐下并轻拍她的肩膀。",
+          "stemZh": "下列事件的正确顺序是什么？\na. 男士把女孩带到服务台。\nb. 女孩抬起头，男士看到她在哭。\nc. 一位女士赶来抱住了女孩。\nd. 男士在女孩旁边坐下并碰了碰她的肩膀。",
           "optionsZh": {
             "A": "d-b-a-c",
             "B": "b-d-a-c",
@@ -739,9 +739,9 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "主旨推理 · 故事寓意与价值提炼",
-          "analysis": "故事开篇点题“Glad to give a hand to a girl”，结尾再次落脚“He just feels glad that he could help her”。小女孩起初因为听不见而完全没有抬头或回应，看起来有些冷淡，但热心男子没有误解和放弃，依然温和地伸出援手帮助母女团聚。这告诉我们：帮助他人很重要，即使对方起初看起来并不友好（D）。A、B 明显偏颇绝对；C 项虽是生活常识，但并非本篇以热心男士助人为核心视角的主旨。答案：D。",
+          "analysis": "故事开头写男子看到小女孩独自坐着，很担心，就走过去问她；结尾写“He just feels glad that he could help her”（他只是为能帮到她而高兴）。小女孩起初因为听不见而完全没有抬头或回应，看起来有些冷淡，但热心男子没有误解和放弃，依然温和地伸出援手帮助母女团聚。这告诉我们：帮助他人很重要，即使对方起初看起来并不友好（D）。A、B 明显偏颇绝对；C 项虽是生活常识，但并非本篇以热心男士助人为核心视角的主旨。答案：D。",
           "handout": {
-            "core": "首尾呼应“乐于伸出援手” + 女孩起初未回应却因失聪需要帮助 → D。",
+            "core": "男子一直没有放弃帮助 + 女孩起初没有回应，是因为她听不见 → D。",
             "trap": "C 项容易迷惑学生，注意文章通篇以热心男子视角叙述，核心歌颂“不因误解而止步的善意助人”，而非责备家长。",
             "vocab": [
               "keep an eye on 照看；留意",
@@ -760,8 +760,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Glad to give a hand to a girl in a busy bus station, a little girl sits alone on a bench.",
-          "zh": "乐于在繁忙的公交车站向一个女孩伸出援手——一个小女孩独自坐在长椅上。",
+          "en": "In a busy bus station, a little girl sits alone on a bench.",
+          "zh": "在一个繁忙的公交车站里，一个小女孩独自坐在长椅上。",
           "words": [
             {
               "w": "give a hand",
@@ -849,7 +849,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "But he sits down next to her and touches her shoulder (肩膀).",
-          "zh": "但是他在她旁边坐下来，轻轻碰了碰她的肩膀。",
+          "zh": "但是他在她旁边坐下来，碰了碰她的肩膀。",
           "words": [
             {
               "w": "touch",
@@ -902,7 +902,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He takes her to the station's information desk and makes an announcement (广播) over the speakers.",
-          "zh": "他带她来到车站的服务台，并通过广播播报了寻人通知。",
+          "zh": "他带她来到车站的服务台，并通过扬声器播报了一则通知。",
           "words": [
             {
               "w": "information desk",
@@ -1169,7 +1169,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "第3段中画线词“delicate”最可能是什么意思？",
           "optionsZh": {
             "A": "特别的。",
-            "B": "脆弱的。",
+            "B": "虚弱的。",
             "C": "生机勃勃的。",
             "D": "美丽的。"
           }
@@ -1264,7 +1264,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The giant Amazon rainforest in South America has been a mystery for centuries.",
-          "zh": "南美洲辽阔的亚马孙雨林数百年来一直是个谜。",
+          "zh": "南美洲巨大的亚马孙雨林数百年来一直是个谜。",
           "words": [
             {
               "w": "giant",
@@ -1485,7 +1485,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They are a <u>delicate</u> plant.",
-          "zh": "它们是一种十分脆弱的植物。",
+          "zh": "它们是一种娇弱的植物。",
           "words": [
             {
               "w": "delicate",
@@ -1503,7 +1503,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Actually, the river faces some problems, including drier seasons, wildlife trouble, waste management, and budget (预算) cuts.",
-          "zh": "实际上，这条河面临着一些问题，包括更干旱的季节、野生动物隐患、垃圾管理以及预算削减。",
+          "zh": "实际上，这条河面临着一些问题，包括更干旱的季节、野生动物问题、垃圾管理以及预算削减。",
           "words": [
             {
               "w": "actually",
@@ -1589,9 +1589,9 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Do you still remember me, Liangliang, an 11-year-old boy from a small village? My friends and I used to go on a ropeway to cross a big river to school.",
         "Thanks to our government and the nice people, the villagers' dream has come true. There is a big and wide bridge over the river. And besides, the villagers have lived in the new buildings and worked in companies in our village.",
-        "As for me, with the love and encouragement from kind people, I had no fear on the way to my dream. Last year I graduated from a university. To follow the call of rural revitalization (乡村振兴), I chose to build my hometown as an engineer with some of my friends. In fact, with Chinese Dream, great changes have taken place everywhere in China in the last few years. China has also got many achievements such as 5G, high-speed railway, Beidou Navigation.",
+        "As for me, with the love and encouragement from kind people, I had no fear on the way to my dream. Last year I graduated from a university. To follow the call of rural revitalization (乡村振兴), I chose to build my hometown as an engineer with some of my friends. In fact, with Chinese Dream, great changes have taken place everywhere in China in the last few years. China has also made many achievements such as 5G, high-speed railway, Beidou Navigation.",
         "Now our government is carrying out a lot of projects such as urban-rural integration (城乡融合), ecological tourism (生态旅游) to increase people's income and improve the quality of their life. More and more people would like to return to their hometowns to do some meaningful things.",
-        "\"Where there are dreams, actions and union, there is a way.\" I believe Chinese will continue getting together and working hard to get more achievements in the near future."
+        "\"Where there are dreams, actions and union, there is a way.\" I believe the Chinese will continue getting together and working hard to get more achievements in the near future."
       ],
       "handout": {
         "title": "阅读理解 D 篇专题讲义 · 时代热点记叙议论文“举例识别 + 段落双层主旨 + 句意深解”",
@@ -1679,7 +1679,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "说明方法 · 举例信号词识别（such as）",
-          "analysis": "第三段末句写到：“China has also got many achievements such as 5G, high-speed railway, Beidou Navigation.”，通过 `such as` 列举 5G、高铁、北斗导航等具体例子来展现中国成就，即 **By giving examples**（举例子）。答案：B。",
+          "analysis": "第三段末句写到：“China has also made many achievements such as 5G, high-speed railway, Beidou Navigation.”，通过 `such as` 列举 5G、高铁、北斗导航等具体例子来展现中国成就，即 **By giving examples**（举例子）。答案：B。",
           "handout": {
             "core": "such as 5G, high-speed railway, Beidou Navigation → By giving examples（B）。",
             "trap": "不要因为出现 “5G” 中的数字 5 就误选 A（listing numbers），5G 是技术名称而非数据统计。",
@@ -1805,7 +1805,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "句意理解 · 格言含义与紧邻后句印证",
-          "analysis": "“Where there are dreams, actions and union, there is a way.”意为“哪里有梦想、行动与团结，哪里就有出路”。紧随其后的尾句直接给出了印证：“I believe Chinese will continue getting together and working hard to get more achievements in the near future.”（只要团结互助 `getting together` 并全力拼搏 `working hard`，就会取得成功 `get more achievements`），完美对应 D 项。B 项说“成功与团结无关”与原文截然相反；A、C 项均偏离句意。答案：D。",
+          "analysis": "“Where there are dreams, actions and union, there is a way.”意为“哪里有梦想、行动与团结，哪里就有出路”。紧随其后的尾句直接给出了印证：“I believe the Chinese will continue getting together and working hard to get more achievements in the near future.”（只要团结互助 `getting together` 并全力拼搏 `working hard`，就会取得成功 `get more achievements`），完美对应 D 项。B 项说“成功与团结无关”与原文截然相反；A、C 项均偏离句意。答案：D。",
           "handout": {
             "core": "actions（尽最大努力）+ union（团结互助）→ there is a way（走向成功）→ D。",
             "trap": "看清 B 项否定表达 has nothing to do with（与……无关），切忌粗心看反！",
@@ -1827,7 +1827,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Do you still remember me, Liangliang, an 11-year-old boy from a small village?",
-          "zh": "你还记得我吗，亮亮，那个来自小山村的11岁男孩？",
+          "zh": "你还记得我吗，亮亮，那个来自小村庄的11岁男孩？",
           "words": [
             {
               "w": "village",
@@ -1861,7 +1861,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Thanks to our government and the nice people, the villagers' dream has come true.",
-          "zh": "多亏了我们的政府和热心的人们，村民们的梦想实现了。",
+          "zh": "多亏了我们的政府和好心的人们，村民们的梦想实现了。",
           "words": [
             {
               "w": "thanks to",
@@ -1883,7 +1883,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "There is a big and wide bridge over the river.",
-          "zh": "大河上架起了一座又大又宽的桥。",
+          "zh": "河上有一座又大又宽的桥。",
           "words": [
             {
               "w": "wide",
@@ -1895,7 +1895,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "And besides, the villagers have lived in the new buildings and worked in companies in our village.",
-          "zh": "而且此外，村民们住进了新楼房，还在村里的企业上班。",
+          "zh": "此外，村民们住进了新楼房，还在村里的企业上班。",
           "words": [
             {
               "w": "besides",
@@ -1912,7 +1912,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "As for me, with the love and encouragement from kind people, I had no fear on the way to my dream.",
-          "zh": "至于我，带着热心人们的关爱和鼓励，我在追梦的路上毫不畏惧。",
+          "zh": "至于我，带着善良的人们的关爱和鼓励，我在追梦的路上毫不畏惧。",
           "words": [
             {
               "w": "as for",
@@ -1963,7 +1963,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "In fact, with Chinese Dream, great changes have taken place everywhere in China in the last few years.",
-          "zh": "事实上，伴随着中国梦，近几年中国各地都发生了翻天覆地的变化。",
+          "zh": "事实上，伴随着中国梦，近几年中国各地都发生了巨大的变化。",
           "words": [
             {
               "w": "take place",
@@ -1974,7 +1974,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "China has also got many achievements such as 5G, high-speed railway, Beidou Navigation.",
+          "en": "China has also made many achievements such as 5G, high-speed railway, Beidou Navigation.",
           "zh": "中国还取得了许多成就，例如5G、高铁和北斗导航。",
           "words": [
             {
@@ -2047,7 +2047,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "I believe Chinese will continue getting together and working hard to get more achievements in the near future.",
+          "en": "I believe the Chinese will continue getting together and working hard to get more achievements in the near future.",
           "zh": "我相信中国人民在不久的将来会继续团结一心、努力拼搏，取得更多成就。",
           "words": [
             {
@@ -2448,7 +2448,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "That day, everyone was doing their own part to remember the special day.",
-          "zh": "那一天，每个人都在以自己的方式铭记这个特别的日子。",
+          "zh": "那一天，每个人都在尽自己的一份力来铭记这个特别的日子。",
           "words": [
             {
               "w": "do one's own part",
@@ -3701,7 +3701,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "When you learn to enjoy little things, stay active, and care for others, you will see that happiness is not far away—it is already [[65|around]] you.",
-          "zh": "当你学会享受小事、保持活跃并关爱他人时，你就会发现幸福并不遥远——它其实就在你身边。",
+          "zh": "当你学会享受小事、保持活跃并关爱他人时，你就会发现幸福并不遥远——它已经在你身边了。",
           "words": [
             {
               "w": "care for",
@@ -3761,7 +3761,7 @@ window.JINAN_PAPERS.push({
               "surprise v. 使惊奇；使惊讶"
             ]
           },
-          "stemZh": "去年，洛根让他的计算机老师克里斯蒂·威廉姆斯大吃一惊（______ (surprise)）。"
+          "stemZh": "去年，洛根______ (surprise) 他的计算机老师克里斯蒂·威廉姆斯。"
         },
         {
           "id": "67",
@@ -3801,7 +3801,7 @@ window.JINAN_PAPERS.push({
               "know more about 对……了解得更多"
             ]
           },
-          "stemZh": "她说洛根在修电脑方面知道的可能比她______ (much)。"
+          "stemZh": "她说洛根在修电脑方面懂的可能比她还______ (much)。"
         },
         {
           "id": "69",
@@ -3863,7 +3863,7 @@ window.JINAN_PAPERS.push({
               "non-profit group 非营利组织"
             ]
           },
-          "stemZh": "到目前为止，他已经______ (give) 了三十多台电脑。"
+          "stemZh": "到目前为止，他______ (give) 三十多台电脑。"
         },
         {
           "id": "72",
@@ -3926,7 +3926,7 @@ window.JINAN_PAPERS.push({
               "be happy to do sth. 很高兴做某事"
             ]
           },
-          "stemZh": "威廉姆斯很高兴______ (see) 洛根所做的一切。"
+          "stemZh": "威廉姆斯很高兴______ (see) 洛根所做的事情。"
         },
         {
           "id": "75",
@@ -4031,7 +4031,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He had fixed three [[67|computers]]!",
-          "zh": "他竟然修好了三台电脑！",
+          "zh": "他已经修好了三台电脑！",
           "words": []
         },
         {
@@ -4049,13 +4049,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "She said Logan might know [[68|more]] about fixing computers than she did.",
-          "zh": "她说洛根在修电脑方面懂得可能比她还多。",
+          "zh": "她说洛根在修电脑方面懂的可能比她还多。",
           "words": []
         },
         {
           "para": 3,
           "en": "Logan keeps [[69|fixing]] broken computers.",
-          "zh": "洛根一直坚持修理坏掉的电脑。",
+          "zh": "洛根一直在修理坏掉的电脑。",
           "words": [
             {
               "w": "keep doing sth.",
@@ -4109,7 +4109,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Logan says fixing computers stops e-waste.",
-          "zh": "洛根说修理电脑能减少电子垃圾。",
+          "zh": "洛根说修理电脑能阻止电子垃圾产生。",
           "words": [
             {
               "w": "e-waste",
@@ -4333,7 +4333,7 @@ window.JINAN_PAPERS.push({
               "in the library 在图书馆里"
             ]
           },
-          "stemZh": "A：下雪的时候你妹妹正在做什么？\nB：______。",
+          "stemZh": "A：下雪的时候你的姐姐（或妹妹）正在做什么？\nB：______。",
           "sit": {
             "en": "She was reading a book in the library.",
             "zh": "她在图书馆里，正在读一本书。",

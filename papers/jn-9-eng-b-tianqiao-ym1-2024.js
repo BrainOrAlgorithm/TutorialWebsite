@@ -32,7 +32,7 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。阅读下列短文，从每题所给的A、B、C、D四个选项中选出最佳选项。",
       "type": "mcq",
       "visualId": "eng9b_tq_ym1_24_read_a",
-      "passageTitle": "A · Made-in China Website for Chinese Products",
+      "passageTitle": "A · Made-in-China Website for Chinese Products",
       "questions": [
         {
           "id": "21",
@@ -65,7 +65,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "应用文细节理解 · 提取广告标题中的购物流渠道（Website ↔ On the Internet）",
-          "analysis": "定位表格顶部大标题：“Welcome to Made-in China **Website** for Chinese Products!”（欢迎来到中国制造商品网站！）。关键词 **Website**（网站）表明这些商品是在网上销售的，与 C 项“On the Internet.”（在互联网上）精准对应。A 项商店、B 项商场、D 项超市均为线下实体场所，与原文不符。故选 C。",
+          "analysis": "定位表格顶部大标题：“Welcome to Made-in-China **Website** for Chinese Products!”（欢迎来到中国制造商品网站！）。关键词 **Website**（网站）表明这些商品是在网上销售的，与 C 项“On the Internet.”（在互联网上）精准对应。A 项商店、B 项商场、D 项超市均为线下实体场所，与原文不符。故选 C。",
           "handout": {
             "core": "定位标题关键词 Website（网站）→ 在网上购买 On the Internet（选 C）。",
             "trap": "图表广告题最容易漏读顶部总标题，做细节定位题一定要从表头看起。",
@@ -77,7 +77,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "22",
-          "stem": "How old is the child that you can buy the children bicycle for?",
+          "stem": "How old is the child that you can buy the children's bicycle for?",
           "stemZh": "你可以为多大年龄的孩子购买这辆儿童自行车？",
           "options": [
             {
@@ -106,7 +106,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "应用文细节理解 · 精准核对适用年龄区间（for children aged 3–7）",
-          "analysis": "定位第三栏 **New Style Children Bicycle**（新款儿童自行车）的末句：“With a basket for children **aged 3–7**”（带车筐，适合 3 至 7 岁儿童）。逐项核对：2 岁（A）未满 3 岁，8 岁（C）与 10 岁（D）均超过 7 岁，唯有 5 岁（B）落在 3 至 7 岁范围内。故选 B。",
+          "analysis": "定位第三栏 **New Style Children's Bicycle**（新款儿童自行车）的末句：“With a basket for children **aged 3–7**”（带车筐，适合 3 至 7 岁儿童）。逐项核对：2 岁（A）未满 3 岁，8 岁（C）与 10 岁（D）均超过 7 岁，唯有 5 岁（B）落在 3 至 7 岁范围内。故选 B。",
           "handout": {
             "core": "定位 children aged 3–7（3至7岁儿童）→ 5 岁符合区间（选 B）。",
             "trap": "核对数字上下限，确保所选年龄既不小于 3 也不大于 7。",
@@ -246,7 +246,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "heading": true,
-          "en": "Welcome to Made-in China Website for Chinese Products!",
+          "en": "Welcome to Made-in-China Website for Chinese Products!",
           "zh": "欢迎来到中国制造商品网站！",
           "words": [
             {
@@ -277,7 +277,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Color: White · Price: ￥120 · Delivery (递送) time: 10 workdays after receiving 30% payment",
-          "zh": "颜色：白色。价格：120元。递送时间：收到30%货款后10个工作日内。",
+          "zh": "颜色：白色。价格：120元。递送时间：收到30%货款后10个工作日。",
           "words": [
             {
               "w": "delivery",
@@ -311,7 +311,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "And the best gift for your friends or your family.",
-          "zh": "更是送给朋友或家人的最佳礼物。",
+          "zh": "也是送给朋友或家人的最佳礼物。",
           "words": []
         },
         {
@@ -330,7 +330,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Color: Black · Price: ￥280 (￥520 for two on Women's Day) · Delivery time: 7 days after payment",
-          "zh": "颜色：黑色。价格：280元（妇女节两个520元）。递送时间：付款后7天内。",
+          "zh": "颜色：黑色。价格：280元（妇女节两个520元）。递送时间：付款后7天。",
           "words": []
         },
         {
@@ -360,14 +360,14 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "heading": true,
-          "en": "New Style Children Bicycle",
+          "en": "New Style Children's Bicycle",
           "zh": "新款儿童自行车",
           "words": []
         },
         {
           "para": 4,
           "en": "Color: Blue · Price: ￥240 (20% off on Children's Day) · Delivery time: 5 days after payment · With a basket for children aged 3–7",
-          "zh": "颜色：蓝色。价格：240元（儿童节享八折优惠）。递送时间：付款后5天内。配带车筐，适合3至7岁儿童。",
+          "zh": "颜色：蓝色。价格：240元（儿童节享八折优惠）。递送时间：付款后5天。配带车筐，适合3至7岁儿童。",
           "words": [
             {
               "w": "20% off",
@@ -397,7 +397,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Color: All kinds of colors · Price: ￥1 (￥9 for ten) · Delivery time: 3 days after payment",
-          "zh": "颜色：各式各样。价格：1元（十颗9元）。递送时间：付款后3天内。",
+          "zh": "颜色：各式各样。价格：1元（十颗9元）。递送时间：付款后3天。",
           "words": [
             {
               "w": "all kinds of",
@@ -420,10 +420,10 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "Welcome to Made-in China Website for Chinese Products!",
+        "Welcome to Made-in-China Website for Chinese Products!",
         "**Teapot**\nColor: White\nPrice: ￥120\nDelivery (递送) time: 10 workdays after receiving 30% payment\nTeapots with good quality. And the best gift for your friends or your family.",
         "**Handbag**\nColor: Black\nPrice: ￥280 (￥520 for two on Women's Day)\nDelivery time: 7 days after payment\nWe have our own designers. Our new styles may give you a new surprise.",
-        "**New Style Children Bicycle**\nColor: Blue\nPrice: ￥240 (20% off on Children's Day)\nDelivery time: 5 days after payment\nWith a basket for children aged 3–7",
+        "**New Style Children's Bicycle**\nColor: Blue\nPrice: ￥240 (20% off on Children's Day)\nDelivery time: 5 days after payment\nWith a basket for children aged 3–7",
         "**New Fashion Button**\nColor: All kinds of colors\nPrice: ￥1 (￥9 for ten)\nDelivery time: 3 days after payment\nNew and popular designs, and you can dye (染色) them into different colors if you like."
       ]
     },
@@ -458,7 +458,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "森林。",
-            "B": "海洋。",
+            "B": "大海。",
             "C": "沙漠。",
             "D": "村庄。"
           },
@@ -586,7 +586,7 @@ window.JINAN_PAPERS.push({
             "A": "通过蒸发融入微风之中。",
             "B": "通过汇成一条河流。",
             "C": "通过渗入沙地消失。",
-            "D": "通过改变自己的本性。"
+            "D": "通过改变自己的本质。"
           },
           "answer": "A",
           "score": 2,
@@ -628,7 +628,7 @@ window.JINAN_PAPERS.push({
             "A": "放弃你所拥有的一切。",
             "B": "如何穿越沙漠。",
             "C": "小溪和沙漠。",
-            "D": "改变带来成功。"
+            "D": "改变意味着成功。"
           },
           "answer": "D",
           "score": 2,
@@ -754,7 +754,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"That's because you can't give up what you are.",
-          "zh": "“那是因为你舍不得放下现有的样子。",
+          "zh": "“那是因为你无法放弃自己现在的样子。",
           "words": [
             {
               "w": "give up",
@@ -766,7 +766,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Let yourself evaporate (蒸发) into the breeze, and it can take you across,\" said the desert.",
-          "zh": "让自己蒸发融入微风吧，微风能带你飞越沙漠，”沙漠说道。",
+          "zh": "让自己蒸发融入微风吧，微风能带你穿过沙漠，”沙漠说道。",
           "words": [
             {
               "w": "evaporate",
@@ -778,19 +778,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"Give up what I am now?",
-          "zh": "“放弃现在的自己？",
+          "zh": "“放弃我现在的样子？",
           "words": []
         },
         {
           "para": 4,
           "en": "No! No!\"",
-          "zh": "不！",
+          "zh": "不！不！”",
           "words": []
         },
         {
           "para": 4,
           "en": "The little stream could not accept this idea.",
-          "zh": "不行！”小溪无法接受这个想法。",
+          "zh": "小溪无法接受这个想法。",
           "words": [
             {
               "w": "accept",
@@ -837,7 +837,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It carried her to the next stage of her life.",
-          "zh": "微风带着她迈向了生命的下一段旅程。",
+          "zh": "微风带着她迈向了生命的下一个阶段。",
           "words": [
             {
               "w": "stage",
@@ -861,7 +861,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "If you want to go through difficulties in your life to head for success, you should also change the way you are.",
-          "zh": "如果你想跨越人生中的重重困难走向成功，你也应该学会改变自己原有的方式。",
+          "zh": "如果你想渡过人生中的困难、走向成功，你也应该改变自己现在的样子。",
           "words": [
             {
               "w": "head for",
@@ -953,7 +953,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "早期的研究取得了巨大成功。",
             "B": "这项研究只在大学校园里成功过。",
-            "C": "这种面料适用于所有场景。",
+            "C": "这种织物适用于所有场景。",
             "D": "这项新发明还需要进一步测试。"
           },
           "answer": "D",
@@ -992,7 +992,7 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "这种新型面料。",
+            "A": "这种新织物。",
             "B": "服装品牌。",
             "C": "新款 T 恤。",
             "D": "普通材料。"
@@ -1225,7 +1225,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Inventors Ma and Tao are now looking for textile factories and clothing brands that are interested in using their textile.",
-          "zh": "发明者马耀光和陶光明目前正在寻找有意采用这种面料的纺织厂和服装品牌。",
+          "zh": "发明者马耀光和陶光明目前正在寻找有意采用他们的这种织物的纺织厂和服装品牌。",
           "words": [
             {
               "w": "brand",
@@ -1254,7 +1254,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"We can make <u>it</u> with mass production which means everybody can get a T-shirt and the cost is almost the same as their old ones,\" Tao said.",
-          "zh": "“我们可以对其进行批量生产，这意味着每个人都能买到这样的 T 恤，而且价格几乎和他们原来的旧 T 恤差不多，”陶光明说。",
+          "zh": "“我们可以对其进行批量生产，这意味着每个人都能买到这样的 T 恤，而且价格和他们原来的旧 T 恤几乎一样，”陶光明说。",
           "words": [
             {
               "w": "mass production",
@@ -1266,7 +1266,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "So if you are a sportsman or simply someone that has to deal with the really high temperature, be patient because your days of feeling hot may be coming to an end!",
-          "zh": "所以，如果你是一名运动员，或者只是需要应对极高气温的普通人，请耐心等待，因为你忍受酷热的苦日子或许就要结束了！",
+          "zh": "所以，如果你是一名运动员，或者只是需要应对极高气温的普通人，请耐心等待，因为你感到炎热的日子或许就要结束了！",
           "words": [
             {
               "w": "sportsman",
@@ -1325,7 +1325,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "它是由红十字会与红新月会国际联合会（IFRC）创立的。",
-            "B": "它每年在相同的公历日期庆祝。",
+            "B": "它每年在同一天庆祝。",
             "C": "它已有 30 年的历史。",
             "D": "它的主要目的是减少交通事故。"
           },
@@ -1368,7 +1368,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "关于安全驾驶的一些建议。",
             "B": "违反交通规则的危险。",
-            "C": "关于道路交通事故的一些事实数据。",
+            "C": "关于道路交通事故的一些事实。",
             "D": "道路车祸的急救小贴士。"
           },
           "answer": "C",
@@ -1451,7 +1451,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "有害的。",
-            "B": "必要的；至关重要的。",
+            "B": "必要的。",
             "C": "不可能的。",
             "D": "普通的；常见的。"
           },
@@ -1571,7 +1571,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The theme this year is \"First Response to Road Crashes\" to focus on the importance of giving first aid to save the lives of people involved in road traffic accidents.",
-          "zh": "今年的主题是“道路交通事故的第一时间响应”，重点强调实施急救对于挽救道路交通事故伤者生命的重要性。",
+          "zh": "今年的主题是“道路交通事故的第一时间响应”，重点强调实施急救对于挽救道路交通事故中相关人员生命的重要性。",
           "words": [
             {
               "w": "response",
@@ -1739,7 +1739,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It is <u>vital</u> that everyone follows simple rules like respecting other people and traffic regulations, fastening seat belts, wearing helmets and high-visibility protective clothing.",
-          "zh": "每个人都遵守简单的安全规则——比如尊重他人与交通法规、系好安全带、佩戴头盔以及穿着高可见度防护服——这一点至关重要。",
+          "zh": "每个人都遵守简单的规则——比如尊重他人与交通法规、系好安全带、佩戴头盔以及穿着高可见度防护服——这一点至关重要。",
           "words": [
             {
               "w": "vital",
@@ -1761,7 +1761,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "All these can prevent road crashes.",
-          "zh": "所有这些做法都能有效预防道路车祸。",
+          "zh": "所有这些做法都能预防道路车祸。",
           "words": [
             {
               "w": "prevent",
@@ -2056,7 +2056,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "In the future, scientists might be able to change your DNA.",
-          "zh": "将来，科学家甚至可能改变你的 DNA。",
+          "zh": "将来，科学家也许能够改变你的 DNA。",
           "words": []
         },
         {
@@ -2080,7 +2080,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "You have your own unique DNA, but it repeats patterns from your parents' DNA.",
-          "zh": "你拥有自己独一无二的 DNA，但它也重复了来自父母 DNA 的组合模式。",
+          "zh": "你拥有自己独一无二的 DNA，但它也重复了来自父母 DNA 的模式。",
           "words": [
             {
               "w": "pattern",
@@ -2265,7 +2265,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "An egg pancake with meat, vegetables."
+              "text": "An egg pancake with meat and vegetables."
             }
           ],
           "optionsZh": {
@@ -2276,10 +2276,10 @@ window.JINAN_PAPERS.push({
           },
           "answer": "D",
           "score": 1,
-          "knowledgePoint": "情景交际 · 解释特色中华美食概念（What's that? → An egg pancake with meat, vegetables.）",
-          "analysis": "上句 B 说从未吃过蛋饼并提问“**What's that?**”（那是什么？），下句 A 补充评价“It's delicious and it's good for health.”。此处需要直接介绍蛋饼是什么食物，对应 D 项“An egg pancake with meat, vegetables.”（一种加肉和蔬菜的鸡蛋薄饼）。A 项是点餐用语、B 项介绍牛肉面、C 项提议动手做，均未回答“What's that?”。故选 D。",
+          "knowledgePoint": "情景交际 · 解释特色中华美食概念（What's that? → An egg pancake with meat and vegetables.）",
+          "analysis": "上句 B 说从未吃过蛋饼并提问“**What's that?**”（那是什么？），下句 A 补充评价“It's delicious and it's good for health.”。此处需要直接介绍蛋饼是什么食物，对应 D 项“An egg pancake with meat and vegetables.”（一种加肉和蔬菜的鸡蛋薄饼）。A 项是点餐用语、B 项介绍牛肉面、C 项提议动手做，均未回答“What's that?”。故选 D。",
           "handout": {
-            "core": "问 What's that?（蛋饼是什么）→ 定义解释 An egg pancake with meat, vegetables.（选 D）。",
+            "core": "问 What's that?（蛋饼是什么）→ 定义解释 An egg pancake with meat and vegetables.（选 D）。",
             "trap": "不要因为 A、C 两项出现了原词 dan bing 就草率误选，要看句子功能是否回答“它是什么”。",
             "vocab": [
               "pancake n. 薄饼；烙饼",
@@ -2407,7 +2407,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "B: That's right. Some people make boiled eggs.",
-          "zh": "B：没错。有些人喜欢做水煮蛋。",
+          "zh": "B：没错。有些人做水煮蛋。",
           "words": [
             {
               "w": "boiled egg",
@@ -2454,7 +2454,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 10,
-          "en": "A: [[48|An egg pancake with meat, vegetables.]] It's delicious and it's good for health.",
+          "en": "A: [[48|An egg pancake with meat and vegetables.]] It's delicious and it's good for health.",
           "zh": "A：一种夹着肉和蔬菜的鸡蛋薄饼。它既美味又有益健康。",
           "words": [
             {
@@ -3109,7 +3109,7 @@ window.JINAN_PAPERS.push({
           },
           "answer": "D",
           "score": 1,
-          "knowledgePoint": "疑问词组辨析与主旨升华 · 结合动宾搭配与价值主题（add how much to it → Our value depends [on] how much we add to it）",
+          "knowledgePoint": "疑问词组辨析与主旨升华 · 结合动宾搭配与价值主题（add how much to it → Our value depends on how much we add to it）",
           "analysis": "纵观全文，同样一件 1 美元的旧衬衫，经过清洗变 2 美元、加上米老鼠图案变 25 美元、加上影星签名变 1200 美元。男孩由此悟出人生真谛：“我们的价值取决于我们为它增添了**多少（how much）**”。how much 作动词 add 的宾语（add how much to it），语义和结构均精准契合（注：规范搭配常写作 depends on how much we add to it，原卷省略了介词 on，选 D 项 how much 无疑）。how often 问频率、how long 问时长、how far 问距离，均不能作 add 的宾语。故选 D。",
           "handout": {
             "core": "句末点明增值主旨：“我们的价值取决于我们赋予了它多少”→ how much（选 D）。",
@@ -3384,7 +3384,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 15,
-          "en": "Hearing the news, his father was [[64|happy]] and asked, \"My boy, what did you learn from selling these old shirts?\" The boy answered, \"Our value depends [[65|how much]] we add to it.\"",
+          "en": "Hearing the news, his father was [[64|happy]] and asked, \"My boy, what did you learn from selling these old shirts?\" The boy answered, \"Our value depends on [[65|how much]] we add to it.\"",
           "zh": "听到这个消息，父亲非常开心，问道：“孩子，你从卖这些旧衬衫中学到了什么？”男孩回答道：“我们的价值取决于我们为它增添了多少。”",
           "words": [
             {
@@ -3415,7 +3415,7 @@ window.JINAN_PAPERS.push({
         "The boy asked his cousin to draw a cute Mickey Mouse on the shirt. Soon it was sold to a little girl. She loved the ___60___ very much and she gave him $25.",
         "When the boy got home, his father handed him another old shirt and asked ___61___ he could sell it at $200. Surprisingly, the boy took the shirt ___62___ hesitation (犹豫).",
         "A famous movie star came to New York. The boy made his way ___63___ the crowd and asked her to sign on the shirt. Very quickly, a businessman bought the shirt at $1200.",
-        "Hearing the news, his father was ___64___ and asked, \"My boy, what did you learn from selling these old shirts?\" The boy answered, \"Our value depends ___65___ we add to it.\""
+        "Hearing the news, his father was ___64___ and asked, \"My boy, what did you learn from selling these old shirts?\" The boy answered, \"Our value depends on ___65___ we add to it.\""
       ]
     },
     {
@@ -3465,7 +3465,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "67",
           "stem": "Jane wanted to help her realize it, ______ her grandma was very sick.",
-          "stemZh": "简想帮她实现梦想，______她的奶奶病得很重。",
+          "stemZh": "简想帮她实现这个梦想，______ 奶奶病得很重。",
           "answer": "but",
           "accept": [
             "but",
@@ -3486,7 +3486,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "68",
           "stem": "If Grandma could not travel ______ (she), maybe there was another way.",
-          "stemZh": "如果奶奶无法______ (she) 亲自去旅行，也许还有别的办法。",
+          "stemZh": "如果奶奶无法______ (she) 去旅行，也许还有别的办法。",
           "answer": "herself",
           "accept": [
             "herself"
@@ -3505,7 +3505,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "69",
           "stem": "The next day, Jane went online ______ (tell) people her grandma's story.",
-          "stemZh": "第二天，简上网______ (tell) 人们她奶奶的故事。",
+          "stemZh": "第二天，简上网______ (tell) 人们奶奶的故事。",
           "answer": "to tell",
           "accept": [
             "to tell"
@@ -3544,7 +3544,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "71",
           "stem": "They also sent their blessings and warm ______ (wish) with every picture.",
-          "stemZh": "他们还在每一张照片中附上了祝福和温暖的______ (wish)。",
+          "stemZh": "他们还随每张照片送上了他们的祝福和温暖的______ (wish)。",
           "answer": "wishes",
           "accept": [
             "wishes"
@@ -3564,7 +3564,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "72",
           "stem": "Grandma was very ______ (surprise) when Jane showed her the pictures.",
-          "stemZh": "当简把照片给奶奶看时，奶奶感到非常______ (surprise)。",
+          "stemZh": "当简把这些照片给奶奶看时，奶奶感到非常______ (surprise)。",
           "answer": "surprised",
           "accept": [
             "surprised"
@@ -3583,7 +3583,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "73",
           "stem": "In one of them, Grandma ______ (visit) the Pyramids in Egypt.",
-          "stemZh": "在其中一张照片里，奶奶正在______ (visit) 埃及金字塔。",
+          "stemZh": "在其中一张照片里，奶奶______ (visit) 埃及金字塔。",
           "answer": "was visiting",
           "accept": [
             "was visiting"
@@ -3602,7 +3602,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "74",
           "stem": "In a ______ (three) picture, Grandma was on the Great Wall of China.",
-          "stemZh": "在______ (three) 照片里，奶奶登上了中国的长城。",
+          "stemZh": "在______ (three) 张照片里，奶奶在中国的长城上。",
           "answer": "third",
           "accept": [
             "third"
@@ -3621,7 +3621,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "75",
           "stem": "\"You ______ (make) my dream come true.\"",
-          "stemZh": "“你们已经______ (make) 我的梦想成真。”",
+          "stemZh": "“你们______ (make) 我的梦想成真了。”",
           "answer": "have made",
           "accept": [
             "have made",
@@ -3667,7 +3667,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "This made Jane very sad.",
-          "zh": "这让简伤心不已。",
+          "zh": "这让简非常伤心。",
           "words": []
         },
         {
@@ -3697,7 +3697,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The next day, Jane went online [[69|to tell]] people her grandma's story. She posted pictures of her grandma on a blog.",
-          "zh": "第二天，简上网向人们讲述了奶奶的故事，并在博客上发布了奶奶的照片。",
+          "zh": "第二天，简上网告诉人们奶奶的故事，并在博客上发布了奶奶的照片。",
           "words": [
             {
               "w": "post",
@@ -3714,7 +3714,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "How she wished they could help her grandma see the world through pictures.",
-          "zh": "她是多么希望网友们能通过照片帮奶奶看看外面的世界啊。",
+          "zh": "她是多么希望网友们能通过照片帮奶奶看看世界啊。",
           "words": []
         },
         {
@@ -3726,7 +3726,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They began posting pictures of Grandma visiting places all over the world. They also sent their blessings and warm [[71|wishes]] with every picture.",
-          "zh": "他们陆续上传“奶奶”游览世界各地的照片，还在每张照片里附上了他们的祝福和温暖的祝愿。",
+          "zh": "他们开始发布“奶奶”游览世界各地的照片，还随每张照片送上了他们的祝福和温暖的祝愿。",
           "words": [
             {
               "w": "blessing",
@@ -3738,7 +3738,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Grandma was very [[72|surprised]] when Jane showed her the pictures.",
-          "zh": "当简把这些照片给奶奶看时，奶奶感到非常惊喜。",
+          "zh": "当简把这些照片给奶奶看时，奶奶感到非常惊讶。",
           "words": [
             {
               "w": "surprised",
@@ -3762,7 +3762,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "In a [[74|third]] picture, Grandma was on the Great Wall of China.",
-          "zh": "在第三张照片里，奶奶登上了中国的长城。",
+          "zh": "在第三张照片里，奶奶在中国的长城上。",
           "words": []
         },
         {
@@ -3798,7 +3798,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Thank you and all of those people. You [[75|have made]] my dream come true.\"",
-          "zh": "谢谢你和所有那些热心人，你们让我的梦想成真了。”",
+          "zh": "谢谢你和所有那些人，你们让我的梦想成真了。”",
           "words": [
             {
               "w": "come true",
@@ -3993,8 +3993,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "78",
-          "stem": "Mary: That's great. When is it?\nTom: ________________________________________________. You can bring proper books that kept good.",
-          "stemZh": "Mary：太棒了。它是什么时候？\nTom：______。你可以带内容健康、保存完好的书。",
+          "stem": "Mary: That's great. When is it?\nTom: ________________________________________________. You can bring proper books that are kept well.",
+          "stemZh": "Mary：太棒了。活动是什么时候？\nTom：______。你可以带合适的、保存完好的书。",
           "answer": "It's on the morning of April 21st.",
           "accept": [
             "It's on the morning of April 21st.",
@@ -4076,8 +4076,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "79",
-          "stem": "Tom: ... You can bring proper books that kept good. And ________________________________________________.\nMary: OK.",
-          "stemZh": "Tom：……你可以带内容健康、保存完好的书。而且______。\nMary：好的。",
+          "stem": "Tom: ... You can bring proper books that are kept well. And ________________________________________________.\nMary: OK.",
+          "stemZh": "Tom：……你可以带合适的、保存完好的书。而且______。\nMary：好的。",
           "answer": "the books should come out after 2015.",
           "accept": [
             "the books should come out after 2015.",
@@ -4104,7 +4104,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 情态动词与动词短语表达图书要求（the books / they should / must come out after 2015.）",
-          "analysis": "对照信息表“图书要求”一栏：“内容健康、无污损，2015年以后出版”。Tom 前半句“You can bring proper books that kept good.”已经覆盖“内容健康、无污损”，空前有 And 衔接，故第 79 空需补写“2015年以后出版”。“出版”常用不及物动词短语 **come out**（无被动形式），配情态动词 should 或 must：the books/they should/must come out after 2015.，亦可写为 the books/they should/must be published after 2015.。",
+          "analysis": "对照信息表“图书要求”一栏：“内容健康、无污损，2015年以后出版”。Tom 前半句“You can bring proper books that are kept well.”已经覆盖“内容健康、无污损”，空前有 And 衔接，故第 79 空需补写“2015年以后出版”。“出版”常用不及物动词短语 **come out**（无被动形式），配情态动词 should 或 must：the books/they should/must come out after 2015.，亦可写为 the books/they should/must be published after 2015.。",
           "handout": {
             "core": "表格剩余要求“2015年以后出版”+ 情态动词 should/must + 短语 come out → the books should come out after 2015.",
             "trap": "come out 表示“出版”是不及物动词短语，没有被动形式，绝不能写成 be come out！",
@@ -4173,7 +4173,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "80",
           "stem": "Tom: Oh, one more thing. ________________________________________________.\nMary: All right, I can't wait for it. See you then.",
-          "stemZh": "Tom：哦，还有一件事。______。\nMary：好的，我都等不及了。到时候见。",
+          "stemZh": "Tom：哦，还有一件事。______。\nMary：好的，我都迫不及待了。到时候见。",
           "answer": "One book is for one exchange ticket.",
           "accept": [
             "One book is for one exchange ticket.",
@@ -4251,7 +4251,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Tom: Hi, Mary! There will be a Book Exchange Fair. Would you like to join me together?",
+          "en": "Tom: Hi, Mary! There will be a Book Exchange Fair. Would you like to join me?",
           "zh": "Tom：嗨，玛丽！即将举办一场“换书大集”，你愿意和我一起参加吗？",
           "words": [
             {
@@ -4269,7 +4269,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Tom: [[76|It's at the Knowledge Square of Shandong Library.]].",
+          "en": "Tom: [[76|It's at the Knowledge Square of Shandong Library.]]",
           "zh": "Tom：它在山东省图书馆知识广场。",
           "words": [
             {
@@ -4281,7 +4281,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Mary: [[77|Who will be invited?]]?",
+          "en": "Mary: [[77|Who will be invited?]]",
           "zh": "Mary：谁会被邀请参加呢？",
           "words": [
             {
@@ -4311,8 +4311,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "Tom: [[78|It's on the morning of April 21st.]]. You can bring proper books that kept good. And [[79|the books should come out after 2015.]].",
-          "zh": "Tom：在 4 月 21 日上午。你可以带内容健康、保存完好的书。而且这些书应该是在 2015 年以后出版的。",
+          "en": "Tom: [[78|It's on the morning of April 21st.]] You can bring proper books that are kept well. And [[79|the books should come out after 2015.]]",
+          "zh": "Tom：在 4 月 21 日上午。你可以带合适的、保存完好的书。而且这些书应该是在 2015 年以后出版的。",
           "words": [
             {
               "w": "proper",
@@ -4358,13 +4358,13 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "Tom: Hi, Mary! There will be a Book Exchange Fair. Would you like to join me together?",
+        "Tom: Hi, Mary! There will be a Book Exchange Fair. Would you like to join me?",
         "Mary: Yes, of course. Where is it?",
         "Tom: ___76___.",
         "Mary: ___77___?",
         "Tom: All the book lovers.",
         "Mary: That's great. When is it?",
-        "Tom: ___78___. You can bring proper books that kept good. And ___79___.",
+        "Tom: ___78___. You can bring proper books that are kept well. And ___79___.",
         "Mary: OK.",
         "Tom: Oh, one more thing. ___80___.",
         "Mary: All right, I can't wait for it. See you then."
@@ -4407,7 +4407,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "According to our English club's survey, 51% of the people prefer to read on the phone, while 21% choose to read on the Internet.",
-          "zh": "根据我们英语社团的调查，51% 的人更喜欢在手机上阅读，而 21% 的人选择在网络上在线阅读。",
+          "zh": "根据我们英语社团的调查，51% 的人更喜欢在手机上阅读，而 21% 的人选择在网上阅读。",
           "words": [
             {
               "w": "according to",
@@ -4429,7 +4429,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Besides, 18% enjoy listening to e-books, and only 10% like reading physical books.",
-          "zh": "此外，18% 的人喜欢听书，而只有 10% 的人喜欢阅读纸质图书。",
+          "zh": "此外，18% 的人喜欢听电子书，而只有 10% 的人喜欢阅读纸质图书。",
           "words": [
             {
               "w": "besides",
@@ -4446,7 +4446,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Clearly, digital reading is the most popular because it is convenient to use anywhere.",
-          "zh": "显然，数字阅读最受欢迎，因为随时随地使用都很方便。",
+          "zh": "显然，数字阅读最受欢迎，因为在任何地方使用都很方便。",
           "words": [
             {
               "w": "digital",
@@ -4692,13 +4692,13 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "According to our English club's survey, 51% of the people prefer to read on the phone, while 21% choose to read on the Internet.",
-            "zh": "根据我们英语社团的调查，51% 的人更喜欢在手机上阅读，而 21% 的人选择在线阅读。",
+            "zh": "根据我们英语社团的调查，51% 的人更喜欢在手机上阅读，而 21% 的人选择在网上阅读。",
             "pattern": "According to ..., X% of the people prefer to ..., while Y% choose to ...",
             "note": "调查统计图表类作文的核心数据汇报句型，一箭双雕对比两组高占比数据。"
           },
           {
             "en": "Clearly, digital reading is the most popular because it is convenient to use anywhere.",
-            "zh": "显然，数字阅读最受欢迎，因为随时随地使用都很方便。",
+            "zh": "显然，数字阅读最受欢迎，因为在任何地方使用都很方便。",
             "pattern": "Clearly, ... is the most popular because it is convenient to ...",
             "note": "汇报完数据后紧跟趋势评价，稳拿“描述并评价调查结果”的双重要点分。"
           },

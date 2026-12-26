@@ -33,7 +33,6 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "visualId": "eng9b_hy_m3_24_read_a",
       "passageTitle": "A · Fun cooking classes at Cooking Club",
-      "passageZh": "烹饪俱乐部趣味烹饪课程\n\n访问 www.cookingclub.com 报名参加课程！\n\n饺子魔法（周二下午 5:00 或周四下午 4:30）：你喜欢饺子里放什么馅，蔬菜、鸡蛋、肉还是鱼？你想包出不同颜色的饺子吗？快来加入我们吧。授课老师：李老师（电话：5788766）。\n\n简易汉堡（周三上午 5:00 或周四上午 5:00）：做汉堡很简单！你只需要面包、牛肉、鸡肉、生菜和沙拉酱。快来学习怎样做汉堡吧。授课老师：史密斯夫人（邮箱：happysmith@sina.com）。\n\n美味粽子（周一下午 5:00 或周五下午 4:30）：你喜欢哪种粽子，甜的还是咸的？你可以做出不同口味的专属粽子。授课老师：王老师（微信：Wang6126）。\n\n纸杯蛋糕乐趣（周五下午 4:00 或周六下午 2:30）：你喜欢纸杯蛋糕吗？我们可以教你制作所有你最喜欢的纸杯蛋糕！授课老师：格林女士（电话：5789665）。\n\n注意：你可能会用到烤箱或刀具，也可能需要开水。请务必小心！",
       "handout": {
         "title": "阅读理解 A 篇讲义 · 课程表海报信息定位与排除法",
         "corePoints": [
@@ -58,7 +57,7 @@ window.JINAN_PAPERS.push({
           "num": 21,
           "points": 2,
           "score": 2,
-          "stem": "How will Amy do if she wants to sign up for the cooking classes?",
+          "stem": "What will Amy do if she wants to sign up for the cooking classes?",
           "options": [
             {
               "key": "A",
@@ -89,7 +88,7 @@ window.JINAN_PAPERS.push({
               "website n. 网站"
             ]
           },
-          "stemZh": "如果艾米想报名参加烹饪课程，她应该怎么做？",
+          "stemZh": "如果艾米想报名参加烹饪课程，她会怎么做？",
           "optionsZh": {
             "A": "访问网站。",
             "B": "打电话。",
@@ -102,7 +101,7 @@ window.JINAN_PAPERS.push({
           "num": 22,
           "points": 2,
           "score": 2,
-          "stem": "Which is NOT the ingredients(原料) to make hamburgers?",
+          "stem": "Which is NOT one of the ingredients(原料) to make hamburgers?",
           "options": [
             {
               "key": "A",
@@ -273,7 +272,7 @@ window.JINAN_PAPERS.push({
           }
         }
       ],
-      "passage": "**Fun cooking classes at Cooking Club**\n\n*Visit www.cookingclub.com to sign up for the classes!*\n\n**Jiaozi magic** (Tuesday 5:00 p.m. or Thursday 4:30 p.m.)\nWhat fillings do you like in your jiaozi, vegetables, eggs, meat or fish? Do you want to make jiaozi in different colors? Come and join us.\nTeacher: Mr Li (Tel: 5788766)\n\n**Easy hamburger** (Wednesday 5:00 a.m. or Thursday 5:00 a.m.)\nMaking hamburgers is easy! All you need are bread, beef, chicken, lettuce and salad cream. Come and learn how to make hamburgers.\nTeacher: Mrs Smith (Email: happysmith@sina.com)\n\n**Tasty zongzi** (Monday 5:00 p.m. or Friday 4:30 p.m.)\nWhat kind of zongzi do you like, sweet or salty? You can make your own zongzi with different tastes.\nTeacher: Ms Wang (WeChat: Wang6126)\n\n**Cupcake fun** (Friday 4:00 p.m. or Saturday 2:30 p.m.)\nDo you like cupcakes? We can teach you how to make all your favorite cupcakes!\nTeacher: Ms Green (Tel: 5789665)\n\n**Note:** You may use the oven or the knife. The boiling water may also be necessary. Be careful!",
+      "passage": "**Fun cooking classes at Cooking Club**\n\n*Visit www.cookingclub.com to sign up for the classes!*\n\n**Jiaozi magic** (Tuesday 5:00 p.m. or Thursday 4:30 p.m.)\nWhat fillings do you like in your jiaozi, vegetables, eggs, meat or fish? Do you want to make jiaozi in different colors? Come and join us.\nTeacher: Mr Li (Tel: 5788766)\n\n**Easy hamburger** (Wednesday 5:00 p.m. or Thursday 5:00 p.m.)\nMaking hamburgers is easy! All you need are bread, beef, chicken, lettuce and salad cream. Come and learn how to make hamburgers.\nTeacher: Mrs Smith (Email: happysmith@sina.com)\n\n**Tasty zongzi** (Monday 5:00 p.m. or Friday 4:30 p.m.)\nWhat kind of zongzi do you like, sweet or salty? You can make your own zongzi with different tastes.\nTeacher: Ms Wang (WeChat: Wang6126)\n\n**Cupcake fun** (Friday 4:00 p.m. or Saturday 2:30 p.m.)\nDo you like cupcakes? We can teach you how to make all your favorite cupcakes!\nTeacher: Ms Green (Tel: 5789665)\n\n**Note:** You may use the oven or the knife. The boiling water may also be necessary. Be careful!",
       "translation": [
         {
           "para": 1,
@@ -312,8 +311,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Easy hamburger (Wednesday 5:00 a.m. or Thursday 5:00 a.m.) Making hamburgers is easy! All you need are bread, beef, chicken, lettuce and salad cream. Come and learn how to make hamburgers. Teacher: Mrs Smith (Email: happysmith@sina.com)",
-          "zh": "简易汉堡（周三上午 5:00 或周四上午 5:00）：做汉堡很简单！你只需要面包、牛肉、鸡肉、生菜和沙拉酱。快来学习如何制作汉堡。授课老师：史密斯夫人（邮箱：happysmith@sina.com）。",
+          "en": "Easy hamburger (Wednesday 5:00 p.m. or Thursday 5:00 p.m.) Making hamburgers is easy! All you need are bread, beef, chicken, lettuce and salad cream. Come and learn how to make hamburgers. Teacher: Mrs Smith (Email: happysmith@sina.com)",
+          "zh": "简易汉堡（周三下午 5:00 或周四下午 5:00）：做汉堡很简单！你只需要面包、牛肉、鸡肉、生菜和沙拉酱。快来学习如何制作汉堡。授课老师：史密斯夫人（邮箱：happysmith@sina.com）。",
           "words": [
             {
               "w": "lettuce",
@@ -330,7 +329,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Tasty zongzi (Monday 5:00 p.m. or Friday 4:30 p.m.) What kind of zongzi do you like, sweet or salty? You can make your own zongzi with different tastes. Teacher: Ms Wang (WeChat: Wang6126)",
-          "zh": "美味粽子（周一下午 5:00 或周五下午 4:30）：你喜欢哪种粽子，甜的还是咸的？你可以制作不同口味的专属粽子。授课老师：王老师（微信：Wang6126）。",
+          "zh": "美味粽子（周一下午 5:00 或周五下午 4:30）：你喜欢哪种粽子，甜的还是咸的？你可以制作自己的不同口味的粽子。授课老师：王老师（微信：Wang6126）。",
           "words": [
             {
               "w": "salty",
@@ -359,7 +358,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Note: You may use the oven or the knife. The boiling water may also be necessary. Be careful!",
-          "zh": "注意：你可能会用到烤箱或刀具，也可能需要开水。请务必小心！",
+          "zh": "注意：你可能会用到烤箱或刀具，也可能需要开水。要小心！",
           "words": [
             {
               "w": "oven",
@@ -386,7 +385,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。读懂记叙文情感起伏（轻松→受挫羞愧→老师安慰→队友相助→领悟团队合作）。",
       "type": "mcq",
       "passageTitle": "B · Working Together in a Band",
-      "passageZh": "我在中学时作为一名鼓手加入了乐队。起初很容易，但一个月后变得困难起来。我是唯一一个跟不上其他队员节奏的人。\n\n我们的老师安吉把我单独挑出来继续练习，而其他所有人都可以休息。我感到很羞愧。最后我练得太疲惫了，以至于不在乎是否能打好。\n\n“史蒂夫，你要放弃我了吗？”安吉问道。\n\n“是的，我放弃了，”我大喊道。安吉把我叫进音乐教室，我在里面大哭了一场。接着她走进来告诉我永远不要放弃。她留下我一个人，我意识到安吉说得对——放弃不仅是对老师的放弃，也是对整个团队和我自己的放弃。\n\n在她的安慰下，我决定继续练习。然而，我还是打得不好。得知我的困难后，队友们向我伸出了援手。多亏了他们的支持和帮助，我开始跟上大家的节奏。后来，我们在一次重要演出中表现得非常出色。\n\n在整个过程中，我懂得了尽管每个人在演出中都有各自的任务，但必须靠我们所有人齐心协力才能让演出精彩非凡。我感受到了接纳，并取得了巨大进步。我爱乐队里的每一个人。",
       "handout": {
         "title": "阅读理解 B 篇讲义 · 成长记叙文情感脉络与主旨提炼",
         "corePoints": [
@@ -679,7 +677,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I felt ashamed (羞愧的).",
-          "zh": "我感到十分羞愧。",
+          "zh": "我感到羞愧。",
           "words": [
             {
               "w": "ashamed",
@@ -691,12 +689,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Finally I got so tired of practicing that I didn't care about doing it right.",
-          "zh": "最后我练得太累了，以至于不在乎能不能打对了。",
+          "zh": "最后我对练习厌倦极了，以至于不在乎能不能打对了。",
           "words": [
             {
               "w": "get tired of",
               "pos": "phr.",
-              "zh": "对……感到厌倦/疲惫"
+              "zh": "对……感到厌倦"
             },
             {
               "w": "care about",
@@ -738,7 +736,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Then she came in and told me never to give up.",
-          "zh": "随后她走进去，告诉我永远不要放弃。",
+          "zh": "随后她走进来，告诉我永远不要放弃。",
           "words": []
         },
         {
@@ -870,7 +868,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。说明文科技热点，聚焦段落主旨、避雷针局限、激光导雷原理与未来展望推断。",
       "type": "mcq",
       "passageTitle": "C · Guiding Lightning With Lasers",
-      "passageZh": "瑞士科学家利用激光改变了闪电的袭击路线。这项实验表明，未来激光或许可用于保护大型建筑物免受雷击。\n\n闪电威力巨大，会在地面引发严重问题。雷击可能引发火灾、摧毁建筑物，甚至致人死亡。闪电造成的损害每年耗资数十亿美元。在美国，2006 年至 2021 年间雷击造成近 450 人死亡。\n\n科学家们长期以来一直在寻找保护建筑免遭雷击的方法。目前最好的办法是在建筑物上安装金属避雷针。这些金属竿与地面相连，闪电被吸引到避雷针上，再由避雷针将电流安全导入地下。但避雷针只能保护很小一片区域。像机场这样的一些建筑实在太庞大，很难用避雷针保护整座建筑。\n\n另一个思路是用激光引导闪电。科学家们研究这一设想已有 20 多年。借助每秒可发射约 1000 次的强力激光器，瑞士科学家成功将雷击引导了 164 英尺。激光产生的热量会制造出一条比周围空气更稀薄的空气通道，且该通道带有特殊电荷，闪电几乎就像遇到避雷针一样沿着这条通道行进。科学家马泰奥·克莱里奇说：“我们能在户外环境中做到这一点，是非常重大的一步。”\n\n不过，这种激光引导闪电的距离仍未达到科学家的理想目标。此外，该激光器还极其昂贵。科学家表示其造价约 20 亿美元。像这样的激光器要真正用于保护大型建筑物，可能还需要 10 年甚至更长时间。",
       "handout": {
         "title": "阅读理解 C 篇讲义 · 科技说明文结构拆解与合理推断",
         "corePoints": [
@@ -926,7 +923,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "科学家们用激光来做什么？",
           "optionsZh": {
-            "A": "改变闪电的路径。",
+            "A": "改变闪电的路线。",
             "B": "保护避雷针。",
             "C": "降低闪电的热量。",
             "D": "减慢闪电的速度。"
@@ -1109,7 +1106,7 @@ window.JINAN_PAPERS.push({
           }
         }
       ],
-      "passage": "Scientists in Switzerland have used lasers (激光) to change the path (路线) of a lightning (闪电) strike (攻击). The experiment suggests that in the future, lasers might be useful for protecting large buildings from lightning.\n\nLightning can be very powerful and cause serious problems on the ground. Lightning strike can cause fires, destroy buildings, and even kill people. The damage (损害) from lightning costs billions of dollars every year. In the US, lightning strikes killed close to 450 people between 2006 and 2021.\n\nScientists have been trying to find a way to protect buildings from lightning for a long time. Now the best way is by putting metal rods (竿) on the buildings. These rods are connected to the ground. The lightning is attracted (吸引) to the rods, which safely guide the electricity into the ground. But lightning rods can only protect a small area. Some buildings—such as airports are so large that it's difficult to protect the whole building using lightning rods.\n\nAnother idea is to use lasers to guide lightning. Scientists had been working on the idea for over 20 years. Using a powerful laser that can fire about 1,000 times a second, scientists in Switzerland were able to guide lightning strikes for 164 feet. The heat from the laser creates a path of air that is less thick than the air around it. The path also has a special charge (电荷). The lightning can follow this path almost as if it were a lightning rod. Scientist Matteo Clerici said, \"The fact that we managed to do it in an outdoor environment is a very big step.\"\n\nBut the laser still didn't guide the lightning as far as the scientists would like. Besides, the laser is also very expensive. Scientists say it cost about $2 billion. It will probably take 10 or more years before a laser like this is truly able to protect large buildings.",
+      "passage": "Scientists in Switzerland have used lasers (激光) to change the path (路线) of a lightning (闪电) strike (攻击). The experiment suggests that in the future, lasers might be useful for protecting large buildings from lightning.\n\nLightning can be very powerful and cause serious problems on the ground. Lightning strikes can cause fires, destroy buildings, and even kill people. The damage (损害) from lightning costs billions of dollars every year. In the US, lightning strikes killed close to 450 people between 2006 and 2021.\n\nScientists have been trying to find a way to protect buildings from lightning for a long time. Now the best way is by putting metal rods (竿) on the buildings. These rods are connected to the ground. The lightning is attracted (吸引) to the rods, which safely guide the electricity into the ground. But lightning rods can only protect a small area. Some buildings—such as airports are so large that it's difficult to protect the whole building using lightning rods.\n\nAnother idea is to use lasers to guide lightning. Scientists had been working on the idea for over 20 years. Using a powerful laser that can fire about 1,000 times a second, scientists in Switzerland were able to guide lightning strikes for 164 feet. The heat from the laser creates a path of air that is less thick than the air around it. The path also has a special charge (电荷). The lightning can follow this path almost as if it were a lightning rod. Scientist Matteo Clerici said, \"The fact that we managed to do it in an outdoor environment is a very big step.\"\n\nBut the laser still didn't guide the lightning as far as the scientists would like. Besides, the laser is also very expensive. Scientists say it cost about $2 billion. It will probably take 10 or more years before a laser like this is truly able to protect large buildings.",
       "translation": [
         {
           "para": 1,
@@ -1164,7 +1161,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Lightning strike can cause fires, destroy buildings, and even kill people.",
+          "en": "Lightning strikes can cause fires, destroy buildings, and even kill people.",
           "zh": "雷击能够引发火灾、摧毁建筑物，甚至致人死亡。",
           "words": [
             {
@@ -1212,7 +1209,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Now the best way is by putting metal rods (竿) on the buildings.",
-          "zh": "目前最好的方式是在建筑物上安装金属避雷针。",
+          "zh": "目前最好的方式是在建筑物上安装金属竿（避雷针）。",
           "words": [
             {
               "w": "metal rod",
@@ -1383,7 +1380,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It will probably take 10 or more years before a laser like this is truly able to protect large buildings.",
-          "zh": "像这样的激光器要真正能够保护大型建筑物，可能还需要十年或更长时间。",
+          "zh": "像这样的激光器要真正能够保护大型建筑物，很可能还需要十年或更长时间。",
           "words": [
             {
               "w": "truly",
@@ -1400,7 +1397,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。心理学科普说明文，考查开篇手法、概念辨析、举例目的、上下文猜词与作者态度。",
       "type": "mcq",
       "passageTitle": "D · Extrinsic and Intrinsic Motivation",
-      "passageZh": "我们为什么要做自己所做的事？是什么驱动着我们的行为？心理学家提出了思考动机的不同角度，包括观察动机是来自个人外部（外在动机）还是内部（内在动机）。\n\n外在动机是指你出于想获得奖赏或避免惩罚而受到激励去执行某种行为或参与某项活动。你采取行动是因为你期望获得回报或避开不愉快的事。内在动机则是指你因为觉得某件事令人满足而决定去做。你参与一项活动是出于活动本身，而不是为了追求某种外部奖赏——行为本身就是它自己的回报。\n\n研究表明，对本已具有内在回报感的行为给予过多外部奖赏，反而会削弱内在动机——这就是所谓的“奖励过当效应”。例如，在 2008 年的一项研究中，原本已经对某个玩具表现出兴趣的孩子，在因玩玩具获得外部奖励后，对该玩具的兴趣反而下降了。\n\n这并不是说外在动机就是坏事——它在某些情境下是有益的。例如，当一个人需要完成一项自己觉得不愉快的任务时，外在动机就会格外有帮助。\n\n大多数人都会认同内在动机是最好的，但并非在每种情况下都能做到。外在动机和内在动机在学习中都起着关键作用。专家们认为，传统教育对外部奖励（如分数、成绩单和小红星）的过度强调会削弱学生本已拥有的内在动机。然而，也有人认为外在激励因素能帮助学生在课堂上感到自己更有学识，进而增强他们的内在动机。\n\n正如戴维·迈尔斯教授所言，当奖赏既不用于贿赂也不用于控制，而是用来肯定一份出色的工作（比如“最佳进步球员”奖）时，人的兴趣往往会得以保持。简而言之，恰当给予的奖赏能够增添乐趣并激励高水平表现。\n\n理解每种动机如何运作以及何时可能发挥作用，有助于人们完成任务并提升学习效果。",
       "handout": {
         "title": "阅读理解 D 篇讲义 · 心理学概念对比、猜词与辩证观点",
         "corePoints": [
@@ -1604,7 +1600,7 @@ window.JINAN_PAPERS.push({
           "num": 40,
           "points": 2,
           "score": 2,
-          "stem": "Which of the following may the writer agree?",
+          "stem": "Which of the following may the writer agree with?",
           "options": [
             {
               "key": "A",
@@ -1644,7 +1640,7 @@ window.JINAN_PAPERS.push({
           }
         }
       ],
-      "passage": "Why do we do the things we do? What drives our behavior (行为)? Psychologists have suggested different ways of thinking about motivation (动机), including looking at whether motivation comes from outside (extrinsic) or inside (intrinsic) a person.\n\nExtrinsic motivation is when you are motivated to perform a behavior or take part in an activity because you want to get a reward (奖赏) or avoid punishment. You will take action because you expect to get something in return or avoid something unpleasant. Intrinsic motivation is when you decide to do something because you find it satisfying. You are performing an activity for what it is not because you are after some external (外部的) reward. The behavior itself is its own reward.\n\nStudies have shown that offering too many external rewards for an already internally (在内部) rewarding behavior can reduce intrinsic motivation—which is known as the over justification (奖励过当) effect. For example, in a 2008 study, children who were rewarded for playing with a toy they had already expressed interest in playing with became less interested in the toy after being externally rewarded.\n\nThis is not to suggest that extrinsic motivation is a bad thing—it can be beneficial (有益的) in some situations. For example, extrinsic motivation can be especially helpful when a person needs to complete a task that they find unpleasant.\n\nMost people would accept that intrinsic motivation is best, but it is not always possible in every situation. Both extrinsic and intrinsic motivation play a key role in learning. Experts have argued that education's traditional stress on external rewards (such as grades, report cards, and gold stars) <u>undermines</u> any intrinsic motivation that students might already have. However, others have suggested that extrinsic motivators can help students feel more knowledgeable in the classroom, which in turn builds up their intrinsic motivation.\n\nAs professor David Myers put it, a person's interest often remains when a reward is used neither to bribe (贿赂) nor to control but to show a job well done, as in a \"most improved player\" award. Put simply, rewards, rightly given, can increase enjoyment and motivate high performance.\n\nUnderstanding how each type of motivation works and when it is likely to be useful can help people perform tasks and improve their learning.",
+      "passage": "Why do we do the things we do? What drives our behavior (行为)? Psychologists have suggested different ways of thinking about motivation (动机), including looking at whether motivation comes from outside (extrinsic) or inside (intrinsic) a person.\n\nExtrinsic motivation is when you are motivated to perform a behavior or take part in an activity because you want to get a reward (奖赏) or avoid punishment. You will take action because you expect to get something in return or avoid something unpleasant. Intrinsic motivation is when you decide to do something because you find it satisfying. You are performing an activity for what it is, not because you are after some external (外部的) reward. The behavior itself is its own reward.\n\nStudies have shown that offering too many external rewards for an already internally (在内部) rewarding behavior can reduce intrinsic motivation—which is known as the over justification (奖励过当) effect. For example, in a 2008 study, children who were rewarded for playing with a toy they had already expressed interest in playing with became less interested in the toy after being externally rewarded.\n\nThis is not to suggest that extrinsic motivation is a bad thing—it can be beneficial (有益的) in some situations. For example, extrinsic motivation can be especially helpful when a person needs to complete a task that they find unpleasant.\n\nMost people would accept that intrinsic motivation is best, but it is not always possible in every situation. Both extrinsic and intrinsic motivation play a key role in learning. Experts have argued that education's traditional stress on external rewards (such as grades, report cards, and gold stars) <u>undermines</u> any intrinsic motivation that students might already have. However, others have suggested that extrinsic motivators can help students feel more knowledgeable in the classroom, which in turn builds up their intrinsic motivation.\n\nAs professor David Myers put it, a person's interest often remains when a reward is used neither to bribe (贿赂) nor to control but to show a job well done, as in a \"most improved player\" award. Put simply, rewards, rightly given, can increase enjoyment and motivate high performance.\n\nUnderstanding how each type of motivation works and when it is likely to be useful can help people perform tasks and improve their learning.",
       "translation": [
         {
           "para": 1,
@@ -1723,7 +1719,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Intrinsic motivation is when you decide to do something because you find it satisfying.",
-          "zh": "内在动机则是指你因为觉得做某件事令人满足而主动决定去做。",
+          "zh": "内在动机则是指你因为觉得做某件事令人满足而决定去做。",
           "words": [
             {
               "w": "satisfying",
@@ -1734,7 +1730,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "You are performing an activity for what it is not because you are after some external (外部的) reward.",
+          "en": "You are performing an activity for what it is, not because you are after some external (外部的) reward.",
           "zh": "你从事这项活动是出于它本身的意义，而不是为了追求某种外部奖赏。",
           "words": [
             {
@@ -1806,7 +1802,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Most people would accept that intrinsic motivation is best, but it is not always possible in every situation.",
-          "zh": "大多数人会认可内在动机是最好的，但在所有情况下这并不总是可行。",
+          "zh": "大多数人会认可内在动机是最好的，但并不是在每种情况下都能做到。",
           "words": []
         },
         {
@@ -1824,7 +1820,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Experts have argued that education's traditional stress on external rewards (such as grades, report cards, and gold stars) <u>undermines</u> any intrinsic motivation that students might already have.",
-          "zh": "专家认为，传统教育对外部奖励（如分数、成绩单和小金星）的过度强调会削弱学生原本可能已经拥有的内在动机。",
+          "zh": "专家认为，教育历来对外部奖励（如分数、成绩单和小金星）的强调，会削弱学生原本可能已经拥有的任何内在动机。",
           "words": [
             {
               "w": "stress",
@@ -1909,7 +1905,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。从短文后的七个选项中选出五个最佳选项填入空白处（两项多余）。",
       "type": "gap75",
       "passageTitle": "Future Technologies: Promises and Problems",
-      "passageZh": "下一代人的世界会是什么样子？今天许多人坚信，科技将帮助解决地球上当前面临的一些最具挑战性的问题。【41】新技术或许能解决旧问题。但它也可能制造出新问题。没有哪项技术是完美的。\n\n当我们畅想未来时，许多人喜欢想象自己能够驾驶私人飞行汽车翱翔天空。它的优势显而易见。这项技术将带来完全的出行自由。我们可以以每小时 480 公里的速度飞行，避开红绿灯和拥堵的道路。【42】然而，一些人认为交通管制方面将会出现问题。如果飞行汽车普及，很可能会造成极为严重的交通拥堵。而且如果飞行汽车发生故障又该怎么办呢？\n\n3D 打印是另一项在未来具有激动人心可能性的新技术。3D 打印机已经被用来制造汽车零部件的等比例模型，以及人造身体器官（如耳朵）。随着我们迈向未来，3D 打印将改变我们制造物品和救治病人的方式。【43】缺点是这样的机器非常昂贵。\n\n最后，想象一下拥有属于自己的“钢铁侠”战衣。几家公司正在尝试打造实用的机器人外骨骼套装。这是一种带有机械臂和机械腿的电子套装，能跟随穿戴者的动作移动。它让你能够举起重物并长距离行走。【44】而且它甚至可能帮助人们在患病后重新行走。不过，目前的一个缺点是成本。哪怕一套简单的机器人套装也要花费数十万英镑。\n\n【45】展望未来，不难想象出一个崭新的图景。有一天，我们将能飞去上班、打印出一双新鞋，或是把一辆汽车举过头顶。尽管在这一切成为现实之前还有一些难题需要解决，但我们完全可以梦想一个科技让生活更轻松、更安全的世界。",
       "sharedOptions": [
         {
           "key": "A",
@@ -1952,7 +1947,7 @@ window.JINAN_PAPERS.push({
         "corePoints": [
           "抓住全文最鲜明的谋篇结构——首段点明“No technology is perfect”，随后三段分别介绍飞行汽车、3D 打印、机器人套装，且**每一段都严格遵循“先讲优势，后讲缺点/问题”的双面结构**：",
           "① 第 41 空后句写 `But it may also create new ones.`（`ones` 指代 `problems`，`new` 反衬 `old`）→ 锁死 A 项 `New technology may solve old problems.`；",
-          "② 第 42 空前赞飞行汽车避开拥堵，空后立刻担忧 `cause a very heavy traffic`（严重交通拥堵）→ 需转折引出交通隐患，选 G 项 `However, some people believe there will be problems with traffic control.`；",
+          "② 第 42 空前赞飞行汽车避开拥堵，空后立刻担忧 `cause very heavy traffic`（严重交通拥堵）→ 需转折引出交通隐患，选 G 项 `However, some people believe there will be problems with traffic control.`；",
           "③ 第 43 空位于 3D 打印段末尾，前文全在说 3D 打印的好处，对照全文“每项技术一优一劣”结构，补足其缺点 E 项 `The disadvantage is that such a machine is very expensive.`；",
           "④ 第 44 空前说机器人套装能帮人 `walk long distances`，空后 `However` 才转折讲成本，因此空处须递进补充行走方面的益处 → D 项 `And it even might help people walk again after disease.`（`walk` 原词呼应）；第 45 空位于末段段首，后句 `One day, we will be able to...` 展望未来场景 → C 项 `Looking ahead, it is not difficult to imagine a future.`。"
         ],
@@ -1995,7 +1990,7 @@ window.JINAN_PAPERS.push({
           "answer": "G",
           "knowledgePoint": "七选五 · 转折过渡与词汇衔接（traffic control → heavy traffic）",
           "keyPoint": "七选五 · 转折过渡与词汇衔接（traffic control → heavy traffic）",
-          "analysis": "**① 上下文线索**：空前称赞飞行汽车优势明显（避开红绿灯与拥堵道路）；空后话锋一转：“If the cars become popular, it is likely to cause **a very heavy traffic**.”（如果普及，很可能引发严重交通拥堵）。\n**② 精准锁定**：此处需要由“利”转向“弊”的转折过渡句，且紧扣交通话题，G 项 **However, some people believe there will be problems with traffic control.**（然而，有人认为交通管制会出现问题）无缝衔接。\n**结论**：选 G。参考答案：G。",
+          "analysis": "**① 上下文线索**：空前称赞飞行汽车优势明显（避开红绿灯与拥堵道路）；空后话锋一转：“If the cars become popular, it is likely to cause **very heavy traffic**.”（如果普及，很可能引发严重交通拥堵）。\n**② 精准锁定**：此处需要由“利”转向“弊”的转折过渡句，且紧扣交通话题，G 项 **However, some people believe there will be problems with traffic control.**（然而，有人认为交通管制会出现问题）无缝衔接。\n**结论**：选 G。参考答案：G。",
           "handout": {
             "core": "前文赞优势 + 后文提 very heavy traffic → 转折句 G 项 problems with traffic control。",
             "trap": "无。",
@@ -2063,7 +2058,7 @@ window.JINAN_PAPERS.push({
           }
         }
       ],
-      "passage": "What will the world of the next generation (一代) look like? Many people today are confident that technology is going to help solve some of the most challenging problems we have on Earth today. ____41____ But it may also create new ones. No technology is perfect.\n\nWhen we dream about the future, many of us like to think that we will be able to fly to the sky in our own personal flying car. The advantages are clear. This technology would allow total freedom of movement. We could fly at 480 km per hour, avoiding traffic lights and busy roads. ____42____ If the cars become popular, it is likely to cause a very heavy traffic. And what will happen if the cars break down?\n\n3D printing is another new technology with exciting possibilities for the future. 3D printers are already used to make life-size models of car parts, and man-made body parts, such as ears. As we move into the future, 3D printing will change the way we make things and the way we treat sick people. ____43____\n\nFinally, imagine having your own Iron Man suit. Several companies are trying to build a practical robot suit. This is an electronic suit with robot arms and legs which follows the wearer's movements. It allows you to lift heavy objects and walk long distances (距离). ____44____ However, one disadvantage at the moment is cost. Even a simple robot suit can cost hundreds of thousands of pounds.\n\n____45____ One day, we will be able to fly to work, print out a new pair of shoes or lift a car above our heads. Although there are some problems to solve before all of this is possible, we can certainly dream of a world where technology makes life easier and safer.",
+      "passage": "What will the world of the next generation (一代) look like? Many people today are confident that technology is going to help solve some of the most challenging problems we have on Earth today. ____41____ But it may also create new ones. No technology is perfect.\n\nWhen we dream about the future, many of us like to think that we will be able to fly to the sky in our own personal flying car. The advantages are clear. This technology would allow total freedom of movement. We could fly at 480 km per hour, avoiding traffic lights and busy roads. ____42____ If the cars become popular, it is likely to cause very heavy traffic. And what will happen if the cars break down?\n\n3D printing is another new technology with exciting possibilities for the future. 3D printers are already used to make life-size models of car parts, and man-made body parts, such as ears. As we move into the future, 3D printing will change the way we make things and the way we treat sick people. ____43____\n\nFinally, imagine having your own Iron Man suit. Several companies are trying to build a practical robot suit. This is an electronic suit with robot arms and legs which follows the wearer's movements. It allows you to lift heavy objects and walk long distances (距离). ____44____ However, one disadvantage at the moment is cost. Even a simple robot suit can cost hundreds of thousands of pounds.\n\n____45____ One day, we will be able to fly to work, print out a new pair of shoes or lift a car above our heads. Although there are some problems to solve before all of this is possible, we can certainly dream of a world where technology makes life easier and safer.",
       "translation": [
         {
           "para": 1,
@@ -2180,7 +2175,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "If the cars become popular, it is likely to cause a very heavy traffic.",
+          "en": "If the cars become popular, it is likely to cause very heavy traffic.",
           "zh": "如果飞行汽车变得普及，很可能会造成极为严重的交通拥堵。",
           "words": [
             {
@@ -2193,7 +2188,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "And what will happen if the cars break down?",
-          "zh": "而且如果汽车在空中抛锚了怎么办？",
+          "zh": "而且如果汽车出故障了怎么办？",
           "words": [
             {
               "w": "break down",
@@ -2341,7 +2336,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[45|Looking ahead, it is not difficult to imagine a future.]]",
-          "zh": "展望未来，不难想象出一个崭新的未来。",
+          "zh": "展望未来，不难想象出一个未来图景。",
           "words": [
             {
               "w": "look ahead",
@@ -2382,7 +2377,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题 A、B、C、D 四个选项中选出最佳答案完成对话。",
       "type": "mcq",
       "passageTitle": "A Trip to Harbin & the Quiet Carriage",
-      "passageZh": "A：辛迪，你这个寒假去哪儿了？\nB：我去了哈尔滨。\nA：【46】这趟旅行怎么样？\nB：挺好的。不过我在高铁上有一次糟糕的经历。\nA：【47】发生什么事了？\nB：有些人说话和放视频的声音太大了。\nA：【48】听起来真糟糕！下次如果可能的话，你最好选择静音车厢。\nB：静音车厢？【49】那是什么？\nA：中国的一些高铁上设有静音车厢。那里的乘客必须遵守一些规定，以保持安静的环境。\nB：哦，那太棒了！【50】我下次要试试那种车厢。\nA：是的，你可以试一试。不过在普通车厢里我们同样需要保持安静。\nB：你说得对。",
       "handout": {
         "title": "补全对话讲义 · 高频生活热点（高铁静音车厢）问答配对",
         "corePoints": [
@@ -2710,7 +2704,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "B: Oh, that's great! [[50|I will try that carriage next time.]]",
-          "zh": "B：哦，那太棒了！我下次要试试那种车厢。",
+          "zh": "B：哦，那太棒了！我下次会试试那种车厢。",
           "words": []
         },
         {
@@ -2744,7 +2738,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共15小题，每小题1分，满分15分。真实中华文化出海人物故事，综合考查实词辨析、固定搭配、介词与连词逻辑。",
       "type": "cloze",
       "passageTitle": "Spreading Guzheng Music on French Streets",
-      "passageZh": "彭静旋是一位 29 岁的中国女孩，曾在巴黎一所音乐大学留学。她一直致力于向世界传播中国传统文化。人们经常可以在法国街头看到她穿着丝绸汉服，为路人弹奏古筝。\n\n彭静旋出生于 1995 年，七岁时便开始学习古筝。2017 年底抵达法国后，她看到许多人在街头表演，但其中几乎没人了解中国音乐。于是她决定走上街头弹奏古筝。\n\n2018 年 10 月，彭静旋在一家剧院门前完成了自己的首场演出。“那时我非常紧张，但很多人都说喜欢我的表演，”彭静旋说道。此后，她开始在周末和节假日进行表演。被当地人无数次问起古筝后，彭静旋如今随身带着一本向外国人介绍这种乐器的书。后来，她把自己的第一条古筝演奏视频发到网上，视频迅速传播开来。从那以后，她发布了许多街头演奏视频，收获了无数点赞，成为了备受喜爱的古筝艺术家。\n\n如今她在网上拥有数百万粉丝。观看了彭静旋的表演后，越来越多的人对古筝表现出浓厚兴趣。“人们走过来，因古筝和音乐之美而称赞我。每次他们问我古筝来自哪个国家，我都很高兴地告诉他们它来自中国。”\n\n彭静旋觉得自己肩负着传播中国传统文化的更大责任。“民族的就是世界的。我希望能为让世界了解中国音乐发挥更大作用。”彭静旋说道。",
       "handout": {
         "title": "完形填空讲义 · 文化人物叙事脉络 + 固定搭配与前后照应",
         "corePoints": [
@@ -3427,7 +3420,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She can often be [[52|found]] on French streets, wearing a silk Han Dynasty-style dress and playing the guzheng to passers-by.",
-          "zh": "人们经常可以在法国街头看到她，身穿丝绸汉服，为路人弹奏古筝。",
+          "zh": "人们经常可以在法国街头看到她，身穿汉代风格的丝绸长裙，为路人弹奏古筝。",
           "words": [
             {
               "w": "passer-by",
@@ -3646,7 +3639,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入适当的单词或括号内单词的正确形式。",
       "type": "fill",
       "passageTitle": "A Doctor in Our Family",
-      "passageZh": "经过长时间的学习，我的哥哥米基现在毕业了，家里出了一名医生，我们感到非常幸运！我爸爸妈妈、姐姐和我都对艺术和语言感兴趣。家里以前从没有人学过医——医学太难了，要花很长时间去学习。所以我们都为他感到无比骄傲。除此之外，我们有了自己的专属医生，可以咨询我们遇到的任何健康问题！这真是太棒了！\n\n我觉得米基会成为一名非常出色的医生。他既有耐心又善解人意，而且非常关心别人。他已经在车祸现场伸出过援手，还做过一些小手术。我非常钦佩他。我一看到血就受不了，所以我永远做不到他所做的事！\n\n米基说他想去医院工作，在那里他可以帮助患有不同疾病的病人。尽管他知道医院里的医生工作时间很长，但他并不介意。在我看来，如果你能拥有一份自己真正热爱的工作，那真是太美妙了，而米基已经找到了。我只希望他别忙到我们家里其余人想跟他打个招呼都得预约才行。",
       "handout": {
         "title": "阅读填空讲义 · 词性转换 + 现在完成时并列 + so...that 句型",
         "corePoints": [
@@ -3685,7 +3677,7 @@ window.JINAN_PAPERS.push({
               "be lucky to do sth. 做某事很幸运"
             ]
           },
-          "stemZh": "经过长时间学习，我哥哥米基现在毕业了，家里有一名医生，我们非常幸运！"
+          "stemZh": "经过长时间的学习，我的哥哥米基如今毕业了，家里有了一名医生，我们感到非常______(luck)！"
         },
         {
           "id": "67",
@@ -3707,7 +3699,7 @@ window.JINAN_PAPERS.push({
               "take a long time to do 花很长时间做某事"
             ]
           },
-          "stemZh": "家里以前没人学过医——它太难了，而且要花很长时间去学习。"
+          "stemZh": "家里以前从未有人学过医——它太难了，而且要花很长时间______(study)。"
         },
         {
           "id": "68",
@@ -3729,7 +3721,7 @@ window.JINAN_PAPERS.push({
               "ask about 询问；咨询"
             ]
           },
-          "stemZh": "除此之外，我们还有了自己的专属医生，可以咨询我们遇到的任何医疗问题！"
+          "stemZh": "除此之外，我们还有了自己的专属医生，可以咨询______我们遇到的任何医疗问题！"
         },
         {
           "id": "69",
@@ -3751,7 +3743,7 @@ window.JINAN_PAPERS.push({
               "make an excellent doctor 成为一名出色的医生"
             ]
           },
-          "stemZh": "我认为米基会成为一名出色的医生。"
+          "stemZh": "我认为米基会成为______出色的医生。"
         },
         {
           "id": "70",
@@ -3773,7 +3765,7 @@ window.JINAN_PAPERS.push({
               "care a lot about 非常关心"
             ]
           },
-          "stemZh": "他既有耐心又善解人意，而且非常关心别人。"
+          "stemZh": "他有耐心又善解人意，而且非常______(care)他人。"
         },
         {
           "id": "71",
@@ -3795,7 +3787,7 @@ window.JINAN_PAPERS.push({
               "do an operation 做手术"
             ]
           },
-          "stemZh": "他已经在车祸现场帮过忙，还做过一些小手术。"
+          "stemZh": "他已经在车祸现场______(help)，还做过一些小手术。"
         },
         {
           "id": "72",
@@ -3817,7 +3809,7 @@ window.JINAN_PAPERS.push({
               "illness n. 疾病（复数 illnesses）"
             ]
           },
-          "stemZh": "米基说他想在医院工作，在那里他可以帮助患有不同疾病的人。"
+          "stemZh": "米基说他想在医院工作，在那里他可以帮助患有不同______(ill)的人。"
         },
         {
           "id": "73",
@@ -3839,7 +3831,7 @@ window.JINAN_PAPERS.push({
               "in my opinion 在我看来"
             ]
           },
-          "stemZh": "在我看来，如果你能拥有一份你真正喜欢的工作，那就太棒了，而米基已经找到了。"
+          "stemZh": "在(73)______(I)看来，如果你能拥有一份你(74)______(real)喜爱的工作，那就太棒了，而米基已经找到了。"
         },
         {
           "id": "74",
@@ -3861,7 +3853,7 @@ window.JINAN_PAPERS.push({
               "really adv. 真正地；确实"
             ]
           },
-          "stemZh": "在我看来，如果你能拥有一份你真正喜欢的工作，那就太棒了，而米基已经找到了。"
+          "stemZh": "在(73)______(I)看来，如果你能拥有一份你(74)______(real)喜爱的工作，那就太棒了，而米基已经找到了。"
         },
         {
           "id": "75",
@@ -3884,7 +3876,7 @@ window.JINAN_PAPERS.push({
               "make an appointment 预约"
             ]
           },
-          "stemZh": "我只希望他不要忙到我们其余人想打个招呼都得预约才行。"
+          "stemZh": "我只希望他不要______忙碌，以至于我们其余人想打个招呼都得提前预约。"
         }
       ],
       "passage": "After studying for a long time, my brother Micky has now graduated and we are very (66)______ (luck) to have a doctor in the family! My mom and dad, my sister and I are all interested in arts and languages. No one in the family has ever studied medicine before—it's so difficult and takes such a long time (67)______ (study). So we're all very proud of him. As well as this, we have a doctor of our own to ask (68)______ any medical problems we have! How good that is!\n\nI think Micky will make (69)______ excellent doctor. He's patient and understanding, and he (70)______ (care) a lot about people. He (71)______ (help) at car accidents and done some small operations (手术). I admire him very much. I can't stand the sight of blood, so I could never do what he does!\n\nMicky says he wants to work in hospitals where he can help people with different (72)______ (ill). Though he knows doctors in hospitals work very long hours, he doesn't mind. In (73)______ (I) opinion, it's wonderful if you can have a job that you (74)______ (real) enjoy and Micky has found one. I just hope he isn't (75)______ busy that the rest of us have to make an appointment (预约) to say hello.",
@@ -4582,7 +4574,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When everyone cheered for me, I felt proud of myself.",
-          "zh": "当大家为我欢呼鼓掌时，我为自己感到骄傲。",
+          "zh": "当大家为我欢呼时，我为自己感到骄傲。",
           "words": [
             {
               "w": "cheer for",
@@ -4599,7 +4591,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This experience taught me that stepping out of our comfort zone brings real growth.",
-          "zh": "这段经历教会了我，走出舒适区才能带来真正的成长。",
+          "zh": "这段经历教会了我，走出舒适区会带来真正的成长。",
           "words": [
             {
               "w": "comfort zone",
@@ -4811,7 +4803,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "This experience taught me that stepping out of our comfort zone brings real growth.",
-            "zh": "这段经历教会了我，走出舒适区才能带来真正的成长。",
+            "zh": "这段经历教会了我，走出舒适区会带来真正的成长。",
             "pattern": "This experience taught me that doing sth. brings ...",
             "note": "宾语从句嵌套动名词作主语，自然升华文章主旨。"
           },

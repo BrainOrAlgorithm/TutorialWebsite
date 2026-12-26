@@ -195,7 +195,7 @@ window.JINAN_PAPERS.push({
               "lower floor 下层"
             ]
           },
-          "stemZh": "我们在哪里可以看到特展艺术品？",
+          "stemZh": "我们在哪里可以看到特别的艺术品？",
           "optionsZh": {
             "A": "在赖斯馆的所有楼层。",
             "B": "在赖斯馆的二层。",
@@ -237,7 +237,7 @@ window.JINAN_PAPERS.push({
               "floor plan 平面图"
             ]
           },
-          "stemZh": "这篇文章最有可能摘自哪里？",
+          "stemZh": "这篇文章很可能摘自哪里？",
           "optionsZh": {
             "A": "一本杂志。",
             "B": "一份报纸。",
@@ -247,9 +247,9 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "You've just stepped into one of the world's greatest collection (收藏品) of art, covering centuries of human creativity from around the world. With thousands of works on show, you may wonder how to start your visit, but we are here to help. On the last page, you'll find directions (方向) to some must-see works in our collection — the \"don't miss\" list for the Art Museum. It's a great choice to start if you are new to the museum.",
+        "You've just stepped into one of the world's greatest collections (收藏品) of art, covering centuries of human creativity from around the world. With thousands of works on show, you may wonder how to start your visit, but we are here to help. On the last page, you'll find directions (方向) to some must-see works in our collection — the \"don't miss\" list for the Art Museum. It's a great choice to start if you are new to the museum.",
         "The following pages include a clear floor plan of the museum and its collections. But because we have several buildings, the overlook (鸟瞰图) below might be helpful. Enjoy your visit and feel free to ask for help and directions at any point during your stay.",
-        "**Overlook of the Art Museum**\n● **MICHIGAN AVENUE BUILDING** — Lower floor: photography | First floor: Asian art, African art, Indian art of the Americas, prints and drawings | Second floor: European painting\n● **THE MODERN WING** — All floors: 20th— and 21st—century painting, photography\n● **MCKINLOCK COURT** — Lower floor: Islamic (伊斯兰) art | First floor: Greek and Roman art\n● **RICE BUILDING** — All floors: American art | Second floor: special artworks\n● **THE \"BRIDGE\"** — First floors: Indian and Southeast Asian art | Second floor: Chinese art"
+        "**Overlook of the Art Museum**\n● **MICHIGAN AVENUE BUILDING** — Lower floor: photography | First floor: Asian art, African art, Indian art of the Americas, prints and drawings | Second floor: European painting\n● **THE MODERN WING** — All floors: 20th— and 21st—century painting, photography\n● **MCKINLOCK COURT** — Lower floor: Islamic (伊斯兰) art | First floor: Greek and Roman art\n● **RICE BUILDING** — All floors: American art | Second floor: special artworks\n● **THE \"BRIDGE\"** — First floor: Indian and Southeast Asian art | Second floor: Chinese art"
       ],
       "translation": [
         {
@@ -267,8 +267,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "You've just stepped into one of the world's greatest collection (收藏品) of art, covering centuries of human creativity from around the world.",
-          "zh": "你刚刚步入世界上最伟大的艺术收藏品殿堂之一，这里汇集了来自世界各地数个世纪的人类创造力。",
+          "en": "You've just stepped into one of the world's greatest collections (收藏品) of art, covering centuries of human creativity from around the world.",
+          "zh": "你刚刚走进世界上最伟大的艺术收藏之一，这里汇集了来自世界各地数个世纪的人类创造力。",
           "words": [
             {
               "w": "step into",
@@ -434,18 +434,18 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "RICE BUILDING — All floors: American art; Second floor: special artworks",
-          "zh": "● 赖斯馆（RICE BUILDING）—— 所有楼层：美国艺术；二层：特展艺术品",
+          "zh": "● 赖斯馆（RICE BUILDING）—— 所有楼层：美国艺术；二层：特别的艺术品",
           "words": [
             {
               "w": "special artworks",
               "pos": "phr.",
-              "zh": "特展艺术品"
+              "zh": "特别的艺术品"
             }
           ]
         },
         {
           "para": 3,
-          "en": "THE \"BRIDGE\" — First floors: Indian and Southeast Asian art; Second floor: Chinese art",
+          "en": "THE \"BRIDGE\" — First floor: Indian and Southeast Asian art; Second floor: Chinese art",
           "zh": "● “连廊”馆（THE \"BRIDGE\"）—— 一层：印度与东南亚艺术；二层：中国艺术",
           "words": [
             {
@@ -691,13 +691,7 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "Think Outside of the \"Box\"",
           "zh": "跳出思维的“框框”",
-          "words": [
-            {
-              "w": "challenge",
-              "pos": "n.",
-              "zh": "挑战"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -753,7 +747,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "One boy called Eric made the simplest paper plane.",
-          "zh": "一个名叫埃里克的男孩做了最简单的“纸飞机”。",
+          "zh": "一个名叫埃里克的男孩做了最简单的纸飞机。",
           "words": [
             {
               "w": "simple",
@@ -847,7 +841,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The physics teacher said, \"How so?",
-          "zh": "物理老师说：“怎么会呢？",
+          "zh": "物理老师说：“为什么这么说呢？",
           "words": []
         },
         {
@@ -969,7 +963,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Then we may think of more and easier ways so that we can have a better result.",
-          "zh": "那样我们就能想出更多、更简便的方法，从而获得更好的结果。",
+          "zh": "那样我们也许就能想出更多、更简便的方法，从而获得更好的结果。",
           "words": [
             {
               "w": "result",
@@ -1038,7 +1032,7 @@ window.JINAN_PAPERS.push({
             "A": "兴奋的。",
             "B": "开心的。",
             "C": "心烦意乱的。",
-            "D": "压力巨大的。"
+            "D": "感到有压力的。"
           }
         },
         {
@@ -1060,13 +1054,13 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "Linda, a 30-year-old woman, is having fast heartbeat when giving a report."
+              "text": "Linda, a 30-year-old woman, is having a fast heartbeat when giving a report."
             }
           ],
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解与反向排除 · 对照第 ② 段压力的身体症状（have nothing to do with）",
-          "analysis": "对照第 ② 段列举的压力生理影响：A 项考前呼吸过快对应“cause a person to **breathe so fast**”；B 项失业后胃痛对应“cause **stomach hurts**”；D 项作报告时心跳加快对应“make the **heart beat faster**”。唯有 C 项“工人 Nick 正独自工作完成一项任务”是正常的工作状态，未体现任何压力症状，与过大压力无关，故 C 项正确。官方答案：C。",
+          "analysis": "对照第 ② 段列举的压力生理影响：A 项考前呼吸过快对应“cause a person to **breathe so fast**”；B 项失业后胃痛对应“cause **stomachaches**”；D 项作报告时心跳加快对应“make the **heart beat faster**”。唯有 C 项“工人 Nick 正独自工作完成一项任务”是正常的工作状态，未体现任何压力症状，与过大压力无关，故 C 项正确。官方答案：C。",
           "handout": {
             "core": "第 ② 段列出三大生理反应：心跳加快（D）、呼吸过快（A）、胃痛（B）→ 只有 C 项独自工作完成任务无关（选 C）。",
             "trap": "看清题干否定短语 have nothing to do with（与……无关）。",
@@ -1081,7 +1075,7 @@ window.JINAN_PAPERS.push({
             "A": "中学生本在考试前呼吸过快。",
             "B": "单亲妈妈简失业后胃痛。",
             "C": "工厂工人尼克正在独自工作完成一项任务。",
-            "D": "30 岁的琳达在做报告时心跳加快。"
+            "D": "30 岁的女士琳达在做报告时心跳加快。"
           }
         },
         {
@@ -1189,7 +1183,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "The reasons of stress."
+              "text": "The reasons for stress."
             },
             {
               "key": "D",
@@ -1220,10 +1214,10 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "① There is a famous saying in English \"Stop the world. I want to get off!\" This saying is actually about a feeling of fear, which makes a person want to stop whatever they are doing, try to relax, and become calm again. \"Stress\" means pressure. It is one of the most common causes of health problems in modern life. Too much stress results in physical, emotional (情绪的) and mental (精神的) health problems.",
-        "② There are plenty of physical effects (影响) of stress. Stress is bad for the heart. It can make the heart beat faster or miss beats, and can also cause high blood pressure. Stress can make a difference to the respiratory system (呼吸系统). It can cause a person to breathe so fast, leading to a loss of carbon dioxide. What's more, stress can also cause stomach hurts. These are only a few examples of problems resulting from stress.",
+        "② There are plenty of physical effects (影响) of stress. Stress is bad for the heart. It can make the heart beat faster or miss beats, and can also cause high blood pressure. Stress can make a difference to the respiratory system (呼吸系统). It can cause a person to breathe so fast, leading to a loss of carbon dioxide. What's more, stress can also cause stomachaches. These are only a few examples of problems resulting from stress.",
         "③ Emotions have to do with stress. People who have too much stress often feel worried. They may feel tired all the time. When people are under stress they often overreact (过度反应) to little problems. For example, a normally gentle parent under a lot of stress at work may shout at a child for dropping a glass of juice. Stress can make people angry or nervous.",
         "④ Long-term stress can lead to different kinds of serious mental problems. Depression, a terrible feeling of sadness and hopelessness, can be the result of continued and increasing stress. Eating disorders (紊乱) are sometimes caused by stress and are often made worse by stress. If stress is allowed to continue, then one's mental health is at risk.",
-        "⑤ It is clear that stress is a serious problem. It has a great influence on the health and our feeling. There must be many effective (有效的) ways to lower stress. So, stop the world and rest for a while to lower stress."
+        "⑤ It is clear that stress is a serious problem. It has a great influence on our health and feelings. There must be many effective (有效的) ways to lower stress. So, stop the world and rest for a while to lower stress."
       ],
       "translation": [
         {
@@ -1345,7 +1339,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It can make the heart beat faster or miss beats, and can also cause high blood pressure.",
-          "zh": "它会使心跳加快或出现早搏漏跳，还可能引起高血压。",
+          "zh": "它会使心跳加快或漏跳，还可能引起高血压。",
           "words": [
             {
               "w": "high blood pressure",
@@ -1357,7 +1351,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Stress can make a difference to the respiratory system (呼吸系统).",
-          "zh": "压力也会对呼吸系统产生影响。",
+          "zh": "压力会对呼吸系统产生影响。",
           "words": [
             {
               "w": "make a difference to",
@@ -1390,7 +1384,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "What's more, stress can also cause stomach hurts.",
+          "en": "What's more, stress can also cause stomachaches.",
           "zh": "此外，压力还可能引起胃痛。",
           "words": [
             {
@@ -1403,7 +1397,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "These are only a few examples of problems resulting from stress.",
-          "zh": "这些仅仅是由压力引发的众多问题中的几个例子。",
+          "zh": "这些仅仅是由压力引发的问题中的几个例子。",
           "words": [
             {
               "w": "result from",
@@ -1415,7 +1409,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "③ Emotions have to do with stress.",
-          "zh": "③ 情绪也与压力有关。",
+          "zh": "③ 情绪与压力有关。",
           "words": [
             {
               "w": "have to do with",
@@ -1479,7 +1473,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Stress can make people angry or nervous.",
-          "zh": "压力会让人变得易怒或紧张。",
+          "zh": "压力会让人生气或紧张。",
           "words": [
             {
               "w": "nervous",
@@ -1520,7 +1514,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Eating disorders (紊乱) are sometimes caused by stress and are often made worse by stress.",
-          "zh": "饮食紊乱有时也是由压力引起的，而且往往会因压力而加重。",
+          "zh": "饮食紊乱有时是由压力引起的，而且往往会因压力而加重。",
           "words": [
             {
               "w": "eating disorder",
@@ -1555,7 +1549,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "It has a great influence on the health and our feeling.",
+          "en": "It has a great influence on our health and feelings.",
           "zh": "它对我们的健康和情绪有着巨大的影响。",
           "words": [
             {
@@ -1628,7 +1622,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "细节理解 · 严守限定段落定位信息（according to paragraph 1）",
-          "analysis": "题目明确限定“according to **paragraph 1**”。回看第 1 段首句：“People can travel **without much money** by staying in other people's house... This way of travelling is called couch surfing (冲浪).”可知沙发冲浪是一种花较少钱就能旅行的方式，精准对应 A 项。注意 B 项虽在原文出现，但那是第 2 段介绍 *Couch Surfing.org* 组织时的内容，不在第 1 段；C 项“靠沙发赚钱”与 for free 相反；D 项无中生有。官方答案：A。",
+          "analysis": "题目明确限定“according to **paragraph 1**”。回看第 1 段首句：“People can travel **without much money** by staying in other people's houses... This way of travelling is called couch surfing (冲浪).”可知沙发冲浪是一种花较少钱就能旅行的方式，精准对应 A 项。注意 B 项虽在原文出现，但那是第 2 段介绍 *Couch Surfing.org* 组织时的内容，不在第 1 段；C 项“靠沙发赚钱”与 for free 相反；D 项无中生有。官方答案：A。",
           "handout": {
             "core": "紧扣限定范围 paragraph 1：travel without much money → travel with less money（选 A）。",
             "trap": "B 项属于“跨段干扰项”（信息在第 2 段而非第 1 段），审题务必圈出 according to paragraph 1！",
@@ -1721,7 +1715,7 @@ window.JINAN_PAPERS.push({
               "go round the world 环游世界"
             ]
           },
-          "stemZh": "德尔菲娜为什么喜欢做沙发冲浪的房东？",
+          "stemZh": "德尔菲娜为什么喜欢做沙发冲浪的主人？",
           "optionsZh": {
             "A": "因为她是一名法国厨师。",
             "B": "因为她喜欢给旅行者做饭。",
@@ -1816,11 +1810,11 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "People can travel without much money by staying in other people's house. Sometimes the travelers may sleep for a few nights on other people's couch (沙发) for free. This way of travelling is called couch surfing (冲浪).",
+        "People can travel without much money by staying in other people's houses. Sometimes the travelers may sleep for a few nights on other people's couch (沙发) for free. This way of travelling is called couch surfing (冲浪).",
         "*Couch Surfing.org* is an organization that connects (联系) travelers all around the world. Members of it can find a place to stay when they travel or share their homes and hometowns with travelers from other places. In this way strangers (陌生人) can help strangers in order to make the world a better place.",
         "The organization has millions of members in 238 different countries and it has changed the way of travel forever. Jamie from Australia has traveled in this way all over the world. \"When I travelled before, I used to find a cheap hotel to save money, now I stay in really nice houses and apartments. But the best thing isn't the free-living condition, it's the people you meet. A couch surfing host will usually cook you a meal which helps <u>break the ice</u>. Then they'll often introduce you to their friends and take you to the places they enjoy. Couch surfing allows you to experience a country and its culture.\"",
         "▲ Delphine, an experienced host from Paris, has an answer. \"They say that money makes the world go round but I try to help people go round the world without much money!\" she says with a smile. So far she has received more than 100 travelers. \"I enjoy meeting people from different cultures and I've made friends from all over the world,\" says Delphine, who is also a cook. \"And of course, I like sharing French food with them. Usually, my guests love trying it but I've had problems sometimes. Once I cooked roast lamb for a guest but unluckily, when she got here, she told me she was only used to eating vegetables!\"",
-        "The idea of travelling the world for free has even been made into a TV show. Alex and Zsolt from the US set out with no money at all. They depended on social networking websites like Facebook and Twitter to ask for help. They say, \"Wherever we went, we were always provided with food. All over the world, food is a common bond (纽带).\" They travelled sixteen different countries and the results were turned into the TV show *Around the World for Free*."
+        "The idea of travelling the world for free has even been made into a TV show. Alex and Zsolt from the US set out with no money at all. They depended on social networking websites like Facebook and Twitter to ask for help. They say, \"Wherever we went, we were always provided with food. All over the world, food is a common bond (纽带).\" They travelled to sixteen different countries and the results were turned into the TV show *Around the World for Free*."
       ],
       "translation": [
         {
@@ -1838,7 +1832,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "People can travel without much money by staying in other people's house.",
+          "en": "People can travel without much money by staying in other people's houses.",
           "zh": "人们可以通过借住在别人家里，不花太多钱就能去旅行。",
           "words": []
         },
@@ -1943,7 +1937,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"When I travelled before, I used to find a cheap hotel to save money, now I stay in really nice houses and apartments.",
-          "zh": "“以前旅行时，我总是找便宜旅馆来省钱，而现在我住在非常漂亮的房子和公寓里。”",
+          "zh": "“以前旅行时，我总是找便宜旅馆来省钱，而现在我住在非常好的房子和公寓里。”",
           "words": [
             {
               "w": "used to",
@@ -1972,12 +1966,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A couch surfing host will usually cook you a meal which helps <u>break the ice</u>.",
-          "zh": "“沙发冲浪的房东通常会为你做一顿饭，这有助于打破僵局、让你感到自在。”",
+          "zh": "“沙发冲浪的主人通常会为你做一顿饭，这有助于打破僵局。”",
           "words": [
             {
               "w": "host",
               "pos": "n.",
-              "zh": "主人；房东"
+              "zh": "主人；接待客人的人"
             },
             {
               "w": "break the ice",
@@ -2001,7 +1995,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Couch surfing allows you to experience a country and its culture.\"",
-          "zh": "“沙发冲浪让你能够真正体验一个国家及其文化。”",
+          "zh": "“沙发冲浪让你能够体验一个国家及其文化。”",
           "words": [
             {
               "w": "experience",
@@ -2018,7 +2012,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "▲ Delphine, an experienced host from Paris, has an answer.",
-          "zh": "▲ 来自巴黎的资深房东德尔菲娜给出了一个答案。",
+          "zh": "▲ 来自巴黎、经验丰富的主人德尔菲娜有一个答案。",
           "words": [
             {
               "w": "experienced",
@@ -2071,7 +2065,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Usually, my guests love trying it but I've had problems sometimes.",
-          "zh": "“通常客人们都很爱品尝，不过我有时也会遇到小插曲。”",
+          "zh": "“通常客人们都很爱品尝，不过我有时也会遇到问题。”",
           "words": []
         },
         {
@@ -2147,7 +2141,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "They travelled sixteen different countries and the results were turned into the TV show Around the World for Free.",
+          "en": "They travelled to sixteen different countries and the results were turned into the TV show Around the World for Free.",
           "zh": "他们游历了 16 个不同国家，并将这段经历拍成了电视节目《免费环游世界》。",
           "words": [
             {
@@ -2193,8 +2187,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "key": "F",
-          "text": "Remember to forget the unpleasant thing happened in the team.",
-          "zh": "记住忘记团队中发生的不愉快的事情。"
+          "text": "Remember to forget the unpleasant thing that happened in the team.",
+          "zh": "记得忘掉团队中发生的不愉快的事情。"
         },
         {
           "key": "G",
@@ -2522,7 +2516,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "[[44|Listen to what they want to say.]]",
-          "zh": "认真听听他们想说什么。",
+          "zh": "倾听他们想说的话。",
           "words": []
         },
         {
@@ -2545,7 +2539,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Make your team feel they can talk to you.",
-          "zh": "让你的团队觉得他们可以向你敞开心扉。",
+          "zh": "让你的团队觉得他们可以和你交谈。",
           "words": []
         },
         {
@@ -2575,7 +2569,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "[[45|If someone comes to you with a problem, always be ready to help.]]",
-          "zh": "如果有人带着难题来找你，随时准备伸出援手。",
+          "zh": "如果有人带着难题来找你，随时准备提供帮助。",
           "words": [
             {
               "w": "be ready to",
@@ -2680,7 +2674,7 @@ window.JINAN_PAPERS.push({
             ]
           },
           "optionsZh": {
-            "A": "天在下雨。",
+            "A": "当时是雨天。",
             "B": "我没做什么有趣的事。",
             "C": "我真的很累。",
             "D": "我游览了一些名胜古迹。"
@@ -2697,7 +2691,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "Do you have some troubles?"
+              "text": "Do you have any trouble?"
             },
             {
               "key": "C",
@@ -2831,13 +2825,7 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "Trip to Xi'an & Communicating with Parents",
           "zh": "西安之行与亲子沟通",
-          "words": [
-            {
-              "w": "argue",
-              "pos": "v.",
-              "zh": "争吵"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -3628,7 +3616,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It was a lovely spring afternoon.",
-          "zh": "那是一个明媚的春日午后。",
+          "zh": "那是一个美好的春日午后。",
           "words": []
         },
         {
@@ -3812,7 +3800,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Miss Diane lived next door to me.",
-          "zh": "黛安老师就住在我家隔壁。",
+          "zh": "黛安小姐就住在我家隔壁。",
           "words": [
             {
               "w": "next door to",
@@ -3859,7 +3847,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "It seemed that she had [[61|already]] seen the thing inside the shoe.",
-          "zh": "她看起来仿佛早就见识过我鞋里的那个东西一样。",
+          "zh": "看来她好像已经看见了鞋里的那个东西。",
           "words": [
             {
               "w": "already",
@@ -3877,7 +3865,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "It [[62|ate]] almost the whole bottom off my sock.\"",
-          "zh": "它差点把我袜子的整个底部都吃掉了。”",
+          "zh": "它几乎把我袜子的整个底部都吃掉了。”",
           "words": []
         },
         {
@@ -3900,7 +3888,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "Miss Diane took off my right shoe and sock and shook them over the dustbin (垃圾桶).",
-          "zh": "黛安老师脱下我的右鞋和袜子，对着垃圾桶抖了抖。",
+          "zh": "黛安小姐脱下我的右鞋和袜子，对着垃圾桶抖了抖。",
           "words": [
             {
               "w": "shake",
@@ -3935,7 +3923,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "The ants have eaten part of her sock.\"",
-          "zh": "蚂蚁咬坏了她袜子的一部分。”",
+          "zh": "蚂蚁吃掉了她袜子的一部分。”",
           "words": []
         },
         {
@@ -4055,7 +4043,7 @@ window.JINAN_PAPERS.push({
               "write books to show 写书来展现"
             ]
           },
-          "stemZh": "他写了好几本关于战争的书，______ (show) 不得不上战场的年轻人生活有多么残酷。"
+          "stemZh": "他写了好几本关于战争的书，______ (show) 那些不得不上战场的年轻人的生活有多么糟糕。"
         },
         {
           "id": "70",
@@ -4117,7 +4105,7 @@ window.JINAN_PAPERS.push({
               "ups and downs 起起伏伏"
             ]
           },
-          "stemZh": "他______ (have) 水、食物，也没有人帮助他。"
+          "stemZh": "他没______ (have) 水、没有食物，也没有人帮助他。"
         },
         {
           "id": "73",
@@ -4179,7 +4167,7 @@ window.JINAN_PAPERS.push({
               "cheer sb. up 使某人振作起来"
             ]
           },
-          "stemZh": "每当我读它时，它总能使______ (my) 振作起来。"
+          "stemZh": "每当我读它时，它总能让______ (my) 振作起来。"
         }
       ],
       "passage": [
@@ -4195,13 +4183,7 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "Ernest Hemingway and The Old Man and the Sea",
           "zh": "欧内斯特·海明威与《老人与海》",
-          "words": [
-            {
-              "w": "saying",
-              "pos": "n.",
-              "zh": "谚语"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -4241,7 +4223,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When he was 19, he volunteered to go to war (战争) because he wanted to take risks.",
-          "zh": "19 岁时，因为他喜欢冒险，他志愿奔赴战场。",
+          "zh": "19 岁时，因为他想要冒险，他志愿奔赴战场。",
           "words": [
             {
               "w": "volunteer",
@@ -4258,7 +4240,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "However, he was badly hurt in the war and [[68|got]] back home.",
-          "zh": "然而，他在战争中受了重伤，随后回到了家。",
+          "zh": "然而，他在战争中受了重伤，并回了家。",
           "words": [
             {
               "w": "be badly hurt",
@@ -4282,19 +4264,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He wrote several books about the war [[69|to show]] how bad life was for the young men who had to fight.",
-          "zh": "他写了好几本关于战争的书，来展现那些不得不上战场的年轻人的生活有多么残酷。",
+          "zh": "他写了好几本关于战争的书，来展现那些不得不上战场的年轻人的生活有多么糟糕。",
           "words": []
         },
         {
           "para": 3,
           "en": "Hemingway liked to write in very short sentences with simple words.",
-          "zh": "海明威喜欢用简短的句子和朴素的词语写作。",
+          "zh": "海明威喜欢用非常短的句子和简单的词语写作。",
           "words": []
         },
         {
           "para": 3,
           "en": "This was because he wanted his readers to feel the emotions (情感) of his stories [[70|clearly]].",
-          "zh": "这是因为他希望读者能够清晰地感受到故事中的情感。",
+          "zh": "这是因为他希望读者能够清晰地感受到他故事里的情感。",
           "words": [
             {
               "w": "emotion",
@@ -4376,7 +4358,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "But he never stops fighting with the big fish, dangerous animals, rough sea or even his own [[73|illnesses]].",
-          "zh": "但他从未停止与大鱼、危险动物、惊涛骇浪甚至自身疾病的抗争。",
+          "zh": "但他从未停止与大鱼、危险动物、惊涛骇浪甚至他自己的疾病抗争。",
           "words": [
             {
               "w": "rough sea",
@@ -4393,7 +4375,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Although the story is short and simple, it is still very powerful.",
-          "zh": "虽然这个故事简短朴实，却依然极具力量。",
+          "zh": "虽然这个故事又短又简单，却依然极具力量。",
           "words": [
             {
               "w": "powerful",
@@ -4423,7 +4405,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Every time I read it, it cheers [[75|me]] up.",
-          "zh": "每当我读到它时，它总能让我振作起来。",
+          "zh": "每当我读它时，它总能让我振作起来。",
           "words": [
             {
               "w": "cheer up",

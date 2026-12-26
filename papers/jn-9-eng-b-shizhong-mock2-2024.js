@@ -33,7 +33,6 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "visualId": "eng9b_sz_m2_24_read_a",
       "passageTitle": "A · Healthy Life Magazine Subscription",
-      "passageZh": "健康生活\n\n你想改善自己的健康状况吗？《健康生活》可以帮到你！每个月，你都可以从这本杂志中获得有益的建议，帮助你过上更健康的生活。\n\n★ 订阅这本杂志的理由：\n如果你订阅，一年内你将收到 12 期《健康生活》杂志，这样你每个月都能获得帮助，并且可以享受到：\n☑ 来自健康专业人士清晰且有益的建议。\n☑ 适合全家人享用的更健康饮食。\n☑ 每天过上更健康生活的计划。\n☑ 根据你的身体状况做出最佳饮食选择的方法。\n\n★ 订阅杂志的时间与价格：\n7 月 1 日至 8 月 20 日——预订你的健康！\n每本仅售 40 元！\n特惠促销！7 月 1 日至 7 月 10 日享八折优惠（立减 20%）。\n\n★ 如何订阅这本杂志？\n网址：http://www.healthylifeonline.com\n电话：618-1238-9976\n如果你对此感兴趣，也可以亲自来书店！",
       "handout": {
         "title": "阅读理解 A 篇讲义 · 订阅促销海报信息检索与折扣计算",
         "corePoints": [
@@ -167,7 +166,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "knowledgePoint": "细节定位 · 日期区间判断（July 1st to August 20th）",
           "keyPoint": "细节定位 · 日期区间判断（July 1st to August 20th）",
-          "analysis": "**① 原文定位**：在 `Time and price of subscribing the magazine` 板块下写明：**From July 1st to August 20th — Book your health!**（7 月 1 日至 8 月 20 日可预订）。\n**② 逐项核对**：A（6 月 10 日）、B（6 月 20 日）均早于 7 月 1 日；D（8 月 25 日）晚于 8 月 20 日；唯有 **C（7 月 25 日）**处于有效订阅期内。\n**结论**：选 C。参考答案：C。",
+          "analysis": "**① 原文定位**：在 `Time and price of subscribing to the magazine` 板块下写明：**From July 1st to August 20th — Book your health!**（7 月 1 日至 8 月 20 日可预订）。\n**② 逐项核对**：A（6 月 10 日）、B（6 月 20 日）均早于 7 月 1 日；D（8 月 25 日）晚于 8 月 20 日；唯有 **C（7 月 25 日）**处于有效订阅期内。\n**结论**：选 C。参考答案：C。",
           "handout": {
             "core": "订阅时段为 7 月 1 日至 8 月 20 日 → 仅 July 25th（C）在区间内。",
             "trap": "看清截止日是 August 20th，排除 August 25th（D），并辨清 June（6 月）与 July（7 月）。",
@@ -370,18 +369,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "★ Time and price of subscribing the magazine: From July 1st to August 20th — Book your health!",
+          "en": "★ Time and price of subscribing to the magazine: From July 1st to August 20th — Book your health!",
           "zh": "订阅杂志的时间与价格：7 月 1 日至 8 月 20 日——预订你的健康！",
           "words": [
             {
               "w": "book",
               "pos": "v.",
               "zh": "预订"
-            },
-            {
-              "w": "20% off",
-              "pos": "phr.",
-              "zh": "减价 20%；打八折"
             }
           ]
         },
@@ -401,11 +395,17 @@ window.JINAN_PAPERS.push({
           "para": 3,
           "en": "Get 20% off from July 1st to July 10th.",
           "zh": "7 月 1 日至 7 月 10 日立减 20%（打八折）。",
-          "words": []
+          "words": [
+            {
+              "w": "20% off",
+              "pos": "phr.",
+              "zh": "减价 20%；打八折"
+            }
+          ]
         },
         {
           "para": 4,
-          "en": "How can you subscribe the magazine? http://www.healthylifeonline.com; 618-1238-9976.",
+          "en": "How can you subscribe to the magazine? http://www.healthylifeonline.com; 618-1238-9976.",
           "zh": "如何订阅这本杂志？网址 http://www.healthylifeonline.com，电话 618-1238-9976。",
           "words": []
         },
@@ -422,7 +422,7 @@ window.JINAN_PAPERS.push({
           ]
         }
       ],
-      "passage": "**Healthy Life**\n\nDo you want to improve your health? *Healthy Life* can help! Each month, you can get helpful advice from this magazine to help you live a healthier life.\n\n**★ Reasons for subscribing (订阅) the magazine:**\nIf you subscribe, you'll get 12 *Healthy Life* magazines for one year so that you can get help every month and you can enjoy:\n☑ Clear and helpful advice from the health professionals.\n☑ Healthier diets for all the families.\n☑ Plans for living a healthier life every day.\n☑ Ways to make the best diet choice by your body condition.\n\n**★ Time and price of subscribing the magazine:**\nFrom July 1st to August 20th — Book your health!\nOnly ¥ 40 for each!\n*Sale! Get 20% off from July 1st to July 10th.*\n\n**★ How can you subscribe the magazine?**\nWebsite: http://www.healthylifeonline.com\nTel: 618-1238-9976\nIf you are interested in this, you can come to the bookstore!"
+      "passage": "**Healthy Life**\n\nDo you want to improve your health? *Healthy Life* can help! Each month, you can get helpful advice from this magazine to help you live a healthier life.\n\n**★ Reasons for subscribing (订阅) the magazine:**\nIf you subscribe, you'll get 12 *Healthy Life* magazines for one year so that you can get help every month and you can enjoy:\n☑ Clear and helpful advice from the health professionals.\n☑ Healthier diets for all the families.\n☑ Plans for living a healthier life every day.\n☑ Ways to make the best diet choice by your body condition.\n\n**★ Time and price of subscribing to the magazine:**\nFrom July 1st to August 20th — Book your health!\nOnly ¥ 40 for each!\n*Sale! Get 20% off from July 1st to July 10th.*\n\n**★ How can you subscribe to the magazine?**\nWebsite: http://www.healthylifeonline.com\nTel: 618-1238-9976\nIf you are interested in this, you can come to the bookstore!"
     },
     {
       "id": "sec-read-b",
@@ -431,7 +431,6 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "visualId": "eng9b_sz_m2_24_read_b",
       "passageTitle": "B · Shao Lujie and the Traditional Art of Quilling",
-      "passageZh": "看看图中的艺术作品吧。来自浙江的 29 岁手艺人邵陆杰为 2023 年第 19 届亚运会创作了这些作品。\n\n邵陆杰的技艺被称为盘纸，有着悠久的历史。它是一种利用细长纸条，通过卷曲、塑形并粘合在一起来创作艺术品的艺术形式。\n\n邵陆杰从小就热爱绘画和手工艺。2016 年他从一位艺术大师那里学会盘纸后，便全身心地投入到这项技艺中。经过两年的学徒期，邵陆杰在 23 岁时创办了自己的事业。他最初从模仿老师的作品起步，但没过多久，他就学会了用新方法创作属于自己的作品。“在这个过程中，我发现这项纸艺手工艺能够同时展现绘画特点和不同的设计元素。我希望能在这项手工艺中找到新的发展方向，”邵陆杰说。他的作品主要以花卉和其他植物为特色。近年来，邵陆杰努力开发具有地方特色的文创产品，希望在盘纸艺术上取得更大进步。\n\n“盘纸在全国范围内并不知名，只能在江苏和浙江两省的少数地方见到，”邵陆杰说。为了让更多年轻人对盘纸产生兴趣，他开始走向网络。“平时我喜欢写关于这项艺术的文章，并在社交媒体上发布我最新作品的照片，”他说。他希望未来能开设一座展览馆，让更多人了解这项技艺，并将其传承给后代。",
       "handout": {
         "title": "阅读理解 B 篇讲义 · 非遗人物传记的细节计算、段落归纳与品质提炼",
         "corePoints": [
@@ -754,7 +753,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Having learned quilling in 2016 from a master of the art, Shao has been devoting himself completely to the craft.",
-          "zh": "2016 年向一位艺术大师学习盘纸后，邵陆杰便全身心地投入到了这项技艺之中。",
+          "zh": "2016 年向一位盘纸艺术大师学习盘纸后，邵陆杰便全身心地投入到了这项技艺之中。",
           "words": [
             {
               "w": "master",
@@ -771,7 +770,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Shao started his own business after a two-year apprenticeship (学徒期) when he was 23.",
-          "zh": "经历两年学徒期后，邵陆杰在 23 岁时创办了自己的事业。",
+          "zh": "经历两年学徒期后，邵陆杰在 23 岁时开始自己创业。",
           "words": [
             {
               "w": "apprenticeship",
@@ -800,7 +799,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"During this process, I found that this paper art handicraft can show the features of both painting and different design elements (元素).",
-          "zh": "“在这个过程中，我发现这项纸艺手工艺能够兼具绘画特点和不同设计元素。",
+          "zh": "“在这个过程中，我发现这项纸艺手工艺能够展现绘画和不同设计元素的特点。",
           "words": [
             {
               "w": "feature",
@@ -905,7 +904,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。读懂暖心新闻故事，训练时间差计算、句子还原、段落定位与最佳标题提炼。",
       "type": "mcq",
       "passageTitle": "C · Live Videos in Katmai National Park",
-      "passageZh": "2023 年 9 月 5 日，几个人正在观看阿拉斯加卡特迈国家公园饺子山的直播视频。他们大概是希望能看到熊。出乎意料的是，大约下午 3 点 15 分，他们看到一名看起来又冷又湿的男子走到摄像头前做了个手势。\n\n几分钟后，这名男子折返并对着摄像头说话。由于风很大，声音并不清楚，但男子似乎在说着“迷路了”和“救救我”。该区域没有手机信号，当天天气也很恶劣，刮风、下雨又起雾。\n\n在网站上观看视频的网友发帖称这名男子陷入困境，网站工作人员随即联系了美国国家公园管理局。公园派出搜救队寻找这位徒步者，到下午 6 点 48 分，他们在摄像头附近找到了他，并将他安全带下了山。\n\n卡特迈国家公园在阿拉斯加颇负盛名。公园里装有七台摄像头。___▲___ 人们常常通过观看视频来欣赏园内的熊，据信公园里生活着 2000 多只熊。\n\n该公园还以“胖熊周”闻名，这是一项每年 10 月举行的网络评选，人们会投票选出年度最胖的熊。熊需要在入冬前贴膘增肥，每到这个时候，人们都很喜欢看直播视频里熊抓鱼吃的画面。\n\n不过，这位徒步者迷路那天正值 9 月初。他非常幸运，因为当他对着摄像头求救时，仍然有几位观众正在观看直播。",
       "handout": {
         "title": "阅读理解 C 篇讲义 · 新闻营救叙事的时间计算、语段还原与标题概括",
         "corePoints": [
@@ -1243,7 +1241,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The park sent a team to look for the hiker, and by 6:48 p.m. they found him—still near the camera—and they took him safely off the mountain.",
-          "zh": "公园派出一支搜救队寻找这位徒步者，到下午 6 点 48 分，他们在摄像头附近找到了他，并将他安全带下了山。",
+          "zh": "公园派出一支队伍寻找这位徒步者，到下午 6 点 48 分，他们找到了他——他仍在摄像头附近——并将他安全带下了山。",
           "words": [
             {
               "w": "hiker",
@@ -1314,12 +1312,11 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。科普说明文深度阅读，聚焦段落大意、科学家态度、语境词义猜测、写作意图与后续研究方向。",
       "type": "mcq",
       "passageTitle": "D · Changing Ocean Colors and Marine Ecosystems",
-      "passageZh": "一项研究 20 年海洋数据的新研究发现，我们的海洋已经改变了颜色。这也意味着海洋生态系统发生了巨大变化，而这种变化很可能是人类活动造成的。\n\n几十年来，卫星一直在观测地球海洋的颜色，并收集水面反射光颜色的信息。特别是其中一颗名为 Aqua 的卫星，近期刚刚完成了长达 20 年的高质量全球海洋颜色数据收集工作。一项新研究分析了这些数据，发现过去 20 年间海洋颜色发生的变化仅凭自然界的逐年可变性是无法解释的。\n\n“我一直在运行模型来研究海洋颜色。多年来这些模型一直告诉我，海洋颜色的变化终将发生，”该研究的作者之一斯蒂芬妮·杜特凯维奇说道，“亲眼看到它真实发生并不令人惊讶。但我感到担忧和害怕的是，这些变化很可能是人类活动造成的。”\n\n海洋的颜色反映着水中生活的生命。深蓝色的海水通常几乎没有生命。然而，偏绿色的海水意味着生态系统的存在，主要是浮游生物。没有浮游生物，许多海洋食物网就会崩溃。这将极大地影响海洋生物以及依赖鱼类为食的人类。\n\n“我们海洋的颜色已经改变了，”杜特凯维奇说，“我们目前还说不清具体是如何改变的。但我们可以确定，颜色的变化反映出浮游生物群落的变化。浮游生物群落是一切以浮游生物为食的生命的基础。因此，我们希望人们认真对待这件事。”\n\n接下来，杜特凯维奇将尝试更深入地了解不同海域的颜色变化，并探寻可能导致这些变化的原因。",
       "handout": {
         "title": "阅读理解 D 篇讲义 · 科学环保说明文五题解题策略",
         "corePoints": [
           "逐段解剖科普说明文框架：① 第 1 段亮明发现（海洋变色→生态系统巨变）；② 第 2 段交代**研究过程（The process of the study）**——卫星长期收集数据 → Aqua 卫星完成 20 年数据采集 → 新研究分析数据得出结论（→ 第 36 题选 C）；",
-          "③ 第 3 段引用作者 Stephanie Dutkiewicz 的态度：“not surprising（不惊讶，排除 C）”，“**I am scared** that these changes are probably caused by human's activities” → 对应 **Worried（担忧的，第 37 题选 B）**；",
+          "③ 第 3 段引用作者 Stephanie Dutkiewicz 的态度：“not surprising（不惊讶，排除 C）”，“**I am scared** that these changes are probably caused by human activities” → 对应 **Worried（担忧的，第 37 题选 B）**；",
           "④ 第 4 段结合上下句猜词 `impact`：没有浮游生物导致海洋食物网崩溃 → 这将极大地**影响（Influence）**海洋生物和靠鱼为生的人类（→ 第 38 题选 B）；",
           "⑤ 第 5 段末句点明发声目的：`So, we hope people take this seriously.` → **呼吁人们重视并关爱海洋（To call on people to care about oceans，第 39 题选 A）**；第 6 段 `looking into what might be causing them` → 后续将研究**海洋变色的原因（The reasons for changes in ocean color，第 40 题选 D）**。"
         ],
@@ -1408,7 +1405,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "knowledgePoint": "观点态度 · 情绪词同义对应（scared → Worried）",
           "keyPoint": "观点态度 · 情绪词同义对应（scared → Worried）",
-          "analysis": "**① 原文定位**：第三段引述 Dutkiewicz 的原话：“To actually see it happening for real is **not surprising**. But **I am scared** that these changes are probably caused by human's activities.”。\n**② 情绪匹配**：`not surprising` 直接排除 C；`am scared`（感到害怕担忧）对应 B 项 **Worried（担忧的）**。\n**结论**：选 B。参考答案：B。",
+          "analysis": "**① 原文定位**：第三段引述 Dutkiewicz 的原话：“To actually see it happening for real is **not surprising**. But **I am scared** that these changes are probably caused by human activities.”。\n**② 情绪匹配**：`not surprising` 直接排除 C；`am scared`（感到害怕担忧）对应 B 项 **Worried（担忧的）**。\n**结论**：选 B。参考答案：B。",
           "handout": {
             "core": "not surprising（排除 C）+ I am scared（害怕担忧）→ Worried（B）。",
             "trap": "注意原文是 not surprising，看清否定词 not，切忌误选 C！",
@@ -1564,8 +1561,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "New research studying 20 years of ocean information has found that our oceans have changed the color.",
-          "zh": "一项研究 20 年海洋数据的新研究发现，我们的海洋已经改变了颜色。",
+          "en": "New research studying 20 years of ocean information has found that our oceans have changed color.",
+          "zh": "一项研究 20 年海洋信息的新研究发现，我们的海洋已经改变了颜色。",
           "words": [
             {
               "w": "research",
@@ -1674,13 +1671,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "But I am scared that these changes are probably caused by human's activities.\"",
-          "zh": "但我感到担忧和害怕的是，这些变化很可能是人类活动造成的。”",
+          "en": "But I am scared that these changes are probably caused by human activities.\"",
+          "zh": "但让我害怕的是，这些变化很可能是人类活动造成的。”",
           "words": [
             {
               "w": "scared",
               "pos": "adj.",
-              "zh": "害怕的；担忧的"
+              "zh": "害怕的"
             }
           ]
         },
@@ -1812,7 +1809,7 @@ window.JINAN_PAPERS.push({
           ]
         }
       ],
-      "passage": "New research studying 20 years of ocean information has found that our oceans have changed the color. This also means a great change in the ecosystems (生态系统) of the oceans that is likely caused by human activities.\n\nFor tens of years, satellites (卫星) have been watching the color of Earth's oceans and collecting information on the color of light reflecting (反射) off the water. Especially one of the satellites, the Aqua satellite has recently completed 20 years of collecting high-quality global ocean-color information. A new study has examined this information and found changes in ocean color over the past 20 years that cannot be explained by natural, year-to-year variability (可变性) alone.\n\n\"I've been running models to study the ocean color. The models have been telling me for years that these changes in ocean color are going to happen,\" said Stephanie Dutkiewicz, one of the study's writers. \"To actually see it happening for real is not surprising. But I am scared that these changes are probably caused by human's activities.\"\n\nThe ocean's color shows the life that lives in the water. Deep blue water usually has very little life. However, greener water means the presence of ecosystems, mainly plankton (浮游生物). Without plankton, many oceanic food webs would break down. This will greatly <u>**impact**</u> the sea life and humans who depend on fish for food.\n\n\"The color of our oceans has changed,\" said Dutkiewicz. \"And we can't say how. But we can say that changes in color show changes in plankton communities. Plankton communities are the foundation (基础) of everything that feeds on plankton. So, we hope people take this seriously.\"\n\nNext up, Dutkiewicz will try to better understand the color changes in different ocean areas, as well as looking into what might be causing them."
+      "passage": "New research studying 20 years of ocean information has found that our oceans have changed color. This also means a great change in the ecosystems (生态系统) of the oceans that is likely caused by human activities.\n\nFor tens of years, satellites (卫星) have been watching the color of Earth's oceans and collecting information on the color of light reflecting (反射) off the water. Especially one of the satellites, the Aqua satellite has recently completed 20 years of collecting high-quality global ocean-color information. A new study has examined this information and found changes in ocean color over the past 20 years that cannot be explained by natural, year-to-year variability (可变性) alone.\n\n\"I've been running models to study the ocean color. The models have been telling me for years that these changes in ocean color are going to happen,\" said Stephanie Dutkiewicz, one of the study's writers. \"To actually see it happening for real is not surprising. But I am scared that these changes are probably caused by human activities.\"\n\nThe ocean's color shows the life that lives in the water. Deep blue water usually has very little life. However, greener water means the presence of ecosystems, mainly plankton (浮游生物). Without plankton, many oceanic food webs would break down. This will greatly <u>**impact**</u> the sea life and humans who depend on fish for food.\n\n\"The color of our oceans has changed,\" said Dutkiewicz. \"And we can't say how. But we can say that changes in color show changes in plankton communities. Plankton communities are the foundation (基础) of everything that feeds on plankton. So, we hope people take this seriously.\"\n\nNext up, Dutkiewicz will try to better understand the color changes in different ocean areas, as well as looking into what might be causing them."
     },
     {
       "id": "sec-gap75",
@@ -1820,7 +1817,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。阅读短文，从短文后的七个选项中选出五个最佳选项填入空白处（两项多余）。",
       "type": "gap75",
       "passageTitle": "Tips on How to Write Better",
-      "passageZh": "亲爱的读者们：\n\n上周，我收到了许多来自年轻读者的来信。【41】在信中，他们问我如何写作并成为一名优秀的作家。以下是一些建议。\n\n制定一份有效的核对清单\n为了确保你不会遗漏任何重要内容，请列一份你想写进文章里的要点清单。【42】拥有一份清单能帮助你更好地完成作品。\n\n顺着思路挥洒，再回头审阅\n当你有很多想法要写下来时，只管让它们快速流淌到纸面上。【43】然后你可以仔细通读你的作品并进行复查。正是在这个时候，你可以决定哪些部分需要删减、补充、修改、调整或完善。你可以用彩笔在纸上标出自己精彩的想法。\n\n听取他人的意见\n当我们阅读自己写的东西时，很难发现其中的错误或说不通的地方。反思自己书面作品的一个好方法是找朋友或成年人来读一读。【44】这样你就能收获关于自己作品的不同想法。你可以把清单分享给他们，让他们明白你想要实现的目标。\n\n重写草稿与校对\n如果你觉得有必要，不要阻止自己再次重写，但记得要善待自己。接着你可以自己校对一遍。【45】这意味着仔细阅读你的作品以查找错误。只有这样，你才能取得更大进步，写出好作品。\n\n你们的，\n霍莉·金",
       "sharedOptions": [
         {
           "key": "A",
@@ -2074,7 +2070,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Get another opinion · When we read something written by ourselves, it's hard to find something wrong or parts that don't make sense.",
-          "zh": "听取他人的意见：当我们读自己写的东西时，很难发现出错的地方或不通顺的部分。",
+          "zh": "听取他人的意见：当我们读自己写的东西时，很难发现出错的地方或讲不通的部分。",
           "words": [
             {
               "w": "make sense",
@@ -2098,7 +2094,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[44|Then you can get different thoughts about your work.]]",
-          "zh": "这样你就能收获关于作品的不同想法。",
+          "zh": "然后你可以获得关于自己作品的不同想法。",
           "words": []
         },
         {
@@ -2175,7 +2171,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题 A、B、C、D 四个选项中选出最佳答案完成对话。",
       "type": "mcq",
       "passageTitle": "A Chinese Painting & a Speech Competition",
-      "passageZh": "A：哇，艾米！多漂亮的一幅中国画啊！【46】这是你画的吗？\nB：不，不是我。是我哥哥画的。\nA：【47】他上过绘画课吗？\nB：不，他没上过。他是自学的。\nA：真的吗？他在绘画上太有天赋了。【48】我真希望自己也能像他一样有天赋。\nB：你确实有天赋啊。你很擅长演讲。\nA：谢谢。其实我报名参加了下周的一场演讲比赛。\nB：听起来真棒！【49】你的演讲是关于什么的？\nA：是关于动物保护的。我想呼吁人们保护动物。\nB：动物是我们的朋友。我们应该为它们做些好事。\nA：【50】英雄所见略同。我认为我们应该和它们友好相处。\nB：我完全同意。",
       "handout": {
         "title": "补全对话讲义 · 语法呼应（主语 / 助动词 / 动词回指）与习惯用语",
         "corePoints": [
@@ -2485,7 +2480,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "A: Thanks. Actually I have signed up a speech competition next week.",
+          "en": "A: Thanks. Actually I have signed up for a speech competition next week.",
           "zh": "A：谢谢。其实我报名参加了下周的一场演讲比赛。",
           "words": [
             {
@@ -2544,7 +2539,7 @@ window.JINAN_PAPERS.push({
           ]
         }
       ],
-      "passage": "A: Wow, Amy! What a nice Chinese painting! ____46____\nB: No, not me. My brother painted it.\nA: ____47____\nB: No, he hasn't. He learns it on his own.\nA: Really? He's so talented in painting. ____48____\nB: You do have. You are good at making speeches.\nA: Thanks. Actually I have signed up a speech competition next week.\nB: Sounds great! ____49____\nA: It's about animal protection. I want to call on people to protect animals.\nB: Animals are our friends. We should do something nice for them.\nA: ____50____ I think we should get on well with them.\nB: I can't agree more."
+      "passage": "A: Wow, Amy! What a nice Chinese painting! ____46____\nB: No, not me. My brother painted it.\nA: ____47____\nB: No, he hasn't. He learns it on his own.\nA: Really? He's so talented in painting. ____48____\nB: You do have. You are good at making speeches.\nA: Thanks. Actually I have signed up for a speech competition next week.\nB: Sounds great! ____49____\nA: It's about animal protection. I want to call on people to protect animals.\nB: Animals are our friends. We should do something nice for them.\nA: ____50____ I think we should get on well with them.\nB: I can't agree more."
     },
     {
       "id": "sec-cloze",
@@ -2552,7 +2547,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共15小题，每小题1分，满分15分。阅读短文，从每题 A、B、C、D 四个选项中选出可以填入空白处的最佳选项。",
       "type": "cloze",
       "passageTitle": "A Teenager's Lotus Root Harvesting Robot",
-      "passageZh": "来自湖南省南县第一中学的 16 岁学生杨俊傲发明了一台“采藕机器人”。\n\n“当我看到年过七旬的奶奶【51】在烈日下辛苦采藕时，我就萌生了这个想法，”杨俊傲说。有时，奶奶在使用采藕工具时会把手指弄伤得很【52】严重。于是杨俊傲决定为她做点什么。\n\n为了让奶奶干活更【53】轻松，杨俊傲想到制造一台机器，不需要人们在田里做【54】任何事就能采收莲藕。他把自己的想法告诉了物理老师，老师【55】鼓励他试一试。在老师的帮助下，杨俊傲花了近一年时间搭建出这台机器的【56】模型。机器人在田里自主移动，通过查看荷叶的【57】颜色，利用图像识别技术找到成熟的莲藕。接着机械臂会【58】割断长着黄叶的莲藕，同时不伤害【59】它们。\n\n在发明过程中，杨俊傲面临着许多【60】挑战，例如收集模型零件、把零件组装起来以及用热熔胶枪进行焊接。“第一次用热熔胶枪时，我的手都在发抖，”杨俊傲笑着说。【61】起初，他计划用旋转叶片来采收莲藕，但这种叶片很难找到，于是他改用了更常见的叶片来【62】替代。\n\n当杨俊傲向奶奶展示这台机器时，她非常【63】开心，并提出了有益的改进建议。她建议利用音频播放器来指示机器在荷叶丛中的位置。“奶奶的建议【64】提醒了我，任何科技发明都必须实用，才能拥有真正的价值，”杨俊傲说。\n\n【65】尽管杨俊傲还需要继续改进，比如寻找更低成本的制造方法，但他富有创造力的思维和助力家乡的举动赢得了周围人的称赞。",
       "handout": {
         "title": "完形填空讲义 · 科技发明记叙文的“前后复现 + 逻辑搭配”解题网",
         "corePoints": [
@@ -3196,7 +3190,7 @@ window.JINAN_PAPERS.push({
             "core": "“仍需改进”与“广受称赞”形成让步关系 → Although（A）。",
             "trap": "英文中 although 与 but 不可同时使用，句中无 but 正适合句首填 Although。",
             "vocab": [
-              "make improvement 做出改进",
+              "make improvements 做出改进",
               "be praised by 受到……称赞"
             ]
           },
@@ -3319,7 +3313,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "During the invention process, Yang faced [[60|challenges]] like collecting parts for the model, putting them together and using a hot glue gun for bonding (焊接).",
-          "zh": "在发明过程中，杨俊傲面临着许多挑战，比如收集模型零件、组装零件以及用热熔胶枪进行焊接。",
+          "zh": "在发明过程中，杨俊傲面临着一些挑战，比如收集模型零件、组装零件以及用热熔胶枪进行焊接。",
           "words": [
             {
               "w": "put ... together",
@@ -3355,7 +3349,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "When Yang showed the machine to his grandmother, she was [[63|happy]] and gave helpful advice for improvement.",
-          "zh": "当杨俊傲把机器展示给奶奶看时，她十分开心，并提出了有益的改进建议。",
+          "zh": "当杨俊傲把机器展示给奶奶看时，她很开心，并提出了有益的改进建议。",
           "words": [
             {
               "w": "improvement",
@@ -3400,7 +3394,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "[[65|Although]] Yang still needs to make improvement, like finding cheaper ways to make the machines, his creative thinking and behavior of helping his hometown were praised by people around.",
+          "en": "[[65|Although]] Yang still needs to make improvements, like finding cheaper ways to make the machines, his creative thinking and behavior of helping his hometown were praised by people around.",
           "zh": "尽管杨俊傲仍需要做出改进，比如寻找更省钱的制造方式，但他富有创造力的思维和助力家乡的行为受到了周围人的称赞。",
           "words": [
             {
@@ -3411,7 +3405,7 @@ window.JINAN_PAPERS.push({
           ]
         }
       ],
-      "passage": "Yang Jun'ao, a 16-year-old student from No. 1 High School in Nanxian County, Hunan Province, invented a \"lotus root harvesting robot (采藕机器人)\".\n\n\"I got the idea when I saw my grandmother, in her seventies, working hard to harvest lotus roots ____51____ the hot sun,\" Yang said. Sometimes, his grandmother would ____52____ hurt her fingers while using her harvesting tools. So Yang decided to do something for her.\n\nTo make things ____53____ for his grandmother, Yang thought of creating a machine that could harvest lotus roots without people doing ____54____ in the field. He told his physics teacher about his idea, and the teacher ____55____ him to have a try. With the help of his teacher, Yang spent nearly a year building a ____56____ of the machine. The robot moves on its own through the field. It uses image recognition (识别) to find roots that are ripe (成熟的) by looking at the ____57____ of the lotus leaves. The robot's arm then ____58____ the lotus roots growing with yellow leaves without hurting ____59____.\n\nDuring the invention process, Yang faced ____60____ like collecting parts for the model, putting them together and using a hot glue gun for bonding (焊接). \"The first time I used a hot glue gun, my hands were shaking,\" Yang laughed. ____61____, he planned to use rotating blades (旋转叶片) for harvesting lotus roots, but it was hard to find them, so he used more common blades ____62____.\n\nWhen Yang showed the machine to his grandmother, she was ____63____ and gave helpful advice for improvement. She suggested using the audio player to show the machine's location in lotus leaves. \"My grandmother's advice ____64____ me that any technological invention must be practical to have true value,\" said Yang.\n\n____65____ Yang still needs to make improvement, like finding cheaper ways to make the machines, his creative thinking and behavior of helping his hometown were praised by people around."
+      "passage": "Yang Jun'ao, a 16-year-old student from No. 1 High School in Nanxian County, Hunan Province, invented a \"lotus root harvesting robot (采藕机器人)\".\n\n\"I got the idea when I saw my grandmother, in her seventies, working hard to harvest lotus roots ____51____ the hot sun,\" Yang said. Sometimes, his grandmother would ____52____ hurt her fingers while using her harvesting tools. So Yang decided to do something for her.\n\nTo make things ____53____ for his grandmother, Yang thought of creating a machine that could harvest lotus roots without people doing ____54____ in the field. He told his physics teacher about his idea, and the teacher ____55____ him to have a try. With the help of his teacher, Yang spent nearly a year building a ____56____ of the machine. The robot moves on its own through the field. It uses image recognition (识别) to find roots that are ripe (成熟的) by looking at the ____57____ of the lotus leaves. The robot's arm then ____58____ the lotus roots growing with yellow leaves without hurting ____59____.\n\nDuring the invention process, Yang faced ____60____ like collecting parts for the model, putting them together and using a hot glue gun for bonding (焊接). \"The first time I used a hot glue gun, my hands were shaking,\" Yang laughed. ____61____, he planned to use rotating blades (旋转叶片) for harvesting lotus roots, but it was hard to find them, so he used more common blades ____62____.\n\nWhen Yang showed the machine to his grandmother, she was ____63____ and gave helpful advice for improvement. She suggested using the audio player to show the machine's location in lotus leaves. \"My grandmother's advice ____64____ me that any technological invention must be practical to have true value,\" said Yang.\n\n____65____ Yang still needs to make improvements, like finding cheaper ways to make the machines, his creative thinking and behavior of helping his hometown were praised by people around."
     },
     {
       "id": "sec-fill",
@@ -3419,7 +3413,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
       "type": "fill",
       "passageTitle": "Gui Haichao: From Professor to Astronaut",
-      "passageZh": "“教授，您要出差五个月吗？”\n\n“是的。但我会在高空看着你们，确保你们按时交上这些论文！”\n\n这段对话源自真实事件，并非玩笑。当中国公布三名航天员名单时，其中一位戴眼镜的男子吸引了所有人的目光。他叫桂海潮，曾是一名大学教授。\n\n桂海潮从小就对科学表现出浓厚的兴趣。他最喜欢的书之一是《少年儿童百科全书》，他从中学习了许多关于太空的知识。2003 年，杨利伟成为第一位遨游太空的中国人。桂海潮听到这个消息非常激动，并梦想着有一天自己也能亲自登上太空。\n\n怀揣这个梦想，桂海潮学习更加刻苦。两年后，他成功考入北京航空航天大学学习空间科学。探索未知的强烈愿望推动着他不断前行。2017 年，年仅 31 岁的他成为最年轻的空间科学教授之一。\n\n桂海潮从未忘记登上太空的梦想。2018 年，当中国面向高校科研人员启动航天员招募时，桂海潮毫不犹豫地报了名。训练十分艰苦，但没有什么能阻挡他追寻一生的梦想。\n\n你对未知世界感兴趣吗？也许有一天，你也会从高空注视着你的朋友们！",
       "handout": {
         "title": "阅读填空讲义 · 词性变形 + 不定式定语 + 反身代词 + 将来进行时",
         "corePoints": [
@@ -3459,7 +3452,7 @@ window.JINAN_PAPERS.push({
               "on time 按时"
             ]
           },
-          "stemZh": "是的。但我会在高空看着你们，确保你们按时交上这些论文！"
+          "stemZh": "是的。但我会在高空看着你们，确保你们按时交上这些 (66)______ (paper)！"
         },
         {
           "id": "67",
@@ -3482,7 +3475,7 @@ window.JINAN_PAPERS.push({
               "astronaut n. 航天员"
             ]
           },
-          "stemZh": "当中国公布三名航天员名单时，其中一位戴眼镜的男子吸引了所有人的目光。"
+          "stemZh": "当中国公布三名航天员的名单时，其中一位戴着眼镜的男子吸引了 (67)______ (everyone) 目光。"
         },
         {
           "id": "68",
@@ -3505,7 +3498,7 @@ window.JINAN_PAPERS.push({
               "show a strong interest in 对……表现出浓厚兴趣"
             ]
           },
-          "stemZh": "桂海潮从小就对科学表现出浓厚的兴趣。"
+          "stemZh": "桂海潮 (68)______小就对科学表现出浓厚的兴趣。"
         },
         {
           "id": "69",
@@ -3527,7 +3520,7 @@ window.JINAN_PAPERS.push({
               "the first ... to do sth. 第一个做某事的……"
             ]
           },
-          "stemZh": "2003 年，杨利伟成为第一位遨游太空的中国人。"
+          "stemZh": "2003 年，杨利伟成为第一位 (69)______ (travel) 太空的中国人。"
         },
         {
           "id": "70",
@@ -3550,7 +3543,7 @@ window.JINAN_PAPERS.push({
               "himself pron. 他自己"
             ]
           },
-          "stemZh": "他梦想着有一天自己也能亲自登上太空。"
+          "stemZh": "他梦想有一天能 (70)______ (he) 进入太空。"
         },
         {
           "id": "71",
@@ -3572,7 +3565,7 @@ window.JINAN_PAPERS.push({
               "with ... in mind 心怀……"
             ]
           },
-          "stemZh": "怀揣这个梦想，桂海潮学习更加刻苦。"
+          "stemZh": "怀揣这个梦想，桂海潮 (71)______ (study) 更加刻苦。"
         },
         {
           "id": "72",
@@ -3594,7 +3587,7 @@ window.JINAN_PAPERS.push({
               "successfully adv. 成功地"
             ]
           },
-          "stemZh": "两年后，他成功考入北京航空航天大学学习空间科学。"
+          "stemZh": "两年后，他 (72)______ (success) 考入北京航空航天大学攻读空间科学。"
         },
         {
           "id": "73",
@@ -3617,7 +3610,7 @@ window.JINAN_PAPERS.push({
               "professor n. 教授"
             ]
           },
-          "stemZh": "2017 年，年仅 31 岁的他成为了最年轻的空间科学教授之一。"
+          "stemZh": "2017 年，31 岁的他成为 (73)______ (young) 的空间科学教授之一。"
         },
         {
           "id": "74",
@@ -3640,7 +3633,7 @@ window.JINAN_PAPERS.push({
               "lifelong dream 毕生梦想"
             ]
           },
-          "stemZh": "训练非常艰苦，但没有什么能阻挡他追寻毕生梦想。"
+          "stemZh": "训练非常艰苦，(74)______没有什么能阻挡他追随毕生的梦想。"
         },
         {
           "id": "75",
@@ -3663,7 +3656,7 @@ window.JINAN_PAPERS.push({
               "from high above 从高空"
             ]
           },
-          "stemZh": "也许有一天，你也会从高空注视着你的朋友们！"
+          "stemZh": "也许有一天，你也 (75)______ (be) 从高空注视着你的朋友们！"
         }
       ],
       "translation": [
@@ -3764,7 +3757,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Gui was excited about the news. And he dreamed of going into space [[70|himself]] one day.",
-          "zh": "桂海潮听到消息非常激动，并梦想有一天自己也能亲自登上太空。",
+          "zh": "桂海潮对这个消息感到很激动。他梦想有一天能亲自进入太空。",
           "words": [
             {
               "w": "dream of doing",
@@ -3817,13 +3810,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Gui never forgot his dream of going into space.",
-          "zh": "桂海潮从未忘记登上太空的梦想。",
+          "zh": "桂海潮从未忘记进入太空的梦想。",
           "words": []
         },
         {
           "para": 6,
           "en": "When China opened its astronaut recruitment (招募) to college researchers in 2018, Gui signed up without thinking too much.",
-          "zh": "2018 年中国面向高校科研人员启动航天员招募时，桂海潮毫不犹豫地报了名。",
+          "zh": "2018 年中国面向高校科研人员启动航天员招募时，桂海潮没有多想就报了名。",
           "words": [
             {
               "w": "recruitment",
@@ -3993,7 +3986,7 @@ window.JINAN_PAPERS.push({
               "Angela's 安吉拉的（包）"
             ]
           },
-          "stemZh": "A：______？\nB：是的，它是。它只要 75 美元。",
+          "stemZh": "A：______？\nB：是的，没错。它只要 75 美元。",
           "sit": {
             "en": "Is Judy's bag cheaper than Angela's?",
             "zh": "朱迪的包比安吉拉的更便宜吗？",
@@ -4304,7 +4297,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Last month, I had a meaningful talk with my mother that changed me a lot.",
-          "zh": "上个月，我和母亲进行了一次非常有意义的谈话，它极大地改变了我。",
+          "zh": "上个月，我和母亲进行了一次有意义的谈话，它极大地改变了我。",
           "words": [
             {
               "w": "meaningful",
@@ -4384,7 +4377,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "That heart-to-heart talk lifted a heavy weight off my shoulders.",
-          "zh": "那次推心置腹的交谈让我卸下了心头的重担。",
+          "zh": "那次推心置腹的交谈让我卸下了肩上的重担。",
           "words": [
             {
               "w": "heart-to-heart",
@@ -4602,7 +4595,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "That heart-to-heart talk lifted a heavy weight off my shoulders.",
-            "zh": "那次推心置腹的交谈让我卸下了心头的重担。",
+            "zh": "那次推心置腹的交谈让我卸下了肩上的重担。",
             "pattern": "That ... talk lifted a heavy weight off my shoulders.",
             "note": "形象地道的英语习语，生动传达释怀与成长感受。"
           }

@@ -2859,7 +2859,7 @@ window.JINAN_PAPERS.push({
           "the next day 第二天",
           "what matters 重要的是"
         ],
-        "tips": "特别提醒第62题：前句 `paints the shoes` 中 `the shoes` 为复数，后文亦用 `wearing them` 指代鞋子，因此介词 on 后必用复数宾格 **them**（C 项）！部分网传答案表误印为 D 项 it，做题务必以严谨语法为准。"
+        "tips": "特别提醒第62题：前句 `paints the shoes` 中 `the shoes` 为复数，后文亦用 `wearing them` 指代鞋子，因此介词 on 后必用复数宾格 **them**（C 项）！不要选 D 项 it，it 只能代替单数的东西。"
       },
       "questions": [
         {
@@ -3238,7 +3238,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "keyPoint": "人称代词宾格 · 复数名词指代一致（the shoes → them）",
-          "analysis": "本句前半句说“He paints **the shoes** black and red”（他把那双鞋涂成黑红两色），后半句说“and puts Eddy's name on ____62____”（并把 Eddy 的名字写在**它们**上面）。由于所指代的名词 **the shoes** 为复数，介词 `on` 后必须用复数宾格代词 **them**（正如本段末句爷爷自己说的 `wearing them`）。（注：部分网传答案表将本题误印为 D 项 it，按英语单复数指代一致原则，复数名词 the shoes 必须用 **them**，正确答案为 C！）故选 C。",
+          "analysis": "本句前半句说“He paints **the shoes** black and red”（他把那双鞋涂成黑红两色），后半句说“and puts Eddy's name on ____62____”（并把 Eddy 的名字写在**它们**上面）。由于所指代的名词 **the shoes** 为复数，介词 `on` 后必须用复数宾格代词 **them**（正如本段末句爷爷自己说的 `wearing them`）。故选 C。",
           "optionsZh": {
             "A": "他",
             "B": "她",
@@ -5116,7 +5116,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "keyPoint": "汉译英 · 核心句型 It's time for sb. to do sth.（七上 Unit 6）",
-          "analysis": "固定句型 **It's time for sb. to do sth.** 意为“到了某人做某事的时间了”，介词 `for` 后接人称代词宾格 `me`，“上床睡觉”地道表达为 **go to bed**。完整句子：**It's time for me to go to bed.**（注：部分网传参考答案误打成 `get to bed`，日常与考试请规范书写 **go to bed**）。",
+          "analysis": "固定句型 **It's time for sb. to do sth.** 意为“到了某人做某事的时间了”，介词 `for` 后接人称代词宾格 `me`，“上床睡觉”地道表达为 **go to bed**。完整句子：**It's time for me to go to bed.**。",
           "sit": {
             "en": "It's time for me to go to bed.",
             "zh": "到了我上床睡觉的时间了。",

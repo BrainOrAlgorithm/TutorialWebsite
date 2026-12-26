@@ -63,7 +63,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Number: 623-450-098; Address: No. 12, Green Street",
-          "zh": "电话号码：623-450-098；地址：格林街 12 号",
+          "zh": "号码：623-450-098；地址：格林街 12 号",
           "words": [
             {
               "w": "address",
@@ -138,7 +138,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "3. Don't eat spicy food or fast food. And don't take a shower.",
-          "zh": "3. 不要吃辛辣食物或快餐，不要淋浴洗澡。",
+          "zh": "3. 不要吃辛辣食物或快餐。而且不要淋浴。",
           "words": [
             {
               "w": "spicy",
@@ -184,7 +184,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Cost: Medicine 60 yuan; Service 10 yuan",
-          "zh": "费用：药费 60 元；诊疗服务费 10 元。",
+          "zh": "费用：药费 60 元；服务费 10 元。",
           "words": [
             {
               "w": "cost",
@@ -201,7 +201,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Signature: Eric Schulz; Date: May 30, 2024",
-          "zh": "医生签名：埃里克·舒尔茨；日期：2024 年 5 月 30 日",
+          "zh": "签名：埃里克·舒尔茨；日期：2024 年 5 月 30 日",
           "words": [
             {
               "w": "signature",
@@ -437,7 +437,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Chris Harris and His Children's Poems",
-          "zh": "克里斯·哈里斯与他的儿童诗集",
+          "zh": "克里斯·哈里斯与他的儿童诗",
           "words": [
             {
               "w": "poem",
@@ -449,7 +449,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Chris Harris was a skillful writer for magazines and television.",
-          "zh": "克里斯·哈里斯曾是一位才华横溢的杂志和电视撰稿人。",
+          "zh": "克里斯·哈里斯曾是一位技艺熟练的杂志和电视撰稿人。",
           "words": [
             {
               "w": "skillful",
@@ -501,7 +501,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Harris said, \"When I had kids of my own, I wanted to create something for them.",
-          "zh": "哈里斯说：“当我有了自己的孩子后，我想为他们创作些什么。”",
+          "zh": "哈里斯说：“当我有了自己的孩子后，我想为他们创作些什么。",
           "words": [
             {
               "w": "create",
@@ -513,7 +513,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "As I wrote I found it was a great way to share a laugh with my kids and to show them what a person can do with words and letters, with a little imagination.\"",
-          "zh": "“在写作过程中，我发现这是和孩子们分享欢笑的好方式，还能向他们展示只要有一点点想象力，人们就能用文字和字母创造出什么。”",
+          "zh": "在写作过程中，我发现这是和孩子们分享欢笑的好方式，还能向他们展示只要有一点点想象力，人们就能用文字和字母创造出什么。”",
           "words": [
             {
               "w": "imagination",
@@ -583,7 +583,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Harris said, \"It's great to have dreams and go after what you want, but it's also OK to change your mind.\"",
-          "zh": "哈里斯说：“拥有梦想并追逐自己想要的东西很棒，但改变主意也完全没关系。”",
+          "zh": "哈里斯说：“拥有梦想并追逐自己想要的东西很棒，但改变主意也没关系。”",
           "words": [
             {
               "w": "go after",
@@ -809,7 +809,7 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "To introduce us a writer and his books."
+              "text": "To introduce a writer and his books to us."
             },
             {
               "key": "B",
@@ -853,7 +853,7 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "C · Hair Standing on End in the Desert",
       "passage": [
-        "A video went popular on August 15, 2023. In the video, there was a group of tourists traveling in the desert in Turpan, Northwest China's Xinjiang Uygur autonomous region. Suddenly they found their hair standing on end, which scared everyone on the scene. According to the tourists, their hair returned to normal situation after they drove 3 kilometers down the road.",
+        "A video became popular on August 15, 2023. In the video, there was a group of tourists traveling in the desert in Turpan, Northwest China's Xinjiang Uygur autonomous region. Suddenly they found their hair standing on end, which scared everyone on the scene. According to the tourists, their hair returned to normal situation after they drove 3 kilometers down the road.",
         "Many people on the Internet said the phenomenon (现象) is a sign of a coming storm. They suggested that the group should have run away as soon as possible. However, Feng Minxue, an expert said that running away is not the best choice in such a situation.",
         "According to Feng, if a person's hair is dry and there is a little too much static electricity (静电), there is still time to leave. However, if the hair has already stood on end, running can be <u>fatal</u> because it may put the person in danger. The correct way is to lower one's body height. If they can't leave the mountain top in time, they should quickly crouch (蹲) down in that place, bring their feet as close together as possible and use their hands to protect their head, avoiding touching the ground.",
         "Wu Xueke, a professor, thinks that the clouds with electricity above the head of the tourists caused the situation. The electric field distortion (畸变) above their head became strong, and then it caused static electricity in their hair. In some serious cases, the person might be hit by lightning. Therefore, if people meet with such a situation outdoors, they should keep a clear mind and take action properly."
@@ -863,7 +863,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Hair Standing on End in the Desert",
-          "zh": "沙漠中头发直立的现象",
+          "zh": "头发在沙漠中直立",
           "words": [
             {
               "w": "stand on end",
@@ -874,7 +874,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "A video went popular on August 15, 2023.",
+          "en": "A video became popular on August 15, 2023.",
           "zh": "2023 年 8 月 15 日，一段视频走红网络。",
           "words": [
             {
@@ -1393,7 +1393,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Usually, 3D-printing involves (涉及) a machine building something by putting down many layers (层) of a material — often hot plastic.",
-          "zh": "通常情况下，3D 打印涉及机器通过一层层铺设材料（通常是熔化的塑料）来构建物体。",
+          "zh": "通常情况下，3D 打印涉及机器通过一层层铺设材料（常常是热的塑料）来构建物体。",
           "words": [
             {
               "w": "involve",
@@ -1456,7 +1456,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But until recently, it hasn't been used much in the US for building houses.",
-          "zh": "但直到最近，它在美国才开始较多地用于建造房屋。",
+          "zh": "但直到不久前，它在美国还没有被大量用来建造房屋。",
           "words": [
             {
               "w": "recently",
@@ -1551,7 +1551,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This can save money in the long run.",
-          "zh": "从长远来看，这可以节省资金。",
+          "zh": "从长远来看，这可以省钱。",
           "words": [
             {
               "w": "in the long run",
@@ -1563,7 +1563,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Since the machine is doing the building, fewer workers are needed, which also saves money.",
-          "zh": "由于建造工作由机器完成，所需工人更少，这也节省了成本。",
+          "zh": "由于建造工作由机器完成，所需工人更少，这也省钱。",
           "words": [
             {
               "w": "since",
@@ -1575,7 +1575,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Ms Lok, who designed the house, says that with 3D-printing, it's easy to make each house different from other houses.",
-          "zh": "设计这座房屋的洛克女士表示，借助 3D 打印技术，很容易让每栋房子都与众不同。",
+          "zh": "设计这座房屋的洛克女士表示，借助 3D 打印技术，很容易让每栋房子都和其他房子不一样。",
           "words": []
         },
         {
@@ -1593,7 +1593,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "These kinds of changes can apply to almost anything.",
-          "zh": "这类定制改动几乎适用于任何部件。",
+          "zh": "这类改动几乎可以用在任何东西上。",
           "words": [
             {
               "w": "apply to",
@@ -1800,7 +1800,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "The First Two-Story 3D-Printed House in US"
+              "text": "The First Two-Story 3D-Printed House in the US"
             },
             {
               "key": "D",
@@ -1859,7 +1859,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Mental health (心理健康) is important at every age.",
-          "zh": "心理健康在各个年龄段都非常重要。",
+          "zh": "心理健康在各个年龄段都很重要。",
           "words": [
             {
               "w": "mental",
@@ -1912,7 +1912,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Talking to someone you trust is helpful.",
-          "zh": "和你信任的人倾诉是很有帮助的。",
+          "zh": "和你信任的人谈一谈是很有帮助的。",
           "words": [
             {
               "w": "helpful",
@@ -2269,7 +2269,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Volunteering at Shandong Volunteer Service Station",
-          "zh": "在山东志愿服务站报名志愿活动",
+          "zh": "在山东志愿服务站做志愿者",
           "words": [
             {
               "w": "volunteer",
@@ -2299,7 +2299,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A: Welcome! [[47|Have you ever joined in social service activities?]]",
-          "zh": "A：欢迎你！你以前参加过社会服务活动吗？",
+          "zh": "A：欢迎你！你曾经参加过社会服务活动吗？",
           "words": [
             {
               "w": "social service",
@@ -2328,7 +2328,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "A: [[48|What did you do there?]]",
-          "zh": "A：你在那里做了些什么？",
+          "zh": "A：你在那里做了什么？",
           "words": []
         },
         {
@@ -2393,7 +2393,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 12,
           "en": "B: OK. [[50|Can I give away books to them?]]",
-          "zh": "B：好的。我可以给他们捐赠一些书吗？",
+          "zh": "B：好的。我可以给他们捐赠书籍吗？",
           "words": [
             {
               "w": "give away",
@@ -2799,7 +2799,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Alana even started off her TikTok with a very funny [[61|joke]].",
-          "zh": "阿拉娜甚至用一个非常有趣的玩笑开启了她的抖音视频。",
+          "zh": "阿拉娜甚至用一个非常有趣的玩笑开启了她的 TikTok（抖音国际版）视频。",
           "words": [
             {
               "w": "start off",
@@ -2834,7 +2834,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "But that is not [[63|true]], so don't worry if you decide to join the club.",
-          "zh": "不过这并不是真的，所以如果你决定加入俱乐部，完全不用担心。",
+          "zh": "不过这并不是真的，所以如果你决定加入俱乐部，不用担心。",
           "words": [
             {
               "w": "decide to do sth.",
@@ -3564,7 +3564,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "This gave her inspiration (灵感) [[68|to write]] the story about a boy named August who [[69|tried]] to face his difficulties bravely at school.",
-          "zh": "这给了她灵感，促使她写下了一个名叫奥古斯特的男孩在学校勇敢面对困难的故事。",
+          "zh": "这给了她灵感，促使她写下了一个名叫奥古斯特的男孩在学校努力勇敢地面对困难的故事。",
           "words": [
             {
               "w": "inspiration",
@@ -3672,7 +3672,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It is easy for us to judge people by their looks, [[74|but]] we should always try to see the good of others.",
-          "zh": "我们很容易以貌取人，但我们应该始终努力看到他人的闪光点。",
+          "zh": "我们很容易以貌取人，但我们应该始终努力看到他人好的一面。",
           "words": [
             {
               "w": "judge",
@@ -3701,7 +3701,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It reminds us to be kind, try to accept others and always be true to [[75|ourselves]].",
-          "zh": "它提醒我们要善良、努力接纳他人，并永远忠于真实的自己。",
+          "zh": "它提醒我们要善良、努力接纳他人，并永远忠于我们自己。",
           "words": [
             {
               "w": "remind",
@@ -3805,7 +3805,7 @@ window.JINAN_PAPERS.push({
               "bravely adv. 勇敢地"
             ]
           },
-          "stemZh": "……关于一个名叫奥古斯特、在学校勇敢______ (try) 面对困难的男孩的故事。"
+          "stemZh": "……关于一个名叫奥古斯特、在学校______ (try) 勇敢面对困难的男孩的故事。"
         },
         {
           "id": "70",
@@ -3905,7 +3905,7 @@ window.JINAN_PAPERS.push({
               "look n. 外貌；相貌"
             ]
           },
-          "stemZh": "我们很容易以貌取人，______我们应该始终努力看到他人的闪光点。"
+          "stemZh": "我们很容易以貌取人，______我们应该始终努力看到他人好的一面。"
         },
         {
           "id": "75",
@@ -4443,7 +4443,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Famous as the \"City of Springs\", Jinan has many wonderful sights.",
-          "zh": "作为著名的“泉城”，济南拥有许多迷人的风景。",
+          "zh": "作为著名的“泉城”，济南拥有许多极好的景点。",
           "words": [
             {
               "w": "famous as",

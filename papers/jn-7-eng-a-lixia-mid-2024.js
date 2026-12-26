@@ -79,7 +79,7 @@ window.JINAN_PAPERS.push({
           "id": "22",
           "num": 22,
           "stem": "Where does Tom get the special pen?",
-          "stemZh": "汤姆在哪里得到这支神奇的笔？",
+          "stemZh": "汤姆在哪里得到这支特别的笔？",
           "options": [
             {
               "key": "A",
@@ -143,7 +143,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "因为它能改变颜色。",
             "B": "因为它看起来非常漂亮。",
-            "C": "因为它能让画出来的东西变成真的。",
+            "C": "因为它能让东西变成真的。",
             "D": "因为它能画出漂亮的东西。"
           },
           "answer": "C",
@@ -226,7 +226,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "他会用它来帮助别人。",
-            "B": "他会把它送给朋友。",
+            "B": "他会把它送给他的朋友。",
             "C": "他不会小心使用它。",
             "D": "他只会为自己画画。"
           },
@@ -404,7 +404,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He draws a toy car, and a toy car is right there in front of him.",
-          "zh": "他画了一辆玩具汽车，一辆玩具汽车就出现在他面前。",
+          "zh": "他画了一辆玩具汽车，一辆玩具汽车就在他面前。",
           "words": [
             {
               "w": "in front of",
@@ -666,7 +666,7 @@ window.JINAN_PAPERS.push({
             "A": "大卫的。",
             "B": "安娜的。",
             "C": "山姆的。",
-            "D": "腾飞的。"
+            "D": "滕飞的。"
           },
           "answer": "C",
           "score": 2,
@@ -1007,7 +1007,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "After class, I often play basketball with my friend Teng Fei.",
-          "zh": "下课后，我经常和我的朋友腾飞一起打篮球。",
+          "zh": "下课后，我经常和我的朋友滕飞一起打篮球。",
           "words": [
             {
               "w": "after class",
@@ -1108,17 +1108,17 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "兴奋的；开心的。",
+            "A": "兴奋的。",
             "B": "幸运的。",
             "C": "担心的。",
             "D": "疲惫的。"
           },
           "answer": "A",
           "score": 2,
-          "knowledgePoint": "推理判断 · 依据派对氛围词判断情感态度（have a very great time）",
-          "analysis": "定位第 1 段：“The party is a time for friends and family to celebrate (庆祝)... All the people at the party have a very great time. It is a time to fill the new house with love and gifts.”（派对是亲友庆祝的时刻，所有人都玩得非常开心，充满了爱与礼物）。由此可推知人们在派对上感到喜悦、兴奋，对应 A 项 Excited.。C（担心的）、D（疲惫的）为消极词，B（幸运的）不合派对庆祝的常见心情。故选 A。官方答案：A。",
+          "knowledgePoint": "推理判断 · 依据派对氛围词判断情感态度（have a great time）",
+          "analysis": "定位第 1 段：“The party is a time for friends and family to celebrate (庆祝)... All the people at the party have a great time. It is a time to fill the new house with love and gifts.”（派对是亲友庆祝的时刻，所有人都玩得非常开心，充满了爱与礼物）。由此可推知人们在派对上感到喜悦、兴奋，对应 A 项 Excited.。C（担心的）、D（疲惫的）为消极词，B（幸运的）不合派对庆祝的常见心情。故选 A。官方答案：A。",
           "handout": {
-            "core": "celebrate + have a very great time + love and gifts → 氛围热烈愉悦 → Excited（选 A）。",
+            "core": "celebrate + have a great time + love and gifts → 氛围热烈愉悦 → Excited（选 A）。",
             "trap": "先用感情色彩排除消极词 Worried 和 Tired，再结合庆祝、玩得尽兴锁定 Excited。",
             "vocab": [
               "celebrate v. 庆祝",
@@ -1129,7 +1129,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "33",
           "num": 33,
-          "stem": "What should NOT Lucy bring as a gift if she goes to the housewarming party?",
+          "stem": "What should Lucy NOT bring as a gift if she goes to the housewarming party?",
           "stemZh": "如果露西去参加乔迁派对，她不应该带什么作为礼物？",
           "options": [
             {
@@ -1195,7 +1195,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "拜访这所房子的人。",
             "B": "卖这所房子的人。",
-            "C": "拥有这所房子的人（主人）。",
+            "C": "拥有这所房子的人。",
             "D": "建造这所房子的人。"
           },
           "answer": "C",
@@ -1275,7 +1275,7 @@ window.JINAN_PAPERS.push({
         "tips": "说明文每一段往往围绕一个小主题展开，做完段落大意题后不妨把四段主题顺一遍，就能一眼看清 C 项是第 2 段、D 项是第 3 段，排除更踏实。"
       },
       "passage": [
-        "People often hold a housewarming party when they buy or move into a new house. The party is a time for friends and family to celebrate (庆祝). It also gives people a chance to see what the new home looks like. All the people at the party have a very great time. It is a time to fill the new house with love and gifts.",
+        "People often hold a housewarming party when they buy or move into a new house. The party is a time for friends and family to celebrate (庆祝). It also gives people a chance to see what the new home looks like. All the people at the party have a great time. It is a time to fill the new house with love and gifts.",
         "It is a tradition to bring a gift to a housewarming party. Some usual gifts are kitchen tools (工具) like knives and cups or anything useful around the house. A decoration (装饰) like a piece of art or a plant is also a good housewarming gift. People usually bring food and drinks to share with friends at the party. But they never give a cat or a dog as a gift, because keeping a pet takes so much time and care, and many people are not ready for a pet.",
         "There are usually no planned activities like games at a housewarming party. The <u>host</u> will, however, probably show friends around their new home. Sometimes, because a housewarming party happens shortly after people move into their new home, they may ask their friends to help unpack boxes (拆包). But this isn't usual.",
         "A long time ago, people would actually bring firewood to a new house as a gift to keep the house warm in winter. That is how the housewarming party got its name. Now homes have central heating (供暖) and don't use fires to keep warm."
@@ -1301,7 +1301,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The party is a time for friends and family to celebrate (庆祝).",
-          "zh": "这个派对是亲朋好友欢聚庆祝的时刻。",
+          "zh": "这个派对是朋友和家人庆祝的时刻。",
           "words": [
             {
               "w": "celebrate",
@@ -1329,7 +1329,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "All the people at the party have a very great time.",
+          "en": "All the people at the party have a great time.",
           "zh": "参加派对的所有人都玩得非常开心。",
           "words": [
             {
@@ -1366,7 +1366,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Some usual gifts are kitchen tools (工具) like knives and cups or anything useful around the house.",
-          "zh": "常见的礼物有刀具、杯子等厨房工具，或者家里用得上的任何物品。",
+          "zh": "一些常见的礼物是刀具、杯子等厨房工具，或者家里用得上的任何物品。",
           "words": [
             {
               "w": "kitchen tool",
@@ -1412,7 +1412,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "But they never give a cat or a dog as a gift, because keeping a pet takes so much time and care, and many people are not ready for a pet.",
-          "zh": "但他们从不把猫或狗当作礼物送人，因为养宠物需要投入大量时间和精力，而且很多人还没有做好养宠物的准备。",
+          "zh": "但他们从不把猫或狗当作礼物送人，因为养宠物需要投入非常多的时间和照料，而且很多人还没有做好养宠物的准备。",
           "words": [
             {
               "w": "keep a pet",
@@ -1446,7 +1446,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The <u>host</u> will, however, probably show friends around their new home.",
-          "zh": "不过，房主很可能会带着朋友们参观一下他们的新家。",
+          "zh": "不过，主人很可能会带着朋友们参观一下他们的新家。",
           "words": [
             {
               "w": "host",
@@ -1463,7 +1463,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Sometimes, because a housewarming party happens shortly after people move into their new home, they may ask their friends to help unpack boxes (拆包).",
-          "zh": "有时，由于乔迁派对是在人们搬进新家后不久举行的，他们可能会请朋友帮忙拆箱整理。",
+          "zh": "有时，由于乔迁派对是在人们搬进新家后不久举行的，他们可能会请朋友帮忙拆箱。",
           "words": [
             {
               "w": "shortly after",
@@ -1515,7 +1515,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Now homes have central heating (供暖) and don't use fires to keep warm.",
-          "zh": "如今的房屋都有了集中供暖，不再用生火来取暖了。",
+          "zh": "如今的房屋有集中供暖，不用生火来取暖了。",
           "words": [
             {
               "w": "central heating",
@@ -1601,8 +1601,8 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "为了告诉我们他们当时多大年纪。",
             "B": "为了告诉我们这个故事是如何开始的。",
-            "C": "为了描述他们的外貌特征。",
-            "D": "为了展示他们见面的频率。"
+            "C": "为了描述他们长什么样子。",
+            "D": "为了让我们知道他们多久见一次面。"
           },
           "answer": "B",
           "score": 2,
@@ -1642,9 +1642,9 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "他们都喜欢巧克力。",
-            "B": "他们都热爱学校生活。",
+            "B": "他们热爱自己的学校生活。",
             "C": "他们每天都很忙。",
-            "D": "他们都很会讲故事。"
+            "D": "他们很会讲故事。"
           },
           "answer": "A",
           "score": 2,
@@ -1798,7 +1798,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Ms Ann is an old woman with gray hair.",
-          "zh": "安女士是一位满头白发的老奶奶。",
+          "zh": "安女士是一位头发灰白的老妇人。",
           "words": [
             {
               "w": "gray",
@@ -1904,7 +1904,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "His teacher gave him a \"Kindness Week Challenge (善良周挑战)\".",
-          "zh": "他的老师给了他一项“善良周挑战”的任务。",
+          "zh": "他的老师给了他一项“善良周挑战”。",
           "words": [
             {
               "w": "kindness",
@@ -1921,7 +1921,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In this challenge, Bernnan had to send 85-year-old Ms Ann small gifts every day for a week.",
-          "zh": "在这项挑战中，伯南需要连续一周每天给 85 岁的安女士送小礼物。",
+          "zh": "在这项挑战中，伯南必须在一周里每天给 85 岁的安女士送小礼物。",
           "words": [
             {
               "w": "send",
@@ -2041,7 +2041,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"Their friendship is precious (珍贵的).",
-          "zh": "“他们的友谊非常珍贵。",
+          "zh": "“他们的友谊很珍贵。",
           "words": [
             {
               "w": "friendship",
@@ -2058,7 +2058,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "I hope Bernnan can remember the fun talks with Ms Ann, keep his kind heart and care about others,\" says Bernnan's mother.",
-          "zh": "我希望伯南能记住和安女士那些愉快的交谈，保持一颗善良的心，去关心他人。”伯南的妈妈说道。",
+          "zh": "我希望伯南能记住和安女士那些愉快的交谈，保持他那颗善良的心，并且关心他人。”伯南的妈妈说道。",
           "words": [
             {
               "w": "remember",
@@ -2099,7 +2099,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "You need to give them real time and love.",
-          "zh": "你需要付出真正的时间和爱。"
+          "zh": "你需要给他们真正的时间和爱。"
         },
         {
           "key": "E",
@@ -2223,7 +2223,7 @@ window.JINAN_PAPERS.push({
       },
       "passage": [
         "Fiona is kind to everyone at school. She often asks all her classmates to come to her birthday party and she sometimes gives gifts to them on their birthday. Every day, ___41___",
-        "Everything changes on International Friendship Day. It's a day for good friends. Everyone makes three gifts and gives them to their best friends. Unluckily, ___42___ No one sees Fiona as their best friend! She feels unhappy and cries. Everyone comes to comfort (安慰) her. But they only stay for a short time and then leave. That's how Fiona usually does to others. Now she knows these are not enough (足够的) to make a true friend.",
+        "Everything changes on International Friendship Day. It's a day for good friends. Everyone makes three gifts and gives them to their best friends. Unluckily, ___42___ No one sees Fiona as their best friend! She feels unhappy and cries. Everyone comes to comfort (安慰) her. But they only stay for a short time and then leave. That's what Fiona usually does to others. Now she knows these are not enough (足够的) to make a true friend.",
         "\"Mum, how can I make true friends?\" Fiona asks her mother at night.",
         "\"Fiona, my dear. ___43___\" answers her mother. \"You cannot make true friends with just a smile or some good words. ___44___ And you also need to be there for them, in good times and bad times.\"",
         "\"But I want to be everyone's true friend!\" Fiona says.",
@@ -2280,13 +2280,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It's a day for good friends.",
-          "zh": "这是一个属于好朋友的节日。",
+          "zh": "这是一个属于好朋友的日子。",
           "words": []
         },
         {
           "para": 2,
           "en": "Everyone makes three gifts and gives them to their best friends.",
-          "zh": "每个人都准备了三份礼物，送给他们最好的朋友。",
+          "zh": "每个人都制作了三份礼物，送给他们最好的朋友。",
           "words": []
         },
         {
@@ -2351,7 +2351,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "That's how Fiona usually does to others.",
+          "en": "That's what Fiona usually does to others.",
           "zh": "菲奥娜平时对待别人也是这样。",
           "words": []
         },
@@ -2400,7 +2400,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[44|You need to give them real time and love.]]",
-          "zh": "你需要付出真正的时间和爱。",
+          "zh": "你需要给他们真正的时间和爱。",
           "words": []
         },
         {
@@ -2733,7 +2733,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Mum: Wow! [[47|It looks big.]]",
-          "zh": "妈妈：哇！看起来好大啊。",
+          "zh": "妈妈：哇！它看起来很大。",
           "words": []
         },
         {
@@ -2816,7 +2816,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 11,
           "en": "Mum: What a nice girl! Maybe you should ask her to see a film on weekends.",
-          "zh": "妈妈：多好的女孩啊！也许周末你可以请她一起去看场电影。",
+          "zh": "妈妈：多好的女孩啊！也许周末你应该请她去看场电影。",
           "words": [
             {
               "w": "see a film",
@@ -2833,7 +2833,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 12,
           "en": "Chloe: [[50|Sounds great.]]",
-          "zh": "克洛伊：听起来太棒了。",
+          "zh": "克洛伊：听起来很棒。",
           "words": [
             {
               "w": "Sounds great.",
@@ -3478,7 +3478,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Reading is good. Do your kids like reading? If not, reading to animals can help ___51___.",
         "In Middleburg, America, there is ___52___ animal shelter (收容所). Kids can take a book and read to the animals there. After they go to the shelter many times, they can ___53___ small toys as a reward (奖励). How ___54___ it is! Later, more and more kids go to the shelter on Saturdays and Sundays. This ___55___ helps animals find their new homes. At the same time, kids have a good time in ___56___.",
-        "Helen is a girl with brown hair. She is eleven years old who has a lot of friends. She ___57___ plays with them after school and she doesn't like reading. ___58___ she changes a lot after she goes to the shelter. When Helen gets to the shelter for the ___59___ time, she asks herself, \"___60___ should I do?\" Helen looks around. Like other kids, she just sits next to the cats and reads ___61___ them. The cats like her speaking. It makes Helen ___62___. When she gets there the second time, she enjoys reading in front of more animals.",
+        "Helen is a girl with brown hair. She is an eleven-year-old girl who has a lot of friends. She ___57___ plays with them after school and she doesn't like reading. ___58___ she changes a lot after she goes to the shelter. When Helen gets to the shelter for the ___59___ time, she asks herself, \"___60___ should I do?\" Helen looks around. Like other kids, she just sits next to the cats and reads ___61___ them. The cats like her speaking. It makes Helen ___62___. When she gets there the second time, she enjoys reading in front of more animals.",
         "Now, there are many kinds of ___63___ in her room. Helen ___64___ a lot of time reading every day. It gives her great ___65___ and she can know a lot about people and the world."
       ],
       "translation": [
@@ -3515,7 +3515,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Kids can take a book and read to the animals there.",
-          "zh": "孩子们可以带一本书，去那里给小动物们读书。",
+          "zh": "孩子们可以带一本书，去那里给动物们读书。",
           "words": [
             {
               "w": "read to",
@@ -3597,7 +3597,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "She is eleven years old who has a lot of friends.",
+          "en": "She is an eleven-year-old girl who has a lot of friends.",
           "zh": "她十一岁，有很多朋友。",
           "words": []
         },
@@ -3670,7 +3670,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It makes Helen [[62|happy]].",
-          "zh": "这让海伦感到非常开心。",
+          "zh": "这让海伦感到开心。",
           "words": []
         },
         {
@@ -3693,7 +3693,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Now, there are many kinds of [[63|books]] in her room.",
-          "zh": "现在，她的房间里有各种各样的书。",
+          "zh": "现在，她的房间里有许多种类的书。",
           "words": [
             {
               "w": "many kinds of",
@@ -3931,7 +3931,7 @@ window.JINAN_PAPERS.push({
           "id": "69",
           "num": 69,
           "stem": "第 69 空：He ______ (sit) down and plays the guqin for one of them.",
-          "stemZh": "第 69 空：他______ (sit) 下来，对着其中一头牛弹起古琴。",
+          "stemZh": "第 69 空：他______ (sit) 下来，为其中一头牛弹起古琴。",
           "answer": "sits",
           "accept": [
             "sits"
@@ -3990,7 +3990,7 @@ window.JINAN_PAPERS.push({
           "id": "70",
           "num": 70,
           "stem": "第 70 空：The music is beautiful, ______ the cow doesn't show any interest.",
-          "stemZh": "第 70 空：琴声很动听，______那头牛却没有表现出任何兴趣。",
+          "stemZh": "第 70 空：乐声很优美，______那头牛却没有表现出任何兴趣。",
           "answer": "but",
           "accept": [
             "but"
@@ -4113,7 +4113,7 @@ window.JINAN_PAPERS.push({
           "id": "72",
           "num": 72,
           "stem": "第 72 空：\"______ doesn't the cow listen to the music? ...\"",
-          "stemZh": "第 72 空：“______牛不听音乐呢？……”",
+          "stemZh": "第 72 空：“______那头牛不听音乐呢？……”",
           "answer": "Why",
           "accept": [
             "Why"
@@ -4172,7 +4172,7 @@ window.JINAN_PAPERS.push({
           "id": "73",
           "num": 73,
           "stem": "第 73 空：\"... ______ (be) my songs bad?\" Gongming Yi asks himself.",
-          "stemZh": "第 73 空：“……我的曲子不好听______ (be)？”公明仪自言自语道。",
+          "stemZh": "第 73 空：“……我的曲子不好听______ (be)？”公明仪自问道。",
           "answer": "Are",
           "accept": [
             "Are"
@@ -4278,7 +4278,7 @@ window.JINAN_PAPERS.push({
           "id": "75",
           "num": 75,
           "stem": "第 75 空：It is because the cow can't ______ (get) the beauty (美) of the music at all!",
-          "stemZh": "第 75 空：这是因为牛根本无法______ (get) 音乐之美！",
+          "stemZh": "第 75 空：这是因为这头牛根本无法______ (get) 音乐之美！",
           "answer": "get",
           "accept": [
             "get"
@@ -4448,7 +4448,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The music is beautiful, [[70|but]] the cow doesn't show any interest.",
-          "zh": "乐声非常优美，但是那头牛却没有表现出任何兴趣。",
+          "zh": "乐声很优美，但是那头牛却没有表现出任何兴趣。",
           "words": [
             {
               "w": "show interest",
@@ -4484,7 +4484,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Still, the cow shows no interest.",
-          "zh": "然而，那头牛依然毫无兴趣。",
+          "zh": "那头牛仍然没有表现出兴趣。",
           "words": [
             {
               "w": "still",
@@ -4532,7 +4532,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He plays [[74|a]] new piece of music.",
-          "zh": "他又弹奏了一首新乐曲。",
+          "zh": "他弹奏了一首新乐曲。",
           "words": [
             {
               "w": "a piece of music",
@@ -4568,7 +4568,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"It isn't because my music is bad.",
-          "zh": "“这并不是因为我的琴声不好。",
+          "zh": "“这并不是因为我的音乐不好。",
           "words": []
         },
         {
@@ -4763,7 +4763,7 @@ window.JINAN_PAPERS.push({
           "id": "78",
           "num": 78,
           "stem": "A: What do the boys usually do on the weekend?\nB: ____________________________________________.",
-          "stemZh": "A：这两个男孩周末通常做什么？\nB：______。",
+          "stemZh": "A：这些男孩周末通常做什么？\nB：______。",
           "visual": "eng7a_lx_mid24_q78",
           "answer": "They usually go hiking.",
           "accept": [

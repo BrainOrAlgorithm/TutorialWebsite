@@ -152,7 +152,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The Shandong — first aircraft carrier (航空母舰)",
-          "zh": "● 山东舰 —— 首艘国产航空母舰",
+          "zh": "● 山东舰 —— 首艘（国产）航空母舰",
           "words": [
             {
               "w": "aircraft carrier",
@@ -266,7 +266,7 @@ window.JINAN_PAPERS.push({
               "logic n. 逻辑"
             ]
           },
-          "stemZh": "这条轴线是按照______顺序展示近年来的伟大“第一”的。",
+          "stemZh": "这条轴线是按照______顺序展示近年来一些伟大的“第一”的。",
           "optionsZh": {
             "A": "时间",
             "B": "空间",
@@ -456,7 +456,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Some people think that using AI to produce music isn't creative enough because it just makes songs out of old music.",
-          "zh": "有些人认为用人工智能制作音乐不够有创造力，因为它只是用旧音乐拼凑新歌。",
+          "zh": "有些人认为用人工智能制作音乐不够有创造力，因为它只是用旧音乐做出歌曲。",
           "words": [
             {
               "w": "produce",
@@ -503,7 +503,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "If musicians can't earn money from music, there will be far fewer of them creating new songs.",
-          "zh": "如果音乐人无法靠音乐谋生，创作新歌的音乐人就会大大减少。",
+          "zh": "如果音乐人无法靠音乐赚钱，创作新歌的音乐人就会大大减少。",
           "words": [
             {
               "w": "earn money",
@@ -556,7 +556,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "AI music isn't completely creative.",
-          "zh": "人工智能音乐并不具备真正的创造力。",
+          "zh": "人工智能音乐并不完全具有创造力。",
           "words": [
             {
               "w": "completely",
@@ -604,7 +604,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "I think music makers can use computers to perfect sound and mix different layers of a song.",
-          "zh": "我认为音乐制作人可以用电脑完善音效，并混音整合歌曲的不同层次。",
+          "zh": "我认为音乐制作人可以用电脑使声音更完美，并把一首歌的不同层次混合在一起。",
           "words": [
             {
               "w": "perfect",
@@ -633,7 +633,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "It won't replace musicians but they can work with it.",
-          "zh": "它不会取代音乐人，相反他们可以与它合作。",
+          "zh": "它不会取代音乐人，但他们可以与它合作。",
           "words": [
             {
               "w": "replace",
@@ -645,7 +645,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "It could allow much more music to be produced and it could lead to new and special styles of music.",
-          "zh": "它可以让更多音乐被创作出来，并且可能催生新颖而独特的音乐风格。",
+          "zh": "它可以让多得多的音乐被创作出来，并且可能带来新的、特别的音乐风格。",
           "words": [
             {
               "w": "lead to",
@@ -662,7 +662,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "AI could create exciting music that humans could never have dreamed of.",
-          "zh": "人工智能甚至能创造出人类从未梦想过的精彩音乐。",
+          "zh": "人工智能可能创造出人类怎么也想象不到的、令人激动的音乐。",
           "words": [
             {
               "w": "dream of",
@@ -742,7 +742,7 @@ window.JINAN_PAPERS.push({
             "A": "建议人类在人工智能帮助下可以做什么。",
             "B": "展示人工智能如何帮助音乐人产生新想法。",
             "C": "分享关于人工智能是否适合创作新音乐的观点。",
-            "D": "解释为什么越来越多人喜欢人工智能音乐。"
+            "D": "解释更多人喜欢人工智能音乐的原因。"
           }
         },
         {
@@ -883,7 +883,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "By suggesting AI can introduce new styles better than human's."
+              "text": "By suggesting AI can introduce new styles better than humans."
             },
             {
               "key": "C",
@@ -911,7 +911,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "通过举出获奖的人工智能生成音乐的例子。",
             "B": "通过指出人工智能能带来比人类更好的全新音乐风格。",
-            "C": "通过强调人类情感在音乐中的重要性。",
+            "C": "通过讲述人类情感在音乐中的重要性。",
             "D": "通过论证人工智能降低了音乐制作成本。"
           }
         }
@@ -927,8 +927,8 @@ window.JINAN_PAPERS.push({
         "I remember that every Saturday night Mama would sit down by the kitchen table and count out the money Papa had brought home in the little envelope.",
         "\"For the rent (房租).\" Mama would say, counting out the big silver pieces.",
         "\"For the food.\" Another pile of coins.",
-        "My sister Christine, my brother Nels and me would watch with worry. At last, Papa would ask, \"Is that all?\" Mama would nod, look up and smile. \"Good. We do not have to go to the Bank in the city.\" We were all so proud of Mama's Bank Account (账户). It gave us such a safe feeling. No one else we knew had money in a big bank downtown.",
-        "I remember when the Jensens were put out because they didn't have money to pay for their rent. We children watched the big strange men carry out the furniture, paying no attention to the tears of Mrs. Jensen's.",
+        "My sister Christine, my brother Nels and I would watch with worry. At last, Papa would ask, \"Is that all?\" Mama would nod, look up and smile. \"Good. We do not have to go to the Bank in the city.\" We were all so proud of Mama's Bank Account (账户). It gave us such a safe feeling. No one else we knew had money in a big bank downtown.",
+        "I remember when the Jensens were put out because they didn't have money to pay for their rent. We children watched the big strange men carry out the furniture, paying no attention to the tears of Mrs. Jensen.",
         "\"Might this, could this, happen to us?\" I asked my parents.",
         "\"We have a Bank Account.\" Mama comforted (安慰) me calmly, and suddenly I would feel safe. Whatever happened, we always knew we still had the Bank to depend upon.",
         "That was twenty years ago. Last year, I sold my first story. When the check (支票) came, I rushed over to Mama's and put it on her lap. \"For you,\" I said, \"to put in your Bank Account.\" I noticed for the first time how old Mama and Papa looked. Papa seemed shorter, and Mama's hair was silver now.",
@@ -995,7 +995,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Another pile of coins.",
-          "zh": "又分出另一堆硬币。",
+          "zh": "又是一堆硬币。",
           "words": [
             {
               "w": "pile",
@@ -1011,8 +1011,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "My sister Christine, my brother Nels and me would watch with worry.",
-          "zh": "姐姐克里斯蒂娜、哥哥内尔斯和我会担心地在旁边看着。",
+          "en": "My sister Christine, my brother Nels and I would watch with worry.",
+          "zh": "我的妹妹克里斯汀、哥哥内尔斯和我会担心地看着。",
           "words": [
             {
               "w": "with worry",
@@ -1024,7 +1024,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "At last, Papa would ask, \"Is that all?\"",
-          "zh": "最后，爸爸会问：“这就够了吗？”",
+          "zh": "最后，爸爸会问：“就这些了吗？”",
           "words": []
         },
         {
@@ -1042,13 +1042,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"Good. We do not have to go to the Bank in the city.\"",
-          "zh": "“太好了，我们不用去城里的银行取钱了。”",
+          "zh": "“很好。我们不用去城里的银行了。”",
           "words": []
         },
         {
           "para": 4,
           "en": "We were all so proud of Mama's Bank Account (账户).",
-          "zh": "我们都为妈妈的银行账户感到无比自豪。",
+          "zh": "我们都为妈妈的银行账户感到非常自豪。",
           "words": [
             {
               "w": "be proud of",
@@ -1065,7 +1065,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It gave us such a safe feeling.",
-          "zh": "它给了我们无比踏实的安全感。",
+          "zh": "它让我们感到那么安全。",
           "words": []
         },
         {
@@ -1094,8 +1094,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "We children watched the big strange men carry out the furniture, paying no attention to the tears of Mrs. Jensen's.",
-          "zh": "我们这些孩子眼看着高大的陌生男人搬走家具，对延森太太的泪水视若无睹。",
+          "en": "We children watched the big strange men carry out the furniture, paying no attention to the tears of Mrs. Jensen.",
+          "zh": "我们这些孩子眼看着那些高大的陌生男人把家具搬出去，他们对延森太太的眼泪毫不理会。",
           "words": [
             {
               "w": "furniture",
@@ -1112,7 +1112,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "\"Might this, could this, happen to us?\" I asked my parents.",
-          "zh": "“这种事会、可能会发生在我们身上吗？”我问父母。",
+          "zh": "“这种事会不会、有没有可能发生在我们身上？”我问父母。",
           "words": []
         },
         {
@@ -1193,13 +1193,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "I noticed for the first time how old Mama and Papa looked.",
-          "zh": "我第一次注意到，妈妈和爸爸已经这么老了。",
+          "zh": "我第一次注意到，妈妈和爸爸看上去有多么老。",
           "words": []
         },
         {
           "para": 8,
           "en": "Papa seemed shorter, and Mama's hair was silver now.",
-          "zh": "爸爸看起来变矮了，妈妈的头发如今也已花白。",
+          "zh": "爸爸看起来变矮了，妈妈的头发现在是银白色的了。",
           "words": [
             {
               "w": "silver",
@@ -1277,7 +1277,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 12,
           "en": "And when I didn't - couldn't - answer, Mama said seriously.",
-          "zh": "当我不知如何、也无法回应时，妈妈认真地说道。",
+          "zh": "我没有回答——也答不出来——这时，妈妈认真地说道。",
           "words": [
             {
               "w": "seriously",
@@ -1380,7 +1380,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "33",
-          "stem": "Which is the right order of the following events according to the passage?\n① The writer knew they had the Bank to depend upon.\n② Papa brought money home once a week and Mama counted over it.\n③ Mama told the writer that there was no account actually.\n④ The writer told her Mama to put the money into the account.\n⑤ The writer sold her first story and get the money.",
+          "stem": "Which is the right order of the following events according to the passage?\n① The writer knew they had the Bank to depend upon.\n② Papa brought money home once a week and Mama counted over it.\n③ Mama told the writer that there was no account actually.\n④ The writer told her Mama to put the money into the account.\n⑤ The writer sold her first story and got the money.",
           "options": [
             {
               "key": "A",
@@ -1552,7 +1552,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Should you still head to bed even if you know you'll just lie there with your eyes open?",
-          "zh": "即使明知自己只会睁着眼睛躺在床上，你也应该按时上床吗？",
+          "zh": "即使明知自己只会睁着眼睛躺在床上，你还应该上床去睡觉吗？",
           "words": [
             {
               "w": "head to bed",
@@ -1570,7 +1570,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In order to find the best solution for you, it's necessary to find out what's keeping you awake at night.",
-          "zh": "为了找到最适合你的解决办法，弄清楚是什么让你夜里睡不着十分必要。",
+          "zh": "为了找到最适合你的解决办法，有必要弄清楚是什么让你夜里睡不着。",
           "words": [
             {
               "w": "solution",
@@ -1653,7 +1653,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Knowing that someone has listened to you can ease (宽慰) your mind, helping you to get a good rest.",
-          "zh": "知道有人倾听了你的心声能够宽慰你的思绪，帮助你好好休息。",
+          "zh": "知道有人倾听了你的心声能够宽慰你的内心，帮助你好好休息。",
           "words": [
             {
               "w": "ease",
@@ -1701,7 +1701,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "If there's anything in your room that makes you feel uneasy or anxious (焦虑的) at night, such as a picture that looks strange in the dark, or a noisy tap in the bathroom, be sure to ask your parents to move or fix it.",
-          "zh": "如果房间里有任何东西让你在夜晚感到不安或焦虑，比如黑暗中看起来怪异的画，或者浴室里滴水作响的水龙头，一定要请父母移走或修好它。",
+          "zh": "如果房间里有任何东西让你在夜晚感到不安或焦虑，比如黑暗中看起来怪异的画，或者浴室里发出噪音的水龙头，一定要请父母移走或修好它。",
           "words": [
             {
               "w": "uneasy",
@@ -1746,7 +1746,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "If you are usually restless around bedtime, doing certain things to relax beforehand (预先) may help you fall asleep.",
-          "zh": "如果你在临睡前常常烦躁不安，预先做些放松的事情也许能帮助你入睡。",
+          "zh": "如果你在临睡前通常烦躁不安，预先做些放松的事情也许能帮助你入睡。",
           "words": [
             {
               "w": "restless",
@@ -1763,7 +1763,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Try to take more time to <u>wind down</u> by taking a warm bath, or listening to music for at least 10 minutes before you go to sleep.",
-          "zh": "试着在睡前多花些时间放松下来，比如洗个热水澡，或者至少听 10 分钟音乐。",
+          "zh": "试着在睡前多花些时间放松下来，比如洗个温水澡，或者至少听 10 分钟音乐。",
           "words": [
             {
               "w": "wind down",
@@ -1848,7 +1848,7 @@ window.JINAN_PAPERS.push({
               "keep sb. awake 让某人睡不着"
             ]
           },
-          "stemZh": "以下哪一项可能是感到失眠的原因？",
+          "stemZh": "以下哪一项可能是睡不着觉的原因？",
           "optionsZh": {
             "A": "睡前感到轻松自在。",
             "B": "对某件事感到紧张。",
@@ -2483,7 +2483,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "Completing the Dialogue · Visiting Jinan in Spring",
       "passage": [
         "A: Hi, May. I called you at seven last night but nobody answered. ___46___",
-        "B: I was discussing about visiting Jinan in spring with my friends. I was really excited about it.",
+        "B: I was discussing visiting Jinan in spring with my friends. I was really excited about it.",
         "A: Wow, that's super nice! Jinan is a must to visit in spring.",
         "B: Great! ___47___",
         "A: Sure. You can enjoy the flower shows there, like the show in Baihua Park.",
@@ -2517,7 +2517,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "B: I was discussing about visiting Jinan in spring with my friends. I was really excited about it.",
+          "en": "B: I was discussing visiting Jinan in spring with my friends. I was really excited about it.",
           "zh": "B：我当时正和朋友们讨论春天去济南旅游的事呢。我对此特别兴奋。",
           "words": [
             {
@@ -2566,7 +2566,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "A: It's very beautiful. The willow trees by the lake have grown green leaves these days.",
-          "zh": "A：非常美丽。这些天湖边的柳树已经长出了嫩绿的新叶。",
+          "zh": "A：非常美丽。这些天湖边的柳树已经长出了绿叶。",
           "words": [
             {
               "w": "willow tree",
@@ -2937,7 +2937,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The next morning, I was memorizing the week's words when I felt a light touch on my shoulder.",
-          "zh": "第二天早上，我正在背这周的单词，忽然感到有人轻轻拍了一下我的肩膀。",
+          "zh": "第二天早上，我正在背这周的单词，忽然感到有人轻轻碰了一下我的肩膀。",
           "words": [
             {
               "w": "memorize",
@@ -3055,7 +3055,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "I got hot all over.",
-          "zh": "我浑身涨得通红。",
+          "zh": "我浑身发热。",
           "words": []
         },
         {
@@ -3112,7 +3112,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Their gestures (手势) were lively like dancers in a crazy ballet!",
-          "zh": "她们的手势生动灵巧，宛如狂欢芭蕾中的舞者！",
+          "zh": "她们的手势生动活泼，就像一场疯狂的芭蕾舞中的舞者！",
           "words": [
             {
               "w": "gesture",
@@ -3129,7 +3129,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "I felt [[63|sorry]] for my earlier ignorance (无知).",
-          "zh": "我为自己早先的无知感到深深的愧疚。",
+          "zh": "我为自己早先的无知感到愧疚。",
           "words": [
             {
               "w": "ignorance",
@@ -3849,7 +3849,7 @@ window.JINAN_PAPERS.push({
               "in silence 沉默地；无声地"
             ]
           },
-          "stemZh": "听到这个坏消息后，琳达默默地走出了房间。"
+          "stemZh": "听到这个坏消息后，琳达______ (silent) 走出了房间。"
         },
         {
           "id": "67",
@@ -3868,7 +3868,7 @@ window.JINAN_PAPERS.push({
               "can't stop doing sth. 忍不住做某事"
             ]
           },
-          "stemZh": "这只猴子太滑稽了，大家都忍不住大笑起来。"
+          "stemZh": "这只猴子太滑稽了，大家都______ (laugh) 个不停。"
         },
         {
           "id": "68",
@@ -3888,7 +3888,7 @@ window.JINAN_PAPERS.push({
               "at a young age 在很小的时候"
             ]
           },
-          "stemZh": "事实上，孩子之间的竞争通常在很小的时候就开始了。"
+          "stemZh": "事实上，孩子之间的______ (compete) 通常在很小的时候就开始了。"
         },
         {
           "id": "69",
@@ -3907,7 +3907,7 @@ window.JINAN_PAPERS.push({
               "broken adj. 破损的；残缺的"
             ]
           },
-          "stemZh": "我的杯子摔碎了，我得买一个新的。"
+          "stemZh": "我的杯子______ (break) 了，我得买一个新的。"
         },
         {
           "id": "70",
@@ -3926,7 +3926,7 @@ window.JINAN_PAPERS.push({
               "be used to doing sth. 习惯于做某事"
             ]
           },
-          "stemZh": "我爷爷习惯了早早为我们做早餐。"
+          "stemZh": "我爷爷习惯了早早为我们______ (cook) 早餐。"
         },
         {
           "id": "71",
@@ -3945,7 +3945,7 @@ window.JINAN_PAPERS.push({
               "thin adj. 稀薄的；瘦的（比较级 thinner）"
             ]
           },
-          "stemZh": "山越高，空气就越稀薄。"
+          "stemZh": "山越高，空气就越______ (thin)。"
         },
         {
           "id": "72",
@@ -3965,7 +3965,7 @@ window.JINAN_PAPERS.push({
               "realize one's dream 实现梦想"
             ]
           },
-          "stemZh": "你让我实现自己的梦想成为了可能。"
+          "stemZh": "你让我______ (realize) 自己的梦想成为了可能。"
         }
       ]
     },
@@ -3979,7 +3979,7 @@ window.JINAN_PAPERS.push({
         "This year, something really difficult happened on February 17th. On that day, the winds blew strongly and it snowed (73) ______ (heavy) in Gansu. The snow and ice made the roads very dangerous.",
         "Many cars couldn't move on the icy roads. Most of the people couldn't go out since it was very hard to see anything outside. Nearly 25000 travelers had to stay in the area of Guazhou County. As a volunteer, I was so lucky that I could make a difference (74) ______ other people's life.",
         "I offered (75) ______ (help) a man. He traveled to Gansu for vacation with his wife, mother and a 6-month-old baby. While they (76) ______ (stay) in the coldness, we found them. I helped the family get off the snowy roads. Also, a family there made immediate (77) ______ (decide) of providing a warm room and hot food for them. A young woman got (78) ______ (lose) because of the heavy snow so we helped her to the nearest hotel and contacted her families. What's more, many other people helped these travelers in different ways. (79) ______ the snowstorm brought the travelers so much trouble, they got good care and felt comfortable.",
-        "Because of the (80) ______ (kind) and contribution of all warm-hearted people, they were helped in time. It showed that even we were in the cold, we could still stay closer and warm each other's hearts."
+        "Because of the (80) ______ (kind) and contribution of all warm-hearted people, they were helped in time. It showed that even though we were in the cold, we could still stay closer and warm each other's hearts."
       ],
       "translation": [
         {
@@ -4004,7 +4004,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "On that day, the winds blew strongly and it snowed [[73|heavily]] in Gansu.",
-          "zh": "那天狂风大作，甘肃下起了大雪。",
+          "zh": "那天，甘肃的风刮得很猛，雪下得很大。",
           "words": [
             {
               "w": "strongly",
@@ -4166,14 +4166,14 @@ window.JINAN_PAPERS.push({
             {
               "w": "what's more",
               "pos": "phr.",
-              "zh": "此外；更有甚者"
+              "zh": "此外；而且"
             }
           ]
         },
         {
           "para": 3,
           "en": "[[79|Although]] the snowstorm brought the travelers so much trouble, they got good care and felt comfortable.",
-          "zh": "尽管暴风雪给旅客们带来了极大困扰，但他们得到了妥善照顾，感到十分舒心。",
+          "zh": "尽管暴风雪给旅客们带来了这么多麻烦，但他们得到了很好的照顾，感到很舒适。",
           "words": [
             {
               "w": "although",
@@ -4211,7 +4211,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "It showed that even we were in the cold, we could still stay closer and warm each other's hearts.",
+          "en": "It showed that even though we were in the cold, we could still stay closer and warm each other's hearts.",
           "zh": "这件事证明，即使身处严寒之中，我们依然能够紧紧相依、温暖彼此的心灵。",
           "words": []
         }
@@ -4234,7 +4234,7 @@ window.JINAN_PAPERS.push({
               "heavily adv. 大量地；猛烈地"
             ]
           },
-          "stemZh": "那天狂风大作，甘肃下起了______ (heavy) 大雪。"
+          "stemZh": "那天，甘肃的风刮得很猛，雪下得______ (heavy)。"
         },
         {
           "id": "74",
@@ -4312,7 +4312,7 @@ window.JINAN_PAPERS.push({
               "provide sth. for sb. 为某人提供某物"
             ]
           },
-          "stemZh": "此外，当地一户人家立刻做出了______ (decide)，为他们提供温暖的房间和热腾腾的食物。"
+          "stemZh": "此外，当地一户人家立刻做出______ (decide)，为他们提供温暖的房间和热腾腾的食物。"
         },
         {
           "id": "78",
@@ -4332,7 +4332,7 @@ window.JINAN_PAPERS.push({
               "contact v. 联系"
             ]
           },
-          "stemZh": "一位年轻女子因大雪______ (lose) 了，于是我们把她送到最近的宾馆并联系了她的家人。"
+          "stemZh": "一位年轻女子因大雪______ (lose)，于是我们把她送到最近的宾馆并联系了她的家人。"
         },
         {
           "id": "79",
@@ -4353,7 +4353,7 @@ window.JINAN_PAPERS.push({
               "get good care 得到良好照顾"
             ]
           },
-          "stemZh": "______暴风雪给旅客们带来了很大麻烦，但他们得到了悉心照料，感到很舒心。"
+          "stemZh": "______暴风雪给旅客们带来了这么多麻烦，但他们得到了很好的照顾，感到很舒适。"
         },
         {
           "id": "80",
@@ -4374,7 +4374,7 @@ window.JINAN_PAPERS.push({
               "in time 及时"
             ]
           },
-          "stemZh": "由于所有热心人的______ (kind) 与奉献，他们得到了及时救助。"
+          "stemZh": "由于所有热心人的______ (kind) 与付出，他们及时得到了帮助。"
         }
       ]
     },
@@ -4809,7 +4809,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "How time flies! I miss you very much and I'm so sorry to hear that you meet some trouble.",
-          "zh": "光阴似箭！我非常想念你，听说你遇到了一些烦恼，我很难过。",
+          "zh": "光阴似箭！我非常想念你，听说你遇到了一些麻烦，我很难过。",
           "words": [
             {
               "w": "how time flies",
@@ -4821,7 +4821,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Here is some advice to help you live a happy and meaningful life.",
-          "zh": "这里有一些建议，希望能帮助你过上快乐而有意义的生活。",
+          "zh": "这里有一些建议，可以帮助你过上快乐而有意义的生活。",
           "words": [
             {
               "w": "advice",
@@ -5160,7 +5160,7 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "Here is some advice to help you live a happy and meaningful life.",
-            "zh": "这里有一些建议，希望能帮助你过上快乐而有意义的生活。",
+            "zh": "这里有一些建议，可以帮助你过上快乐而有意义的生活。",
             "pattern": "Here is some advice to help you + 动词原形...",
             "note": "建议信开篇最通用的过渡句，自然点出全文核心主题。"
           },

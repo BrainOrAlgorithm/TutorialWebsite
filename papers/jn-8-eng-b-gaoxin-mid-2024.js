@@ -289,7 +289,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "You can take part in many hands-on activities and meet with live animals—lions, pandas, tigers, and so on!",
-          "zh": "你可以参加许多动手实践活动，还能近距离接触活生生的动物——狮子、熊猫、老虎等等！",
+          "zh": "你可以参加许多动手实践活动，还能见到活生生的动物——狮子、熊猫、老虎等等！",
           "words": [
             {
               "w": "hands-on",
@@ -751,7 +751,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They are in our chest (胸膛)... and these wolves are fighting each other at times.\"",
-          "zh": "“它们就在我们的胸膛里……而且这两只狼时常彼此搏斗。”",
+          "zh": "“它们就在我们的胸膛里……而且这两只狼有时会互相搏斗。”",
           "words": [
             {
               "w": "chest",
@@ -761,7 +761,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "at times",
               "pos": "phr.",
-              "zh": "有时；时常"
+              "zh": "有时"
             }
           ]
         },
@@ -775,6 +775,12 @@ window.JINAN_PAPERS.push({
           "para": 5,
           "en": "\"In our chests too, Grandfather?\" asked another child.",
           "zh": "“我们的胸膛里也有吗，爷爷？”另一个孩子问道。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "The grandfather nodded his head and said, \"Yes.\"",
+          "zh": "爷爷点点头说：“是的。”",
           "words": [
             {
               "w": "nod",
@@ -782,12 +788,6 @@ window.JINAN_PAPERS.push({
               "zh": "点头"
             }
           ]
-        },
-        {
-          "para": 5,
-          "en": "The grandfather nodded his head and said, \"Yes.\"",
-          "zh": "爷爷点点头说：“是的。”",
-          "words": []
         },
         {
           "para": 6,
@@ -804,7 +804,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "The grandfather surely had all the children's attention now, and went on, \"There is a white wolf and a black wolf.",
-          "zh": "此刻爷爷牢牢吸引了所有孩子的注意力，他接着说：“一只白狼，一只黑狼。”",
+          "zh": "此刻爷爷牢牢吸引了所有孩子的注意力，他接着说：“有一只白狼，还有一只黑狼。”",
           "words": [
             {
               "w": "go on",
@@ -850,7 +850,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "And do you know there is always a terrible fight between the two wolves?\"",
-          "zh": "“你们知道这两只狼之间总有一场激烈的搏斗吗？”",
+          "zh": "“你们知道这两只狼之间总有一场可怕的搏斗吗？”",
           "words": []
         },
         {
@@ -862,7 +862,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "There was complete silence and all the children were looking toward him.",
-          "zh": "四周一片寂静，所有的孩子都目不转睛地看着他。",
+          "zh": "四周一片寂静，所有的孩子都看着他。",
           "words": [
             {
               "w": "silence",
@@ -1044,7 +1044,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "34",
           "num": 34,
-          "stem": "Who is the most probably to receive a \"yes\" from parents?",
+          "stem": "Who is the most likely to receive a \"yes\" from parents?",
           "options": [
             {
               "key": "A",
@@ -1066,7 +1066,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "推理判断 · 依据“成熟表现”标准筛选最可能获父母同意的人物",
-          "analysis": "定位第 4 段后两句：“Act like a mature (成熟的) one at home. **Finish your homework carefully in time, do chores as possible as you can, and keep the home clean.**”（在家表现得成熟些：按时认真完成作业、尽可能多做家务、保持家里整洁）。对比四人表现：A 项汤姆课后沉迷上网；B 项简很懒从不做家务；D 项佐伊房间不整洁令父母不满；唯有 C 项桑迪的父母从不用担心她的功课（对应认真按时完成作业的成熟表现），最有可能得到父母的同意，选 C。参考答案：C。",
+          "analysis": "定位第 4 段后两句：“Act like a mature (成熟的) one at home. **Finish your homework carefully in time, do chores as much as you can, and keep the home clean.**”（在家表现得成熟些：按时认真完成作业、尽可能多做家务、保持家里整洁）。对比四人表现：A 项汤姆课后沉迷上网；B 项简很懒从不做家务；D 项佐伊房间不整洁令父母不满；唯有 C 项桑迪的父母从不用担心她的功课（对应认真按时完成作业的成熟表现），最有可能得到父母的同意，选 C。参考答案：C。",
           "handout": {
             "core": "原文成熟表现：认真完成作业 + 做家务 + 保持整洁 → 仅 C 项桑迪学业令父母放心（正向表现），选 C。",
             "trap": "用排除法更稳：A 沉迷上网、B 从不做家务、D 房间杂乱均为负向习惯，一眼排除。",
@@ -1080,7 +1080,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "课后痴迷于上网的汤姆。",
             "B": "懒到从不做任何家务的简。",
-            "C": "父母从不用担心她功课的桑迪。",
+            "C": "父母从不担心她功课的桑迪。",
             "D": "因房间不整洁而让父母不开心的佐伊。"
           }
         },
@@ -1150,7 +1150,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "However, there are a lot of good sides of keeping a pet, too — it can add more family time you spend together, teach you to be responsible (负责任的) and make everyone a little happier to come home.",
-          "zh": "不过，养宠物也有很多好处——它能增加家人共度的时光，教会你学会负责，还能让每个人在回家时都更开心一些。",
+          "zh": "不过，养宠物也有很多好处——它能增加家人共度的时光，教你学会负责，还能让每个人在回家时都更开心一些。",
           "words": [
             {
               "w": "responsible",
@@ -1186,7 +1186,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Read some books, search online, or ask friends who own a pet and know the information.",
-          "zh": "读些相关书籍、上网查询，或者向养过宠物且了解情况的朋友请教。",
+          "zh": "读些相关书籍、上网查询，或者向养宠物且了解情况的朋友请教。",
           "words": [
             {
               "w": "own",
@@ -1286,7 +1286,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Finish your homework carefully in time, do chores as possible as you can, and keep the home clean.",
+          "en": "Finish your homework carefully in time, do chores as much as you can, and keep the home clean.",
           "zh": "按时认真完成作业，尽可能多做家务，并保持家里干净整洁。",
           "words": [
             {
@@ -1316,7 +1316,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Is it because that there isn't enough space?",
+          "en": "Is it because there isn't enough space?",
           "zh": "是因为家里空间不够吗？",
           "words": []
         },
@@ -1337,8 +1337,8 @@ window.JINAN_PAPERS.push({
         "Parents don't want a pet at home for a number of reasons, such as there's just a lot of work to do to keep pets clean, healthy and happy. However, there are a lot of good sides of keeping a pet, too — it can add more family time you spend together, teach you to be responsible (负责任的) and make everyone a little happier to come home.",
         "Before you ask for keeping a pet, plan out your words and actions with the following steps.",
         "Look for information about how to look after the kind of pet you want. Read some books, search online, or ask friends who own a pet and know the information. Does it need lots of outdoor space? What about its eating habits? ______ The more you know about the pet, the more likely your parents may agree.",
-        "What's more, your parents need time to think about it and it may take a week or longer. If they refuse, keep silent about <u>it</u> for a few days. Changing your talking ways helps a lot. For example, change your words \"Mom, Dad, a cat is so cute\" into \"Cats are easier to look after than dogs. They are smaller and won't smell bad in the house\". Act like a mature (成熟的) one at home. Finish your homework carefully in time, do chores as possible as you can, and keep the home clean.",
-        "Last but not least, find out the reason why they don't let you have a pet. You may have an answer to their worry. Is it because that there isn't enough space? Start a clean-up!"
+        "What's more, your parents need time to think about it and it may take a week or longer. If they refuse, keep silent about <u>it</u> for a few days. Changing your talking ways helps a lot. For example, change your words \"Mom, Dad, a cat is so cute\" into \"Cats are easier to look after than dogs. They are smaller and won't smell bad in the house\". Act like a mature (成熟的) one at home. Finish your homework carefully in time, do chores as much as you can, and keep the home clean.",
+        "Last but not least, find out the reason why they don't let you have a pet. You may have an answer to their worry. Is it because there isn't enough space? Start a clean-up!"
       ]
     },
     {
@@ -1597,7 +1597,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "At the same time, even with prices for parking lots in residential areas (居民区) rising, most of their spaces stay <u>idle</u> during workdays.",
-          "zh": "与此同时，尽管居民区停车场的费用不断上涨，但大部分车位在工作日都处于闲置状态。",
+          "zh": "与此同时，尽管居民区停车场的价格在上涨，但大部分车位在工作日都处于闲置状态。",
           "words": [
             {
               "w": "idle",
@@ -1614,7 +1614,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Now a new form of sharing economy has appeared in China—the shared parking space.",
-          "zh": "如今，一种新的共享经济形式在中国兴起——共享停车位。",
+          "zh": "如今，一种新的共享经济形式在中国出现了——共享停车位。",
           "words": [
             {
               "w": "sharing economy",
@@ -1671,7 +1671,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "People who have idle parking spaces can share some information, including the parking position (位置), license number and time limit on the platform.",
-          "zh": "拥有闲置车位的人可以在平台上发布一些信息，包括车位位置、车牌号和可停放时段。",
+          "zh": "拥有闲置车位的人可以在平台上分享一些信息，包括车位位置、车牌号和时间限制。",
           "words": [
             {
               "w": "position",
@@ -1746,7 +1746,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Shared parking will be more and more helpful to the drivers.",
-          "zh": "共享停车将会对广大司机越来越有帮助。",
+          "zh": "共享停车将会对司机越来越有帮助。",
           "words": []
         }
       ],
@@ -1776,7 +1776,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "key": "C",
-          "text": "Humans have gone through many hard times last year.",
+          "text": "Humans went through many hard times last year.",
           "zh": "去年人类经历了许多艰难时刻。"
         },
         {
@@ -1797,7 +1797,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "But it's been changed and put into men's life.",
-          "zh": "但它已经发生了变化，并融入了男性的生活。"
+          "zh": "但它已经被改变，并融入了男性的生活。"
         }
       ],
       "questions": [
@@ -1827,7 +1827,7 @@ window.JINAN_PAPERS.push({
           "knowledgePoint": "七选五 · 因果关系与复数代词指代（Humans ↔ So they need...）",
           "analysis": "第 2 段空后紧接“**So they** need a peaceful future and to look after themselves... get away from the busy modern life.”，其中因果连词 **So** 表明空处是原因，复数代词 **they** 须在前句找到对应的复数人物主语。C 项“**Humans** have gone through many hard times last year.”（去年人类经历了许多艰难时刻）既提供先行词 Humans，又合理解释了“因此人们渴望和平的未来并照顾好自己”，逻辑严密。参考答案：C。",
           "handout": {
-            "core": "空后 So they need a peaceful future（因果 + 复数指代）→ C 项 Humans have gone through many hard times（选 C）。",
+            "core": "空后 So they need a peaceful future（因果 + 复数指代）→ C 项 Humans went through many hard times（选 C）。",
             "trap": "抓住连词 So 与代词 they，一步确认前句必须有复数名词 Humans 作因。",
             "vocab": [
               "go through 经历；经受",
@@ -1950,7 +1950,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "[[42|Humans have gone through many hard times last year.]]",
+          "en": "[[42|Humans went through many hard times last year.]]",
           "zh": "去年人类经历了许多艰难时刻。",
           "words": [
             {
@@ -1963,7 +1963,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "So they need a peaceful future and to look after themselves and find time to be creative, get together with friends and get away from the busy modern (现代的) life.",
-          "zh": "因此，人们需要一个和平宁静的未来，照顾好自己，抽出时间发挥创造力、与朋友相聚，并暂时远离繁忙的现代生活。",
+          "zh": "因此，人们需要一个和平宁静的未来，照顾好自己，抽出时间发挥创造力、与朋友相聚，并远离繁忙的现代生活。",
           "words": [
             {
               "w": "creative",
@@ -1986,7 +1986,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "As Time magazine noted, when people hear the name of the colour, they always think of how soft peaches feel to touch, the softness of bird feathers, and the feeling of silk.",
-          "zh": "正如《时代》杂志所指出的，每当人们听到这个颜色的名字，总会联想到触摸桃子时的柔软、鸟类羽毛的轻柔以及丝绸的顺滑质感。",
+          "zh": "正如《时代》杂志所指出的，每当人们听到这个颜色的名字，总会联想到触摸桃子时的柔软、鸟类羽毛的轻柔以及丝绸的触感。",
           "words": [
             {
               "w": "think of",
@@ -2015,7 +2015,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "We feel that at a time like this, tactility is really important — to touch other people and get them into our homes,\" Pantone colour expert Leatrice Eiseman told CNN in a video call.",
-          "zh": "我们觉得在当下这样的时刻，触感极其重要——去触碰他人，欢迎他们走进我们的家。”潘通色彩专家莉亚特里斯·艾斯曼在一次视频通话中告诉 CNN。",
+          "zh": "我们觉得在当下这样的时刻，触感真的很重要——去触碰他人，让他们走进我们的家。”潘通色彩专家莉亚特里斯·艾斯曼在一次视频通话中告诉 CNN。",
           "words": [
             {
               "w": "expert",
@@ -2027,12 +2027,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The colour of Peach Fuzz was chosen, according to Time magazine, because it shows the past has been developed with modern things.",
-          "zh": "据《时代》杂志报道，柔和桃之所以入选，是因为它展现了传统过去与现代元素的融合发展。",
+          "zh": "据《时代》杂志报道，柔和桃之所以入选，是因为它展现了过去与现代事物的融合发展。",
           "words": [
             {
               "w": "develop",
               "pos": "v.",
-              "zh": "发展；融合演进"
+              "zh": "发展"
             }
           ]
         },
@@ -2051,7 +2051,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"We think of peach as being a nostalgic (怀旧的) colour,\" said Eiseman. \"More often a woman's colour.",
-          "zh": "“我们常把桃色视作一种怀旧的颜色，”艾斯曼说，“过去它更常被当作女性的颜色。”",
+          "zh": "“我们把桃色视作一种怀旧的颜色，”艾斯曼说，“更多时候是女性的颜色。",
           "words": [
             {
               "w": "nostalgic",
@@ -2063,13 +2063,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[45|But it's been changed and put into men's life.]]",
-          "zh": "但它如今已被改变并融入了男性的生活。",
+          "zh": "但它已经被改变，并融入了男性的生活。",
           "words": []
         },
         {
           "para": 5,
           "en": "I think that speaks to the modernity of the shade.\"",
-          "zh": "我认为这正体现了这种色调的现代感。",
+          "zh": "我认为这正体现了这种色调的现代感。”",
           "words": []
         },
         {
@@ -2312,7 +2312,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "我在那里玩得很开心。",
             "B": "你愿意和我一起去那里吗？",
-            "C": "我希望能看到更多的戏曲。",
+            "C": "我希望能看更多的戏曲。",
             "D": "我明天要去上海。"
           }
         }
@@ -2696,7 +2696,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "名词辨析 · 结合人物身份与后句动作对象定位（stranger）",
-          "analysis": "客厅里坐着三个人——爸爸、妈妈和这位素不相识的来访男子（杰克）。“The three persons looked at me in surprise as I quickly made my way over the **stranger**. I put the half-dollar coin in his hand...”下句直接说把硬币放到他手里，说明我快步走向的是这位**陌生人（stranger）**，选 A。neighbor 邻居、father 爸爸、mother 妈妈均与上文素昧平生的背景不符。参考答案：A。",
+          "analysis": "客厅里坐着三个人——爸爸、妈妈和这位素不相识的来访男子（杰克）。“The three persons looked at me in surprise as I quickly made my way over to the **stranger**. I put the half-dollar coin in his hand...”下句直接说把硬币放到他手里，说明我快步走向的是这位**陌生人（stranger）**，选 A。neighbor 邻居、father 爸爸、mother 妈妈均与上文素昧平生的背景不符。参考答案：A。",
           "handout": {
             "core": "客厅三人是父母与素未谋面的来客 + 把硬币放进他手里 → 走向陌生人 stranger（选 A）。",
             "trap": "无。",
@@ -3086,7 +3086,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Feeling quite hopeless, Jack walked down the streets, knowing he came to the end of life.",
-          "zh": "杰克感到十分绝望，沿着街道走着，觉得自己已经走到了生命的尽头。",
+          "zh": "杰克感到十分绝望，沿着街道走着，知道自己已经走到了生命的尽头。",
           "words": [
             {
               "w": "hopeless",
@@ -3098,7 +3098,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "In his fifties, Jack had never been married, experienced the happiness of having children or spent holidays with his family.",
-          "zh": "年过五十的杰克从未结过婚，从未体会过养育孩子的幸福，也从未和家人一起过过节。",
+          "zh": "年过五十的杰克从未结过婚，从未体会过有孩子的幸福，也从未和家人一起过过节。",
           "words": [
             {
               "w": "in one's fifties",
@@ -3114,7 +3114,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "On this sad rainy night, he felt that there was [[51|nobody]] in the whole world cared whether he lived or died.",
+          "en": "On this sad rainy night, he felt that there was [[51|nobody]] in the whole world who cared whether he lived or died.",
           "zh": "在这个悲伤的雨夜里，他觉得全世界没有人在乎他是生是死。",
           "words": [
             {
@@ -3210,7 +3210,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The three persons looked at me in surprise as I quickly made my way over the [[56|stranger]].",
+          "en": "The three persons looked at me in surprise as I quickly made my way over to the [[56|stranger]].",
           "zh": "我快步走向那个陌生人时，三个人都惊讶地看着我。",
           "words": [
             {
@@ -3288,13 +3288,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Jack's life changed that night.",
-          "zh": "那天晚上杰克的人生彻底改变了。",
+          "zh": "那天晚上杰克的人生改变了。",
           "words": []
         },
         {
           "para": 4,
           "en": "When he left our house, he didn't want to die but to [[61|live]].",
-          "zh": "离开我家时，他不再想死，而是想好好活下去。",
+          "zh": "离开我家时，他不再想死，而是想活下去。",
           "words": []
         },
         {
@@ -3312,7 +3312,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "My life changed that night too, as I [[63|saw]] the power of giving a hug, although it's only a gift of fifty cents.",
-          "zh": "那天晚上我的人生也改变了，因为我见证了一个拥抱的力量，尽管那只是五十美分的小小礼物。",
+          "zh": "那天晚上我的人生也改变了，因为我见证了一个拥抱的力量，尽管那只是一份五十美分的礼物。",
           "words": [
             {
               "w": "power",
@@ -3352,9 +3352,9 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "Feeling quite hopeless, Jack walked down the streets, knowing he came to the end of life. In his fifties, Jack had never been married, experienced the happiness of having children or spent holidays with his family. On this sad rainy night, he felt that there was ___51___ in the whole world cared whether he lived or died.",
+        "Feeling quite hopeless, Jack walked down the streets, knowing he came to the end of life. In his fifties, Jack had never been married, experienced the happiness of having children or spent holidays with his family. On this sad rainy night, he felt that there was ___51___ in the whole world who cared whether he lived or died.",
         "At that time, I was sitting in my room watching the rain ___52___ my window. When I heard the doorbell ring, I jumped from my chair and ran out. But my mother was already at the ___53___. Opening it, she saw a very dirty-looking man with tears falling down his face. My mother was always ___54___ and warm-hearted, invited the man inside, and he sat with my parents in our living room.",
-        "Wondering what the man looked like, I walked ___55___ secretly. The man holding his head in his hands and crying, made my heart ache. I ran back upstairs and took out my only half-dollar coin. Then I walked right into the living room. The three persons looked at me in surprise as I quickly made my way over the ___56___. I put the half-dollar coin in his hand and gave him a ___57___. Running back upstairs, I felt excited but happy.",
+        "Wondering what the man looked like, I walked ___55___ secretly. The man holding his head in his hands and crying, made my heart ache. I ran back upstairs and took out my only half-dollar coin. Then I walked right into the living room. The three persons looked at me in surprise as I quickly made my way over to the ___56___. I put the half-dollar coin in his hand and gave him a ___57___. Running back upstairs, I felt excited but happy.",
         "Downstairs, Jack sat quietly with tears falling down his face as he tightly held that coin. Finally ___58___ my parents, he said, \"I thought nobody cared. For the last twenty years, I have been so ___59___. That is the first hug I have ever got. It's hard to believe that somebody ___60___.\" Jack's life changed that night. When he left our house, he didn't want to die but to ___61___. We never saw Jack again, ___62___, we received letters from him from time to time, letting us know that he was doing fine.",
         "My life changed that night too, as I ___63___ the power of giving a hug, although it's only a gift of fifty cents. ___64___ Jack left, my parents asked him why he had knocked on our door. Jack said that when he'd walked along the streets that rainy night, ___65___ and ready to die, he had noticed a sticker on the car. It read: SOMEBODY LOVES YOU."
       ]
@@ -3442,7 +3442,7 @@ window.JINAN_PAPERS.push({
               "say good morning to sb. 向某人道早安"
             ]
           },
-          "stemZh": "在向金先生______ (say) “早上好”之后，比尔告诉了他自己做的噩梦。"
+          "stemZh": "向金先生______ (say) “早上好”之后，比尔把自己的噩梦告诉了他。"
         },
         {
           "id": "69",
@@ -3462,7 +3462,7 @@ window.JINAN_PAPERS.push({
               "be surprised to do sth. 对做某事感到惊讶"
             ]
           },
-          "stemZh": "金先生听到这个消息感到非常______ (surprise)。"
+          "stemZh": "金先生听后很______ (surprise)。"
         },
         {
           "id": "70",
@@ -3483,7 +3483,7 @@ window.JINAN_PAPERS.push({
               "by land 走陆路"
             ]
           },
-          "stemZh": "他决定______ (travel) 走陆路出行。"
+          "stemZh": "他决定走陆路______ (travel)。"
         },
         {
           "id": "71",
@@ -3504,7 +3504,7 @@ window.JINAN_PAPERS.push({
               "take off 起飞"
             ]
           },
-          "stemZh": "那天早上，那架飞机起飞后______ (real) 坠毁了。"
+          "stemZh": "那天早上，那架飞机刚起飞不久就______ (real) 坠毁了。"
         },
         {
           "id": "72",
@@ -3672,7 +3672,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Mr. King was [[69|surprised]] to hear this.",
-          "zh": "金先生听后十分惊讶。",
+          "zh": "金先生听后很惊讶。",
           "words": [
             {
               "w": "surprised",
@@ -3684,7 +3684,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He decided [[70|to travel]] by land.",
-          "zh": "他决定改走陆路出行。",
+          "zh": "他决定走陆路出行。",
           "words": [
             {
               "w": "by land",
@@ -3708,7 +3708,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "That morning, the plane [[71|really]] did crash just after it had taken off.",
-          "zh": "那天早上，那架飞机刚起飞不久果然坠毁了。",
+          "zh": "那天早上，那架飞机刚起飞不久就真的坠毁了。",
           "words": []
         },
         {
@@ -3768,7 +3768,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "After he read it, he became sad.",
-          "zh": "看完信后，他难过极了。",
+          "zh": "看完信后，他变得很难过。",
           "words": []
         },
         {
@@ -4200,13 +4200,13 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "My Ways to Improve Myself",
-          "zh": "我自我完善的方法",
+          "zh": "我提升自我的方法",
           "words": []
         },
         {
           "para": 2,
           "en": "Everyone wants to become a better person, and I have found several helpful ways to improve myself through daily reflection.",
-          "zh": "每个人都想成为更好的人，而我通过每日反思找到了几种提升自我的好方法。",
+          "zh": "每个人都想成为更好的人，而我通过每日反思找到了几种有帮助的方法来提升自我。",
           "words": [
             {
               "w": "improve oneself",
@@ -4286,7 +4286,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Third, to stay healthy both in body and mind, I run for twenty minutes every afternoon and listen patiently when friends share their problems.",
-          "zh": "第三，为了保持身心健康，我每天下午慢跑二十分钟，并且在朋友倾诉烦恼时耐心倾听。",
+          "zh": "第三，为了保持身心健康，我每天下午跑步二十分钟，并且在朋友倾诉烦恼时耐心倾听。",
           "words": [
             {
               "w": "both ... and ...",
@@ -4509,7 +4509,7 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "Everyone wants to become a better person, and I have found several helpful ways to improve myself through daily reflection.",
-            "zh": "每个人都想成为更好的人，而我通过每日反思找到了几种提升自我的好方法。",
+            "zh": "每个人都想成为更好的人，而我通过每日反思找到了几种有帮助的方法来提升自我。",
             "pattern": "Everyone wants to ..., and I have found several helpful ways to ... through ...",
             "note": "总起开篇句，自然呼应名言主题并引出下文分点阐述。"
           },
@@ -4521,7 +4521,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Third, to stay healthy both in body and mind, I run for twenty minutes every afternoon and listen patiently when friends share their problems.",
-            "zh": "第三，为了保持身心健康，我每天下午慢跑二十分钟，并且在朋友倾诉烦恼时耐心倾听。",
+            "zh": "第三，为了保持身心健康，我每天下午跑步二十分钟，并且在朋友倾诉烦恼时耐心倾听。",
             "pattern": "To stay healthy both in body and mind, I do A and do B when ...",
             "note": "目的状语不定式 + 时间状语从句，流畅串联运动与人际相处。"
           }

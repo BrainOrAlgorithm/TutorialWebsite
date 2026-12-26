@@ -23,7 +23,7 @@ window.JINAN_PAPERS.push({
   "totalScore": 120,
   "duration": 100,
   "examTime": "笔试 100 分钟（原卷含听力共 150 分 / 120 分钟）",
-  "summary": "完整收录2025年4月济南市长清区八年级下学期期中英语真题卷笔试全部120分真题（保留原卷题号21–80及作文）：阅读A止咳药水说明书、B“汉字叔叔”理查德·西尔斯与汉字字源网、C酒店一次性洗漱用品与可续装瓶利弊讨论、D英国国家机器人实验室AI数花预测果树产量；七选五“2025年初美国网友涌入小红书引发中美交流热潮”；补全对话手工制作玩具飞机赠予病童；完形填空Katherine的18岁悬崖寻宝成人礼惊喜派对；阅读填空重庆“拾荒富豪”钟聪蓉坚持街头环保；情境运用5幅看图写话（喉咙痛、叠衣服、过去进行时十点捡垃圾、熬夜写作业、帮助流浪动物）及主题作文《How to Be a Helpful Teenager?》。配齐6幅高清矢量插图、逐题精析、逐句双语精译、情境运用讲解卡与写作全指导。",
+  "summary": "完整收录2025年4月济南市长清区八年级下学期期中英语真题卷笔试全部120分真题（保留原卷题号21–80及作文）：阅读A止咳药水说明书、B“汉字叔叔”理查德·西尔斯与汉字字源网、C酒店一次性洗漱用品与可续装瓶利弊讨论、D英国国家机器人实验室AI数花预测果树产量；七选五“2025年初美国网友涌入小红书引发中美交流热潮”；补全对话手工制作玩具飞机赠予病童；完形填空Katherine的18岁悬崖寻宝成人礼惊喜派对；阅读填空重庆“拾荒富豪”钟丛荣坚持街头环保；情境运用5幅看图写话（喉咙痛、叠衣服、过去进行时十点捡垃圾、熬夜写作业、帮助流浪动物）及主题作文《How to Be a Helpful Teenager?》。配齐6幅高清矢量插图、逐题精析、逐句双语精译、情境运用讲解卡与写作全指导。",
   "sections": [
     {
       "id": "sec-read-a",
@@ -141,7 +141,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Put it in a cold place.",
-          "zh": "请置于阴凉冷藏处保存。",
+          "zh": "请放在冷的地方。",
           "words": []
         },
         {
@@ -378,13 +378,7 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "\"Uncle Hanzi\" — Richard Sears",
           "zh": "“汉字叔叔”——理查德·西尔斯",
-          "words": [
-            {
-              "w": "character",
-              "pos": "n.",
-              "zh": "文字；汉字"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -429,6 +423,11 @@ window.JINAN_PAPERS.push({
               "w": "decide to do sth.",
               "pos": "phr.",
               "zh": "决定做某事"
+            },
+            {
+              "w": "character",
+              "pos": "n.",
+              "zh": "文字；汉字"
             }
           ]
         },
@@ -513,13 +512,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "After visiting many Chinese cities, Sears learned more about China and ancient Chinese culture.",
-          "zh": "在游历了许多中国城市之后，西尔斯对中国和古代中华文化有了更深入的了解。",
+          "zh": "在游历了许多中国城市之后，西尔斯对中国和古代中华文化有了更多的了解。",
           "words": []
         },
         {
           "para": 4,
           "en": "He said when he came to China in the last century, few Chinese could speak good English.",
-          "zh": "他说，上个世纪他刚来中国时，很少有中国人能说一口流利的英语。",
+          "zh": "他说，上个世纪他刚来中国时，很少有中国人能把英语说得好。",
           "words": [
             {
               "w": "century",
@@ -827,7 +826,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "As we know, many hotels provide their guests with small single-use (一次性) bottles of product. A small box of body wash is one of them.",
-          "zh": "众所周知，许多酒店会为客人提供小瓶装的一次性用品，一小瓶沐浴露就是其中之一。",
+          "zh": "众所周知，许多酒店会为客人提供小瓶装的一次性用品，一小盒沐浴露就是其中之一。",
           "words": [
             {
               "w": "provide sb. with sth.",
@@ -879,7 +878,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It's bad for the environment. Animals in the sea will die if they eat these things.",
-          "zh": "这对环境有害，海洋动物一旦误食这些东西就会死亡。",
+          "zh": "这对环境有害，海里的动物如果吃了这些东西就会死亡。",
           "words": [
             {
               "w": "environment",
@@ -913,7 +912,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "And it's not just the bottles that get thrown away.",
-          "zh": "被丢弃的不仅仅是瓶子本身。",
+          "zh": "而且，被扔掉的不仅仅是瓶子。",
           "words": []
         },
         {
@@ -995,7 +994,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He also points out that many restaurants use a lot of single-use items, like paper cups and bowls. He advises people to focus on stopping the use of these products instead.",
-          "zh": "他还指出，许多餐馆使用大量一次性物品，如纸杯和一次性碗，他建议人们转而把重点放在停用这些产品上。",
+          "zh": "他还指出，许多餐馆使用大量一次性物品，如纸杯和纸碗，他建议人们转而把重点放在停用这些产品上。",
           "words": [
             {
               "w": "point out",
@@ -1270,7 +1269,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The tool counts flowers on fruit trees, which can help farmers improve crop yields and make better use of their resources such as water and labor, and to plan harvests.",
-          "zh": "该工具通过清点果树上的花朵数量，帮助农民提高作物产量、更高效地利用水资源与劳动力等资源，并提前规划采收。",
+          "zh": "该工具清点果树上的花朵，这可以帮助农民提高作物产量、更好地利用水和劳动力等资源，并规划采收。",
           "words": [
             {
               "w": "make better use of",
@@ -1445,7 +1444,7 @@ window.JINAN_PAPERS.push({
       "questions": [
         {
           "id": "36",
-          "stem": "What is the purpose of new AI tool?",
+          "stem": "What is the purpose of the new AI tool?",
           "options": [
             {
               "key": "A",
@@ -1685,7 +1684,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "From January 13th, 2025, Chinese Internet users on a social media platform (平台) called Xiaohongshu noticed a large number of foreign newcomers joining it.",
-          "zh": "从 2025 年 1 月 13 日起，中国社交平台“小红书”上的中国网友注意到，大批外国新用户涌入了这个平台。",
+          "zh": "从 2025 年 1 月 13 日起，社交媒体平台“小红书”上的中国网友注意到，大批外国新用户涌入了这个平台。",
           "words": [
             {
               "w": "social media platform",
@@ -1702,7 +1701,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[41|This event started because the US decided that ByteDance must close TikTok in the US by January 19th, 2025.]]",
-          "zh": "这一事件的起因是美国裁定字节跳动必须在 2025 年 1 月 19 日前关闭美国地区的 TikTok。",
+          "zh": "这一事件的起因是美国决定，字节跳动必须在 2025 年 1 月 19 日前关闭美国境内的 TikTok。",
           "words": [
             {
               "w": "event",
@@ -1749,13 +1748,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Facing these American users \"pouring\" into Xiaohongshu, Chinese Internet users acted differently.",
-          "zh": "面对大批“涌入”小红书的美国用户，中国网友做出了各具特色的反应。",
+          "zh": "面对大批“涌入”小红书的美国用户，中国网友做出了不同的反应。",
           "words": []
         },
         {
           "para": 3,
           "en": "[[43|Most of them give a warm welcome.]]",
-          "zh": "他们中的大多数人都送上了热烈欢迎。",
+          "zh": "他们中的大多数人都表示热烈欢迎。",
           "words": [
             {
               "w": "warm welcome",
@@ -1767,7 +1766,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "For many students, the platform already became an \"English learning app\". Many primary school students ask US users for help with their English homework.",
-          "zh": "对许多学生来说，这个平台已经成了“英语学习软件”，不少小学生向美国网友求助英语作业。",
+          "zh": "对许多学生来说，这个平台已经成了“英语学习软件”，许多小学生向美国网友求助英语作业。",
           "words": [
             {
               "w": "ask sb. for help",
@@ -1791,7 +1790,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[44|They share information about hanfu, Chinese New Year and other cultural items on it.]]",
-          "zh": "他们在上面分享有关汉服、中国新年以及其他文化元素的内容。",
+          "zh": "他们在上面分享有关汉服、中国新年以及其他文化元素的信息。",
           "words": [
             {
               "w": "cultural item",
@@ -1803,7 +1802,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "In a short time, Xiaohongshu became a platform for Chinese and American Internet users to celebrate together.",
-          "zh": "很快，小红书就成了中美两国网友共同欢庆交流的平台。",
+          "zh": "很快，小红书就成了中美两国网友一起庆祝的平台。",
           "words": [
             {
               "w": "celebrate",
@@ -1827,7 +1826,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[45|He signed an order on the same day to put off the TikTok ban by 75 days.]]",
-          "zh": "同一天，他签署了一项行政命令，将 TikTok 禁令推迟 75 天。",
+          "zh": "同一天，他签署了一项命令，将 TikTok 禁令推迟 75 天。",
           "words": [
             {
               "w": "put off",
@@ -1858,7 +1857,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "B",
           "text": "And the newcomers on Xiaohongshu called themselves \"TikTok refugees\".",
-          "zh": "而且小红书上的这些新用户称自己为“TikTok 难民”。"
+          "zh": "而这些小红书上的新用户自称为“TikTok 难民”。"
         },
         {
           "key": "C",
@@ -1868,7 +1867,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "They share information about hanfu, Chinese New Year and other cultural items on it.",
-          "zh": "他们在上面分享汉服、中国新年以及其他文化元素的信息。"
+          "zh": "他们在上面分享有关汉服、中国新年以及其他文化元素的信息。"
         },
         {
           "key": "E",
@@ -1878,7 +1877,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "F",
           "text": "This event started because the US decided that ByteDance must close TikTok in the US by January 19th, 2025.",
-          "zh": "这一事件始于美国决定字节跳动必须在 2025 年 1 月 19 日前关闭美国境内的 TikTok。"
+          "zh": "这一事件的起因是美国决定，字节跳动必须在 2025 年 1 月 19 日前关闭美国境内的 TikTok。"
         },
         {
           "key": "G",
@@ -1992,13 +1991,7 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "Making Toy Planes for Sick Children",
           "zh": "为生病的孩子制作玩具飞机",
-          "words": [
-            {
-              "w": "hand out",
-              "pos": "phr.",
-              "zh": "分发"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -2051,7 +2044,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "David: No. I often hand them out when I visit sick children. [[48|I do it to cheer them up.]]",
-          "zh": "大卫：不卖。我去看望生病的孩子时经常把玩具发给他们。我这么做是为了让他们振作高兴起来。",
+          "zh": "大卫：不卖。我去看望生病的孩子时经常把玩具发给他们。我这么做是为了让他们高兴起来。",
           "words": [
             {
               "w": "hand out",
@@ -2302,13 +2295,7 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "Katherine's 18th Birthday Surprise",
           "zh": "凯瑟琳的 18 岁生日惊喜",
-          "words": [
-            {
-              "w": "adulthood",
-              "pos": "n.",
-              "zh": "成年；成人期"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -2456,7 +2443,13 @@ window.JINAN_PAPERS.push({
           "para": 3,
           "en": "Balloons and banners (横幅) were around the area and a banner read, \"Welcome to Adulthood, Katherine!\"",
           "zh": "四周挂满了气球和横幅，其中一条横幅上写着：“欢迎步入成年，凯瑟琳！”",
-          "words": []
+          "words": [
+            {
+              "w": "adulthood",
+              "pos": "n.",
+              "zh": "成年；成人期"
+            }
+          ]
         },
         {
           "para": 3,
@@ -3126,7 +3119,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-read-fill",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（人物纪实：重庆“拾荒富豪”钟聪蓉坚持街头捡垃圾）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空（人物纪实：重庆“拾荒富豪”钟丛荣坚持街头捡垃圾）",
       "subtitle": "阅读下面短文，在空白处填入一个适当的单词或括号内单词的正确形式。共10小题，每小题1.5分，满分15分。",
       "type": "fill",
       "passageTitle": "Zhong Congrong: Picking Up Rubbish for a Cleaner World",
@@ -3140,7 +3133,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Zhong Congrong: Picking Up Rubbish for a Cleaner World",
-          "zh": "钟聪蓉：为更洁净的世界弯腰捡垃圾",
+          "zh": "钟丛荣：为更洁净的世界捡垃圾",
           "words": [
             {
               "w": "pick up rubbish",
@@ -3152,7 +3145,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Zhong Congrong learns a lot on his trip to Hainan.",
-          "zh": "钟聪蓉在他的海南之行中收获颇丰。",
+          "zh": "钟丛荣在他的海南之行中学到了很多。",
           "words": []
         },
         {
@@ -3170,13 +3163,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Four years ago, Zhong [[67|met]] a university teacher on the beach in Hainan.",
-          "zh": "四年前，钟聪蓉在海南的海滩上遇到了一位大学老师。",
+          "zh": "四年前，钟丛荣在海南的海滩上遇到了一位大学老师。",
           "words": []
         },
         {
           "para": 1,
           "en": "The teacher told Zhong she was used to [[68|picking]] up rubbish every day.",
-          "zh": "这位老师告诉钟聪蓉，她习惯了每天捡垃圾。",
+          "zh": "这位老师告诉钟丛荣，她习惯了每天捡垃圾。",
           "words": [
             {
               "w": "be used to doing sth.",
@@ -3188,13 +3181,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Her words went round and round in Zhong's mind.",
-          "zh": "她的话在钟聪蓉脑海里不断回响。",
+          "zh": "她的话在钟丛荣脑海里不断回响。",
           "words": []
         },
         {
           "para": 1,
           "en": "He made a(n) [[69|decision]] to follow her.",
-          "zh": "他决定向她学习。",
+          "zh": "他做出了向她学习的决定。",
           "words": [
             {
               "w": "make a decision",
@@ -3206,7 +3199,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "As soon as Zhong got back from Hainan, he began cleaning up the streets near his neighborhood by [[70|himself]].",
-          "zh": "钟聪蓉一从海南回来，就开始独自清扫自己社区附近的街道。",
+          "zh": "钟丛荣一从海南回来，就开始独自清扫自己社区附近的街道。",
           "words": [
             {
               "w": "as soon as",
@@ -3247,7 +3240,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "People thought he just meant [[72|to get]] more attention (注意).",
-          "zh": "人们起初以为他只是想博取更多关注。",
+          "zh": "人们以为他只是想得到更多关注。",
           "words": [
             {
               "w": "mean to do sth.",
@@ -3271,7 +3264,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They noticed their neighborhood getting cleaner thanks [[73|to]] Zhong.",
-          "zh": "他们发现多亏了钟聪蓉，自己的社区变得越来越干净了。",
+          "zh": "他们发现多亏了钟丛荣，自己的社区变得越来越干净了。",
           "words": [
             {
               "w": "thanks to",
@@ -3283,13 +3276,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "More and more people joined his team to help make Chongqing beautiful.",
-          "zh": "越来越多的人加入他的队伍，一起让重庆变得更美丽。",
+          "zh": "越来越多的人加入他的队伍，帮助重庆变得美丽。",
           "words": []
         },
         {
           "para": 2,
           "en": "Zhong's work also shows that everyone can make [[74|a]] difference.",
-          "zh": "钟聪蓉的行动也证明了每个人都能带来改变。",
+          "zh": "钟丛荣的行动也证明了每个人都能带来改变。",
           "words": [
             {
               "w": "make a difference",
@@ -3301,7 +3294,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Zhong said he will continue doing the work for the rest of his life.",
-          "zh": "钟聪蓉说他余生都会继续坚持这项工作。",
+          "zh": "钟丛荣说他余生都会继续坚持这项工作。",
           "words": [
             {
               "w": "for the rest of one's life",
@@ -3361,7 +3354,7 @@ window.JINAN_PAPERS.push({
               "meet v. 遇见（过去式 met）"
             ]
           },
-          "stemZh": "四年前，钟聪蓉在海南的海滩上______ (meet) 了一位大学老师。"
+          "stemZh": "四年前，钟丛荣在海南的海滩上______ (meet) 了一位大学老师。"
         },
         {
           "id": "68",
@@ -3381,7 +3374,7 @@ window.JINAN_PAPERS.push({
               "pick up 捡起"
             ]
           },
-          "stemZh": "这位老师告诉钟聪蓉，她习惯了每天______ (pick) 垃圾。"
+          "stemZh": "这位老师告诉钟丛荣，她习惯了每天______ (pick) 垃圾。"
         },
         {
           "id": "69",
@@ -3421,7 +3414,7 @@ window.JINAN_PAPERS.push({
               "clean up 打扫干净"
             ]
           },
-          "stemZh": "钟聪蓉一从海南回来，就开始______ (he) 独自清扫社区附近的街道。"
+          "stemZh": "钟丛荣一从海南回来，就开始靠______ (he) 清扫自己社区附近的街道。"
         },
         {
           "id": "71",
@@ -3440,7 +3433,7 @@ window.JINAN_PAPERS.push({
               "volunteer to do sth. 志愿做某事"
             ]
           },
-          "stemZh": "______一个富人会志愿每天捡垃圾呢？"
+          "stemZh": "______一个有钱人要志愿每天捡垃圾呢？"
         },
         {
           "id": "72",
@@ -3460,7 +3453,7 @@ window.JINAN_PAPERS.push({
               "get more attention 获得更多关注"
             ]
           },
-          "stemZh": "人们以为他只是企图______ (get) 更多关注。"
+          "stemZh": "人们以为他只是想______ (get) 更多关注。"
         },
         {
           "id": "73",
@@ -3479,7 +3472,7 @@ window.JINAN_PAPERS.push({
               "thanks to 多亏了；由于"
             ]
           },
-          "stemZh": "他们注意到，多亏______钟聪蓉，他们的社区变得更干净了。"
+          "stemZh": "他们发现多亏______钟丛荣，自己的社区变得越来越干净了。"
         },
         {
           "id": "74",
@@ -3498,7 +3491,7 @@ window.JINAN_PAPERS.push({
               "make a difference 产生影响；起重要作用"
             ]
           },
-          "stemZh": "钟聪蓉的行动也表明，每个人都能产生______影响。"
+          "stemZh": "钟丛荣的行动也证明了每个人都能带来______改变。"
         },
         {
           "id": "75",
@@ -4034,7 +4027,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Last month, when two friends argued, I helped them talk and make up.",
-          "zh": "上个月，当两位好朋友发生争吵时，我帮他们沟通并重归于好。",
+          "zh": "上个月，当两位朋友发生争吵时，我帮他们沟通并重归于好。",
           "words": [
             {
               "w": "argue",

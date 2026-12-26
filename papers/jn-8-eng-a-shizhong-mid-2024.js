@@ -124,7 +124,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "我其实并不在意这件事。",
             "B": "我受不了肥皂剧。",
-            "C": "我不知道发生了什么。"
+            "C": "我不知道发生什么事。"
           }
         },
         {
@@ -200,7 +200,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "选出你所听到的句子。",
           "optionsZh": {
-            "A": "他忍不住大笑起来。",
+            "A": "他笑个不停。",
             "B": "她不是更有创造力吗？",
             "C": "喝牛奶对我们有好处。"
           }
@@ -746,7 +746,7 @@ window.JINAN_PAPERS.push({
               "need work 有待提高"
             ]
           },
-          "stemZh": "播音员认为四班的表现怎么样？",
+          "stemZh": "说话人认为四班的表现怎么样？",
           "optionsZh": {
             "A": "非常棒。",
             "B": "有待提高。",
@@ -847,7 +847,6 @@ window.JINAN_PAPERS.push({
         "Grace's mother Becky said, \"This experience (经历) helps Grace see the importance of communicating. It really can make a big difference to a young child's life.\"",
         "Now, Grace is looking forward to visiting the factory and learning how her favorite snacks are made."
       ],
-      "passageZh": "当来自爱丁堡的10岁女孩格蕾丝在商店里买不到自己最爱的羊杂黑胡椒薯片时，她决定采取行动。她给泰勒零食公司的经理詹姆斯·泰勒写了一封信，询问公司能否重新推出这款受欢迎的羊杂黑胡椒薯片。\n去年，泰勒零食公司把这种口味改成仅在冬季月份供应。格蕾丝对此感到很失望。在信中，格蕾丝说她和家人都非常喜欢这款薯片，并补充道：“我真心希望它能全年都有售。如果你们能做到，非常感谢；如果不行，我会很难过。”\n这封信奏效了，泰勒零食公司承诺让这款薯片全年销售。不仅如此，格蕾丝还获赠了一年份的羊杂黑胡椒薯片大礼包，以及一张参观泰勒工厂的门票。\n格蕾丝的母亲贝基说：“这次经历帮助格蕾丝看到了沟通的重要性。它真的能给一个年幼孩子的生活带来很大改变。”\n现在，格蕾丝正满怀期待地准备去参观工厂，并了解她最爱的零食是如何制作出来的。",
       "translation": [
         {
           "para": 1,
@@ -950,7 +949,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "What was more, Grace was gifted a collection of haggis and black pepper crisps for a year, and a ticket for a tour around the Taylors factory.",
-          "zh": "不仅如此，格蕾丝还获赠了一年份的羊杂黑胡椒薯片礼盒，以及一张参观泰勒工厂的门票。",
+          "zh": "不仅如此，格蕾丝还获赠了一批够吃一年的羊杂黑胡椒薯片，以及一张参观泰勒工厂的门票。",
           "words": [
             {
               "w": "what was more",
@@ -984,7 +983,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It really can make a big difference to a young child's life.\"",
-          "zh": "它真的能给一个年幼孩子的生活带来很大改变。”",
+          "zh": "它真的能给一个年幼孩子的生活带来很大影响。”",
           "words": [
             {
               "w": "make a big difference",
@@ -1242,7 +1241,7 @@ window.JINAN_PAPERS.push({
             "A": "格蕾丝的妈妈一点也不喜欢薯片。",
             "B": "格蕾丝的妈妈认为这次经历很有教育意义。",
             "C": "格蕾丝不在乎泰勒零食公司的承诺。",
-            "D": "格蕾丝一直确信自己能收到薯片。"
+            "D": "格蕾丝确信自己能一直收到薯片。"
           }
         }
       ]
@@ -1260,9 +1259,8 @@ window.JINAN_PAPERS.push({
         "<b>George:</b> After attending a 7-day musical theater camp, I enjoyed my time reading the news on the train back.",
         "<b>Samyong:</b> I made a bird bath behind my house for birds. I could see all kinds of birds visiting here.",
         "<b>Clemmie:</b> I loved making my New Year dragon. It was fun to learn about how people in China celebrate.",
-        "<b>Eliza and Sienna:</b> We are friends from the same school. We sell handmade bread to get more money to help Cool Earth, a group work on stopping cutting down trees. We even have a young helper, Arthur."
+        "<b>Eliza and Sienna:</b> We are friends from the same school. We sell handmade bread to get more money to help Cool Earth, a group working on stopping cutting down trees. We even have a young helper, Arthur."
       ],
-      "passageZh": "《趣味与学习》杂志 · 11月6日 | hello@funandlearn.com\n属于你的时刻！——我们期待收到你的来信！非常简单，写写你丰富多彩的生活吧！\n夏洛特：我照着圣诞杂志做了旋转问答游戏，和家人一起玩得特别开心。\n乔治：参加完为期7天的音乐剧夏令营后，我在返程火车上愉快地看了新闻。\n三永（Samyong）：我在屋后给小鸟做了一个鸟浴盆，可以看到各种各样的鸟儿飞来这里。\n克莱米：我特别喜欢制作我的新年龙，了解中国人的庆祝方式很有趣。\n伊丽莎和西耶娜：我们是同校好友。我们售卖手工面包来筹集更多资金，帮助致力于阻止砍伐树木的组织“Cool Earth”。我们甚至还有一位小帮手亚瑟。",
       "translation": [
         {
           "para": 1,
@@ -1292,7 +1290,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It's very easy—just write something about your colorful life!",
-          "zh": "非常简单——写点关于你多彩生活的事情吧！",
+          "zh": "非常简单——只要写点关于你多彩生活的事情吧！",
           "words": [
             {
               "w": "colorful",
@@ -1316,7 +1314,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "George: After attending a 7-day musical theater camp, I enjoyed my time reading the news on the train back.",
-          "zh": "乔治：参加完一个为期7天的音乐剧夏令营后，我在返程的火车上愉快地读了新闻。",
+          "zh": "乔治：参加完一个为期7天的音乐剧营后，我在返程的火车上愉快地读了新闻。",
           "words": [
             {
               "w": "attend",
@@ -1362,7 +1360,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "We sell handmade bread to get more money to help Cool Earth, a group work on stopping cutting down trees.",
+          "en": "We sell handmade bread to get more money to help Cool Earth, a group working on stopping cutting down trees.",
           "zh": "我们卖手工面包筹集更多钱去帮助“酷地球”组织，这是一个致力于阻止砍伐树木的团体。",
           "words": [
             {
@@ -1481,7 +1479,7 @@ window.JINAN_PAPERS.push({
               "camp n. 营地；夏令营"
             ]
           },
-          "stemZh": "乔治在音乐剧夏令营待了多久？",
+          "stemZh": "乔治在音乐剧营待了多久？",
           "optionsZh": {
             "A": "一天。",
             "B": "一周。",
@@ -1616,7 +1614,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "从文章中我们可以了解到什么？",
           "optionsZh": {
             "A": "鸟儿似乎不喜欢那个鸟浴盆。",
-            "B": "乔治是乘飞机从夏令营返回的。",
+            "B": "乔治是乘飞机从营地返回的。",
             "C": "伊丽莎和西耶娜在不同的学校学习。",
             "D": "这本杂志的名字叫《趣味与学习》。"
           }
@@ -1637,7 +1635,6 @@ window.JINAN_PAPERS.push({
         "<b>Bread</b>\nFrench bread is very important in French food culture. Some of it is hard outside and soft inside. At the Olympic Village, players could even learn how to make their own bread.",
         "<b>Cheese</b>\nIt's a good try to eat the French cheese. France has a long history of cheese-making, with hundreds of different types of cheese produced (生产) across the country. Each of them has its own special taste. You can eat them with salad, bread, or on their own."
       ],
-      "passageZh": "旅行指南\n北京时间2024年7月27日，第33届夏季奥林匹克运动会开幕式在法国巴黎举行。巴黎拥有两千多年的历史，是一座美丽又有趣的城市，有着许多著名景点和美味食物。\n卢浮宫：卢浮宫是世界上最大、最受欢迎的艺术博物馆之一。馆内收藏了超过38万件艺术作品，如《蒙娜丽莎》和《断臂维纳斯》。2024年，该博物馆在4月14日至9月16日期间举办了奥运会特别展览。\n凯旋门：人们在1806年开始建造凯旋门，30年后完工。这座建筑诉说着战争的故事。如今，游客可以登上顶部欣赏巴黎的美景。\n面包：法式面包在法国饮食文化中非常重要，有些外脆里软。在奥运村，运动员甚至可以学习如何制作自己的面包。\n奶酪：品尝法国奶酪是一次很棒的体验。法国拥有悠久的奶酪制作历史，全国各地生产着数百种不同种类的奶酪，每一种都有自己独特的风味。你可以把它们配着沙拉、面包吃，或者直接单吃。",
       "translation": [
         {
           "para": 1,
@@ -1716,6 +1713,12 @@ window.JINAN_PAPERS.push({
           "para": 3,
           "en": "After 30 years, it was finished.",
           "zh": "30年后，它完工了。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "The building tells stories of wars.",
+          "zh": "这座建筑讲述着战争的故事。",
           "words": [
             {
               "w": "war",
@@ -1723,12 +1726,6 @@ window.JINAN_PAPERS.push({
               "zh": "战争"
             }
           ]
-        },
-        {
-          "para": 3,
-          "en": "The building tells stories of wars.",
-          "zh": "这座建筑讲述着战争的故事。",
-          "words": []
         },
         {
           "para": 3,
@@ -1808,6 +1805,12 @@ window.JINAN_PAPERS.push({
           "para": 5,
           "en": "Each of them has its own special taste.",
           "zh": "每一种都有自己独特的味道。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "You can eat them with salad, bread, or on their own.",
+          "zh": "你可以搭配沙拉、面包一起吃，或者单独吃。",
           "words": [
             {
               "w": "on one's own",
@@ -1815,12 +1818,6 @@ window.JINAN_PAPERS.push({
               "zh": "单独地；独自地"
             }
           ]
-        },
-        {
-          "para": 5,
-          "en": "You can eat them with salad, bread, or on their own.",
-          "zh": "你可以搭配沙拉、面包一起吃，或者单独吃。",
-          "words": []
         }
       ],
       "handout": {
@@ -2071,11 +2068,10 @@ window.JINAN_PAPERS.push({
         "At a school in Hampden, Maine, David Bishop works as a cleaner. But he is also known as the coach (教练) of the chess teams at Reeds Brook Middle School and Weatherbee Elementary School.",
         "Both teams have made great achievements in competitions. Some people compare Bishop to a character from a television program, The Queen's Gambit (《女王的棋局》). It is about a girl who learned to play chess from a cleaner and she finally became a great chess player. But unlike the character in the program, Bishop is helping a lot of young chess players—not just one girl.",
         "Sometimes, the chess players beat (击败) their teacher. At first, Bishop did not like losing to the children. He called it \"humiliating (丢脸的)\". But then he understood it was good for him to lose. That meant his students were getting stronger.",
-        "Bishop said he was a good chess player as a boy. But he did not like to let his friends know that, worrying he would be thought as a nerd. Now that the game is more popular among young people, no one thinks less of young chess players like Eli Marquis, who is 12. Marquis joined other players on a recent day at his school's library. All the students were either playing or watching chess.",
+        "Bishop said he was a good chess player as a boy. But he did not like to let his friends know that, worrying he would be thought of as a nerd. Now that the game is more popular among young people, no one thinks less of young chess players like Eli Marquis, who is 12. Marquis joined other players on a recent day at his school's library. All the students were either playing or watching chess.",
         "The young people think that chess can help them think ahead, consider strategies (策略) and think about the influence of their decisions. \"Playing chess is like a training for the brain,\" Bishop said.",
         "Bishop said he wants to see his players get better, even if that means losing to them more often. He is happy to see so many young people playing the game but he is a little disappointed that there is only one girl on his middle school team and he hopes that will change."
       ],
-      "passageZh": "在缅因州汉普登的一所学校里，大卫·毕晓普是一名清洁工，但他也因担任里兹布鲁克中学和韦瑟比小学国际象棋队教练而闻名。\n两支队伍都在比赛中取得了优异成绩。有人将毕晓普比作电视剧《女王的棋局》中的一个角色——该剧讲述了一名女孩向清洁工学习国际象棋并最终成为棋坛高手的故事。但与剧中人物不同的是，毕晓普帮助的是众多年轻棋手，而不仅仅是一个女孩。\n有时，这些小棋手会击败他们的老师。起初，毕晓普不喜欢输给孩子们，称这“很丢脸”。但后来他明白输棋对他而言是件好事，因为这意味着他的学生们正在变得更强。\n毕晓普说自己小时候也是个下棋好手，但他当时不愿让朋友们知道，担心会被当成书呆子。如今这项运动在年轻人中更加流行，再也没有人轻视像12岁的伊莱·马奎斯这样的年轻棋手了。最近一天在学校图书馆里，马奎斯和其他棋手聚在一起，所有学生不是在下棋就是在观棋。\n年轻人认为下国际象棋能帮助他们提前思考、斟酌策略，并思考自己决定所带来的影响。“下国际象棋就像是在训练大脑。”毕晓普说。\n毕晓普表示，他希望看到队员们变得更出色，即使这意味着自己会更频繁地输给他们。看到这么多年轻人喜欢国际象棋他很高兴，但让他略感失望的是，他的中学棋队里只有一名女生，他希望这种情况能有所改变。",
       "translation": [
         {
           "para": 1,
@@ -2115,11 +2111,6 @@ window.JINAN_PAPERS.push({
               "w": "achievement",
               "pos": "n.",
               "zh": "成就"
-            },
-            {
-              "w": "compare ... to ...",
-              "pos": "phr.",
-              "zh": "把……比作……"
             }
           ]
         },
@@ -2127,7 +2118,13 @@ window.JINAN_PAPERS.push({
           "para": 2,
           "en": "Some people compare Bishop to a character from a television program, The Queen's Gambit (《女王的棋局》).",
           "zh": "有些人把毕晓普比作电视剧《女王的棋局》里的一个角色。",
-          "words": []
+          "words": [
+            {
+              "w": "compare ... to ...",
+              "pos": "phr.",
+              "zh": "把……比作……"
+            }
+          ]
         },
         {
           "para": 2,
@@ -2179,7 +2176,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Bishop said he was a good chess player as a boy. But he did not like to let his friends know that, worrying he would be thought as a nerd.",
+          "en": "Bishop said he was a good chess player as a boy. But he did not like to let his friends know that, worrying he would be thought of as a nerd.",
           "zh": "毕晓普说他小时候是个很棒的国际象棋手，但他不想让朋友知道，担心被当成书呆子。",
           "words": [
             {
@@ -2323,8 +2320,8 @@ window.JINAN_PAPERS.push({
           "stemZh": "毕晓普与电视剧中的角色有何不同？",
           "optionsZh": {
             "A": "他是一名清洁工。",
-            "B": "他赢得更多象棋比赛。",
-            "C": "他教更多的象棋选手。",
+            "B": "他赢得更多国际象棋比赛。",
+            "C": "他教更多的国际象棋选手。",
             "D": "他更喜欢教成年选手。"
           }
         },
@@ -2519,7 +2516,6 @@ window.JINAN_PAPERS.push({
         "<b>Pack smartly.</b>\n____44____ For example, big books should be put at the bottom (底部). Things that you will need to use often should be at the top. Leave room for your fruit or lunch.",
         "<b>Make sure you feel good.</b>\nWhen you finish packing, close your bag and try it out. It should feel comfortable to wear or to carry. ____45____"
       ],
-      "passageZh": "没有人愿意花太多时间在书包里找东西。如果你每次找铅笔盒都得把书包倒空，就该想想怎样打包书包了。一个整理有序的书包能让你为上课做好准备，还能让你背起来感觉舒适。一起来看看下面的步骤吧。\n把所有物品摊出来。\n在需要用书包的前一天就打包好。想想第二天上学需要带什么。如果有帮助的话，你也可以写下来。然后你就可以开始把东西归拢到一起了。\n把物品分类归组。\n为了在需要时更容易找到东西，试着把物品分类归组。你甚至可以把一些东西放进另一个更小的袋子里。例如，把钢笔、铅笔和橡皮放进铅笔盒，再把镜子和梳子放进小袋子里。\n聪明地打包。\n你如何打包很重要。例如，大书应该放在底部，经常要用的东西应该放在顶部，还要给水果或午餐留出空间。\n确保背起来感觉良好。\n打包完毕后，合上书包试背一下。背着或提着都应该感到舒适。如果不够舒服，你可能需要调整一下东西的位置。",
       "sharedOptions": [
         {
           "key": "A",
@@ -2543,13 +2539,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "key": "E",
-          "text": "You can also write down if it helps.",
+          "text": "You can also write it down if it helps.",
           "zh": "如果有帮助，你也可以写下来。"
         },
         {
           "key": "F",
           "text": "If not, you might need to move things around.",
-          "zh": "如果不是这样，你可能需要调整一下物品的位置。"
+          "zh": "如果不是这样，你可能需要把东西挪动一下位置。"
         },
         {
           "key": "G",
@@ -2627,7 +2623,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "[[42|You can also write down if it helps.]]",
+          "en": "[[42|You can also write it down if it helps.]]",
           "zh": "如果有帮助的话，你也可以写下来。",
           "words": [
             {
@@ -2665,7 +2661,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "You could even put some things in another, smaller bag.",
-          "zh": "你甚至可以把一些物品放进另一个小袋子里。",
+          "zh": "你甚至可以把一些物品放进另一个更小的袋子里。",
           "words": []
         },
         {
@@ -2750,7 +2746,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[45|If not, you might need to move things around.]]",
-          "zh": "如果不够舒服，你可能需要挪动调整一下里面的东西。",
+          "zh": "如果不是这样，你可能需要把东西挪动一下位置。",
           "words": [
             {
               "w": "move around",
@@ -2865,7 +2861,7 @@ window.JINAN_PAPERS.push({
           "answer": "E",
           "knowledgePoint": "七选五 · 步骤递进衔接（Think → write down → put together）",
           "keyPoint": "七选五 · 步骤递进衔接（Think → write down → put together）",
-          "analysis": "本段小标题是把所有物品摊出来，前一句让你先想好第二天要带的东西（Think about what you need to take to school the next day.），后一句才开始收拾（And then you can start to put things together.）。E 项“**You can also write down if it helps.**”（如果有帮助，你也可以写下来）正好承接“想好清单”，以 also 补充辅助办法，过渡到下一步整理。官方答案：E。",
+          "analysis": "本段小标题是把所有物品摊出来，前一句让你先想好第二天要带的东西（Think about what you need to take to school the next day.），后一句才开始收拾（And then you can start to put things together.）。E 项“**You can also write it down if it helps.**”（如果有帮助，你也可以写下来）正好承接“想好清单”，以 also 补充辅助办法，过渡到下一步整理。官方答案：E。",
           "handout": {
             "core": "先想需要带什么 → 也可以写下来（E）→ 再开始归拢物品。",
             "trap": "无。",
@@ -3028,12 +3024,11 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读下面对话，从每题所给的A、B、C、D四个选项中选出一个最佳答案完成对话。",
       "type": "mcq",
       "passage": "Emily: Hello, Carlos. ____46____\nCarlos: Fine, thank you. What are you doing, Emily?\nEmily: I'm reading news about Quan Hongchan now. ____47____\nCarlos: Yes. But I just know a little about her.\nEmily: Here's the exciting news. She won the gold medal again at the 2024 Paris Olympic Games.\nCarlos: Wow, she is really a talented diver.\nEmily: ____48____\nCarlos: Totally agree. She encourages us to work hard.\nEmily: Yes. Many young people want to be players like her when they grow up.\nCarlos: Sounds great. ____49____\nEmily: I want to be a doctor. How about you, Carlos?\nCarlos: I hope to be a TV reporter one day.\nEmily: ____50____",
-      "passageZh": "埃米莉：你好，卡洛斯。近来一切都好吗？\n卡洛斯：很好，谢谢。你在干什么呢，埃米莉？\n埃米莉：我现在正在看关于全红婵的新闻。你认识她吗？\n卡洛斯：认识，不过我对她只了解一点点。\n埃米莉：有个令人激动的消息。她在2024年巴黎奥运会上再次赢得了金牌。\n卡洛斯：哇，她真是一位有天赋的跳水运动员。\n埃米莉：而且她是我们学习的好榜样。\n卡洛斯：完全同意。她激励着我们努力奋斗。\n埃米莉：是的。很多年轻人长大后想成为像她一样的运动员。\n卡洛斯：听起来很棒。你的理想职业是什么？\n埃米莉：我想成为一名医生。你呢，卡洛斯？\n卡洛斯：我希望有一天能当一名电视台记者。\n埃米莉：祝愿我们的梦想都能成真！",
       "translation": [
         {
           "para": 1,
           "en": "Emily: Hello, Carlos. [[46|How's everything going?]]",
-          "zh": "埃米莉：你好，卡洛斯。近来一切都好吗？",
+          "zh": "埃米莉：你好，卡洛斯。一切都好吗？",
           "words": [
             {
               "w": "How's everything going?",
@@ -3069,7 +3064,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Emily: Here's the exciting news. She won the gold medal again at the 2024 Paris Olympic Games.",
-          "zh": "埃米莉：有个好消息。她在2024年巴黎奥运会上再次赢得了金牌。",
+          "zh": "埃米莉：有个令人激动的消息。她在2024年巴黎奥运会上再次赢得了金牌。",
           "words": [
             {
               "w": "gold medal",
@@ -3164,7 +3159,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Emily: [[50|Hope our dreams will come true!]]",
-          "zh": "埃米莉：祝愿我们的梦想都能成真！",
+          "zh": "埃米莉：希望我们的梦想都能成真！",
           "words": [
             {
               "w": "come true",
@@ -3425,7 +3420,6 @@ window.JINAN_PAPERS.push({
         "With ____61____ three walls facing the street, the courtyard isn't joined to other buildings. Seen from above, it ____62____ the Chinese word \"囍\". The word means ____63____ and luck in China.",
         "In 1986, it became a museum ____64____ about 5,000 works. These works ____65____ the folk customs (民俗) in mid-Shanxi. You can learn about Shanxi's culture in the Qiao's Grand Courtyard!"
       ],
-      "passageZh": "2024年五一假期，山西乔家大院举办了一场活动，让游客了解山西传统文化。乔家大院是一处历史悠久的绝妙之地，许多著名的电视剧和电影都在这里拍摄。\n乔家大院坐落于祁县，展现了清代中国民居的建筑风格。这座院落始建于1756年，随着更多房屋陆续增建，它成了一座大型建筑群。乔家大院十分特别，因为每座房屋都由走廊相连，这使得主人很容易保护院落。\n从大门进去，一条长路通向主厅。这条路将院落分成南院和北院。每个院子都有主人居住的正房以及供访客居住的厢房。乔家大院还有许多色彩斑斓的彩绘。\n由于它的三面高墙临街，这座院落不与其他建筑相连。从高空俯瞰，它看起来像汉字“囍”。这个字在中国象征着幸福与吉祥。\n1986年，它成为了一座拥有约5000件藏品的博物馆。这些藏品展示了晋中地区的民俗风情。在乔家大院里，你可以领略到山西的文化！",
       "translation": [
         {
           "para": 1,
@@ -3436,25 +3430,26 @@ window.JINAN_PAPERS.push({
               "w": "traditional culture",
               "pos": "n.",
               "zh": "传统文化"
-            },
-            {
-              "w": "shoot",
-              "pos": "v.",
-              "zh": "拍摄（过去分词 shot）"
             }
           ]
         },
         {
           "para": 1,
           "en": "The Qiao's Grand Courtyard is a [[51|wonderful]] place with a long history.",
-          "zh": "乔家大院是一个历史悠久的绝妙去处。",
+          "zh": "乔家大院是一个历史悠久的极好的地方。",
           "words": []
         },
         {
           "para": 1,
           "en": "Many famous TV shows and [[52|movies]] were shot (拍摄) here.",
           "zh": "许多著名的电视剧和电影都是在这里拍摄的。",
-          "words": []
+          "words": [
+            {
+              "w": "shoot",
+              "pos": "v.",
+              "zh": "拍摄（过去分词 shot）"
+            }
+          ]
         },
         {
           "para": 2,
@@ -4313,7 +4308,7 @@ window.JINAN_PAPERS.push({
               "excited adj. 兴奋的"
             ]
           },
-          "stemZh": "汤姆兴奋的时候说话很大声。",
+          "stemZh": "汤姆兴奋的时候______ (loud) 说话。",
           "sit": {
             "fill": "loudly",
             "en": "Tom spoke loudly when he was excited.",
@@ -4378,7 +4373,7 @@ window.JINAN_PAPERS.push({
               "scary movie 恐怖片"
             ]
           },
-          "stemZh": "我不喜欢恐怖电影，因为它们毫无意义。",
+          "stemZh": "我不喜欢恐怖电影，因为它们______ (meaning)。",
           "sit": {
             "fill": "meaningless",
             "en": "I don't like scary movies because they are meaningless.",
@@ -4437,7 +4432,7 @@ window.JINAN_PAPERS.push({
               "anything pron. 任何东西；某事"
             ]
           },
-          "stemZh": "辛迪在北京给她妈妈买了什么东西吗？",
+          "stemZh": "辛迪在北京给她妈妈买______ (something) 了吗？",
           "sit": {
             "fill": "anything",
             "en": "Did Cindy buy anything for her mother in Beijing?",
@@ -4497,7 +4492,7 @@ window.JINAN_PAPERS.push({
               "shopping mall 购物中心"
             ]
           },
-          "stemZh": "这家购物中心在周末总是很拥挤。",
+          "stemZh": "这家购物中心在周末总是______ (crowd)。",
           "sit": {
             "fill": "crowded",
             "en": "The shopping mall is always crowded on weekends.",
@@ -4562,7 +4557,7 @@ window.JINAN_PAPERS.push({
               "make sb. laugh 让某人大笑"
             ]
           },
-          "stemZh": "我哥哥比我更风趣。他经常逗人们大笑。",
+          "stemZh": "我哥哥比我______ (funny)。他经常逗人们大笑。",
           "sit": {
             "fill": "funnier",
             "en": "My brother is funnier than me. He makes people laugh a lot.",
@@ -4627,7 +4622,7 @@ window.JINAN_PAPERS.push({
               "discussion n. 讨论"
             ]
           },
-          "stemZh": "我们在今天的英语课上进行了一场关于电视节目的讨论。",
+          "stemZh": "我们在今天的英语课上进行了一场关于电视节目的______ (discuss)。",
           "sit": {
             "fill": "discussion",
             "en": "We had a discussion about TV shows in today's English class.",
@@ -4697,7 +4692,7 @@ window.JINAN_PAPERS.push({
               "suddenly adv. 突然地"
             ]
           },
-          "stemZh": "这个年轻人听到这个好消息时突然站了起来。",
+          "stemZh": "这个年轻人听到这个好消息时突然______ (stand) 起来。",
           "sit": {
             "fill": "stood",
             "en": "The young man stood up suddenly when he heard the good news.",
@@ -4760,7 +4755,6 @@ window.JINAN_PAPERS.push({
         "There was something wrong with Schrager's brain, so it was difficult for her ____76____ (move) freely like other people. ____77____ she never gave up and kept training hard. Cycling made her forget her disability. \"Cycling ____78____ (bring) me great fun and happiness,\" Schrager said. And she hoped all people could have ____79____ (they) dreams and try to make them come true.",
         "\"I'm happy I can take part ____80____ the 2024 Paralympic Games. I will always try my best for my dreams in the future life,\" Schrager said."
       ],
-      "passageZh": "2024年残奥会于2024年8月28日在法国开幕。大约有4400名残疾人运动员参加了本届残奥会。\n达芙妮·施拉格就是其中之一。她于2019年成为一名自行车运动员。2022年，她赢得了人生第一个世界奖项。登上残奥会舞台是她最大的梦想，她为此刻苦训练。\n施拉格的大脑有些问题，因此她很难像其他人一样自由活动。但她从未放弃，一直坚持刻苦训练。骑行让她忘记了自己的残疾。“骑行给我带来了巨大的乐趣和幸福感，”施拉格说。她还希望所有人都能拥有自己的梦想并努力让梦想成真。\n“我很开心能够参加2024年残奥会。在未来的生活中，我会一直为了自己的梦想竭尽全力，”施拉格说道。",
       "translation": [
         {
           "para": 1,
@@ -4932,7 +4926,7 @@ window.JINAN_PAPERS.push({
               "disabled adj. 残疾的"
             ]
           },
-          "stemZh": "大约有4400名残疾人运动员参加了残奥会。"
+          "stemZh": "大约有4400名残疾人______ (play) 参加了残奥会。"
         },
         {
           "id": "74",
@@ -4955,7 +4949,7 @@ window.JINAN_PAPERS.push({
               "world award 世界奖项"
             ]
           },
-          "stemZh": "2022年，她赢得了她的第一个世界奖项。"
+          "stemZh": "2022年，她______ (win) 她的第一个世界奖项。"
         },
         {
           "id": "75",
@@ -4977,7 +4971,7 @@ window.JINAN_PAPERS.push({
               "the biggest dream 最大的梦想"
             ]
           },
-          "stemZh": "登上残奥会舞台是她最大的梦想。"
+          "stemZh": "参加残奥会是她______ (big) 梦想。"
         },
         {
           "id": "76",
@@ -5000,7 +4994,7 @@ window.JINAN_PAPERS.push({
               "brain n. 大脑"
             ]
           },
-          "stemZh": "施拉格的大脑有些问题，所以她很难像其他人一样自由活动。"
+          "stemZh": "施拉格的大脑有问题，所以她很难像其他人一样自由______ (move)。"
         },
         {
           "id": "77",
@@ -5023,7 +5017,7 @@ window.JINAN_PAPERS.push({
               "keep doing sth. 坚持做某事"
             ]
           },
-          "stemZh": "但她从未放弃，坚持刻苦训练。"
+          "stemZh": "______ 她从未放弃，一直刻苦训练。"
         },
         {
           "id": "78",
@@ -5046,7 +5040,7 @@ window.JINAN_PAPERS.push({
               "bring sb. sth. 带给某人某物"
             ]
           },
-          "stemZh": "“骑行给我带来了巨大的乐趣和幸福感，”施拉格说。"
+          "stemZh": "“骑行______ (bring) 我极大的乐趣和幸福感，”施拉格说。"
         },
         {
           "id": "79",
@@ -5068,7 +5062,7 @@ window.JINAN_PAPERS.push({
               "come true 实现"
             ]
           },
-          "stemZh": "她希望所有人都能拥有自己的梦想并努力让梦想成真。"
+          "stemZh": "她还希望所有人都能拥有______ (they) 梦想并努力让梦想成真。"
         },
         {
           "id": "80",
@@ -5091,7 +5085,7 @@ window.JINAN_PAPERS.push({
               "try one's best 竭尽全力"
             ]
           },
-          "stemZh": "“我很高兴能够参加2024年残奥会。在未来的生活中，我会一直为了梦想全力以赴，”施拉格说。"
+          "stemZh": "“我很高兴能够参加______ 2024年残奥会。在未来的生活中，我会一直为了梦想全力以赴，”施拉格说。"
         }
       ]
     },
@@ -5202,7 +5196,7 @@ window.JINAN_PAPERS.push({
               "go to the cinema 去电影院"
             ]
           },
-          "stemZh": "A：______？\nB：一个月一次。而且我昨天刚去过那里。",
+          "stemZh": "A：______？\nB：一个月一次。而且我昨天去过那里。",
           "sit": {
             "en": "How often do you go to the movies?",
             "zh": "你隔多久去看电影？",
@@ -5540,7 +5534,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The wonderful view made me forget all my tiredness.",
-          "zh": "山顶绝美的风景让我忘却了所有疲惫。",
+          "zh": "美妙的风景让我忘却了所有疲惫。",
           "words": [
             {
               "w": "view",
@@ -5751,19 +5745,19 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "My cousin shared her umbrella with me and encouraged me to keep going.",
-            "zh": "表姐和我共撑一把伞，并鼓励我继续前行。",
+            "zh": "表姐和我共撑一把伞，并鼓励我继续往前走。",
             "pattern": "share sth. with sb. and encourage sb. to do sth.",
             "note": "并列动作紧凑传神，自然体现人物间的关爱与支持。"
           },
           {
             "en": "The wonderful view made me forget all my tiredness.",
-            "zh": "绝美的风景让我忘却了所有疲惫。",
+            "zh": "美妙的风景让我忘却了所有疲惫。",
             "pattern": "sth. made me forget all my ...",
             "note": "用使役动词 make 表达内心愉悦，比 I was very happy 更生动。"
           },
           {
             "en": "From that day, I learned that we should never give up easily.",
-            "zh": "从那一天起，我懂得了我们绝不应轻言放弃。",
+            "zh": "从那一天起，我懂得了我们绝不应该轻言放弃。",
             "pattern": "From that day, I learned that ...",
             "note": "记叙文末段点题升华的清晰过渡句。"
           }

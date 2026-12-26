@@ -286,8 +286,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "My mother is a nurse. She cares a lot of patients.",
-          "zh": "我妈妈是一名护士。她照料着很多病人。",
+          "en": "My mother is a nurse. She cares a lot for patients.",
+          "zh": "我妈妈是一名护士。她很用心地照顾病人。",
           "words": [
             {
               "w": "nurse",
@@ -408,7 +408,7 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "**Mrs. Smith**: Hello, boys and girls! Let's talk about your parents' jobs in this class!",
-        "**Edward**: My father is a basketball coach. He often teaches me how to play basketball in the gym. My mother is a nurse. She cares a lot of patients.",
+        "**Edward**: My father is a basketball coach. He often teaches me how to play basketball in the gym. My mother is a nurse. She cares a lot for patients.",
         "**Judy**: My father is a scientist. He works in a lab. I want to be a scientist like him. My mother is a middle school teacher. She loves her students very much.",
         "**Sally**: My father is a pilot. He takes people to different places. My mother is a TV reporter. They are very busy so they have little time to be with me. But still, I love them.",
         "**Alina**: My parents are cleaners. No matter how bad the weather is, they get outside early in the morning and clean the streets. Sometimes I prepare breakfast for them.",
@@ -466,7 +466,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "27",
           "stem": "What is the right order of the events that happened at the train station according to the passage?\n① The writer's daughter complained.\n② The businessman felt impatient.\n③ The old man counted coins to buy water.\n④ The writer bought water for the old man.",
-          "stemZh": "根据短文内容，火车站发生事件的正确顺序是什么？\n① 作者的女儿抱怨起来。\n② 那位商人感到不耐烦。\n③ 老人慢慢数硬币想买水。\n④ 作者给老人买了水。",
+          "stemZh": "根据短文内容，火车站发生事件的正确顺序是什么？\n① 作者的女儿抱怨起来。\n② 那位商人感到不耐烦。\n③ 老人数硬币，想买水。\n④ 作者给老人买了水。",
           "options": [
             {
               "key": "A",
@@ -611,7 +611,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "告诉我们要学会与他人分享。",
             "B": "告诉我们不要嘲笑穷人。",
-            "C": "告诉我们行动中的善意胜过言语（身教胜于言传）。",
+            "C": "告诉我们行动中的善意胜过言语（行动胜于言语）。",
             "D": "与我们分享一段有趣的经历。"
           },
           "answer": "C",
@@ -675,7 +675,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Dressed poorly, he was standing in front of the counter (柜台) while counting coins slowly to buy just one bottle of water.",
-          "zh": "他衣着简朴，站在柜台前慢慢数着硬币，只想买一瓶水。",
+          "zh": "他穿得很破旧，站在柜台前慢慢数着硬币，只想买一瓶水。",
           "words": [
             {
               "w": "counter",
@@ -810,7 +810,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "She waves, makes eye contact (接触) and says \"hi\" to people on the street.",
-          "zh": "在街上，她会挥手、注视对方并微笑着向人打招呼。",
+          "zh": "在街上，她会向人们挥手，和他们进行眼神接触，并对他们说“嗨”。",
           "words": [
             {
               "w": "eye contact",
@@ -912,7 +912,7 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "能够迅速传播（具有传染性）的。",
+            "A": "能够迅速传播的。",
             "B": "能够轻松呼吸的。",
             "C": "容易改变的。",
             "D": "能很快入睡的。"
@@ -933,7 +933,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "32",
           "stem": "Why do Olympic runners often yawn before a race?",
-          "stemZh": "奥运会短跑运动员为什么经常在赛前打哈欠？",
+          "stemZh": "奥运会赛跑运动员为什么经常在赛前打哈欠？",
           "options": [
             {
               "key": "A",
@@ -1043,7 +1043,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "推理判断 · 综合多段科学发现得出合理推断（cool down / notice things more quickly → good for people）",
-          "analysis": "逐项比对原文：A 项与第 2 段“everyone yawns in the same way”相反；B 项与末段“Scientists do not spend much time studying yawning. That is probably because yawning does not hurt.”相悖；C 项与第 4 段“yawning makes you notice things more quickly”相反；D 项正确，第 3 段指出科学家发现打哈欠能帮发热的大脑降温，第 4 段指出一些科学家认为打哈欠能拉伸肌肉与鼓膜、帮助人更敏捷地察觉周围事物，由此可合理推断一些科学家认为打哈欠对人体有益，故选 D。（注：网传部分文字版答案将本题误印为 B，但末段明确说明科学家并未在打哈欠研究上投入太多时间，据原文严谨校订为 D。）",
+          "analysis": "逐项比对原文：A 项与第 2 段“everyone yawns in the same way”相反；B 项与末段“Scientists do not spend much time studying yawning. That is probably because yawning does not hurt.”相悖；C 项与第 4 段“yawning makes you notice things more quickly”相反；D 项正确，第 3 段指出科学家发现打哈欠能帮发热的大脑降温，第 4 段指出一些科学家认为打哈欠能拉伸肌肉与鼓膜、帮助人更敏捷地察觉周围事物，由此可合理推断一些科学家认为打哈欠对人体有益，故选 D。",
           "handout": {
             "core": "第 3 段帮大脑降温 + 第 4 段帮助更快察觉事物 → 科学家认为打哈欠可能对人有益（选 D）。",
             "trap": "A、C 与原文直接相反；B 看似合理但与末段“Scientists do not spend much time studying yawning”矛盾。",
@@ -1244,7 +1244,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Olympic runners, for example, often yawn before a race.",
-          "zh": "例如，奥运会径赛运动员就经常在赛前打哈欠。",
+          "zh": "例如，奥运会赛跑运动员就经常在赛前打哈欠。",
           "words": [
             {
               "w": "for example",
@@ -1279,7 +1279,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Some scientists believe that yawning makes you notice things more quickly.",
-          "zh": "一些科学家认为，打哈欠能让你更迅速地察觉周围的事物。",
+          "zh": "一些科学家认为，打哈欠能让你更迅速地察觉事物。",
           "words": [
             {
               "w": "notice",
@@ -1291,7 +1291,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "When you yawn, you breathe deeply.",
-          "zh": "打哈欠时，你会深深吸一口气。",
+          "zh": "打哈欠时，你会深深地呼吸。",
           "words": [
             {
               "w": "deeply",
@@ -1373,7 +1373,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "That is probably because yawning does not hurt. It is just something we do.",
-          "zh": "这大概是因为打哈欠并没有什么害处，它只是我们自然而然会做的事。",
+          "zh": "这大概是因为打哈欠并没有什么害处，它只是我们会做的一件事。",
           "words": [
             {
               "w": "hurt",
@@ -1891,7 +1891,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "But noise pollution is another necessary thing we need to be monitoring.",
-          "zh": "但噪声污染是另一件我们必须持续监测的重要问题。",
+          "zh": "但噪声污染是我们需要监测的另一件必要的事情。",
           "words": [
             {
               "w": "monitor",
@@ -1921,18 +1921,13 @@ window.JINAN_PAPERS.push({
               "w": "deal with",
               "pos": "phr.",
               "zh": "处理；应对"
-            },
-            {
-              "w": "undo",
-              "pos": "v.",
-              "zh": "消除；撤销"
             }
           ]
         },
         {
           "para": 6,
           "en": "You can reduce or turn off sound immediately.",
-          "zh": "你可以立刻减小或关闭声源。",
+          "zh": "你可以立刻减小或关掉声音。",
           "words": [
             {
               "w": "immediately",
@@ -1944,8 +1939,14 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "It's not like plastics or climate change, which are much harder to undo.",
-          "zh": "它不像塑料污染或气候变化那样更难消除后果。",
-          "words": []
+          "zh": "它不像塑料或气候变化，那些要难消除得多。",
+          "words": [
+            {
+              "w": "undo",
+              "pos": "v.",
+              "zh": "消除；撤销"
+            }
+          ]
         }
       ],
       "passage": [
@@ -1987,11 +1988,11 @@ window.JINAN_PAPERS.push({
         {
           "key": "E",
           "text": "About half of those parents reported that their kids did volunteer work.",
-          "zh": "大约一半的这些家长报告说他们的孩子做过志愿工作。"
+          "zh": "这些家长中大约有一半报告说，他们的孩子做过志愿工作。"
         },
         {
           "key": "F",
-          "text": "That's according to a new research published in JAMA Network Open, in May.",
+          "text": "That's according to a new piece of research published in JAMA Network Open, in May.",
           "zh": "这是根据五月发表在《美国医学会杂志网络开放版》上的一项新研究得出的。"
         },
         {
@@ -2006,10 +2007,10 @@ window.JINAN_PAPERS.push({
           "stem": "请选择填入第 41 空的最佳句子：",
           "answer": "F",
           "score": 2,
-          "knowledgePoint": "七选五 · 代词指代与研究出处衔接（a new research → It found that ...）",
-          "analysis": "空前提出观点：参与志愿服务的青少年不仅帮助社区，也可能在帮助自己；空后紧接“**It** found that volunteering ... is connected with better wellness”（它发现志愿服务与更好的身心健康有关）。这里的代词 It 必然指代空处刚提到的一项研究，F 项“That's according to **a new research** published in JAMA Network Open, in May.”恰好引出研究出处并与 It 严丝合缝，故选 F。官方答案：F。",
+          "knowledgePoint": "七选五 · 代词指代与研究出处衔接（a new piece of research → It found that ...）",
+          "analysis": "空前提出观点：参与志愿服务的青少年不仅帮助社区，也可能在帮助自己；空后紧接“**It** found that volunteering ... is connected with better wellness”（它发现志愿服务与更好的身心健康有关）。这里的代词 It 必然指代空处刚提到的一项研究，F 项“That's according to **a new piece of research** published in JAMA Network Open, in May.”恰好引出研究出处并与 It 严丝合缝，故选 F。官方答案：F。",
           "handout": {
-            "core": "空后主语 It found that... 指代新研究 → 选 F（a new research published in ...）。",
+            "core": "空后主语 It found that... 指代新研究 → 选 F（a new piece of research published in ...）。",
             "trap": "G 项虽也在解释志愿服务，但不能充当后句 It found 的逻辑主语。",
             "vocab": [
               "be connected with 与……有关",
@@ -2110,7 +2111,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "[[41|That's according to a new research published in JAMA Network Open, in May.]]",
+          "en": "[[41|That's according to a new piece of research published in JAMA Network Open, in May.]]",
           "zh": "这是根据五月发表在《美国医学会杂志网络开放版》上的一项新研究得出的。",
           "words": [
             {
@@ -2198,7 +2199,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[42|About half of those parents reported that their kids did volunteer work.]]",
-          "zh": "大约一半的家长报告说他们的孩子做过志愿工作。",
+          "zh": "这些家长中大约有一半报告说，他们的孩子做过志愿工作。",
           "words": []
         },
         {
@@ -2257,7 +2258,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "So it's impossible to say for sure that volunteering leads to better mental and physical health.",
-          "zh": "因此无法确切断言志愿服务直接带来了更好的身心健康。",
+          "zh": "因此无法确切断言志愿服务会带来更好的身心健康。",
           "words": [
             {
               "w": "lead to",
@@ -2406,7 +2407,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "情景交际 · 由答句 Because 锁定原因提问（Why did you go there?）",
-          "analysis": "下句 Helen 回答“**Because** I want to honor Quyuan there.”（因为我想去那里纪念屈原。），答句以 Because 开头说明原因，故上句 Mark 必然用 Why 提问“你为什么去那里？”，对应 D 项 Why did you go there?。官方答案：D。",
+          "analysis": "下句 Helen 回答“**Because** I want to honor Qu Yuan there.”（因为我想去那里纪念屈原。），答句以 Because 开头说明原因，故上句 Mark 必然用 Why 提问“你为什么去那里？”，对应 D 项 Why did you go there?。官方答案：D。",
           "handout": {
             "core": "答句出现 Because ... → 问句用 Why 提问原因（选 D）。",
             "trap": "遇到 Because 答句，直接排查四个选项中的 Why 问句即可迅速锁定。",
@@ -2558,7 +2559,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "我去看望祖父母了。",
             "B": "天气非常热。",
-            "C": "我在为一场重要考试复习。",
+            "C": "我当时在为一场重要的考试复习。",
             "D": "我不喜欢汨罗市。"
           },
           "answer": "C",
@@ -2616,7 +2617,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Mark: Oh, surprising. [[46|Why did you go there?]]",
-          "zh": "马克：哦，真令人惊喜。你为什么去那里？",
+          "zh": "马克：哦，真令人惊讶。你为什么去那里？",
           "words": [
             {
               "w": "surprising",
@@ -2627,7 +2628,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Helen: Because I want to honor Quyuan there.",
+          "en": "Helen: Because I want to honor Qu Yuan there.",
           "zh": "海伦：因为我想去那里纪念屈原。",
           "words": [
             {
@@ -2682,7 +2683,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 13,
           "en": "Mark: Yes, I do. But [[50|I studied for an important test.]] I will take it on the morning of June 15th.",
-          "zh": "马克：是的，我喜欢。不过我在为一场重要的考试复习。我将在 6 月 15 日上午参加考试。",
+          "zh": "马克：是的，我喜欢。不过我当时在为一场重要的考试复习。我将在 6 月 15 日上午参加考试。",
           "words": [
             {
               "w": "important",
@@ -2710,7 +2711,7 @@ window.JINAN_PAPERS.push({
         "Mark: I haven't seen you for a long time. Where did you go during the Dragon Boat Festival?",
         "Helen: I went to Miluo city with my parents.",
         "Mark: Oh, surprising. ___46___",
-        "Helen: Because I want to honor Quyuan there.",
+        "Helen: Because I want to honor Qu Yuan there.",
         "Mark: ___47___",
         "Helen: I watched the dragon boat races and ate some delicious *zongzi*.",
         "Mark: Sounds good. How was the *zongzi* there?",
@@ -2830,10 +2831,10 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "好地",
-            "B": "高地",
-            "C": "快地",
-            "D": "远地"
+            "A": "好",
+            "B": "高",
+            "C": "快",
+            "D": "远"
           },
           "answer": "D",
           "score": 1,
@@ -3333,13 +3334,7 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "Think Outside the Box",
           "zh": "跳出思维定式",
-          "words": [
-            {
-              "w": "creative",
-              "pos": "adj.",
-              "zh": "有创造力的"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -3350,6 +3345,11 @@ window.JINAN_PAPERS.push({
               "w": "importance",
               "pos": "n.",
               "zh": "重要性"
+            },
+            {
+              "w": "creative",
+              "pos": "adj.",
+              "zh": "有创造力的；创造性的"
             }
           ]
         },
@@ -3378,7 +3378,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I had many [[52|skills]] of making paper planes, so I made the best plane I could and it flew pretty [[53|far]].",
+          "en": "I had many [[52|skills]] in making paper planes, so I made the best plane I could and it flew pretty [[53|far]].",
           "zh": "我掌握了许多折纸飞机的技巧，因此折出了自己所能做的最好的一架飞机，它飞得相当远。",
           "words": [
             {
@@ -3397,7 +3397,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He stood there at the starting line with a normal piece of paper.",
-          "zh": "他手里只拿着一张普通的纸站在起跑线上。",
+          "zh": "他拿着一张普通的纸站在起跑线上。",
           "words": [
             {
               "w": "starting line",
@@ -3433,7 +3433,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "We were so [[57|surprised]] by what he had done.",
-          "zh": "我们对他的做法感到无比惊讶。",
+          "zh": "我们对他的做法感到非常惊讶。",
           "words": []
         },
         {
@@ -3553,7 +3553,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Then we may discover much easier methods which produce a better [[65|result]].",
-          "zh": "那样我们就能发现更简便的方法，从而取得更好的结果。",
+          "zh": "那样我们就可能发现简便得多的方法，从而取得更好的结果。",
           "words": []
         },
         {
@@ -3571,7 +3571,7 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "I learned the importance of creative thinking in a club activity many years ago.",
-        "When I was in high school, our instructor, a physics teacher, told us to make a paper plane of any ___51___. The goal was to get it to fly as far as possible. I had many ___52___ of making paper planes, so I made the best plane I could and it flew pretty ___53___.",
+        "When I was in high school, our instructor, a physics teacher, told us to make a paper plane of any ___51___. The goal was to get it to fly as far as possible. I had many ___52___ in making paper planes, so I made the best plane I could and it flew pretty ___53___.",
         "One guy made the greatest, yet the ___54___ paper plane. He stood there at the starting line with a normal piece of paper. Some classmates stretched their necks while ___55___ at him. Moments later, he took that piece of paper, made it into a ___56___, and threw it down the hallway. We were so ___57___ by what he had done. We never ___58___ things to happen like this. All of us were ___59___ easily by him. Some of the students got mad and said that it was unfair.",
         "The physics teacher said, \"How so? He didn't do anything wrong ___60___ a paper ball is different. It is indeed (确实) a shape.\"",
         "Yes, the boy didn't cheat. He just ___61___ the task in a creative way. In our life, what we are taught ___62___ our experience. We do everything according to it. However, what we learned gets in the way of our development at some point. It really keeps us from ___63___ new ideas and destroys our creativity. So it is truly ___64___ for us to learn to think outside the box. Then we may discover much easier methods which produce a better ___65___. Just like the boy in the story, we are supposed to think creatively."
@@ -3622,7 +3622,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "67",
           "stem": "While my aunt was talking with my mom at home, my cousin felt a bit ______ (boring).",
-          "stemZh": "姑姑和妈妈在家聊天时，我表妹觉得有点______。",
+          "stemZh": "姑姑和妈妈在家聊天时，我表妹觉得有点______ (boring)。",
           "answer": "bored",
           "accept": [
             "bored"
@@ -3642,7 +3642,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "68",
           "stem": "There we bought two kites and started flying ______ (they).",
-          "stemZh": "在那里我们买了两个风筝，然后开始放______。",
+          "stemZh": "在那里我们买了两个风筝，然后开始放______ (they)。",
           "answer": "them",
           "accept": [
             "them"
@@ -3661,7 +3661,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "69",
           "stem": "Later, we ______ (sit) down on a bench and looked at the gardens.",
-          "stemZh": "后来，我们在长椅上______下来，欣赏着花园。",
+          "stemZh": "后来，我们在长椅上______ (sit) 下来，欣赏着花园。",
           "answer": "sat",
           "accept": [
             "sat"
@@ -3700,7 +3700,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "71",
           "stem": "As adults, we often make plans ______ (careful) in order to have a great day.",
-          "stemZh": "作为成年人，为了度过美好的一天，我们常常______制订计划。",
+          "stemZh": "作为成年人，为了度过美好的一天，我们常常______ (careful) 制订计划。",
           "answer": "carefully",
           "accept": [
             "carefully"
@@ -3720,7 +3720,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "72",
           "stem": "Some people think that making a lot of money ______ (make) them have a nice day.",
-          "stemZh": "有些人认为赚很多钱______让他们度过愉快的一天。",
+          "stemZh": "有些人认为赚很多钱______ (make) 他们拥有愉快的一天。",
           "answer": "will make",
           "accept": [
             "will make",
@@ -3740,7 +3740,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "73",
           "stem": "I think we should be more like ______ (child).",
-          "stemZh": "我认为我们应该更像______一样。",
+          "stemZh": "我认为我们应该更像______ (child) 一样。",
           "answer": "children",
           "accept": [
             "children"
@@ -3759,7 +3759,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "74",
           "stem": "They don't think about money ______ what will happen tomorrow.",
-          "stemZh": "他们不会去想金钱，______不会想明天会发生什么。",
+          "stemZh": "他们不会去想金钱，______不会去想明天会发生什么。",
           "answer": "or",
           "accept": [
             "or"
@@ -3778,7 +3778,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "75",
           "stem": "Today is a gift. That's why it ______ (call) present.",
-          "stemZh": "今天是一份礼物。这就是为什么它______“present（当下/礼物）”。",
+          "stemZh": "今天是一份礼物。这就是为什么它______ (call) “present（当下/礼物）”。",
           "answer": "is called",
           "accept": [
             "is called"
@@ -3855,7 +3855,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "While we were doing that, Alice jumped up and down and I knew she was truly having great fun.",
-          "zh": "放风筝时，爱丽丝高兴得跳上跳下，我知道她真的玩得非常开心。",
+          "zh": "放风筝时，爱丽丝蹦蹦跳跳的，我知道她真的玩得非常开心。",
           "words": [
             {
               "w": "jump up and down",
@@ -3937,7 +3937,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I think we should be more like [[73|children]].",
-          "zh": "但我认为我们应该更像孩子一样。",
+          "zh": "我认为我们应该更像孩子一样。",
           "words": [
             {
               "w": "child",
@@ -3949,7 +3949,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They don't think about money [[74|or]] what will happen tomorrow.",
-          "zh": "他们不会去想金钱，也不会担忧明天会发生什么。",
+          "zh": "他们不会去想金钱，也不会去想明天会发生什么。",
           "words": []
         },
         {
@@ -3978,7 +3978,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Yesterday is a history. Tomorrow is a mystery.",
+          "en": "Yesterday is history. Tomorrow is a mystery.",
           "zh": "昨天已成为历史，明天仍是个谜。",
           "words": [
             {
@@ -4016,7 +4016,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Last Sunday, I had a perfect day! My aunt came to my home (66) ______ her six-year-old daughter Alice in the morning. While my aunt was talking with my mom at home, my cousin felt a bit (67) ______ (boring). So I took Alice to the park near my home. There we bought two kites and started flying (68) ______ (they). While we were doing that, Alice jumped up and down and I knew she was truly having great fun. Later, we (69) ______ (sit) down on a bench and looked at the gardens. As we were sitting there, Alice looked up at me and said, \"What (70) ______ great day today!\" I smiled at her and agreed. We did something quite common, yet we were very happy.",
         "Many people wait for their \"best days\". But I think today is our perfect day. As adults, we often make plans (71) ______ (careful) in order to have a great day. Some people think that making a lot of money (72) ______ (make) them have a nice day. I think we should be more like (73) ______ (child). They don't think about money (74) ______ what will happen tomorrow. They really live in the moment and enjoy the moment!",
-        "We often hear the expression that we should live in the present. Yesterday is a history. Tomorrow is a mystery. Today is a gift. That's why it (75) ______ (call) present. So seize the day!"
+        "We often hear the expression that we should live in the present. Yesterday is history. Tomorrow is a mystery. Today is a gift. That's why it (75) ______ (call) present. So seize the day!"
       ]
     },
     {
@@ -4307,7 +4307,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "80",
-          "stem": "A: ________________________________________________?\nB: For two years. My friend bought me as a gift.",
+          "stem": "A: ________________________________________________?\nB: For two years. My friend bought it for me as a gift.",
           "stemZh": "A：______？\nB：两年了。是我朋友买来送给我当礼物的。",
           "visual": "eng9b_lc_ym1_24_q80",
           "answer": "How long have you had the scarf?",
@@ -4336,7 +4336,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 现在完成时 + 延续性动词询问拥有时长（How long have you had/kept/owned the scarf?）",
-          "analysis": "图中是一条系好并垂下两端的冬日围巾（scarf）；B 回答“For two years.”（两年了），表示持续的时间段，因此 A 须用 How long 引导现在完成时提问，且动词必须选用延续性动词 have / keep / own 的过去分词 had / kept / owned（不能用非延续性动词 bought），故写 How long have you had/kept/owned the scarf?。（注：网传部分文字版答案将原图围巾误录为 hat，核对原卷扫描图片实为围巾 scarf，本系统同时兼容 scarf 与 hat 两种作答。）",
+          "analysis": "图中是一条系好并垂下两端的冬日围巾（scarf）；B 回答“For two years.”（两年了），表示持续的时间段，因此 A 须用 How long 引导现在完成时提问，且动词必须选用延续性动词 have / keep / own 的过去分词 had / kept / owned（不能用非延续性动词 bought），故写 How long have you had/kept/owned the scarf?。",
           "handout": {
             "core": "For two years（一段时间）→ How long + 现在完成时 + 延续性动词 had/kept/owned + the scarf。",
             "trap": "千万不能写成 How long have you bought ...，buy 是瞬间动词，不可与 for + 时间段连用。",
@@ -4349,7 +4349,7 @@ window.JINAN_PAPERS.push({
             "en": "How long have you had the scarf?",
             "zh": "你拥有这条围巾多久了？",
             "see": "图里画着一条冬日围巾，绕成一个圆环，两端自然垂下来。",
-            "ask": "B 回答 For two years.（两年了。），说的是持续了多久，所以 A 要用 How long（多久）来问。\nB 又说 My friend bought me as a gift.（朋友买来送给我当礼物的。），说的是从过去一直拥有到现在，要用现在完成时：have + 过去分词。\n注意 buy（买）不能持续两年，要换成表示“拥有、保存”的词 have（拥有），过去分词是 had。",
+            "ask": "B 回答 For two years.（两年了。），说的是持续了多久，所以 A 要用 How long（多久）来问。\nB 又说 My friend bought it for me as a gift.（朋友买来送给我当礼物的。），说的是从过去一直拥有到现在，要用现在完成时：have + 过去分词。\n注意 buy（买）不能持续两年，要换成表示“拥有、保存”的词 have（拥有），过去分词是 had。",
             "parts": [
               [
                 "How long",

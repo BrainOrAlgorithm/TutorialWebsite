@@ -836,7 +836,6 @@ window.JINAN_PAPERS.push({
       "type": "cloze",
       "passageTitle": "The Drive from Outside",
       "passage": "Many years ago, Dad worked as a farmhand (农场工人). At that time, he had a horse. Every Saturday he ____21____ it to the town after dinner and spent a few hours drinking, chatting, and playing cards with other farmhands in the café. On Saturday evenings, the café was ____22____ because many farmhands were there. Before midnight Dad returned home on his horse, quite satisfied with his ____23____. In his words, he ____24____ thought of changing his job.\n\nWhen Dad was 30, he married my mother who was a school teacher. In the following spring I came ____25____ into the world. Life became ____26____, so my mother felt unsatisfied. She told Dad that they must make a ____27____.\n\nMy mother had spoken of how some famous persons, especially Thomas Edison who was born in a poor family, fought against fate (命运) and achieved success and fame (名誉). And she ____28____ that I would some day become a great leader ruling men or cities and Dad should be a successful businessman. So she advised Dad to ____29____ his job as a farmhand, sell his horse and start a small business of ____30____ own. And I went to high school and college. She even sent me abroad for ____31____ education when I graduated from college.\n\nUnder the drive of my mother's hope, Dad and I ____32____ what we have today. Dad runs a big international ____33____ and I am a successful lawyer enjoying great fame in my country, though not a leader as my mother expected.\n\nDad said, ____34____ my mother, we wouldn't be what we are today; at least, he would remain a farmhand. ____35____ he got a lesson of life—sometimes we really need drive from outside.",
-      "passageZh": "很多年前，爸爸是一名农场工人。那时他有一匹马。每个周六晚饭后，他都会骑着马进镇，在咖啡馆里和其他农场工人一起喝酒、聊天、打牌几个小时。周六晚上，因为许多农场工人都在那里，咖啡馆里十分拥挤。午夜前爸爸骑马回家，对自己的生活相当满足。用他的话说，他从未想过要换工作。\n\n爸爸 30 岁时，娶了身为学校教师的妈妈。次年春天，我啼哭着来到这个世界。生活变得艰难起来，因此妈妈感到不满。她告诉爸爸，他们必须做出改变。\n\n妈妈曾讲起一些名人——尤其是出身贫寒的托马斯·爱迪生——如何与命运抗争并收获成功与名誉。她希望我将来能成为管理众人或城市的伟大领袖，而爸爸应该成为一名成功的商人。于是她建议爸爸放弃农场工人的工作、卖掉马，开始做一点自己的小生意。我也读了高中和大学；大学毕业后，她甚至送我出国接受更高层次的教育。\n\n在母亲期望的推动下，爸爸和我取得了今天所拥有的一切。爸爸经营着一家大型跨国公司，而我成为了一名在国内享有盛誉的成功律师——尽管不是母亲原本期盼的领袖。\n\n爸爸说，如果没有妈妈，我们就不会有今天的成就；至少，他自己仍会是一名农场工人。由此他悟出了一条人生道理——有时我们确实需要来自外部的推动力。",
       "handout": {
         "title": "完形填空专题讲义 · 人物转变主线 + 原词复现 + 固定搭配与虚拟语气",
         "corePoints": [
@@ -894,7 +893,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "On Saturday evenings, the café was [[22|crowded]] because many farmhands were there.",
-          "zh": "周六晚上，因为许多农场工人都在那里，咖啡馆非常拥挤。",
+          "zh": "周六晚上，因为许多农场工人都在那里，咖啡馆很拥挤。",
           "words": [
             {
               "w": "crowded",
@@ -912,11 +911,6 @@ window.JINAN_PAPERS.push({
               "w": "be satisfied with",
               "pos": "phr.",
               "zh": "对……满意"
-            },
-            {
-              "w": "think of",
-              "pos": "phr.",
-              "zh": "考虑；想到"
             }
           ]
         },
@@ -924,7 +918,13 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "en": "In his words, he [[24|never]] thought of changing his job.",
           "zh": "用他的话说，他从未想过要换工作。",
-          "words": []
+          "words": [
+            {
+              "w": "think of",
+              "pos": "phr.",
+              "zh": "想到；考虑"
+            }
+          ]
         },
         {
           "para": 2,
@@ -988,7 +988,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "And she [[28|hoped]] that I would some day become a great leader ruling men or cities and Dad should be a successful businessman.",
-          "zh": "她希望有朝一日我能成为领导众人或城市的伟大领袖，而爸爸应该成为一名成功的商人。",
+          "zh": "而且她希望有朝一日我能成为领导众人或城市的伟大领袖，而爸爸应该成为一名成功的商人。",
           "words": [
             {
               "w": "rule",
@@ -1017,7 +1017,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "And I went to high school and college.",
-          "zh": "我读了高中和大学。",
+          "zh": "而我则读了高中和大学。",
           "words": []
         },
         {
@@ -1742,7 +1742,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题A、B、C、D四个选项中，选出一个最佳答案完成对话。",
       "type": "mcq",
       "passage": "Mike: Hi, Julia. Long time no see.\nJulia: Hi, Mike. ____36____\nMike: Well, I play sports every day.\nJulia: ____37____\nMike: In the park. It really helps a lot.\nJulia: ____38____ I think I should take exercise, too.\nMike: You are right. Why not join me tomorrow?\nJulia: Good idea! ____39____ How about this Sunday?\nMike: That's OK. Let's meet at the gate of the park at 6 o'clock, shall we?\nJulia: OK. ____40____ See you then.\nMike: See you.",
-      "passageZh": "迈克：嗨，朱莉娅。好久不见。\n朱莉娅：嗨，迈克。【36】你看起来真强壮。\n迈克：嗯，我每天都做运动。\n朱莉娅：【37】你在哪里做运动？\n迈克：在公园里。运动真的很有帮助。\n朱莉娅：【38】听起来真棒。我觉得我也应该锻炼身体了。\n迈克：你说得对。明天何不和我一起去呢？\n朱莉娅：好主意！【39】不过我明天有一场考试。这周日怎么样？\n迈克：可以呀。咱们 6 点在公园门口碰面，好吗？\n朱莉娅：好的。【40】我会准时到那里的。到时候见。\n迈克：到时候见。",
       "handout": {
         "title": "补全对话专题讲义 · 久别重逢寒暄与约时间逻辑链",
         "corePoints": [
@@ -1971,6 +1970,121 @@ window.JINAN_PAPERS.push({
             "D": "我们一起吃晚饭吧。"
           }
         }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "en": "Mike: Hi, Julia. Long time no see.",
+          "zh": "迈克：嗨，朱莉娅。好久不见。",
+          "words": [
+            {
+              "w": "Long time no see.",
+              "pos": "phr.",
+              "zh": "好久不见。"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Julia: Hi, Mike. [[36|You look so strong.]]",
+          "zh": "朱莉娅：嗨，迈克。你看起来真强壮。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Mike: Well, I play sports every day.",
+          "zh": "迈克：嗯，我每天都做运动。",
+          "words": [
+            {
+              "w": "play sports",
+              "pos": "phr.",
+              "zh": "做运动"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Julia: [[37|Where do you play sports?]]",
+          "zh": "朱莉娅：你在哪里做运动？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Mike: In the park. It really helps a lot.",
+          "zh": "迈克：在公园里。这真的很有帮助。",
+          "words": [
+            {
+              "w": "help a lot",
+              "pos": "phr.",
+              "zh": "很有帮助"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Julia: [[38|Sounds wonderful.]] I think I should take exercise, too.",
+          "zh": "朱莉娅：听起来真棒。我觉得我也应该锻炼身体。",
+          "words": [
+            {
+              "w": "take exercise",
+              "pos": "phr.",
+              "zh": "锻炼身体"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Mike: You are right. Why not join me tomorrow?",
+          "zh": "迈克：你说得对。明天为什么不和我一起呢？",
+          "words": [
+            {
+              "w": "why not do sth.",
+              "pos": "phr.",
+              "zh": "为什么不做某事呢"
+            },
+            {
+              "w": "join",
+              "pos": "v.",
+              "zh": "加入；和……一起"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Julia: Good idea! [[39|But I will have a test tomorrow.]] How about this Sunday?",
+          "zh": "朱莉娅：好主意！但我明天有一场考试。这个星期日怎么样？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Mike: That's OK. Let's meet at the gate of the park at 6 o'clock, shall we?",
+          "zh": "迈克：没问题。我们 6 点在公园大门口见面，好吗？",
+          "words": [
+            {
+              "w": "gate",
+              "pos": "n.",
+              "zh": "大门"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Julia: OK. [[40|I'll arrive there on time.]] See you then.",
+          "zh": "朱莉娅：好的。我会准时到那里的。到时候见。",
+          "words": [
+            {
+              "w": "on time",
+              "pos": "phr.",
+              "zh": "准时"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Mike: See you.",
+          "zh": "迈克：再见。",
+          "words": []
+        }
       ]
     },
     {
@@ -1979,8 +2093,7 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。阅读下列材料，从每题A、B、C、D四个选项中，选出一个能回答所提问题或完成所给句子的最佳答案。",
       "type": "mcq",
       "passageTitle": "Why Do I Go Running?",
-      "passage": "I'm the father of a five-year-old boy. We live in England. \"Daddy, where are you going?\" Dave asks me when I am putting on my running shoes on a cold Sunday morning. \"Go running.\" I say. \"Why?\" He asks me in surprise. He is only five but it is a question that I can't easily answer. I often ask myself, \"Joe, why do you go running?\" I don't know, but something lets me go. So I say to Dave, \"Something lets me go.\"\n\nThe truth is that just before you run, it's still difficult to explain to someone why you run. Of course, some people run to lose weight or to be healthy, and these are good reasons.\n\nRunning is difficult. You need to persist (坚持). Running is also easy to do. It's cheap and you can do it whenever you want. There are more than two million people running in England at least once a week. I'm one of these two million runners. I run five kilometers every morning. I go running not to lose weight or to be healthy. After my busy work, I usually go out to run, and I think it is the most wonderful time in a day. I love running and I will keep running. I hope more people love to run every day.",
-      "passageZh": "我是一个五岁男孩的父亲，我们住在英格兰。在一个寒冷的周日早晨，正当我穿跑鞋时，戴夫问我：“爸爸，你要去哪儿？”“去跑步。”我说。“为什么？”他惊讶地问。他才五岁，但这却是一个我难以轻易回答的问题。我也常问自己：“乔，你为什么要去跑步？”我不知道，但有某种力量促使我出发。于是我对戴夫说：“有种力量推着我去。”\n\n事实是，就在你开跑前，要向别人解释你为什么跑步依然很难。当然，有些人跑步是为了减肥或保持健康，这些都是很好的理由。\n\n跑步很困难，你需要坚持。但跑步也很容易开展——它花销少，而且你想什么时候跑都可以。在英格兰，有两百多万人每周至少跑一次步。我就是这两百多万跑者之一。我每天早上跑五公里。我跑步既不是为了减肥，也不是为了保持健康。在繁忙的工作之后，我通常会出去跑步，我觉得那是一天中最美妙的时光。我热爱跑步，而且我会一直坚持跑下去。我希望能有更多人爱上每天跑步。",
+      "passage": "I'm the father of a five-year-old boy. We live in England. \"Daddy, where are you going?\" Dave asks me when I am putting on my running shoes on a cold Sunday morning. \"Go running,\" I say. \"Why?\" He asks me in surprise. He is only five but it is a question that I can't easily answer. I often ask myself, \"Joe, why do you go running?\" I don't know, but something lets me go. So I say to Dave, \"Something lets me go.\"\n\nThe truth is that just before you run, it's still difficult to explain to someone why you run. Of course, some people run to lose weight or to be healthy, and these are good reasons.\n\nRunning is difficult. You need to persist (坚持). Running is also easy to do. It's cheap and you can do it whenever you want. There are more than two million people running in England at least once a week. I'm one of these two million runners. I run five kilometers every morning. I go running not to lose weight or to be healthy. After my busy work, I usually go out to run, and I think it is the most wonderful time in a day. I love running and I will keep running. I hope more people love to run every day.",
       "handout": {
         "title": "阅读 A 篇讲义 · 人物关系理顺与细节正误排除",
         "corePoints": [
@@ -2024,7 +2137,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "\"Go running.\" I say.",
+          "en": "\"Go running,\" I say.",
           "zh": "“去跑步。”我说。",
           "words": []
         },
@@ -2103,7 +2216,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Running is also easy to do. It's cheap and you can do it whenever you want.",
-          "zh": "但跑步也很容易做到：它花费低廉，随时随地都能跑。",
+          "zh": "跑步也很容易做到。它花钱少，而且你想什么时候跑就什么时候跑。",
           "words": [
             {
               "w": "whenever",
@@ -2115,7 +2228,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "There are more than two million people running in England at least once a week.",
-          "zh": "在英格兰有两百多万人每周至少跑一次步，我就是其中之一。",
+          "zh": "在英格兰，有两百多万人每周至少跑一次步。",
           "words": [
             {
               "w": "at least",
@@ -2127,13 +2240,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I'm one of these two million runners.",
-          "zh": "我每天早上跑五公里。",
+          "zh": "我就是这两百万跑步者中的一个。",
           "words": []
         },
         {
           "para": 3,
           "en": "I run five kilometers every morning. I go running not to lose weight or to be healthy.",
-          "zh": "我跑步不是为了减肥，也不是为了保持健康。",
+          "zh": "我每天早上跑五公里。我去跑步不是为了减肥，也不是为了健康。",
           "words": []
         },
         {
@@ -2325,7 +2438,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "关于乔，我们可以了解到什么？",
           "optionsZh": {
             "A": "他有一个六岁的儿子。",
-            "B": "他每周早上跑两次步。",
+            "B": "他每周有两次在早上跑步。",
             "C": "他每天早上跑五公里。",
             "D": "乔跑完步后很难做其他事情。"
           }
@@ -2381,8 +2494,7 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。阅读下列材料，从每题A、B、C、D四个选项中，选出一个能回答所提问题或完成所给句子的最佳答案。",
       "type": "mcq",
       "passageTitle": "Be a True Winner in Your Own Heart",
-      "passage": "Life is full of surprise as long as you try your best in the face of challenges. I still remember my music teacher Ms. Smith, and her words \"Be a true winner in your own heart\" encourage me to improve myself in many ways.\n\nI used to be a shy boy and I was <u>anxious</u> about taking part in school activities. Once, to make the performance colorful, I was told to show Chinese kung fu. Though I have learned it since four years ago, I was still worried about it. After all, it was the first time for me to stand on stage (舞台) in front of so many teachers and students.\n\nAt that moment, I worried that others would laugh at me if I couldn't do it perfectly. As soon as I stepped on the stage, I found Ms. Smith in the crowds, smiling and nodding to me. I became brave and careful. Before the performance, I took a deep breath to relax myself. When the music was played, I imagined I was the best. Then I moved every step smoothly. Hearing the cheers and applause (掌声) from the teachers and students, I knew I made it.\n\nWhen I finished my show, I ran towards Ms. Smith and gave her a big hug. It was Ms. Smith that made me realize how strong I could be. The valuable experience did give me a great lesson. It encouraged me to keep challenging myself to be a better man.",
-      "passageZh": "只要你在面对挑战时竭尽全力，生活就充满惊喜。我至今仍记得我的音乐老师史密斯女士，她那句“在自己心中做一名真正的赢家”激励着我在许多方面不断提升自己。\n\n我过去是个害羞的男孩，对参加学校活动总是感到焦虑不安。有一次，为了让演出更加丰富多彩，我被安排表演中国功夫。虽然我从四年前就开始学功夫了，但我仍然十分担心。毕竟，那是我第一次站在舞台上，面对这么多老师和同学。\n\n那一刻，我担心如果自己表演得不够完美，别人会嘲笑我。可当我一踏上舞台，就看见史密斯老师在人群中微笑着朝我点头。我变得勇敢而专注。表演开始前，我深吸一口气让自己放松。音乐响起时，我想象自己是最棒的，随后每一个动作都行云流水般完成。听到台下老师和同学们的欢呼与掌声，我知道自己成功了。\n\n演出结束后，我跑向史密斯老师，给了她一个大大的拥抱。正是史密斯老师让我意识到自己可以如此强大。这次宝贵的经历确实给了我重要的一课——它鼓励着我不断挑战自我，成为更好的人。",
+      "passage": "Life is full of surprises as long as you try your best in the face of challenges. I still remember my music teacher Ms. Smith, and her words \"Be a true winner in your own heart\" encourage me to improve myself in many ways.\n\nI used to be a shy boy and I was <u>anxious</u> about taking part in school activities. Once, to make the performance colorful, I was told to show Chinese kung fu. Though I have learned it since four years ago, I was still worried about it. After all, it was the first time for me to stand on stage (舞台) in front of so many teachers and students.\n\nAt that moment, I worried that others would laugh at me if I couldn't do it perfectly. As soon as I stepped on the stage, I found Ms. Smith in the crowds, smiling and nodding to me. I became brave and careful. Before the performance, I took a deep breath to relax myself. When the music was played, I imagined I was the best. Then I moved every step smoothly. Hearing the cheers and applause (掌声) from the teachers and students, I knew I made it.\n\nWhen I finished my show, I ran towards Ms. Smith and gave her a big hug. It was Ms. Smith that made me realize how strong I could be. The valuable experience did give me a great lesson. It encouraged me to keep challenging myself to be a better man.",
       "handout": {
         "title": "阅读 B 篇讲义 · 语境猜词法与主旨归纳题技巧",
         "corePoints": [
@@ -2403,7 +2515,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Life is full of surprise as long as you try your best in the face of challenges.",
+          "en": "Life is full of surprises as long as you try your best in the face of challenges.",
           "zh": "只要你在面对挑战时竭尽全力，生活就充满惊喜。",
           "words": [
             {
@@ -2486,7 +2598,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "As soon as I stepped on the stage, I found Ms. Smith in the crowds, smiling and nodding to me.",
-          "zh": "一踏上舞台，我就看见史密斯老师在人群中微笑着朝我点头。",
+          "zh": "一踏上舞台，我就看见史密斯女士在人群中微笑着朝我点头。",
           "words": []
         },
         {
@@ -2528,13 +2640,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "When I finished my show, I ran towards Ms. Smith and gave her a big hug.",
-          "zh": "演出结束后，我跑向史密斯老师给了她一个大大的拥抱。",
+          "zh": "演出结束后，我跑向史密斯女士给了她一个大大的拥抱。",
           "words": []
         },
         {
           "para": 4,
           "en": "It was Ms. Smith that made me realize how strong I could be.",
-          "zh": "正是史密斯老师让我意识到自己能有多强大。",
+          "zh": "正是史密斯女士让我意识到自己能有多强大。",
           "words": [
             {
               "w": "realize",
@@ -2592,7 +2704,7 @@ window.JINAN_PAPERS.push({
               "music teacher 音乐老师"
             ]
           },
-          "stemZh": "史密斯老师教什么学科？",
+          "stemZh": "史密斯女士教什么学科？",
           "optionsZh": {
             "A": "美术。",
             "B": "音乐。",
@@ -2782,7 +2894,6 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "The Beginning of an Adventure",
       "passage": "Once there were four children whose names were Peter, Susan, Edmund and Lucy. This story is about something that happened to them when they left London during the war.\n\nThe children were sent to an old man's house in the countryside, ten miles from the nearest railway station and two miles from the nearest post office. The old man had untidy white hair which grew over most of his face. On the first evening, he went out to meet the children. He looked so strange that little Lucy was a bit afraid, but Edmund wanted to laugh and tried to hide it by blowing his nose.\n\nAfter saying goodnight to the old man, they went upstairs. The house was so large with all those steps and rows of doors leading into empty rooms. The boys went into the girls' room and they argued about the house and the old man. While they were talking, there came a strange noise. The noise and the thought of the large house made Lucy feel <u>even more scared</u>.\n\n\"It's an owl (猫头鹰),\" said Peter. \"This is a wonderful place for birds. Let's go and explore (探险) tomorrow. You might find anything in a place like this. Did you see those mountains and woods as we came along?\"\n\nBut the next morning, there was a rain falling, so heavy that you could see neither the mountains nor the woods. After breakfast, they were upstairs in the room. Edmund started complaining (抱怨) about the weather. Susan suggested reading books in the room. \"Not for me,\" said Peter. \"I'm going to explore in the house.\" Everyone agreed to this and that was how the adventures (冒险) began.",
-      "passageZh": "从前有四个孩子，分别叫彼得、苏珊、埃德蒙和露西。这个故事讲的是战争期间他们离开伦敦后发生的一件事。\n\n孩子们被送到乡下一位老人的房子里，那里离最近的火车站有十英里，离最近的邮局有两英里。老人留着乱蓬蓬的白胡发，几乎盖住了大半张脸。第一个晚上，他出来迎接孩子们。他看上去实在古怪，小露西有点害怕，但埃德蒙却想笑，只好借擤鼻涕来掩饰。\n\n向老人道过晚安后，他们上了楼。这座房子大得惊人，到处是台阶和通往空房间的一排排门。男孩们走进女孩们的房间，几人议论着这座房子和这位老人。正说着，传来一阵奇怪的声响。这声音加上想到整座硕大的房子，让露西感到更加害怕。\n\n“那是猫头鹰，”彼得说，“这里可真是鸟类的好去处。我们明天去探险吧，在这样的地方说不定能发现什么新鲜玩意。来的路上你们看见那些山和树林了吗？”\n\n然而第二天早晨，大雨倾盆而下，大到连山峦和树林都看不见了。早饭后，他们待在楼上的房间里。埃德蒙开始抱怨天气，苏珊提议在屋里看书。“我可不干，”彼得说，“我要在房子里探险。”大家都赞同这个主意，于是，一场冒险就此拉开序幕。",
       "handout": {
         "title": "阅读 C 篇讲义 · 文学叙事细节推理与情节预测",
         "corePoints": [
@@ -2833,7 +2944,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The old man had untidy white hair which grew over most of his face.",
-          "zh": "老人长着凌乱的白发和胡须，几乎遮住了大半张脸。",
+          "zh": "老人有一头凌乱的白发，长得盖住了他的大半张脸。",
           "words": [
             {
               "w": "untidy",
@@ -2881,7 +2992,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The boys went into the girls' room and they argued about the house and the old man.",
-          "zh": "男孩们走进女孩们的房间，讨论起这座房子和那位老人。",
+          "zh": "男孩们走进女孩们的房间，争论起这座房子和那位老人。",
           "words": []
         },
         {
@@ -3197,8 +3308,7 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。阅读下列材料，从每题A、B、C、D四个选项中，选出一个能回答所提问题或完成所给句子的最佳答案。",
       "type": "mcq",
       "passageTitle": "First Night Effect",
-      "passage": "Many of us have this experience: we lie down in a bed, not our own, maybe at a friend's house or in a hotel room, and find it difficult or impossible to fall asleep. Is it because the bed is uncomfortable? Maybe, but perhaps there can be other reasons.\n\nAccording to a new study in Current Biology, an important reason is what the scientists call \"first night effect (效应)\". They believe that it is because one side of the brains is more active. It forces us to stay awake on the first night in a new environment. The effect acts as a \"night watch\" to protect us from potential (潜在的) danger.\n\nFor the study, 35 young volunteers were asked to sleep in a sleep lab for several days. At the same time, researchers watched their brain activities.\n\nAccording to the researchers, on their first night, the left brains were more active than the right brains and people had a hard time sleeping. However, left-brain activity reduced (减少) as days went by, falling even to the point of complete peace. In this process, the volunteers got an increasingly better sleep experience.\n\n\"At some level, the brain is continuing to analyze things, even though you can't realize it,\" US professor Jerome Siegel told Smith Sonian Magazine, \"If something unusual happens—if a door opens or you hear a key in a lock—you can be alert (警觉的).\" It works to protect us in a dangerous environment. More surprisingly, this is similar to the way some animals sleep. Whales, dolphins, and many birds can sleep with half of their brain while the other half stays awake, with its one eye staying open.\n\nIf you have ever had what you think is \"first night effect\", researchers suggest that you bring your own pillow (枕头) or sleep in a room similar to your bedroom next time you sleep away from home.",
-      "passageZh": "我们许多人都有过这样的经历：躺在并非属于自己的床上——也许是在朋友家，或是在酒店房间里——却发现很难甚至根本无法入睡。是因为床不舒服吗？也许吧，但或许还有别的原因。\n\n根据《当代生物学》的一项新研究，一个重要原因就是科学家所称的“首夜效应”。他们认为，这是因为一侧大脑更加活跃。它迫使我们在陌生环境的第一个夜晚保持清醒。这种效应就像一位“守夜人”，保护我们免受潜在危险。\n\n为了开展这项研究，35 名年轻志愿者被要求在睡眠实验室连续睡上几天，与此同时，研究人员监测他们的大脑活动。\n\n据研究人员介绍，第一晚，志愿者的左脑比右脑更加活跃，人们因此难以入眠。然而，随着时间推移，左脑活动逐渐减少，甚至降至完全平静的状态。在这一过程中，志愿者的睡眠体验越来越好。\n\n“在某种程度上，大脑一直在持续分析周围事物，即便你自己察觉不到。”美国教授杰罗姆·西格尔在接受《史密森尼杂志》采访时说，“如果发生什么异常——比如门开了，或者听到钥匙插进锁孔的声音——你就能立刻警觉起来。”它在危险环境中发挥保护作用。更令人惊讶的是，这与某些动物的睡眠方式十分相似：鲸鱼、海豚和许多鸟类可以让半个大脑入睡，而另一半大脑保持清醒，同时睁着一只眼睛。\n\n如果你也曾经历过自认为的“首夜效应”，研究人员建议你下次外出过夜时带上自己的枕头，或者睡在与自己卧室相似的房间里。",
+      "passage": "Many of us have this experience: we lie down in a bed, not our own, maybe at a friend's house or in a hotel room, and find it difficult or impossible to fall asleep. Is it because the bed is uncomfortable? Maybe, but perhaps there can be other reasons.\n\nAccording to a new study in Current Biology, an important reason is what the scientists call \"first night effect (效应)\". They believe that it is because one side of the brain is more active. It forces us to stay awake on the first night in a new environment. The effect acts as a \"night watch\" to protect us from potential (潜在的) danger.\n\nFor the study, 35 young volunteers were asked to sleep in a sleep lab for several days. At the same time, researchers watched their brain activities.\n\nAccording to the researchers, on their first night, the left brains were more active than the right brains and people had a hard time sleeping. However, left-brain activity reduced (减少) as days went by, falling even to the point of complete peace. In this process, the volunteers got an increasingly better sleep experience.\n\n\"At some level, the brain is continuing to analyze things, even though you can't realize it,\" US professor Jerome Siegel told Smithsonian Magazine, \"If something unusual happens—if a door opens or you hear a key in a lock—you can be alert (警觉的).\" It works to protect us in a dangerous environment. More surprisingly, this is similar to the way some animals sleep. Whales, dolphins, and many birds can sleep with half of their brain while the other half stays awake, with its one eye staying open.\n\nIf you have ever had what you think is \"first night effect\", researchers suggest that you bring your own pillow (枕头) or sleep in a room similar to your bedroom next time you sleep away from home.",
       "handout": {
         "title": "阅读 D 篇讲义 · 科普说明文因果链与文章出处判断",
         "corePoints": [
@@ -3261,8 +3371,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "They believe that it is because one side of the brains is more active. It forces us to stay awake on the first night in a new environment.",
-          "zh": "他们认为这是因为一侧大脑更活跃，迫使我们在新环境的头一晚保持警醒。",
+          "en": "They believe that it is because one side of the brain is more active. It forces us to stay awake on the first night in a new environment.",
+          "zh": "他们认为这是因为一侧大脑更活跃，迫使我们在新环境的头一晚保持清醒。",
           "words": [
             {
               "w": "stay awake",
@@ -3332,7 +3442,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"At some level, the brain is continuing to analyze things, even though you can't realize it,\" US professor Jerome Siegel told Smith Sonian Magazine, \"If something unusual happens—if a door opens or you hear a key in a lock—you can be alert (警觉的).\"",
+          "en": "\"At some level, the brain is continuing to analyze things, even though you can't realize it,\" US professor Jerome Siegel told Smithsonian Magazine, \"If something unusual happens—if a door opens or you hear a key in a lock—you can be alert (警觉的).\"",
           "zh": "“在某种程度上，即使你自己没察觉，大脑仍在持续分析事物，”美国教授杰罗姆·西格尔对《史密森尼杂志》说，“若发生异常——比如门开了或听到锁孔里的钥匙声——你就能保持警觉。”",
           "words": [
             {
@@ -3362,7 +3472,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "If you have ever had what you think is \"first night effect\", researchers suggest that you bring your own pillow (枕头) or sleep in a room similar to your bedroom next time you sleep away from home.",
-          "zh": "如果你曾经历过所谓的“首夜效应”，研究人员建议你下次离家过夜时带上自己的枕头，或者睡在与自己卧室相似的房间里。",
+          "zh": "如果你曾经历过你认为是“首夜效应”的情况，研究人员建议你下次离家过夜时带上自己的枕头，或者睡在与自己卧室相似的房间里。",
           "words": [
             {
               "w": "pillow",
@@ -3395,7 +3505,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "Because one side of the brains is more active."
+              "text": "Because one side of the brain is more active."
             },
             {
               "key": "D",
@@ -3405,9 +3515,9 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "knowledgePoint": "细节理解 · 科学成因直接定位",
           "keyPoint": "细节理解 · 科学成因直接定位",
-          "analysis": "**① 原文定位**：第二段第二句直接揭示成因：“They believe that it is **because one side of the brains is more active**.”。\n**② 信息匹配**：与 C 项完全一致。\n**结论**：官方答案：C。",
+          "analysis": "**① 原文定位**：第二段第二句直接揭示成因：“They believe that it is **because one side of the brain is more active**.”。\n**② 信息匹配**：与 C 项完全一致。\n**结论**：官方答案：C。",
           "handout": {
-            "core": "第二段 because one side of the brains is more active → C。",
+            "core": "第二段 because one side of the brain is more active → C。",
             "trap": "无。",
             "vocab": [
               "active adj. 活跃的"
@@ -3604,7 +3714,6 @@ window.JINAN_PAPERS.push({
       "type": "fill",
       "passageTitle": "Yuzuru Hanyu: The Ice Prince",
       "passage": "Yuzuru Hanyu is a famous Japanese figure skater (花样滑冰运动员). He was born in Japan in 1994 and is (61)______ (talent) in skating.\n\nTo stay healthy, his parents asked him to skate with his sister (62)______ the age of four. When he was eleven, Hanyu told others that his dream was to win an Olympic gold medal. In order to make his dream come true, he made great (63)______ (effort). In 2011, a big earthquake happened in his hometown and the local rink (溜冰场) (64)______ (destroy). But that didn't stop him from practicing skating. He took every practice (65)______ (serious) and at the 2014 Sochi Winter Olympics, he got the first Olympic gold medal for Japan in the men's Figure Skating. He was the second youngest male figure skater (66)______ (become) the Olympic winner.\n\nHe has millions of fans in his country. They are hoping to see more wonderful performances from him in the future. \"I often tell (67)______ (I) to try my best,\" said Hanyu. \"I really love to skate and I want to skate for everyone in the world, (68)______ sometimes I am so tired. I (69)______ (get) a lot of support from many people, and that encourages me.\"\n\nA true great skater would not just play well in one game, but keep playing well. After getting gold medals in 2014 and 2018, Hanyu has been seen by many people as (70)______ (good) figure skater in history. Because of this, people call him the \"Ice Prince\".",
-      "passageZh": "羽生结弦是一位著名的日本花样滑冰运动员。他 1994 年出生于日本，在滑冰方面极具天赋。\n\n为了保持健康，父母让他在四岁时就跟着姐姐一起滑冰。11 岁时，羽生告诉别人自己的梦想是赢得一枚奥运金牌。为了实现梦想，他付出了巨大的努力。2011 年，他的家乡发生了大地震，当地的溜冰场被摧毁了。但这并没有阻止他练习滑冰。他认真对待每一次训练，并于 2014 年索契冬奥会上为日本摘得了首枚男子花样滑冰奥运金牌。他成为第二年轻的男子花样滑冰奥运冠军。\n\n他在祖国拥有数百万粉丝，大家期盼着未来能看到他更精彩的表演。“我经常告诉自己要全力以赴，”羽生说，“我真心热爱滑冰，我想为全世界所有人滑冰，尽管有时我非常疲惫。我得到了许多人的大力支持，这激励着我。”\n\n一位真正伟大的滑冰运动员不会只在一场比赛中表现出色，而是始终保持高水准。在 2014 年和 2018 年连续夺得金牌后，羽生被许多人视为历史上最优秀的花样滑冰运动员。正因如此，人们称他为“冰上王子”。",
       "handout": {
         "title": "阅读填空专题讲义 · 固定搭配 + 被动语态 + 非谓语 + 最高级全覆盖",
         "corePoints": [
@@ -3654,13 +3763,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When he was eleven, Hanyu told others that his dream was to win an Olympic gold medal.",
-          "zh": "11 岁时，羽生说他的梦想是赢得奥运金牌。",
+          "zh": "11 岁时，羽生告诉别人，他的梦想是赢得奥运金牌。",
           "words": []
         },
         {
           "para": 2,
           "en": "In order to make his dream come true, he made great [[63|efforts]].",
-          "zh": "为圆梦，他付出了巨大努力。",
+          "zh": "为了让自己的梦想成真，他付出了巨大的努力。",
           "words": [
             {
               "w": "make great efforts",
@@ -3672,7 +3781,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In 2011, a big earthquake happened in his hometown and the local rink (溜冰场) [[64|was destroyed]]. But that didn't stop him from practicing skating.",
-          "zh": "2011 年家乡发生大地震，当地溜冰场被毁，但这未阻挡他训练。",
+          "zh": "2011 年，他的家乡发生了一场大地震，当地的溜冰场被毁了。但这并没有阻止他练习滑冰。",
           "words": [
             {
               "w": "destroy",
@@ -3684,7 +3793,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He took every practice [[65|seriously]] and at the 2014 Sochi Winter Olympics, he got the first Olympic gold medal for Japan in the men's Figure Skating. He was the second youngest male figure skater [[66|to become]] the Olympic winner.",
-          "zh": "他认真对待每一次练习，并在 2014 年索契冬奥会为日本夺得首枚男单花滑奥运金牌，成为第二年轻的男子花滑奥运冠军。",
+          "zh": "他认真对待每一次练习，在 2014 年索契冬奥会上，他为日本夺得了第一枚男子花样滑冰奥运金牌。他是第二年轻的获得奥运冠军的男子花样滑冰运动员。",
           "words": [
             {
               "w": "take ... seriously",
@@ -3702,7 +3811,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"I often tell [[67|myself]] to try my best,\" said Hanyu. \"I really love to skate and I want to skate for everyone in the world, [[68|although]] sometimes I am so tired.",
-          "zh": "“我常告诉自己全力以赴，”羽生说，“我真心爱滑冰，想为世上每个人而滑，尽管有时疲惫不堪。",
+          "zh": "“我常告诉自己要竭尽全力，”羽生说，“我真的热爱滑冰，我想为世界上的每一个人滑冰，尽管有时我很累。",
           "words": [
             {
               "w": "try one's best",
@@ -3714,7 +3823,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I [[69|have got]] a lot of support from many people, and that encourages me.\"",
-          "zh": "我已获得许多人的支持，这激励着我。”",
+          "zh": "我已经得到了许多人的大力支持，这激励着我。”",
           "words": [
             {
               "w": "support",
@@ -3726,13 +3835,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "A true great skater would not just play well in one game, but keep playing well.",
-          "zh": "真正伟大的滑冰运动员不只在一场比赛中发挥出色，更要持之以恒。",
+          "zh": "真正伟大的滑冰运动员不只在一场比赛中发挥出色，而且会一直发挥出色。",
           "words": []
         },
         {
           "para": 4,
           "en": "After getting gold medals in 2014 and 2018, Hanyu has been seen by many people as [[70|the best]] figure skater in history. Because of this, people call him the \"Ice Prince\".",
-          "zh": "在 2014 和 2018 年摘得金牌后，羽生被许多人视为史上最优秀的花滑选手，因此人们称他为“冰上王子”。",
+          "zh": "在 2014 和 2018 年摘得金牌后，羽生被许多人视为史上最优秀的花样滑冰运动员，因此人们称他为“冰上王子”。",
           "words": [
             {
               "w": "be seen as",
@@ -3768,7 +3877,7 @@ window.JINAN_PAPERS.push({
               "talented adj. 有才能的；有天赋的"
             ]
           },
-          "stemZh": "他 1994 年出生于日本，在滑冰方面极具天赋。"
+          "stemZh": "他 1994 年生于日本，在滑冰方面很______(talent)。"
         },
         {
           "id": "62",
@@ -3790,7 +3899,7 @@ window.JINAN_PAPERS.push({
               "at the age of 在……岁时"
             ]
           },
-          "stemZh": "为了保持健康，他的父母让他在四岁时和姐姐一起滑冰。"
+          "stemZh": "为保持健康，父母让他______四岁时随姐姐滑冰。"
         },
         {
           "id": "63",
@@ -3812,7 +3921,7 @@ window.JINAN_PAPERS.push({
               "make great efforts 付出巨大努力"
             ]
           },
-          "stemZh": "为了实现梦想，他付出了巨大的努力。"
+          "stemZh": "为了让自己的梦想成真，他付出了巨大的______(effort)。"
         },
         {
           "id": "64",
@@ -3834,7 +3943,7 @@ window.JINAN_PAPERS.push({
               "destroy v. 摧毁；毁坏"
             ]
           },
-          "stemZh": "2011 年，他的家乡发生了一场大地震，当地的溜冰场被摧毁了。"
+          "stemZh": "2011 年，他的家乡发生了一场大地震，当地的溜冰场______(destroy)了。"
         },
         {
           "id": "65",
@@ -3856,7 +3965,7 @@ window.JINAN_PAPERS.push({
               "take ... seriously 认真对待……"
             ]
           },
-          "stemZh": "他认真对待每一次训练，并在 2014 年索契冬奥会上为日本赢得了男子花样滑冰首枚奥运金牌。"
+          "stemZh": "他______(serious)对待每一次练习，在 2014 年索契冬奥会上，他为日本夺得了第一枚男子花样滑冰奥运金牌。"
         },
         {
           "id": "66",
@@ -3878,7 +3987,7 @@ window.JINAN_PAPERS.push({
               "Olympic winner 奥运冠军"
             ]
           },
-          "stemZh": "他是第二年轻的成为奥运冠军的男子花样滑冰运动员。"
+          "stemZh": "他是第二年轻的______(become)奥运冠军的男子花样滑冰运动员。"
         },
         {
           "id": "67",
@@ -3900,7 +4009,7 @@ window.JINAN_PAPERS.push({
               "tell oneself 告诉自己"
             ]
           },
-          "stemZh": "“我经常告诉自己要竭尽全力，”羽生说。"
+          "stemZh": "“我常告诉______(I)要竭尽全力，”羽生说。"
         },
         {
           "id": "68",
@@ -3925,7 +4034,7 @@ window.JINAN_PAPERS.push({
               "although / though conj. 尽管；虽然"
             ]
           },
-          "stemZh": "“我真的热爱滑冰，我想为全世界所有人滑冰，尽管有时我非常疲惫。”"
+          "stemZh": "“我真的热爱滑冰，我想为世界上的每一个人滑冰，______有时我很累。"
         },
         {
           "id": "69",
@@ -3948,7 +4057,7 @@ window.JINAN_PAPERS.push({
               "get support from 从……获得支持"
             ]
           },
-          "stemZh": "“我得到了许多人的大力支持，这激励着我。”"
+          "stemZh": "我______(get)了许多人的大力支持，这激励着我。”"
         },
         {
           "id": "70",
@@ -3970,7 +4079,7 @@ window.JINAN_PAPERS.push({
               "in history 在历史上"
             ]
           },
-          "stemZh": "在 2014 年和 2018 年斩获金牌后，羽生被许多人视为历史上最优秀的花样滑冰运动员。"
+          "stemZh": "在 2014 和 2018 年摘得金牌后，羽生被许多人视为史上______(good)花样滑冰运动员。"
         }
       ]
     },
@@ -3981,11 +4090,10 @@ window.JINAN_PAPERS.push({
       "type": "gap75",
       "passageTitle": "How Do We Know If Others Trust Us?",
       "passage": "Trust has been seen as the basis (基础) of any relationship, including friendship. No relationship can last long without trust. ____71____ Sometimes, it takes years, even a whole life to make it. We certainly know who are the people we trust. However, how do we know if others trust us?\n\n____72____ You may first like to talk to the friends you trust most. It is the same with your friends. Who do you ask for advice when you need it the most? Either your parents or your friends may first come into your mind. You only ask for advice from the people you really trust. You know they will never pass on a wrong suggestion. And so do they. ____73____\n\nDifferent ideas and discussions are a part of every relationship, and this is also true for friendship. Actually, two people can't always have the same opinions on a situation and they may share different suggestions. Sometimes some people find it hard to forgive (原谅) and forget. ____74____ It is because they trust you and believe that you will never cause any pain to them on purpose (故意地).\n\nThere are times in life when you find yourself a lonely soldier. ____75____ Your friends will never let you down and will strongly stand for you when you need encouragement. If they side with you when you need them the most, you can know that they trust you.",
-      "passageZh": "信任一直被视为包括友谊在内的任何关系的基础。没有信任，任何关系都无法长久。【71】但赢得信任并不像我们想象的那么容易。有时，建立信任需要数年，甚至一生的时间。我们当然清楚自己信任谁，但我们怎么知道别人是否信任我们呢？\n\n【72】你愿意把自己的秘密分享给谁？你可能首先想告诉自己最信任的朋友。你的朋友也是一样。当你最需要建议时，你会向谁求助？父母或朋友或许会最先浮现在你脑海里。你只会向真正信任的人寻求建议，因为你知道他们绝不会给你出馊主意。他们也是如此。【73】信任你的朋友会在人生的重要决定上向你求助。\n\n不同的观点和讨论是每段关系的一部分，友谊也不例外。事实上，两个人不可能对同一件事总是持相同看法，他们可能会提出不同建议。有时，有些人很难做到原谅和释怀。【74】但对你真正的朋友而言，这并不困难。这是因为他们信任你，相信你绝不会故意伤害他们。\n\n人生中总有一些时刻，你会觉得自己像一名孤独的战士。【75】然而，如果你拥有真正的朋友，在任何困境中你都不会孤单。当你最需要鼓励时，朋友绝不会让你失望，而会坚定地支持你。如果他们在你最需要的时候站在你这一边，你就能知道他们信任你。",
       "sharedOptions": [
         {
           "key": "A",
-          "text": "But winning trust is not easy as we imagine.",
+          "text": "But winning trust is not as easy as we imagine.",
           "zh": "但赢得信任并不像我们想象的那样容易。"
         },
         {
@@ -4062,7 +4170,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "[[71|But winning trust is not easy as we imagine.]]",
+          "en": "[[71|But winning trust is not as easy as we imagine.]]",
           "zh": "但赢得信任并不像我们想象的那么容易。",
           "words": []
         },
@@ -4081,7 +4189,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[72|Who would you like to share your secrets with?]]",
-          "zh": "你愿意和谁分享秘密呢？",
+          "zh": "你愿意和谁分享你的秘密呢？",
           "words": []
         },
         {
@@ -4117,7 +4225,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "You only ask for advice from the people you really trust. You know they will never pass on a wrong suggestion.",
-          "zh": "你只会向真正信任的人征求意见，因为你知道他们绝不会给出错误建议。",
+          "zh": "你只会向真正信任的人征求意见。你知道他们绝不会给出错误的建议。",
           "words": [
             {
               "w": "pass on",
@@ -4129,7 +4237,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "And so do they. [[73|The friends who trust you will go to you for help in the important decisions of their life.]]",
-          "zh": "他们亦然——信任你的朋友会在人生重要决定时向你求助。",
+          "zh": "他们也是这样。信任你的朋友会在他们人生的重要决定中向你寻求帮助。",
           "words": []
         },
         {
@@ -4147,7 +4255,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Sometimes some people find it hard to forgive (原谅) and forget. [[74|But for your true friends, there is no difficulty in it.]] It is because they trust you and believe that you will never cause any pain to them on purpose (故意地).",
-          "zh": "有时有些人觉得原谅和忘怀很难，但对你真正的朋友而言这毫不费力，因为他们信任你，相信你绝不会故意伤害他们。",
+          "zh": "有时，有些人觉得原谅和忘怀很难。但对你真正的朋友来说，这毫不困难。这是因为他们信任你，相信你绝不会故意给他们造成任何痛苦。",
           "words": [
             {
               "w": "forgive",
@@ -4170,7 +4278,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[75|However, if you have true friends, you will never be alone in any trouble.]]",
-          "zh": "然而，若你拥有真正的朋友，在任何困境里都不会孤身一人。",
+          "zh": "然而，如果你有真正的朋友，你在任何困境中都不会孤单。",
           "words": []
         },
         {
@@ -4238,7 +4346,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "knowledgePoint": "七选五 · 转折衔接与后文时间例证呼应（not easy → takes years）",
           "keyPoint": "七选五 · 转折衔接与后文时间例证呼应（not easy → takes years）",
-          "analysis": "**① 前后逻辑**：空前强调“没有信任，任何关系都无法长久”，空后说“有时建立信任需要数年甚至一生的时间（takes years, even a whole life）”。\n**② 选项匹配**：**A 项**“But winning trust is not easy as we imagine.”（但赢得信任并不像我们想象的那么容易）既以 **But** 承转前句，又用 **not easy** 完美引出后句的耗时之久。\n**结论**：官方答案：A。",
+          "analysis": "**① 前后逻辑**：空前强调“没有信任，任何关系都无法长久”，空后说“有时建立信任需要数年甚至一生的时间（takes years, even a whole life）”。\n**② 选项匹配**：**A 项**“But winning trust is not as easy as we imagine.”（但赢得信任并不像我们想象的那么容易）既以 **But** 承转前句，又用 **not easy** 完美引出后句的耗时之久。\n**结论**：官方答案：A。",
           "handout": {
             "core": "信任重要 + takes years, even a whole life → 赢得信任不易（A）。",
             "trap": "无。",

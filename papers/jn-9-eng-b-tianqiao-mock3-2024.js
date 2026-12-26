@@ -36,7 +36,7 @@ window.JINAN_PAPERS.push({
       "questions": [
         {
           "id": "21",
-          "stem": "How many grades are the drinks divided?",
+          "stem": "How many grades are the drinks divided into?",
           "stemZh": "这些饮品被分成了几个等级？",
           "options": [
             {
@@ -159,7 +159,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "24",
-          "stem": "In which country is the picture from?",
+          "stem": "Which country is the picture from?",
           "stemZh": "这张图片来自哪个国家？",
           "options": [
             {
@@ -254,11 +254,6 @@ window.JINAN_PAPERS.push({
               "w": "grade",
               "pos": "n.",
               "zh": "等级；级别"
-            },
-            {
-              "w": "saturated fat",
-              "pos": "n.",
-              "zh": "饱和脂肪"
             }
           ]
         },
@@ -294,7 +289,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Grade B: Low-fat milk · Diet drinks such as Diet Coke; 1–5% sugar · < 1.2% saturated fat",
-          "zh": "B 级：低脂牛奶 · 无糖/低卡饮料（如健怡可乐）；含糖量 1%–5% · 饱和脂肪 < 1.2%",
+          "zh": "B 级：低脂牛奶 · 低热量饮料（如健怡可乐）；含糖量 1%–5% · 饱和脂肪 < 1.2%",
           "words": [
             {
               "w": "low-fat",
@@ -504,7 +499,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "The old writing and history people."
+              "text": "The old writing and historical people."
             },
             {
               "key": "D",
@@ -520,9 +515,9 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "段落信息归纳 · 合并第 3、4 两段视频内容（oracle bone script + people from the Shang Dynasty）",
-          "analysis": "综合第 3 段和第 4 段主题句：第 3 段首句“Li Youxi made videos to help people learn **oracle bone script**.”（讲古文字）；第 4 段首句“Her videos also talked about **people from the Shang Dynasty**.”（讲商朝历史人物，如妇好）。将两段合并概括正是 C 项 The old writing and history people。A、B 均只覆盖其中一段或一例，D 项“多个朝代”范围过大。官方答案：C。",
+          "analysis": "综合第 3 段和第 4 段主题句：第 3 段首句“Li Youxi made videos to help people learn **oracle bone script**.”（讲古文字）；第 4 段首句“Her videos also talked about **people from the Shang Dynasty**.”（讲商朝历史人物，如妇好）。将两段合并概括正是 C 项 The old writing and historical people。A、B 均只覆盖其中一段或一例，D 项“多个朝代”范围过大。官方答案：C。",
           "handout": {
-            "core": "第 3 段讲古文字（old writing）+ 第 4 段讲商朝历史人物（history people）→ 合并选 C。",
+            "core": "第 3 段讲古文字（old writing）+ 第 4 段讲商朝历史人物（historical people）→ 合并选 C。",
             "trap": "遇到问 videos mainly talk about，务必把介绍视频的第 3、4 两段合起来看，避免以偏概全选 A 或 B。",
             "vocab": [
               "character n. 汉字；文字",
@@ -533,11 +528,11 @@ window.JINAN_PAPERS.push({
         {
           "id": "30",
           "stem": "How will people feel after watching Li Youxi's videos?",
-          "stemZh": "看完李右溪的视频后，人们可能会有什么感受？",
+          "stemZh": "看完李右溪的视频后，人们会有什么感受？",
           "options": [
             {
               "key": "A",
-              "text": "Liu Yuxi was too young to study the script."
+              "text": "Li Youxi was too young to study the script."
             },
             {
               "key": "B",
@@ -549,19 +544,19 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "The fans of Liu Yuxi will get fewer."
+              "text": "The fans of Li Youxi will get fewer."
             }
           ],
           "optionsZh": {
             "A": "李右溪太年轻了，不适合研究甲骨文。",
             "B": "对中国文化更感兴趣。",
             "C": "这些视频更多地谈论商朝。",
-            "D": "李右溪的粉丝会越来越少。"
+            "D": "李右溪的粉丝会变少。"
           },
           "answer": "B",
           "score": 2,
           "knowledgePoint": "合理推理 · 根据观众喜爱度与正面评价推断观后感受",
-          "analysis": "文章指出“Lots of people liked her stories.”、“Li Youxi's videos made these old stories exciting and new.”以及“Some publishers think her stories are really interesting.”，可见她的视频把甲骨文和商朝故事讲得生动有趣、广受欢迎，人们看完后自然会对中国传统文化更感兴趣（B 项）。C 项不是“感受（feel）”，A、D 与文意完全相反。（注：原卷 A、D 选项中“Li Youxi”印作“Liu Yuxi”，保留原卷题面。）官方答案：B。",
+          "analysis": "文章指出“Lots of people liked her stories.”、“Li Youxi's videos made these old stories exciting and new.”以及“Some publishers think her stories are really interesting.”，可见她的视频把甲骨文和商朝故事讲得生动有趣、广受欢迎，人们看完后自然会对中国传统文化更感兴趣（B 项）。C 项不是“感受（feel）”，A、D 与文意完全相反。（注：原卷 A、D 选项中“Li Youxi”印作“Li Youxi”，保留原卷题面。）官方答案：B。",
           "handout": {
             "core": "问 How will people feel（感受）+ 视频让古老故事 exciting and new、广受欢迎 → 对中国文化更感兴趣（选 B）。",
             "trap": "紧扣问句关键词 feel，C 项陈述内容而非感受，直接排除。",
@@ -596,7 +591,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Li Youxi, a young woman from Tonglu in China, got famous for using a very old kind of writing in her stories.",
-          "zh": "来自中国桐庐的年轻女孩李右溪，因在自己的故事中运用一种非常古老的文字而出名。",
+          "zh": "来自中国桐庐的年轻女子李右溪，因在自己的故事中运用一种非常古老的文字而出名。",
           "words": [
             {
               "w": "get famous for",
@@ -672,7 +667,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She liked learning about stories and writing years ago.",
-          "zh": "几年前她就很喜欢学习故事和文字。",
+          "zh": "多年前她就喜欢学习故事和文字了。",
           "words": []
         },
         {
@@ -702,13 +697,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "She wanted to teach people about the old oracle bone script.",
-          "zh": "她想向人们科普古老的甲骨文。",
+          "zh": "她想教人们了解古老的甲骨文。",
           "words": []
         },
         {
           "para": 2,
           "en": "She wanted to show them why it's special.",
-          "zh": "她想向大家展示它为什么如此特别。",
+          "zh": "她想向大家展示它为什么特别。",
           "words": [
             {
               "w": "special",
@@ -744,13 +739,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Her videos also talked about people from the Shang Dynasty.",
-          "zh": "她的视频还讲述了商朝的历史人物。",
+          "zh": "她的视频还讲述了商朝的人。",
           "words": []
         },
         {
           "para": 4,
           "en": "One was Fu Hao, a very important woman back then, who is the first female hero in Chinese history.",
-          "zh": "其中一位是妇好，她是当时一位非常重要的人物，也是中国历史上第一位女英雄。",
+          "zh": "其中一位是妇好，她是当时一位非常重要的女性，也是中国历史上第一位女英雄。",
           "words": [
             {
               "w": "back then",
@@ -1087,7 +1082,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "We feel angry or unhappy about the things we did or did not achieve, about the things we cannot have, and many other things.",
-          "zh": "我们会因为做过或没做到的事、因为得不到的东西以及其他许多事情而感到愤怒或不开心。",
+          "zh": "我们会因为实现了或没有实现的事、因为得不到的东西以及其他许多事情而感到愤怒或不开心。",
           "words": [
             {
               "w": "achieve",
@@ -1147,7 +1142,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "So you might ask yourself—is it possible to put down this heavy burden (负担) and give yourself a break?",
-          "zh": "因此你可能会问自己——有没有可能放下这个沉重的负担，给自己放个假呢？",
+          "zh": "因此你可能会问自己——有没有可能放下这个沉重的负担，让自己歇一歇呢？",
           "words": [
             {
               "w": "put down",
@@ -1188,7 +1183,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Why do we carry them for so long instead of putting them down?",
-          "zh": "为什么我们宁愿背着它们这么久，也不肯放下？",
+          "zh": "为什么我们背着它们这么久，而不把它们放下？",
           "words": [
             {
               "w": "instead of",
@@ -1519,7 +1514,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "新协议只试图保护鱼类。",
             "B": "所有国家都将停止在公海捕鱼。",
-            "C": "来自海洋的宝贵资源都将归富裕国家所有。",
+            "C": "来自海洋的有价值的东西将归富裕国家所有。",
             "D": "许多国家已经开始重视保护海洋。"
           },
           "answer": "D",
@@ -1635,7 +1630,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It plans to protect 30% of the open oceans by 2030.",
-          "zh": "它计划到 2030 年保护 30% 的开放海域。",
+          "zh": "它计划到 2030 年保护 30% 的公海。",
           "words": [
             {
               "w": "open ocean",
@@ -1647,7 +1642,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Oceans cover about 71% of the Earth's surface and are home to hundreds of thousands of different kinds of animals and plants.",
-          "zh": "海洋覆盖了约 71% 的地球表面，是成千上万种不同动植物的家园。",
+          "zh": "海洋覆盖了约 71% 的地球表面，是几十万种不同动植物的家园。",
           "words": [
             {
               "w": "surface",
@@ -1670,7 +1665,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "But the oceans are in trouble.",
-          "zh": "但如今海洋正陷入困境。",
+          "zh": "但海洋正处于困境中。",
           "words": [
             {
               "w": "in trouble",
@@ -1711,7 +1706,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In 1982, an agreement described the \"high seas (公海)\", but it did not protect them.",
-          "zh": "1982 年，一项协议界定了“公海”，但并没有保护它们。",
+          "zh": "1982 年，一项协议描述了“公海”，但并没有保护它们。",
           "words": [
             {
               "w": "high seas",
@@ -1723,7 +1718,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In these areas, all countries have the right to fish, send ships, and do research.",
-          "zh": "在这些区域里，所有国家都有权捕鱼、航运和开展科研。",
+          "zh": "在这些区域里，所有国家都有权捕鱼、派遣船只和做研究。",
           "words": [
             {
               "w": "have the right to",
@@ -1822,7 +1817,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Businesses in some countries hope to make a lot of money by getting valuable things from the bottom of the sea.",
-          "zh": "一些国家的企业希望通过从海底获取有价值的资源来赚大钱。",
+          "zh": "一些国家的企业希望通过从海底获取有价值的东西来赚大钱。",
           "words": [
             {
               "w": "valuable",
@@ -1834,7 +1829,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Other businesses hope to find plants or animals in the ocean that could lead to new discoveries and new medicines.",
-          "zh": "另一些企业则希望在海洋中发现能带来新突破和新药物的动植物。",
+          "zh": "另一些企业则希望在海洋中发现能带来新发现和新药物的动植物。",
           "words": [
             {
               "w": "lead to",
@@ -1846,7 +1841,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Many of the disagreements were about how valuable things would be shared between rich countries and poor ones.",
-          "zh": "许多分歧集中在富裕国家与贫穷国家之间如何共享这些宝贵资源。",
+          "zh": "许多分歧集中在富裕国家与贫穷国家之间如何共享有价值的东西。",
           "words": [
             {
               "w": "disagreement",
@@ -1858,7 +1853,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Poor countries wanted to make sure that the valuable things would help everyone, not just people in rich countries.",
-          "zh": "贫穷国家希望确保这些宝贵资源能惠及所有人，而不仅仅是富裕国家的民众。",
+          "zh": "贫穷国家希望确保有价值的东西会帮助所有人，而不仅仅是富裕国家的民众。",
           "words": [
             {
               "w": "make sure",
@@ -1998,7 +1993,7 @@ window.JINAN_PAPERS.push({
         "Forget about \"military-style (军事型) travel\" during which people want to visit as many places as possible by using the least time. ___41___ It is about traveling around a city on foot. Such walks usually avoid famous places of interest and shopping centers. They take you to places where you can know the people's lives well and help you eat at small but great restaurants. ___42___",
         "Nancy and her husband Dave moved from Beijing to Shanghai some days ago. They found new jobs there. Nancy is an art teacher and Dave is a doctor now. They got to know about Citywalk online. ___43___ They not only enjoyed the beauty of the streets, but also visited some small shops. They loved this trip a lot.",
         "Citywalk not only gives young people a way to learn about a city but also gives them a new scene, where people who share the same interests and ideas can easily make friends.",
-        "Some places, such as Beijing and Shandong, have made Citywalk part of their plans to help with their cultural tourism. Shanghai has planned Citywalk routes using bus routes to help visitors reach more far places.",
+        "Some places, such as Beijing and Shandong, have made Citywalk part of their plans to help with their cultural tourism. Shanghai has planned Citywalk routes using bus routes to help visitors reach farther places.",
         "___44___ Zhang Zhi, a travel guide from Beijing, said tourists now like personal travel services better. He thinks Citywalk makes travelers better choose the trips they want according to their interests and needs. ___45___"
       ],
       "translation": [
@@ -2007,18 +2002,12 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "Citywalk: A New Relaxing Way to Travel",
           "zh": "城市漫步：一种全新的轻松旅行方式",
-          "words": [
-            {
-              "w": "route",
-              "pos": "n.",
-              "zh": "路线"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
           "en": "Forget about \"military-style (军事型) travel\" during which people want to visit as many places as possible by using the least time.",
-          "zh": "忘掉那种人们想用最少时间打卡尽可能多地方的“军事型（特种兵式）旅游”吧。",
+          "zh": "忘掉那种人们想用最少时间参观尽可能多地方的“军事型（特种兵式）旅游”吧。",
           "words": [
             {
               "w": "military-style",
@@ -2071,7 +2060,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "They take you to places where you can know the people's lives well and help you eat at small but great restaurants.",
-          "zh": "它们会带你去能深入了解当地人生活的地方，并帮你在小而精的餐馆里品尝美食。",
+          "zh": "它们会带你去能深入了解当地人生活的地方，并帮你在小但很棒的餐馆里吃饭。",
           "words": []
         },
         {
@@ -2172,8 +2161,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Shanghai has planned Citywalk routes using bus routes to help visitors reach more far places.",
-          "zh": "上海还结合公交线路规划了城市漫步路线，帮助游客到达更远的地方。",
+          "en": "Shanghai has planned Citywalk routes using bus routes to help visitors reach farther places.",
+          "zh": "上海利用公交线路规划了城市漫步路线，帮助游客到达更远的地方。",
           "words": []
         },
         {
@@ -2295,7 +2284,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "非常难。",
             "B": "有点无聊。",
-            "C": "太棒了/令人惊叹。",
+            "C": "太神奇了。",
             "D": "我不介意。"
           },
           "answer": "C",
@@ -2501,7 +2490,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "A: That sounds pretty cool. [[48|What else do you do online?]]",
-          "zh": "A：听起来酷极了。你在网上还做些什么？",
+          "zh": "A：听起来相当酷。你在网上还做些什么？",
           "words": [
             {
               "w": "what else",
@@ -3186,7 +3175,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Cassie Fixes the Water Tap",
-          "zh": "凯西亲手修好水龙头",
+          "zh": "凯西修好水龙头",
           "words": [
             {
               "w": "water tap",
@@ -3440,7 +3429,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Then she went to bed and fell asleep.",
-          "zh": "然后她上床睡觉，很快进入了梦乡。",
+          "zh": "然后她上床睡着了。",
           "words": [
             {
               "w": "fall asleep",
@@ -3470,7 +3459,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "He looked around and listened.",
-          "zh": "他环顾四周，侧耳倾听。",
+          "zh": "他环顾四周，听了听。",
           "words": [
             {
               "w": "look around",
@@ -3500,7 +3489,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "\"Something is missing.",
-          "zh": "“确实少了点什么。",
+          "zh": "“少了点什么。",
           "words": []
         },
         {
@@ -3530,7 +3519,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "\"It's a (an) [[65|good]] thing you are really like your mother.\"",
-          "zh": "“你这么像你妈妈，真是一件好事。”",
+          "zh": "“你真的很像你妈妈，这是一件好事。”",
           "words": []
         }
       ]
@@ -3696,7 +3685,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "73",
           "stem": "Meiyu said, \"The more I know about China, the ______ (lucky) I feel to have been here.\"",
-          "stemZh": "美玉说：“我对中国了解得越多，就越感到自己来到过这里很______ (lucky)。”",
+          "stemZh": "美玉说：“我对中国了解得越多，就越觉得自己来到这里______ (lucky)。”",
           "answer": "luckier",
           "accept": [
             "luckier"
@@ -3715,7 +3704,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "74",
           "stem": "But the ______ (true) is that fun and pain go together in the process of learning.",
-          "stemZh": "但______ (true) 是，在学习过程中快乐与艰辛总是相伴而行。",
+          "stemZh": "但______ (true) 是，在学习的过程中，乐趣和痛苦是相伴而行的。",
           "answer": "truth",
           "accept": [
             "truth"
@@ -3794,7 +3783,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "After high school, many people learned English or Japanese, [[66|but]] Meiyu decided to learn Chinese in university.",
-          "zh": "高中毕业后，很多人选择学习英语或日语，但美玉决定在大学里学习汉语。",
+          "zh": "高中毕业后，许多人学英语或日语，但美玉决定在大学里学汉语。",
           "words": [
             {
               "w": "decide to do",
@@ -3842,7 +3831,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Since then, more Chinese have been visiting Turkey.",
-          "zh": "从那以后，越来越多的中国人前往土耳其旅游。",
+          "zh": "从那以后，有更多的中国人去土耳其旅游。",
           "words": [
             {
               "w": "since then",
@@ -3911,7 +3900,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Not only can kung fu help improve her health, but she is also interested in the history and culture behind it.",
-          "zh": "功夫不仅能帮助她强身健体，她还对其背后的历史与文化很感兴趣。",
+          "zh": "功夫不仅能帮助改善她的健康，她还对其背后的历史与文化很感兴趣。",
           "words": [
             {
               "w": "not only ... but also ...",
@@ -3923,7 +3912,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Meiyu said, \"The more I know about China, the [[73|luckier]] I feel to have been here.",
-          "zh": "美玉说：“我对中国了解得越多，就越庆幸自己来到过这里。",
+          "zh": "美玉说：“我对中国了解得越多，就越觉得自己来到这里很幸运。",
           "words": [
             {
               "w": "lucky",
@@ -3935,7 +3924,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But the [[74|truth]] is that fun and pain go together in the process of learning.\"",
-          "zh": "但事实是，学习的过程中总是快乐与艰辛并存。”",
+          "zh": "但事实是，在学习的过程中，乐趣和痛苦是相伴而行的。”",
           "words": [
             {
               "w": "truth",
@@ -4042,7 +4031,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "77",
-          "stem": "A: Lily, did Jack sing in the party last night?\nB: No, he didn't. ________________________________________________.",
+          "stem": "A: Lily, did Jack sing at the party last night?\nB: No, he didn't. ________________________________________________.",
           "stemZh": "A：莉莉，杰克昨晚在派对上唱歌了吗？\nB：不，他没有。______。",
           "visual": "eng9b_tq_m3_24_q77",
           "answer": "He played the drums.",
@@ -4058,7 +4047,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 一般过去时与乐器冠词搭配（He played the drums.）",
-          "analysis": "图中一名男孩正兴高采烈地打架子鼓（play the drums）。A 用一般过去时提问“did Jack sing in the party last night?”（昨晚在派对上），B 否定之后补充他实际做的事，动词 play 须用过去式 played，且西洋乐器 drums 前必须加定冠词 the 并用复数 drums：He played the drums (in the party last night).。官方答案：He played the drums(in the party last night).",
+          "analysis": "图中一名男孩正兴高采烈地打架子鼓（play the drums）。A 用一般过去时提问“did Jack sing at the party last night?”（昨晚在派对上），B 否定之后补充他实际做的事，动词 play 须用过去式 played，且西洋乐器 drums 前必须加定冠词 the 并用复数 drums：He played the drums (in the party last night).。官方答案：He played the drums(in the party last night).",
           "handout": {
             "core": "did Jack sing ... last night? + 打架子鼓图 → 一般过去时 He played the drums (in the party last night).",
             "trap": "① 问句有 did 和 last night，动词必须用过去式 played；② play the drums 乐器前必加定冠词 the，且“架子鼓”通常用复数 drums。",
@@ -4071,7 +4060,7 @@ window.JINAN_PAPERS.push({
             "en": "He played the drums.",
             "zh": "他打了架子鼓。",
             "see": "图里一个笑眯眯的男孩坐在全套架子鼓后面，双手举着鼓槌正在敲鼓。",
-            "ask": "A 问 Lily, did Jack sing in the party last night?（莉莉，杰克昨晚在派对上唱歌了吗？），B 先答 No, he didn't.（不，他没唱），接着要说出他昨晚实际做了什么。\n问句里有 did 和 last night（昨晚），说明事情发生在过去，答句要用一般过去时，动词 play 要变成过去式 played。\nJack 是男生，答句用代词 He 指代他，“打架子鼓”是固定搭配 play the drums。",
+            "ask": "A 问 Lily, did Jack sing at the party last night?（莉莉，杰克昨晚在派对上唱歌了吗？），B 先答 No, he didn't.（不，他没唱），接着要说出他昨晚实际做了什么。\n问句里有 did 和 last night（昨晚），说明事情发生在过去，答句要用一般过去时，动词 play 要变成过去式 played。\nJack 是男生，答句用代词 He 指代他，“打架子鼓”是固定搭配 play the drums。",
             "parts": [
               [
                 "He",
@@ -4384,7 +4373,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Nowadays, more and more students suffer from poor eyesight, and many even wear glasses in primary school.",
-          "zh": "如今，越来越多的学生深受视力下降的困扰，许多人甚至从小学起就戴上了眼镜。",
+          "zh": "如今，越来越多的学生深受视力不好的困扰，许多人甚至在小学就戴眼镜。",
           "words": [
             {
               "w": "suffer from",
@@ -4412,7 +4401,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Some students spend too much time on phones and computers, while others have bad reading habits, such as reading in poor light or lying in bed.",
-          "zh": "一些学生在手机和电脑上花太多时间，另一些学生则有不良的阅读习惯，比如在昏暗的光线下看书或躺着看书。",
+          "zh": "一些学生在手机和电脑上花太多时间，另一些学生则有不良的阅读习惯，比如在昏暗的光线下看书或躺在床上看书。",
           "words": [
             {
               "w": "habit",
@@ -4429,13 +4418,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "To protect our eyes, we can follow some useful ways.",
-          "zh": "为了保护我们的眼睛，我们可以采取一些有效的方法。",
+          "zh": "为了保护我们的眼睛，我们可以采取一些有用的方法。",
           "words": []
         },
         {
           "para": 3,
           "en": "First, we should take a break every 40 minutes and look at green trees far away.",
-          "zh": "首先，我们应该每隔 40 分钟休息一下，远眺远处的绿树。",
+          "zh": "首先，我们应该每隔 40 分钟休息一下，看看远处的绿树。",
           "words": [
             {
               "w": "take a break",
@@ -4474,7 +4463,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Third, keeping a proper reading distance and eating fresh vegetables also protect our eyesight.",
-          "zh": "第三，保持恰当的阅读距离以及多吃新鲜蔬菜也能保护我们的视力。",
+          "zh": "第三，保持恰当的阅读距离以及吃新鲜蔬菜也能保护我们的视力。",
           "words": [
             {
               "w": "proper",
@@ -4702,7 +4691,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "First, we should take a break every 40 minutes and look at green trees far away.",
-            "zh": "首先，我们应该每隔 40 分钟休息一下，远眺远处的绿树。",
+            "zh": "首先，我们应该每隔 40 分钟休息一下，看看远处的绿树。",
             "pattern": "we should take a break every + 时间段 and ...",
             "note": "具体可操作的护眼建议，贴合校园日常作息。"
           },

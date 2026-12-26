@@ -988,7 +988,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "关于农场的教育团队，我们能了解到什么？",
           "optionsZh": {
             "A": "它可以为学生提供食物。",
-            "B": "它可以为学生提供3小时活动。",
+            "B": "它可以为学生提供3小时。",
             "C": "它可以给小组成员颁发奖品。",
             "D": "它可以接收所有想来的孩子。"
           }
@@ -1062,7 +1062,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Each field trip connects students with the living environment.",
-          "zh": "每一次研学旅行都将学生与生机勃勃的自然环境连接在一起。",
+          "zh": "每一次研学旅行都将学生与充满生命的环境联系起来。",
           "words": [
             {
               "w": "field trip",
@@ -1096,7 +1096,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Come to learn more about our farm with a group, and let nature be the teacher.",
-          "zh": "快和团队一起来更多地了解我们的农场，让大自然成为老师吧。",
+          "zh": "和团队一起来更多地了解我们的农场，让大自然成为老师吧。",
           "words": []
         },
         {
@@ -1119,7 +1119,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The seasonal change on a farm provides you with chances to learn about nature differently depending on when you visit.",
-          "zh": "农场的季节变化为你提供了依据造访时间不同而以不同方式认识自然的机会。",
+          "zh": "农场的季节变化让你有机会以不同的方式了解自然，这取决于你什么时候来参观。",
           "words": [
             {
               "w": "seasonal",
@@ -1141,7 +1141,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "You will never know exactly what you'll find unless you're here.",
-          "zh": "除非你亲临现场，否则你永远不会确切知道自己将会发现什么。",
+          "zh": "除非你来到这里，否则你永远不会确切知道自己将会发现什么。",
           "words": [
             {
               "w": "unless",
@@ -1171,7 +1171,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Our education team keeps a 12:1 ratio (比例) between students and teachers.",
-          "zh": "我们的教育团队保持12:1的师生比例。",
+          "zh": "我们的教育团队让学生与老师的比例保持在12:1。",
           "words": [
             {
               "w": "ratio",
@@ -1467,8 +1467,8 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "跑得快是人生成功的关键。",
             "B": "我们感到累的时候就应该停止跑步。",
-            "C": "努力跟上别人能让我们变得更好。",
-            "D": "我们应该按照自己合适的节奏做事。"
+            "C": "跟上别人能让我们变得更好。",
+            "D": "我们应该按照自己合适的速度做事。"
           }
         }
       ],
@@ -1482,7 +1482,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I usually run on the track in my neighbourhood.",
-          "zh": "我通常在小区附近的跑道上跑步。",
+          "zh": "我通常在我家附近的跑道上跑步。",
           "words": [
             {
               "w": "track",
@@ -1499,13 +1499,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Most people walk on the track, so I am faster than them.",
-          "zh": "大多数人在跑道上散步，所以我比他们都快。",
+          "zh": "大多数人在跑道上散步，所以我比他们快。",
           "words": []
         },
         {
           "para": 1,
           "en": "My speed seems amazing to the walkers and I often pass by them twenty or more times around the track.",
-          "zh": "我的速度在散步者看来很惊人，绕着跑道跑时我经常会从他们身旁超过二十多次。",
+          "zh": "我的速度在散步者看来很惊人，绕着跑道跑时，我经常从他们身旁经过二十次或更多次。",
           "words": [
             {
               "w": "pass by",
@@ -1529,7 +1529,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "One day, a short man came.",
-          "zh": "有一天，来了一位个子不高的男士。",
+          "zh": "有一天，来了一位矮个子男士。",
           "words": []
         },
         {
@@ -1616,7 +1616,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "This time I could breathe again without sounding like I had a lung disease (肺病) and the pain in my foot went away.",
-          "zh": "这一次我又能顺畅呼吸了，听起来不再像得了肺病似的，脚上的疼痛也消失了。",
+          "zh": "这一次我又能呼吸了，听起来不再像得了肺病似的，脚上的疼痛也消失了。",
           "words": [
             {
               "w": "go away",
@@ -1628,19 +1628,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In a very short time, he was far ahead.",
-          "zh": "很快，他就遥遥领先了。",
+          "zh": "在很短的时间内，他就遥遥领先了。",
           "words": []
         },
         {
           "para": 2,
           "en": "He was too fast for me to follow.",
-          "zh": "他跑得太快，我根本跟不上。",
+          "zh": "他跑得太快，我跟不上。",
           "words": []
         },
         {
           "para": 3,
           "en": "That day, I learned several lessons.",
-          "zh": "那天，我学到了几条人生道理。",
+          "zh": "那天，我学到了几个道理。",
           "words": [
             {
               "w": "lesson",
@@ -1687,7 +1687,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The point is that we each have our own speed.",
-          "zh": "关键在于，我们每个人都有自己的节奏。",
+          "zh": "关键在于，我们每个人都有自己的速度。",
           "words": [
             {
               "w": "the point is",
@@ -1699,7 +1699,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "When we are trying to keep up, we often end up hurting ourselves and being out of breath.",
-          "zh": "当我们一味试图追赶别人时，往往最终会伤到自己，还累得上气不接下气。",
+          "zh": "当我们努力要跟上别人时，往往最终会伤到自己，还累得上气不接下气。",
           "words": [
             {
               "w": "end up doing",
@@ -1722,7 +1722,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Don't run fast when you should be running slowly. Don't run at all when you should be walking. Don't walk when you should be running.",
-          "zh": "该慢跑时别疾跑；该步行时别奔跑；该奔跑时也别止步慢行。",
+          "zh": "该慢跑时别快跑；该走路时根本别跑；该跑步时别走路。",
           "words": []
         }
       ]
@@ -1764,7 +1764,8 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "C",
           "keyPoint": "细节排序题（顺着第一段流向动词定位）",
-          "analysis": "第一段按流经顺序依次说明：先发源于杰马央宗冰川（④），流经西藏多地（②），再向南转向林芝大峡谷一带（③），最后注入印度洋（①）。顺序为 ④→②→③→①，故选 C。"
+          "analysis": "第一段按流经顺序依次说明：先发源于杰马央宗冰川（④），流经西藏多地（②），再向南转向林芝大峡谷一带（③），最后注入印度洋（①）。顺序为 ④→②→③→①，故选 C。",
+          "stemZh": "雅鲁藏布江流程的正确顺序是哪一项？\n① 到达印度洋。② 流过西藏的一些地区。\n③ 在靠近林芝的地方向南流。④ 发源于杰马央宗冰川。"
         },
         {
           "id": "32",
@@ -1791,7 +1792,14 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "B",
           "keyPoint": "细节理解题（第二段发电原理定位）",
-          "analysis": "第二段指出地下长隧洞将水从高处引至低处，利用近 2000 米的天然落差驱动机组发电（using the river's natural drop ... to drive machines），与 B 项完全一致。故选 B。"
+          "analysis": "第二段指出地下长隧洞将水从高处引至低处，利用近 2000 米的天然落差驱动机组发电（using the river's natural drop ... to drive machines），与 B 项完全一致。故选 B。",
+          "stemZh": "这项工程怎样发电？",
+          "optionsZh": {
+            "A": "通过在地面上建造隧道。",
+            "B": "通过利用这条河的天然落差来让机器运转。",
+            "C": "通过把机器连接到缓慢的水流。",
+            "D": "通过挖隧道来运送动物。"
+          }
         },
         {
           "id": "33",
@@ -1818,7 +1826,14 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "D",
           "keyPoint": "推理判断题（第三段发电与护鱼护水兼顾）",
-          "analysis": "第三段先点明“use nature's power without hurting the environment”，随后以 Smart Design（高效发电）和 Helping Nature（建鱼道、留足下游生态水量）体现兼顾电力需求与自然保护。故选 D。"
+          "analysis": "第三段先点明“use nature's power without hurting the environment”，随后以 Smart Design（高效发电）和 Helping Nature（建鱼道、留足下游生态水量）体现兼顾电力需求与自然保护。故选 D。",
+          "stemZh": "关于这项工程的设计，我们能知道什么？",
+          "optionsZh": {
+            "A": "它会损害峡谷的深度。",
+            "B": "它只注重低成本地发电。",
+            "C": "它完全改变了这条河的自然水流。",
+            "D": "它在电力需求和自然保护之间取得平衡。"
+          }
         },
         {
           "id": "34",
@@ -1845,7 +1860,14 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "B",
           "keyPoint": "篇章结构题（分小标题并列展开）",
-          "analysis": "末段清晰列出 Smart Design / Helping Nature / Better Lives 三个小标题分点阐述，属于带小标题的分部分列举结构。故选 B。"
+          "analysis": "末段清晰列出 Smart Design / Helping Nature / Better Lives 三个小标题分点阐述，属于带小标题的分部分列举结构。故选 B。",
+          "stemZh": "最后一段主要是用什么方式组织的？",
+          "optionsZh": {
+            "A": "通过提出问题。",
+            "B": "通过列出几个带有清楚小标题的部分。",
+            "C": "通过讲故事。",
+            "D": "通过展示不同的观点。"
+          }
         },
         {
           "id": "35",
@@ -1872,7 +1894,14 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "D",
           "keyPoint": "标题归纳题（贯穿全文的核心对象与环保属性）",
-          "analysis": "全文围绕雅鲁藏布江大型绿色水电工程展开，先介绍河流概况，再详述工程落差发电原理、生态友好设计与民生带动，D 项最全面准确。故选 D。"
+          "analysis": "全文围绕雅鲁藏布江大型绿色水电工程展开，先介绍河流概况，再详述工程落差发电原理、生态友好设计与民生带动，D 项最全面准确。故选 D。",
+          "stemZh": "什么可以作为这篇文章的合适标题？",
+          "optionsZh": {
+            "A": "雅鲁藏布江的起点",
+            "B": "西藏的世界最深峡谷",
+            "C": "如何保护西藏的环境",
+            "D": "雅鲁藏布江上的一项绿色水利工程"
+          }
         }
       ],
       "translation": [
@@ -1891,7 +1920,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Starting from the Jima Yangzong Glacier on the Himalayas' northern side, it runs through several places in Xizang. Then it heads south, finally flowing into the Indian Ocean.",
-          "zh": "它发源于喜马拉雅山脉北麓的杰马央宗冰川，流经西藏多地后向南折转，最终注入印度洋。",
+          "zh": "它发源于喜马拉雅山脉北侧的杰马央宗冰川，流经西藏的几个地方。然后它向南流，最后流入印度洋。",
           "words": []
         },
         {
@@ -1921,7 +1950,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "On July 19, 2025, China started building a new hydroelectric project (水利工程) which will use the river's fast-flowing water to make electricity.",
-          "zh": "2025 年 7 月 19 日，中国启动了一项利用湍急江水发电的新水利工程。",
+          "zh": "2025 年 7 月 19 日，中国开始建造一项新的水利工程，它将利用这条河湍急的水流来发电。",
           "words": [
             {
               "w": "hydroelectric",
@@ -1933,7 +1962,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Workers will build five small dams connected by long tunnels (隧道) underground. These tunnels will carry water from high places to lower places, using the river's natural drop of almost 2,000 meters to drive machines.",
-          "zh": "建设者将修建五座小型水坝并以地下长隧洞相连，把高处江水引至低处，借助近 2000 米的天然落差推动机组运转。",
+          "zh": "工人们将修建五座小型水坝，由地下的长隧道连接起来。这些隧道将把水从高处引到低处，利用这条河近 2000 米的天然落差来驱动机器。",
           "words": [
             {
               "w": "tunnel",
@@ -1957,7 +1986,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "And there are some key facts showing how people can use nature's power without hurting the environment.",
-          "zh": "下面这些关键事实说明，人们可以怎样利用大自然的力量而不破坏环境。",
+          "zh": "而且，有一些关键事实说明，人们可以怎样利用大自然的力量而不破坏环境。",
           "words": []
         },
         {
@@ -1969,7 +1998,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Helping Nature: Special paths for fish will be built, and enough water will flow downstream to protect animals and plants.",
-          "zh": "保护自然：将会为鱼类修建专门的通道，并且有足够的水流向下游，以保护动物和植物。",
+          "zh": "帮助自然：将会为鱼类修建专门的通道，并且有足够的水流向下游，以保护动物和植物。",
           "words": [
             {
               "w": "downstream",
@@ -2024,7 +2053,14 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "C",
           "keyPoint": "细节理解题（collect and analyze data + provide helpful services）",
-          "analysis": "第一段明确指出 “AI systems can collect and analyze large amounts of data quickly, and then make smart decisions or provide helpful services”，与 C 项“处理数据并提供有用帮助”同义转换。故选 C。"
+          "analysis": "第一段明确指出 “AI systems can collect and analyze large amounts of data quickly, and then make smart decisions or provide helpful services”，与 C 项“处理数据并提供有用帮助”同义转换。故选 C。",
+          "stemZh": "从第一段中，关于人工智能系统我们能了解到什么？",
+          "optionsZh": {
+            "A": "它们几乎不能收集信息。",
+            "B": "它们只在语言学习中起作用。",
+            "C": "它们能处理数据并提供有用的帮助。",
+            "D": "它们依靠人类来做决定。"
+          }
         },
         {
           "id": "37",
@@ -2051,7 +2087,14 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "D",
           "keyPoint": "段落大意题（段首主题句定位）",
-          "analysis": "第二段首句即主题句 “AI+ is especially influential in education and daily life.”，全段围绕学校学习与日常生活两大场景举例。故选 D。"
+          "analysis": "第二段首句即主题句 “AI+ is especially influential in education and daily life.”，全段围绕学校学习与日常生活两大场景举例。故选 D。",
+          "stemZh": "第二段的主旨是什么？",
+          "optionsZh": {
+            "A": "“AI+”的官方定义。",
+            "B": "“AI+”发展的未来计划。",
+            "C": "“AI+”在国家重点领域的应用。",
+            "D": "“AI+”对教育和日常生活的影响。"
+          }
         },
         {
           "id": "38",
@@ -2078,7 +2121,14 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "B",
           "keyPoint": "细节理解题（第三段国家重点领域应用辨析）",
-          "analysis": "第三段介绍国家重点领域应用：智能制造、智慧医疗（improve doctors' diagnostic efficiency）及全天候环境监测（all the time，故 D 错）；A、C 属于第二段教育与日常领域。故选 B。"
+          "analysis": "第三段介绍国家重点领域应用：智能制造、智慧医疗（improve doctors' diagnostic efficiency）及全天候环境监测（all the time，故 D 错）；A、C 属于第二段教育与日常领域。故选 B。",
+          "stemZh": "以下哪一项确实是“AI+”在国家重点领域的用途？",
+          "optionsZh": {
+            "A": "快速检查学生的作业和试卷。",
+            "B": "帮助提高医生的诊断效率。",
+            "C": "提醒学生图书馆图书的归还日期。",
+            "D": "只在工作时间监测污染。"
+          }
         },
         {
           "id": "39",
@@ -2105,7 +2155,14 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "B",
           "keyPoint": "写作意图题（数据支撑未来广泛应用趋势）",
-          "analysis": "第三段尾句提到 “the goal is to let AI+ cover over 70% of key areas by 2027, which will push our society towards smarter development”，用超过 70% 的覆盖率目标证明 AI+ 未来将被广泛应用。故选 B。"
+          "analysis": "第三段尾句提到 “the goal is to let AI+ cover over 70% of key areas by 2027, which will push our society towards smarter development”，用超过 70% 的覆盖率目标证明 AI+ 未来将被广泛应用。故选 B。",
+          "stemZh": "第三段中提到 70% 这个目标，目的是什么？",
+          "optionsZh": {
+            "A": "为了表明“AI+”没有发展空间。",
+            "B": "为了证明“AI+”将来会被广泛使用。",
+            "C": "为了解释“AI+”在医疗保健中如何起作用。",
+            "D": "为了把“AI+”和传统技术作比较。"
+          }
         },
         {
           "id": "40",
@@ -2132,19 +2189,59 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "A",
           "keyPoint": "观点态度题（末段积极呼吁句）",
-          "analysis": "末段强调 AI+ 是辅助学习工作的智能助手，并呼吁 “Let's welcome this intelligent age to get ready for a better future with AI+!”，可见作者持积极支持的态度（Supportive）。故选 A。"
+          "analysis": "末段强调 AI+ 是辅助学习工作的智能助手，并呼吁 “Let's welcome this intelligent age to get ready for a better future with AI+!”，可见作者持积极支持的态度（Supportive）。故选 A。",
+          "stemZh": "作者对使用“AI+”的态度是什么？",
+          "optionsZh": {
+            "A": "支持的。",
+            "B": "担忧的。",
+            "C": "怀疑的。",
+            "D": "不关心的。"
+          }
         }
       ],
       "translation": [
         {
           "para": 1,
-          "en": "These days, the term \"AI+\" (also known as the AI Plus Initiative) has become a key part of our country's development plans, and is frequently mentioned in official papers like government work reports.",
-          "zh": "如今，“AI+”（又称“人工智能+”行动）已成为我国发展规划的重要组成部分，在政府工作报告等官方文件中频频被提及。",
+          "heading": true,
+          "en": "AI+ Initiative",
+          "zh": "“人工智能+”行动",
           "words": [
+            {
+              "w": "initiative",
+              "pos": "n.",
+              "zh": "行动；倡议"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "These days, the term \"AI+\" (also known as the AI Plus Initiative) has become a key part of our country's development plans, and is frequently mentioned in official papers like government work reports.",
+          "zh": "如今，“AI+”（又称“人工智能+”行动）这个词已经成为我国发展规划的重要组成部分，并且在政府工作报告等官方文件中经常被提到。",
+          "words": [
+            {
+              "w": "term",
+              "pos": "n.",
+              "zh": "词语；术语"
+            },
+            {
+              "w": "be known as",
+              "pos": "phr.",
+              "zh": "被称为"
+            },
+            {
+              "w": "development",
+              "pos": "n.",
+              "zh": "发展"
+            },
             {
               "w": "frequently",
               "pos": "adv.",
               "zh": "频繁地"
+            },
+            {
+              "w": "mention",
+              "pos": "v.",
+              "zh": "提到"
             },
             {
               "w": "official",
@@ -2156,36 +2253,311 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "According to official explanations, AI+ means putting artificial intelligence technology into different traditional areas of life and work.",
-          "zh": "根据官方解释，“AI+”指的是将人工智能技术融入生活与工作的各个传统领域。",
+          "zh": "根据官方解释，“AI+”指的是把人工智能技术放进生活和工作的不同传统领域。",
           "words": [
             {
-              "w": "artificial intelligence",
+              "w": "according to",
+              "pos": "phr.",
+              "zh": "根据"
+            },
+            {
+              "w": "explanation",
               "pos": "n.",
+              "zh": "解释"
+            },
+            {
+              "w": "artificial intelligence",
+              "pos": "phr.",
               "zh": "人工智能"
+            },
+            {
+              "w": "traditional",
+              "pos": "adj.",
+              "zh": "传统的"
+            },
+            {
+              "w": "area",
+              "pos": "n.",
+              "zh": "领域"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "AI systems can collect and analyze (分析) large amounts of data quickly, and then make smart decisions or provide helpful services—that's what makes them \"intelligent\".",
+          "zh": "人工智能系统能够快速收集并分析大量数据，然后做出聪明的决定或提供有用的服务——这正是它们“智能”的原因。",
+          "words": [
+            {
+              "w": "collect",
+              "pos": "v.",
+              "zh": "收集"
+            },
+            {
+              "w": "large amounts of",
+              "pos": "phr.",
+              "zh": "大量的"
+            },
+            {
+              "w": "data",
+              "pos": "n.",
+              "zh": "数据"
+            },
+            {
+              "w": "make a decision",
+              "pos": "phr.",
+              "zh": "做决定"
+            },
+            {
+              "w": "provide",
+              "pos": "v.",
+              "zh": "提供"
+            },
+            {
+              "w": "intelligent",
+              "pos": "adj.",
+              "zh": "智能的；聪明的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "We can easily understand this idea with a simple formula: AI+ Traditional Area = Intelligent Improvement.",
+          "zh": "我们可以用一个简单的公式轻松地理解这个概念：AI + 传统领域 = 智能提升。",
+          "words": [
+            {
+              "w": "formula",
+              "pos": "n.",
+              "zh": "公式"
+            },
+            {
+              "w": "improvement",
+              "pos": "n.",
+              "zh": "提升；改进"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "This technology is changing our daily lives in many practical ways.",
+          "zh": "这项技术正在以许多实用的方式改变我们的日常生活。",
+          "words": [
+            {
+              "w": "practical",
+              "pos": "adj.",
+              "zh": "实用的"
+            },
+            {
+              "w": "daily life",
+              "pos": "phr.",
+              "zh": "日常生活"
             }
           ]
         },
         {
           "para": 2,
           "en": "AI+ is especially influential in education and daily life.",
-          "zh": "“AI+”在教育和日常生活中影响尤为显著。",
+          "zh": "“AI+”在教育和日常生活中特别有影响力。",
           "words": [
+            {
+              "w": "especially",
+              "pos": "adv.",
+              "zh": "特别；尤其"
+            },
             {
               "w": "influential",
               "pos": "adj.",
               "zh": "有影响力的"
+            },
+            {
+              "w": "education",
+              "pos": "n.",
+              "zh": "教育"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "For example, in schools, AI can quickly check students' homework and papers across all subjects.",
+          "zh": "例如，在学校里，人工智能可以快速检查学生各个学科的作业和试卷。",
+          "words": [
+            {
+              "w": "across",
+              "pos": "prep.",
+              "zh": "遍及"
+            },
+            {
+              "w": "subject",
+              "pos": "n.",
+              "zh": "学科"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "It finds grammar mistakes in language lessons, calculation mistakes in math and logical problems in argumentative essays, which helps us improve our learning efficiency greatly.",
+          "zh": "它会找出语文、英语等语言课上的语法错误、数学中的计算错误，以及议论文中的逻辑问题，这大大地帮助我们提高学习效率。",
+          "words": [
+            {
+              "w": "grammar",
+              "pos": "n.",
+              "zh": "语法"
+            },
+            {
+              "w": "calculation",
+              "pos": "n.",
+              "zh": "计算"
+            },
+            {
+              "w": "logical",
+              "pos": "adj.",
+              "zh": "逻辑的"
+            },
+            {
+              "w": "argumentative essay",
+              "pos": "phr.",
+              "zh": "议论文"
+            },
+            {
+              "w": "improve",
+              "pos": "v.",
+              "zh": "提高"
+            },
+            {
+              "w": "efficiency",
+              "pos": "n.",
+              "zh": "效率"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "AI+ also brings great convenience to our daily life.",
+          "zh": "“AI+”还给我们的日常生活带来了极大的便利。",
+          "words": [
+            {
+              "w": "convenience",
+              "pos": "n.",
+              "zh": "便利"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "AI-based campus systems can remind students of their class schedules and library book return dates, while AI-led traffic apps help people avoid rush-hour jams with real-time route updates.",
+          "zh": "以人工智能为基础的校园系统可以提醒学生课程安排和图书馆图书的归还日期，而由人工智能主导的交通应用程序则通过实时更新路线，帮助人们避开高峰时段的拥堵。",
+          "words": [
+            {
+              "w": "remind sb. of",
+              "pos": "phr.",
+              "zh": "提醒某人……"
+            },
+            {
+              "w": "schedule",
+              "pos": "n.",
+              "zh": "时间表；安排"
+            },
+            {
+              "w": "avoid",
+              "pos": "v.",
+              "zh": "避开；避免"
+            },
+            {
+              "w": "rush hour",
+              "pos": "phr.",
+              "zh": "高峰时段"
+            },
+            {
+              "w": "jam",
+              "pos": "n.",
+              "zh": "拥堵"
+            },
+            {
+              "w": "real-time",
+              "pos": "adj.",
+              "zh": "实时的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "These typical examples show how AI+ improves traditional tools and makes our study and life more convenient.",
+          "zh": "这些典型的例子表明了“AI+”怎样改进传统工具，并让我们的学习和生活更加便利。",
+          "words": [
+            {
+              "w": "typical",
+              "pos": "adj.",
+              "zh": "典型的"
+            },
+            {
+              "w": "convenient",
+              "pos": "adj.",
+              "zh": "便利的"
             }
           ]
         },
         {
           "para": 3,
           "en": "Besides, AI+ plays an important role in key national areas.",
-          "zh": "此外，“AI+”在国家重点领域也发挥着重要作用。",
+          "zh": "此外，“AI+”在国家的重点领域也发挥着重要作用。",
           "words": [
+            {
+              "w": "besides",
+              "pos": "adv.",
+              "zh": "此外"
+            },
+            {
+              "w": "play a role in",
+              "pos": "phr.",
+              "zh": "在……中起作用"
+            },
+            {
+              "w": "national",
+              "pos": "adj.",
+              "zh": "国家的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It is widely used in smart manufacturing to find product problems automatically, helping factories improve product quality.",
+          "zh": "它被广泛用于智能制造，自动找出产品的问题，帮助工厂提高产品质量。",
+          "words": [
+            {
+              "w": "widely",
+              "pos": "adv.",
+              "zh": "广泛地"
+            },
             {
               "w": "manufacturing",
               "pos": "n.",
               "zh": "制造业"
+            },
+            {
+              "w": "automatically",
+              "pos": "adv.",
+              "zh": "自动地"
+            },
+            {
+              "w": "factory",
+              "pos": "n.",
+              "zh": "工厂"
+            },
+            {
+              "w": "quality",
+              "pos": "n.",
+              "zh": "质量"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It helps in smart healthcare to improve doctors' diagnostic (诊断的) efficiency.",
+          "zh": "它在智能医疗中帮助提高医生的诊断效率。",
+          "words": [
+            {
+              "w": "healthcare",
+              "pos": "n.",
+              "zh": "医疗保健"
             },
             {
               "w": "diagnostic",
@@ -2195,14 +2567,166 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 4,
-          "en": "In short, AI+ is not a tool to take the place of humans. Instead, it is a smart assistant that supports people in both study and work.",
-          "zh": "简而言之，“AI+”并非取代人类的工具，而是支持人们学习与工作的智能助手。",
+          "para": 3,
+          "en": "It also works in environmental protection to watch pollution all the time.",
+          "zh": "它还在环境保护中发挥作用，全天候监测污染。",
           "words": [
+            {
+              "w": "environmental protection",
+              "pos": "phr.",
+              "zh": "环境保护"
+            },
+            {
+              "w": "pollution",
+              "pos": "n.",
+              "zh": "污染"
+            },
+            {
+              "w": "all the time",
+              "pos": "phr.",
+              "zh": "一直；始终"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "As said in official plans, the goal is to let AI+ cover over 70% of key areas by 2027, which will push our society towards smarter development.",
+          "zh": "正如官方规划中所说，目标是到 2027 年让“AI+”覆盖超过 70% 的重点领域，这将推动我们的社会走向更智能的发展。",
+          "words": [
+            {
+              "w": "goal",
+              "pos": "n.",
+              "zh": "目标"
+            },
+            {
+              "w": "cover",
+              "pos": "v.",
+              "zh": "覆盖"
+            },
+            {
+              "w": "push",
+              "pos": "v.",
+              "zh": "推动"
+            },
+            {
+              "w": "society",
+              "pos": "n.",
+              "zh": "社会"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "In short, AI+ is not a tool to take the place of humans.",
+          "zh": "简而言之，“AI+”不是用来取代人类的工具。",
+          "words": [
+            {
+              "w": "in short",
+              "pos": "phr.",
+              "zh": "简而言之"
+            },
             {
               "w": "take the place of",
               "pos": "phr.",
               "zh": "取代；代替"
+            },
+            {
+              "w": "human",
+              "pos": "n.",
+              "zh": "人类"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Instead, it is a smart assistant that supports people in both study and work.",
+          "zh": "相反，它是一个在学习和工作两方面都支持人们的智能助手。",
+          "words": [
+            {
+              "w": "instead",
+              "pos": "adv.",
+              "zh": "相反"
+            },
+            {
+              "w": "assistant",
+              "pos": "n.",
+              "zh": "助手"
+            },
+            {
+              "w": "support",
+              "pos": "v.",
+              "zh": "支持"
+            },
+            {
+              "w": "both … and …",
+              "pos": "phr.",
+              "zh": "……和……都"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Learning about AI+ can open up technological views and encourage people to keep learning new knowledge.",
+          "zh": "了解“AI+”能够打开科技视野，并鼓励人们不断学习新知识。",
+          "words": [
+            {
+              "w": "technological",
+              "pos": "adj.",
+              "zh": "科技的"
+            },
+            {
+              "w": "view",
+              "pos": "n.",
+              "zh": "视野"
+            },
+            {
+              "w": "encourage sb. to do sth.",
+              "pos": "phr.",
+              "zh": "鼓励某人做某事"
+            },
+            {
+              "w": "knowledge",
+              "pos": "n.",
+              "zh": "知识"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "While AI+ brings convenience, we also need to think about how to use it wisely.",
+          "zh": "虽然“AI+”带来了便利，但我们也需要思考怎样明智地使用它。",
+          "words": [
+            {
+              "w": "while",
+              "pos": "conj.",
+              "zh": "虽然"
+            },
+            {
+              "w": "wisely",
+              "pos": "adv.",
+              "zh": "明智地"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Let's welcome this intelligent age to get ready for a better future with AI+!",
+          "zh": "让我们迎接这个智能时代，和“AI+”一起为更美好的未来做好准备吧！",
+          "words": [
+            {
+              "w": "welcome",
+              "pos": "v.",
+              "zh": "迎接；欢迎"
+            },
+            {
+              "w": "age",
+              "pos": "n.",
+              "zh": "时代"
+            },
+            {
+              "w": "get ready for",
+              "pos": "phr.",
+              "zh": "为……做好准备"
             }
           ]
         }
@@ -2220,13 +2744,13 @@ window.JINAN_PAPERS.push({
         "Going to new places is also a great way to exercise our brains. ____42____ People who often visit new places or try new hobbies have better memory than others. Students can try this by taking a different way to school, watching different plants on the street or listening to different sounds in the morning.",
         "We can also train our brains by looking at things in a different way. When we see familiar things in a usual way, our brain knows them quickly without thinking. But if we turn these things upside down or put them in new places, our brain has to think more. ____43____",
         "Training our brains is just like building our body. It needs time and hard work. ____44____ If we keep doing small brain exercises every day, our thinking, memory and study skills will get much better slowly.",
-        "____45____ Even small changes in daily life can bring big progress. Start your brain training today and be patient. You will see a better yourself soon."
+        "____45____ Even small changes in daily life can bring big progress. Start your brain training today and be patient. You will see a better you soon."
       ],
       "sharedOptions": [
         {
           "key": "A",
           "text": "This simple change can make our brain more active and help it grow well.",
-          "zh": "这个简单的改变能让大脑更活跃并帮助它良好成长。"
+          "zh": "这个简单的改变能让我们的大脑更活跃，并帮助它很好地成长。"
         },
         {
           "key": "B",
@@ -2236,7 +2760,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "However, trying new and different activities can make our brains work actively.",
-          "zh": "然而，尝试新的、不同的活动能让大脑积极运转。"
+          "zh": "然而，尝试新的、不同的活动能让我们的大脑积极运转。"
         },
         {
           "key": "D",
@@ -2455,6 +2979,403 @@ window.JINAN_PAPERS.push({
           "keyPoint": "七选五尾段主旨总结（needs patience ↔ be patient）",
           "analysis": "尾段总结全文并呼吁“Start your brain training today and be patient.”。D项“记住大脑训练不难但需要耐心”与尾句 be patient 首尾呼应。故选 D。"
         }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Train Your Brain",
+          "zh": "训练你的大脑",
+          "words": [
+            {
+              "w": "train",
+              "pos": "v.",
+              "zh": "训练"
+            },
+            {
+              "w": "brain",
+              "pos": "n.",
+              "zh": "大脑"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Everybody knows that doing exercise often helps us keep healthy.",
+          "zh": "每个人都知道，做运动常常有助于我们保持健康。",
+          "words": [
+            {
+              "w": "keep healthy",
+              "pos": "phr.",
+              "zh": "保持健康"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "In the same way, our brains need regular activities to stay sharp and work well.",
+          "zh": "同样地，我们的大脑也需要经常性的活动来保持敏锐并良好运转。",
+          "words": [
+            {
+              "w": "in the same way",
+              "pos": "phr.",
+              "zh": "同样地"
+            },
+            {
+              "w": "regular",
+              "pos": "adj.",
+              "zh": "经常的；有规律的"
+            },
+            {
+              "w": "stay",
+              "pos": "v.",
+              "zh": "保持"
+            },
+            {
+              "w": "sharp",
+              "pos": "adj.",
+              "zh": "敏锐的"
+            },
+            {
+              "w": "work well",
+              "pos": "phr.",
+              "zh": "运转良好"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A new study tells us that proper brain training can improve our memory and thinking ability, and prevent our brain from getting weak as we grow older.",
+          "zh": "一项新的研究告诉我们，恰当的大脑训练可以提高我们的记忆力和思维能力，并防止我们的大脑随着年龄增长而变弱。",
+          "words": [
+            {
+              "w": "proper",
+              "pos": "adj.",
+              "zh": "恰当的"
+            },
+            {
+              "w": "memory",
+              "pos": "n.",
+              "zh": "记忆力"
+            },
+            {
+              "w": "ability",
+              "pos": "n.",
+              "zh": "能力"
+            },
+            {
+              "w": "prevent … from doing",
+              "pos": "phr.",
+              "zh": "防止……做"
+            },
+            {
+              "w": "weak",
+              "pos": "adj.",
+              "zh": "弱的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "It's easy to train our brains by breaking our daily routines.",
+          "zh": "通过打破我们的日常惯例来训练大脑很容易。",
+          "words": [
+            {
+              "w": "break",
+              "pos": "v.",
+              "zh": "打破"
+            },
+            {
+              "w": "routine",
+              "pos": "n.",
+              "zh": "惯例；常规"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "When we do the same daily tasks repeatedly, such as studying with the same plan or walking the same way, our brains will gradually become less active.",
+          "zh": "当我们反复做同样的日常事务时，比如按同样的计划学习或走同样的路，我们的大脑会逐渐变得不那么活跃。",
+          "words": [
+            {
+              "w": "task",
+              "pos": "n.",
+              "zh": "任务"
+            },
+            {
+              "w": "repeatedly",
+              "pos": "adv.",
+              "zh": "反复地"
+            },
+            {
+              "w": "such as",
+              "pos": "phr.",
+              "zh": "例如"
+            },
+            {
+              "w": "gradually",
+              "pos": "adv.",
+              "zh": "逐渐地"
+            },
+            {
+              "w": "active",
+              "pos": "adj.",
+              "zh": "活跃的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "[[41|However, trying new and different activities can make our brains work actively.]]",
+          "zh": "然而，尝试新的、不同的活动能让我们的大脑积极运转。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "For example, getting up 30 minutes earlier every day to read a new book or draw a picture can make our brain smarter.",
+          "zh": "例如，每天早起 30 分钟读一本新书或画一幅画，可以让我们的大脑更聪明。",
+          "words": [
+            {
+              "w": "get up",
+              "pos": "phr.",
+              "zh": "起床"
+            },
+            {
+              "w": "smart",
+              "pos": "adj.",
+              "zh": "聪明的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "A study found that students who tried new habits twice a week got better scores in thinking and memory tests.",
+          "zh": "一项研究发现，每周尝试两次新习惯的学生，在思维和记忆测试中得到了更好的分数。",
+          "words": [
+            {
+              "w": "habit",
+              "pos": "n.",
+              "zh": "习惯"
+            },
+            {
+              "w": "twice a week",
+              "pos": "phr.",
+              "zh": "每周两次"
+            },
+            {
+              "w": "score",
+              "pos": "n.",
+              "zh": "分数"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Going to new places is also a great way to exercise our brains.",
+          "zh": "去新地方也是锻炼我们大脑的一个很好的方法。",
+          "words": [
+            {
+              "w": "exercise",
+              "pos": "v.",
+              "zh": "锻炼"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[42|Visiting new places can help us improve our memory a lot.]]",
+          "zh": "去新地方能大大帮助我们提升记忆力。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "People who often visit new places or try new hobbies have better memory than others.",
+          "zh": "经常去新地方或尝试新爱好的人，记忆力比别人更好。",
+          "words": [
+            {
+              "w": "hobby",
+              "pos": "n.",
+              "zh": "爱好"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Students can try this by taking a different way to school, watching different plants on the street or listening to different sounds in the morning.",
+          "zh": "学生可以这样来尝试：早上走一条不同的路去上学，看街上不同的植物，或者听不同的声音。",
+          "words": [
+            {
+              "w": "take a different way",
+              "pos": "phr.",
+              "zh": "走另一条路"
+            },
+            {
+              "w": "plant",
+              "pos": "n.",
+              "zh": "植物"
+            },
+            {
+              "w": "sound",
+              "pos": "n.",
+              "zh": "声音"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "We can also train our brains by looking at things in a different way.",
+          "zh": "我们还可以通过用不同的方式看事物来训练我们的大脑。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "When we see familiar things in a usual way, our brain knows them quickly without thinking.",
+          "zh": "当我们用平常的方式看熟悉的事物时，我们的大脑不用思考就能很快认出它们。",
+          "words": [
+            {
+              "w": "familiar",
+              "pos": "adj.",
+              "zh": "熟悉的"
+            },
+            {
+              "w": "usual",
+              "pos": "adj.",
+              "zh": "平常的"
+            },
+            {
+              "w": "without doing sth.",
+              "pos": "phr.",
+              "zh": "不做某事"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "But if we turn these things upside down or put them in new places, our brain has to think more.",
+          "zh": "但如果我们把这些东西倒过来，或者把它们放到新的地方，我们的大脑就不得不想得更多。",
+          "words": [
+            {
+              "w": "upside down",
+              "pos": "phr.",
+              "zh": "颠倒；倒过来"
+            },
+            {
+              "w": "have to",
+              "pos": "phr.",
+              "zh": "不得不"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "[[43|This simple change can make our brain more active and help it grow well.]]",
+          "zh": "这个简单的改变能让我们的大脑更活跃，并帮助它很好地成长。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Training our brains is just like building our body.",
+          "zh": "训练我们的大脑就像锻炼我们的身体。",
+          "words": [
+            {
+              "w": "just like",
+              "pos": "phr.",
+              "zh": "就像"
+            },
+            {
+              "w": "build",
+              "pos": "v.",
+              "zh": "使（身体）强健"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "It needs time and hard work.",
+          "zh": "它需要时间和努力。",
+          "words": [
+            {
+              "w": "hard work",
+              "pos": "phr.",
+              "zh": "努力"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "[[44|We can't get good results in a short time.]]",
+          "zh": "我们不可能在短时间内获得好结果。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "If we keep doing small brain exercises every day, our thinking, memory and study skills will get much better slowly.",
+          "zh": "如果我们每天坚持做小小的大脑练习，我们的思维、记忆力和学习能力都会慢慢变得好得多。",
+          "words": [
+            {
+              "w": "keep doing sth.",
+              "pos": "phr.",
+              "zh": "坚持做某事"
+            },
+            {
+              "w": "skill",
+              "pos": "n.",
+              "zh": "技能；能力"
+            },
+            {
+              "w": "slowly",
+              "pos": "adv.",
+              "zh": "慢慢地"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "[[45|Remember that brain training is not hard but needs patience.]]",
+          "zh": "记住，大脑训练并不难，但需要耐心。",
+          "words": [
+            {
+              "w": "patience",
+              "pos": "n.",
+              "zh": "耐心"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Even small changes in daily life can bring big progress.",
+          "zh": "即使是日常生活中的小改变，也能带来大进步。",
+          "words": [
+            {
+              "w": "even",
+              "pos": "adv.",
+              "zh": "即使；甚至"
+            },
+            {
+              "w": "progress",
+              "pos": "n.",
+              "zh": "进步"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Start your brain training today and be patient.",
+          "zh": "今天就开始你的大脑训练，并且要有耐心。",
+          "words": [
+            {
+              "w": "patient",
+              "pos": "adj.",
+              "zh": "有耐心的"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "You will see a better you soon.",
+          "zh": "你很快就会看到一个更好的自己。",
+          "words": []
+        }
       ]
     },
     {
@@ -2489,7 +3410,13 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "C",
           "keyPoint": "情景交际：询问对校园生活的看法",
-          "analysis": "下文答句为“Wonderful. It has brought me a lot of good memories.”，表明上句在询问对方对初中校园生活的感受，故选 C。"
+          "analysis": "下文答句为“Wonderful. It has brought me a lot of good memories.”，表明上句在询问对方对初中校园生活的感受，故选 C。",
+          "optionsZh": {
+            "A": "我能为你做什么？",
+            "B": "你在这里待了多久了？",
+            "C": "你觉得你的校园生活怎么样？",
+            "D": "你打算搬到哪里去？"
+          }
         },
         {
           "id": "47",
@@ -2516,7 +3443,13 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "A",
           "keyPoint": "情景交际：语境情感顺承",
-          "analysis": "上句提到七年级学英语有困难，下句 Eric 回应“It was exactly a problem.”，故此处补充当时焦虑不开心的状态，选 A。"
+          "analysis": "上句提到七年级学英语有困难，下句 Eric 回应“It was exactly a problem.”，故此处补充当时焦虑不开心的状态，选 A。",
+          "optionsZh": {
+            "A": "我非常担心，以至于每天都感到不开心。",
+            "B": "听到这件事，我真的很难过。",
+            "C": "我的英语总是能取得好成绩。",
+            "D": "我的英语已经提高了很多。"
+          }
         },
         {
           "id": "48",
@@ -2543,7 +3476,13 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "B",
           "keyPoint": "情景交际：代词 his 指代呼应",
-          "analysis": "空后紧跟“Thanks to his help”，说明第48空必须提及一位男性帮助者，即 B 项“Mr. King gave me much help.”，故选 B。"
+          "analysis": "空后紧跟“Thanks to his help”，说明第48空必须提及一位男性帮助者，即 B 项“Mr. King gave me much help.”，故选 B。",
+          "optionsZh": {
+            "A": "我觉得学英语很容易。",
+            "B": "金老师给了我很多帮助。",
+            "C": "我可以自己学会它。",
+            "D": "我每天都非常努力地学习。"
+          }
         },
         {
           "id": "49",
@@ -2570,7 +3509,13 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "A",
           "keyPoint": "情景交际：询问喜欢某人的原因",
-          "analysis": "下句回答“He can always make his classes easy and interesting, so we all like his classes very much.”，解释喜欢陈老师的原因，故问句选 A。"
+          "analysis": "下句回答“He can always make his classes easy and interesting, so we all like his classes very much.”，解释喜欢陈老师的原因，故问句选 A。",
+          "optionsZh": {
+            "A": "你为什么喜欢他？",
+            "B": "你觉得他怎么样？",
+            "C": "你是怎么知道的？",
+            "D": "你最喜欢的科目是什么？"
+          }
         },
         {
           "id": "50",
@@ -2597,7 +3542,194 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "D",
           "keyPoint": "情景交际：肯定认同对方猜测",
-          "analysis": "上句猜“我猜这就是你数学这么好的原因吧”，下句接着夸“He is a perfect teacher in my heart.”，用 Of course（当然）肯定对方说法最贴切，故选 D。"
+          "analysis": "上句猜“我猜这就是你数学这么好的原因吧”，下句接着夸“He is a perfect teacher in my heart.”，用 Of course（当然）肯定对方说法最贴切，故选 D。",
+          "optionsZh": {
+            "A": "没关系。",
+            "B": "没问题。",
+            "C": "我不确定。",
+            "D": "当然。"
+          }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "en": "A: Hi, Alice. You look upset. What's the matter?",
+          "zh": "A：嗨，艾丽斯。你看起来不高兴。怎么了？",
+          "words": [
+            {
+              "w": "upset",
+              "pos": "adj.",
+              "zh": "不高兴的；难过的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: Hi, Eric. The junior high school will be over soon, you know.",
+          "zh": "B：嗨，埃里克。你知道的，初中生活很快就要结束了。",
+          "words": [
+            {
+              "w": "junior high school",
+              "pos": "phr.",
+              "zh": "初中"
+            },
+            {
+              "w": "be over",
+              "pos": "phr.",
+              "zh": "结束"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: That's true, Alice. [[46|How do you like your school life?]]",
+          "zh": "A：确实是这样，艾丽斯。你觉得你的校园生活怎么样？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: Wonderful. It has brought me a lot of good memories.",
+          "zh": "B：非常棒。它给我带来了许多美好的回忆。",
+          "words": [
+            {
+              "w": "memory",
+              "pos": "n.",
+              "zh": "回忆"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: Really? Would you like to tell me something about your special memories?",
+          "zh": "A：真的吗？你愿意给我讲讲你的特别的回忆吗？",
+          "words": [
+            {
+              "w": "special",
+              "pos": "adj.",
+              "zh": "特别的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: I'd love to. I remember that I had trouble learning English in Grade Seven. [[47|I was so worried that I felt unhappy every day.]]",
+          "zh": "B：我很乐意。我记得我七年级时学英语有困难。我非常担心，以至于每天都感到不开心。",
+          "words": [
+            {
+              "w": "have trouble doing sth.",
+              "pos": "phr.",
+              "zh": "做某事有困难"
+            },
+            {
+              "w": "so … that …",
+              "pos": "phr.",
+              "zh": "如此……以至于……"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: It was exactly a problem. Then how did you solve this problem in the end?",
+          "zh": "A：这的确是个问题。那你最后是怎么解决这个问题的？",
+          "words": [
+            {
+              "w": "exactly",
+              "pos": "adv.",
+              "zh": "的确；正是"
+            },
+            {
+              "w": "solve",
+              "pos": "v.",
+              "zh": "解决"
+            },
+            {
+              "w": "in the end",
+              "pos": "phr.",
+              "zh": "最后"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: [[48|Mr. King gave me much help.]] Thanks to his help, I found the secret to English learning. I am so thankful. What about you? Who is your favourite teacher?",
+          "zh": "B：金老师给了我很多帮助。多亏了他的帮助，我找到了学习英语的秘诀。我非常感激。你呢？你最喜欢的老师是谁？",
+          "words": [
+            {
+              "w": "thanks to",
+              "pos": "phr.",
+              "zh": "多亏；由于"
+            },
+            {
+              "w": "secret",
+              "pos": "n.",
+              "zh": "秘诀；秘密"
+            },
+            {
+              "w": "thankful",
+              "pos": "adj.",
+              "zh": "感激的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: Well, I like my math teacher best.",
+          "zh": "A：嗯，我最喜欢我的数学老师。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: Who is your math teacher?",
+          "zh": "B：你的数学老师是谁？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "A: Mr. Chen.",
+          "zh": "A：陈老师。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: [[49|Why do you like him?]]",
+          "zh": "B：你为什么喜欢他？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "A: He can always make his classes easy and interesting, so we all like his classes very much.",
+          "zh": "A：他总能让他的课变得简单又有趣，所以我们都非常喜欢他的课。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: That's why you are so good at math, I guess.",
+          "zh": "B：我猜，那就是你数学这么好的原因。",
+          "words": [
+            {
+              "w": "be good at",
+              "pos": "phr.",
+              "zh": "擅长"
+            },
+            {
+              "w": "guess",
+              "pos": "v.",
+              "zh": "猜"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: [[50|Of course.]] He is a perfect teacher in my heart.",
+          "zh": "A：当然。他在我心中是一位完美的老师。",
+          "words": [
+            {
+              "w": "perfect",
+              "pos": "adj.",
+              "zh": "完美的"
+            }
+          ]
         }
       ]
     },
@@ -3409,7 +4541,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Once I reach the top, I will remove them.\" Saying this, the boy ran ahead [[55|rapidly]].",
-          "zh": "等我到了山顶再把它们取出来。”说完，男孩飞快地向前跑去。",
+          "zh": "一旦我到了山顶，我就把它们取出来。”说完，男孩飞快地向前跑去。",
           "words": [
             {
               "w": "rapidly",
@@ -3421,13 +4553,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "The father removed pebbles from his shoes and moved ahead.",
-          "zh": "父亲清除了鞋里的石子，然后继续向前跑。",
+          "zh": "父亲清除了鞋里的石子，然后继续向前。",
           "words": []
         },
         {
           "para": 8,
           "en": "The boy had gone far ahead but because of the pebbles [[56|in]] his shoes he started feeling pain in his feet. And he started to lose speed.",
-          "zh": "男孩已经跑出很远，但由于鞋里的石子，他的双脚开始疼痛，速度也慢了下来。",
+          "zh": "男孩已经跑出很远，但由于鞋里的石子，他的双脚开始感到疼痛。他的速度也开始慢下来。",
           "words": [
             {
               "w": "lose speed",
@@ -3529,7 +4661,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 17,
           "en": "We shouldn't put off solving problems in our life by saying that we don't have time right now.",
-          "zh": "我们不应该以现在没时间为借口，推迟解决生活中的问题。",
+          "zh": "我们不应该说自己现在没有时间，就推迟解决生活中的问题。",
           "words": [
             {
               "w": "put off",
@@ -3553,7 +4685,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 17,
           "en": "It may just take you one [[64|minute]] to remove the pebbles. But now you will have to bear pain for one week,\" the father said.",
-          "zh": "把石子倒出来可能只需要一分钟，但现在你却不得不忍受一周的疼痛。”父亲说道。",
+          "zh": "把石子弄出来可能只需要你一分钟，但现在你却不得不忍受一周的疼痛。”父亲说道。",
           "words": [
             {
               "w": "bear",
@@ -3565,7 +4697,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 18,
           "en": "Take control of the problem only when it is [[65|small]].",
-          "zh": "趁问题还小时就掌控它。",
+          "zh": "只有趁问题还小的时候，才能控制住它。",
           "words": [
             {
               "w": "take control of",
@@ -3638,7 +4770,7 @@ window.JINAN_PAPERS.push({
               "brand n. 品牌"
             ]
           },
-          "stemZh": "这位36岁的匠人如今是赤水竹编大师，也是她自己品牌“极竹”的创始人。"
+          "stemZh": "这位36岁的女士如今是赤水竹编大师，也是她的品牌“极竹”______创始人。"
         },
         {
           "id": "67",
@@ -3660,7 +4792,7 @@ window.JINAN_PAPERS.push({
               "give up 放弃"
             ]
           },
-          "stemZh": "她深受传统竹编的影响，因此在大约18岁时辞去了幼儿园教师的工作，决定学习竹编。"
+          "stemZh": "由于传统竹编，她深深地______ (influence)，因此在大约18岁时辞去幼儿园教师的工作，决定学习这门手艺。"
         },
         {
           "id": "68",
@@ -3682,7 +4814,7 @@ window.JINAN_PAPERS.push({
               "bamboo strips 竹条；竹篾"
             ]
           },
-          "stemZh": "竹编使用竹条来制作实用又美观的日常用品。"
+          "stemZh": "竹编利用竹条制作______ (use) 又美观的日用品。"
         },
         {
           "id": "69",
@@ -3703,7 +4835,7 @@ window.JINAN_PAPERS.push({
               "at first 起初；最初"
             ]
           },
-          "stemZh": "起初，这是一份非常困难的工作。"
+          "stemZh": "起初，这是______非常困难的工作。"
         },
         {
           "id": "70",
@@ -3725,7 +4857,7 @@ window.JINAN_PAPERS.push({
               "until conj. 直到……为止"
             ]
           },
-          "stemZh": "但她坚持练习和提高，直到这些技艺就像她的本能一样自然。"
+          "stemZh": "但她坚持练习和提高，______这些技艺就像她的天性一样。"
         },
         {
           "id": "71",
@@ -3747,7 +4879,7 @@ window.JINAN_PAPERS.push({
               "modern ideas 现代理念"
             ]
           },
-          "stemZh": "后来，她创出了立体编织技艺，并赴艺术院校学习，以用现代理念改进她的作品。"
+          "stemZh": "后来，她创造了立体编织技艺，并到艺术学校学习，用现代理念______ (improve) 她的作品。"
         },
         {
           "id": "72",
@@ -3769,7 +4901,7 @@ window.JINAN_PAPERS.push({
               "become popular 受欢迎；流行起来"
             ]
           },
-          "stemZh": "它的产品很快便大受欢迎。"
+          "stemZh": "______ (it) 产品很快就受欢迎了。"
         },
         {
           "id": "73",
@@ -3791,7 +4923,7 @@ window.JINAN_PAPERS.push({
               "medal n. 奖牌；勋章"
             ]
           },
-          "stemZh": "到目前为止，她凭借出色的作品赢得了许多奖牌。"
+          "stemZh": "到目前为止，她凭借优秀作品______ (win) 许多奖牌。"
         },
         {
           "id": "74",
@@ -3813,7 +4945,7 @@ window.JINAN_PAPERS.push({
               "manage v. 经营；管理"
             ]
           },
-          "stemZh": "她工作认真细致，同时也学习经营自己的事业。"
+          "stemZh": "她工作______ (careful)，也学习管理自己的事业。"
         },
         {
           "id": "75",
@@ -3835,14 +4967,14 @@ window.JINAN_PAPERS.push({
               "local people 当地人"
             ]
           },
-          "stemZh": "她希望自己的事业很快能为当地人带来更多机会。"
+          "stemZh": "她希望自己的事业很快给当地人______ (bring) 更多机会。"
         }
       ],
       "translation": [
         {
           "para": 1,
           "en": "Yang Changqin is a master bamboo weaver who turns heritage into a modern business.",
-          "zh": "杨昌芹是一位将非遗传承转化为现代事业的竹编大师。",
+          "zh": "杨昌芹是一位把传统变成现代事业的竹编大师。",
           "words": [
             {
               "w": "weaver",
@@ -3871,7 +5003,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The 36-year-old is now a master Chishui bamboo weaver, founder [[66|of]] her brand Jizhu.",
-          "zh": "这位36岁的匠人如今是赤水竹编大师，也是品牌“极竹”的创始人。",
+          "zh": "这位36岁的女士如今是赤水竹编大师，也是她的品牌“极竹”的创始人。",
           "words": [
             {
               "w": "founder",
@@ -3883,7 +5015,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Born in Guizhou, Yang loved handicrafts as a child.",
-          "zh": "杨昌芹出生于贵州，从小就喜爱手工艺品。",
+          "zh": "杨昌芹出生于贵州，小时候就喜爱手工艺品。",
           "words": [
             {
               "w": "handicraft",
@@ -3930,13 +5062,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "She tried hard to control the knife and often cut her hands.",
-          "zh": "她努力控制刻刀，经常割伤双手。",
+          "zh": "她努力控制刀子，经常割伤自己的手。",
           "words": []
         },
         {
           "para": 2,
           "en": "But she kept practicing and improving [[70|until]] the skills were just like her nature.",
-          "zh": "但她坚持练习与精进，直到这些技艺宛如她的本能。",
+          "zh": "但她坚持练习和提高，直到这些技艺就像她的天性一样。",
           "words": [
             {
               "w": "nature",
@@ -3948,13 +5080,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Later, she created 3D skills and studied at art schools [[71|to improve]] her works with modern ideas.",
-          "zh": "后来，她创造了立体编织技艺，并到艺术院校学习，以现代理念改进作品。",
+          "zh": "后来，她创造了立体编织技艺，并到艺术学校学习，用现代理念来改进她的作品。",
           "words": []
         },
         {
           "para": 2,
           "en": "In 2012, she set up her brand Jizhu. [[72|Its]] products soon became popular.",
-          "zh": "2012年，她创立了品牌“极竹”，其产品很快大受欢迎。",
+          "zh": "2012年，她创立了品牌“极竹”，它的产品很快就受欢迎了。",
           "words": [
             {
               "w": "set up",
@@ -3989,7 +5121,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She works [[74|carefully]] and also learns to manage her business.",
-          "zh": "她工作认真细致，也学习经营管理。",
+          "zh": "她工作认真细致，也学习管理自己的事业。",
           "words": [
             {
               "w": "manage",
@@ -4001,7 +5133,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She hopes her business [[75|will bring]] more chances to local people soon.",
-          "zh": "她希望自己的事业很快能为当地人带来更多机遇。",
+          "zh": "她希望自己的事业很快能给当地人带来更多机会。",
           "words": []
         },
         {
@@ -4013,7 +5145,14 @@ window.JINAN_PAPERS.push({
               "w": "pass on",
               "pos": "phr.",
               "zh": "传承；传递"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "\"Turn your passion into a job,\" she said.",
+          "zh": "“把你的热爱变成一份工作。”她说。",
+          "words": [
             {
               "w": "passion",
               "pos": "n.",
@@ -4023,14 +5162,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"Turn your passion into a job,\" she said.",
-          "zh": "“把你的热爱变成一份事业。”她说。",
-          "words": []
-        },
-        {
-          "para": 4,
           "en": "Her love for the craft carried her through all challenges.",
-          "zh": "她对手艺的热爱支撑她渡过了重重挑战。",
+          "zh": "她对手艺的热爱支撑她渡过了所有的挑战。",
           "words": [
             {
               "w": "challenge",
@@ -4084,7 +5217,7 @@ window.JINAN_PAPERS.push({
               "ever adv. 曾经"
             ]
           },
-          "stemZh": "A：______？\nB：是的，我包过。我喜欢和家人一起做这件事。",
+          "stemZh": "A：______？\nB：是的，我做过。我喜欢和家人一起做这件事。",
           "sit": {
             "en": "Have you ever made dumplings?",
             "zh": "你曾经包过饺子吗？",
@@ -4438,7 +5571,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "After the unforgettable junior high school life ends, a relaxing and wonderful summer vacation is coming.",
-          "zh": "在难忘的初中生活结束后，一个轻松愉快的暑假即将到来。",
+          "zh": "在难忘的初中生活结束后，一个轻松又美好的暑假即将到来。",
           "words": [
             {
               "w": "unforgettable",
@@ -4490,7 +5623,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Second, I will take up sports such as running and playing basketball.",
-          "zh": "其次，我将参加跑步和打篮球等体育运动。",
+          "zh": "其次，我将开始进行跑步和打篮球等体育运动。",
           "words": [
             {
               "w": "take up",
@@ -4502,7 +5635,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Doing regular exercise will keep me healthy and full of energy.",
-          "zh": "坚持规律锻炼能让我保持健康、精力充沛。",
+          "zh": "做有规律的锻炼能让我保持健康、精力充沛。",
           "words": [
             {
               "w": "regular",
@@ -4788,7 +5921,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Doing regular exercise will keep me healthy and full of energy.",
-            "zh": "坚持规律锻炼能让我保持健康、精力充沛。",
+            "zh": "做有规律的锻炼能让我保持健康、精力充沛。",
             "pattern": "Doing regular exercise will keep sb. + adj. and full of energy.",
             "note": "运动与健康类话题高频亮眼句，注意动名词作主语。"
           },

@@ -162,7 +162,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "选出你所听到的句子。",
           "optionsZh": {
             "A": "这些是我的铅笔。",
-            "B": "那里有很多公园。",
+            "B": "有很多公园。",
             "C": "那些钢笔是他们的。"
           }
         },
@@ -357,7 +357,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "这个男孩是什么意思？",
           "optionsZh": {
             "A": "他不喜欢那场派对。",
-            "B": "他在派对上玩得很开心。",
+            "B": "他非常喜欢那场派对。",
             "C": "他没有去参加派对。"
           }
         },
@@ -594,7 +594,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "噪音污染。",
             "B": "垃圾问题。",
-            "C": "水污染。"
+            "C": "被污染的水。"
           }
         },
         {
@@ -668,7 +668,7 @@ window.JINAN_PAPERS.push({
               "each one 每一个"
             ]
           },
-          "stemZh": "丹尼尔每份工作做多长时间？",
+          "stemZh": "丹尼尔每份工作做了多长时间？",
           "optionsZh": {
             "A": "一周。",
             "B": "一个月。",
@@ -824,23 +824,22 @@ window.JINAN_PAPERS.push({
               "experience v. 体验；经历"
             ]
           },
-          "stemZh": "丹尼尔觉得在餐馆做厨师怎么样？",
+          "stemZh": "丹尼尔觉得在餐馆做饭怎么样？",
           "optionsZh": {
             "A": "辛苦又忙碌。",
             "B": "困难但有趣。",
-            "C": "与众不同但无聊。"
+            "C": "不同又无聊。"
           }
         }
       ]
     },
     {
       "id": "sec-cloze",
-      "title": "第二部分 完形填空（华裔芭蕾首席舞者陈镇威的追梦之路，21–35 题）",
+      "title": "第二部分 完形填空（华人芭蕾首席舞者陈镇威的追梦之路，21–35 题）",
       "subtitle": "共15小题，每小题1分，满分15分。阅读短文，从每题A、B、C、D四个选项中，选出一个能填入文章中相应空白处的最佳答案。",
       "type": "cloze",
       "passageTitle": "Chun Wai Chan: A Chinese Ballet Star",
       "passage": "As the show ended, the main performer from New York City Ballet (NYCB), the company's first Chinese principal dancer (首席舞者) in 74 years, Chun Wai Chan once again impressed (给……留下深刻印象) all the people with his wonderful ____21____ in George Balanchine's *The Nutcracker* (《胡桃夹子》).\n\nChan has been ____22____ in dance since childhood. ____23____ his parents preferred him to be a doctor or a lawyer in the future. The boy then wrote a seven-page letter to his parents to ____24____ his decision to study dance. ____25____ the letter, Chan got the support of his family. And he started to follow his dream.\n\nIn 2010, Chan entered the Prix de Lausanne (洛桑国际芭蕾舞大赛) and won the chance to study with Houston Ballet II. Two years later, Chan ____26____ Houston Ballet and became a principal dancer in 2017. He always wanted to challenge ____27____ and learn as much as possible. So he decided to get out of the ____28____ conditions and was then offered a position at the NYCB in the fall of 2020.\n\nIn 2020, many ballet shows were called off because of the COVID-19. So Chan returned to China. ____29____ he stayed in China, Chan taught ballet to rural (农村的) children. Those ____30____, who had no idea of what ballet was at first, fell in love with this art after staying with him. To popularize ballet, he often ____31____ ballet teaching videos on social media. This provides ballet lovers ____32____ a free chance to learn. What's more, he is also trying hard to make the Chinese culture well-known on the ____33____ ballet stage.\n\nChan said, \"Success depends on many parts like great physical conditions, good teachers, strong support from family and unstoppable ____34____.\" Chan returned to New York the year before last, and ____35____ became the principal dancer with the NYCB in May, 2022.",
-      "passageZh": "演出落幕之际，来自纽约城市芭蕾舞团（NYCB）的主要演员——也是该团 74 年来首位华裔首席舞者陈镇威，凭借在乔治·巴兰钦《胡桃夹子》中的精彩表演，再次给所有观众留下了深刻印象。\n\n陈镇威从小就对舞蹈满怀兴趣。但他的父母更希望他将来成为一名医生或律师。这个男孩便给父母写了一封长达七页的信，详述自己学习舞蹈的决心。多亏了这封信，陈镇威赢得了家人的支持，开始追逐自己的梦想。\n\n2010 年，陈镇威参加洛桑国际芭蕾舞大赛，赢得了赴休斯敦芭蕾舞团二团深造的机会。两年后，他加入休斯敦芭蕾舞团，并于 2017 年晋升为首席舞者。他始终渴望挑战自我、汲取更多养分。于是他决定走出舒适区，并于 2020 年秋获得了纽约城市芭蕾舞团的职位。\n\n2020 年，受新冠疫情影响，许多芭蕾演出被迫取消，陈镇威回到中国。留在中国期间，他教农村孩子们跳芭蕾。那些起初对芭蕾一无所知的孩子们，在与他相处后爱上了这门艺术。为了普及芭蕾，他经常在社交媒体上分享芭蕾教学视频，这为芭蕾爱好者提供了免费学习的机会。此外，他还努力让中国文化在西方芭蕾舞台上广为人知。\n\n陈镇威说：“成功取决于许多要素，比如出色的身体条件、优秀的老师、家庭的鼎力支持，以及永不止步的练习。”前年陈镇威重返纽约，并最终于 2022 年 5 月成为纽约城市芭蕾舞团的首席舞者。",
       "handout": {
         "title": "完形填空专题讲义 · 人物成长记叙文 + 高频固定搭配与跨句照应",
         "corePoints": [
@@ -862,7 +861,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "As the show ended, the main performer from New York City Ballet (NYCB), the company's first Chinese principal dancer (首席舞者) in 74 years, Chun Wai Chan once again impressed (给……留下深刻印象) all the people with his wonderful [[21|performance]] in George Balanchine's The Nutcracker (《胡桃夹子》).",
-          "zh": "演出落幕时，纽约城市芭蕾舞团的主要演员、该团 74 年来首位华裔首席舞者陈镇威，以在乔治·巴兰钦《胡桃夹子》中的精彩表演再次给所有人留下了深刻印象。",
+          "zh": "演出落幕时，纽约城市芭蕾舞团的主要演员、该团 74 年来首位华人首席舞者陈镇威，以在乔治·巴兰钦《胡桃夹子》中的精彩表演再次给所有人留下了深刻印象。",
           "words": [
             {
               "w": "performer",
@@ -1745,7 +1744,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题A、B、C、D四个选项中，选出一个最佳答案完成对话。",
       "type": "mcq",
       "passage": "A: Can I help you?\nB: Yes, please. I'm looking for a shirt to go with my new suit.\nA: ____36____\nB: Blue.\nA: What about this one? Do you like this?\nB: No, it isn't the right blue.\nA: Well, how about this one? It's a bit darker blue.\nB: Oh yes. I like that one much better. ____37____\nA: Yes, of course. The changing rooms are over there.\n*(A few minutes later)* Is the size OK?\nB: No. ____38____ Have you got a smaller size, Size M?\nA: That's the last blue one we've got, I'm afraid. But we've got it in white.\nB: OK. I'll take the white. How much is it?\nA: $39.99. ____39____\nB: Can I pay by credit card?\nA: Certainly. And it will be $2 cheaper if you pay by credit card.\nB: That's fine. Thanks.\nA: ____40____ Here's the shirt and your card. Welcome to you next time!",
-      "passageZh": "A：我能帮您什么忙？\nB：好的，麻烦了。我想买一件配我新西装的衬衫。\nA：【36】您想找什么颜色的？\nB：蓝色的。\nA：这件怎么样？您喜欢这件吗？\nB：不，这个蓝色不太对。\nA：嗯，那这件怎么样？它的蓝色稍微深一点。\nB：哦，是的。我更喜欢那一件。【37】我能试穿一下吗？\nA：当然可以。试衣间就在那边。\n（几分钟后）尺码合适吗？\nB：不合适。【38】对我来说有点太大了。你们有小一号的 M 码吗？\nA：恐怕这已经是店里最后一件蓝色的了。不过我们有同款白色的。\nB：好吧，我就买白色的。多少钱？\nA：39.99 美元。【39】您想怎么付款？\nB：我能刷信用卡吗？\nA：当然可以。如果刷信用卡的话还能再便宜 2 美元。\nB：太好了，谢谢。\nA：【40】不客气。这是您的衬衫和信用卡。欢迎下次光临！",
       "handout": {
         "title": "补全对话专题讲义 · 服装店购物流程（选色→试穿→换码→付款→致谢）",
         "corePoints": [
@@ -1842,7 +1840,7 @@ window.JINAN_PAPERS.push({
           },
           "optionsZh": {
             "A": "我能试穿一下吗？",
-            "B": "它合我身吗？",
+            "B": "我穿着合身吗？",
             "C": "它足够好吗？",
             "D": "你喜欢它吗？"
           }
@@ -1975,6 +1973,203 @@ window.JINAN_PAPERS.push({
             "D": "不客气（这是我的荣幸）。"
           }
         }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "en": "A: Can I help you?",
+          "zh": "A：有什么可以帮您的吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: Yes, please. I'm looking for a shirt to go with my new suit.",
+          "zh": "B：是的，麻烦您。我在找一件衬衫来搭配我的新西装。",
+          "words": [
+            {
+              "w": "go with",
+              "pos": "phr.",
+              "zh": "搭配"
+            },
+            {
+              "w": "suit",
+              "pos": "n.",
+              "zh": "西装"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: [[36|What color are you looking for?]]",
+          "zh": "A：您在找什么颜色的？",
+          "words": [
+            {
+              "w": "look for",
+              "pos": "phr.",
+              "zh": "寻找"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: Blue.",
+          "zh": "B：蓝色。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "A: What about this one? Do you like this?",
+          "zh": "A：这一件怎么样？您喜欢这一件吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: No, it isn't the right blue.",
+          "zh": "B：不，这不是我要的那种蓝色。",
+          "words": [
+            {
+              "w": "right",
+              "pos": "adj.",
+              "zh": "合适的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: Well, how about this one? It's a bit darker blue.",
+          "zh": "A：嗯，这一件怎么样？它是稍微深一点儿的蓝色。",
+          "words": [
+            {
+              "w": "a bit",
+              "pos": "phr.",
+              "zh": "有点儿"
+            },
+            {
+              "w": "dark",
+              "pos": "adj.",
+              "zh": "（颜色）深的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: Oh yes. I like that one much better. [[37|Can I try it on?]]",
+          "zh": "B：噢，对。那一件我喜欢多了。我能试穿一下吗？",
+          "words": [
+            {
+              "w": "try on",
+              "pos": "phr.",
+              "zh": "试穿"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: Yes, of course. The changing rooms are over there.",
+          "zh": "A：可以，当然可以。试衣间在那边。",
+          "words": [
+            {
+              "w": "changing room",
+              "pos": "phr.",
+              "zh": "试衣间"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "*(A few minutes later)* Is the size OK?",
+          "zh": "（几分钟后）尺码合适吗？",
+          "words": [
+            {
+              "w": "size",
+              "pos": "n.",
+              "zh": "尺码"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: No. [[38|It's a bit too big for me.]] Have you got a smaller size, Size M?",
+          "zh": "B：不合适。它对我来说有点太大了。你们有小一点儿的尺码吗，M 码？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "A: That's the last blue one we've got, I'm afraid. But we've got it in white.",
+          "zh": "A：那恐怕是我们剩下的最后一件蓝色的了。但是这一款我们有白色的。",
+          "words": [
+            {
+              "w": "I'm afraid",
+              "pos": "phr.",
+              "zh": "恐怕"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: OK. I'll take the white. How much is it?",
+          "zh": "B：好的。我就要白色的。它多少钱？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "A: $39.99. [[39|How do you want to pay?]]",
+          "zh": "A：39.99 美元。您想怎么付款？",
+          "words": [
+            {
+              "w": "pay",
+              "pos": "v.",
+              "zh": "付款"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: Can I pay by credit card?",
+          "zh": "B：我可以用信用卡付款吗？",
+          "words": [
+            {
+              "w": "credit card",
+              "pos": "phr.",
+              "zh": "信用卡"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: Certainly. And it will be $2 cheaper if you pay by credit card.",
+          "zh": "A：当然可以。而且如果您用信用卡付款，会便宜 2 美元。",
+          "words": [
+            {
+              "w": "certainly",
+              "pos": "adv.",
+              "zh": "当然"
+            },
+            {
+              "w": "cheap",
+              "pos": "adj.",
+              "zh": "便宜的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: That's fine. Thanks.",
+          "zh": "B：那很好。谢谢。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "A: [[40|It's my pleasure.]] Here's the shirt and your card. Welcome to you next time!",
+          "zh": "A：不客气（这是我的荣幸）。这是您的衬衫和卡。欢迎您下次再来！",
+          "words": [
+            {
+              "w": "pleasure",
+              "pos": "n.",
+              "zh": "荣幸；乐意"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1984,7 +2179,6 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "Four Community Notices",
       "passage": "**Are you good with children?**\n\nWe need two people to volunteer your time at Sunny Children's Hospital. You need to be good with children. Your job is to play fun games with children.\n\nIt takes you only an hour at a time, three times a week. Come and join us!\n\nTel: 605-968-5957\n\nEmail: Sunnyhospital@yahoo.com\n\n**Are you interested in repairing?**\n\nWe have set up a group, Home Love, to help older people who need to fix up their homes.\n\nIf you have skills in repairing and you'd like to help the old, join us and spend eight hours a month.\n\nTel: 602-752-3425\n\nEmail: HomeLove@hotmail.com\n\n**Clean beaches**\n\nWe need people who are strong and can help clean up Blue Water Beach. We don't want to put off this job till summer. We need help to collect and carry rubbish.\n\nIf you are free for two hours this weekend, come and join us!\n\nTel: 601-200-4365\n\nEmail: BlueBeach@yahoo.com\n\n**Teach English**\n\nWe need five volunteers to work as English teachers in S.O.S. Children's Village this winter holiday. You need to be good at English, and open-minded with a loving heart.\n\nIf you have one week's **spare** time this winter holiday, join us!\n\nTel: 604-368-2754\n\nEmail: Volneeded@hotmail.com",
-      "passageZh": "**你擅长和孩子相处吗？**\n\n我们需要两名志愿者在阳光儿童医院奉献时间。你需要擅长与孩子相处，工作内容是陪孩子们玩有趣的游戏。\n\n每次只需一小时，每周三次。快来加入我们吧！\n\n电话：605-968-5957\n\n邮箱：Sunnyhospital@yahoo.com\n\n**你对维修感兴趣吗？**\n\n我们成立了一个名为“爱之家”的组织，旨在帮助需要修缮房屋的老年人。\n\n如果你具备维修技能且乐意帮助老人，欢迎加入我们，每月只需投入八小时。\n\n电话：602-752-3425\n\n邮箱：HomeLove@hotmail.com\n\n**清理海滩**\n\n我们需要身体强壮、能帮忙清理蓝水海滩的人员。我们不想把这项工作拖到夏天。我们需要大家帮忙收集并搬运垃圾。\n\n如果你本周末有两个小时空闲，快来加入我们吧！\n\n电话：601-200-4365\n\n邮箱：BlueBeach@yahoo.com\n\n**教授英语**\n\n今年寒假我们需要五名志愿者到 SOS 儿童村担任英语老师。你需要英语功底扎实、思想开明且富有爱心。\n\n如果你今年寒假有一周的空闲时间，加入我们吧！\n\n电话：604-368-2754\n\n邮箱：Volneeded@hotmail.com",
       "handout": {
         "title": "阅读 A 篇讲义 · 志愿招募公告精准定位与邮箱/时长陷阱排查",
         "corePoints": [
@@ -2071,7 +2265,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "We have set up a group, Home Love, to help older people who need to fix up their homes.",
-          "zh": "我们成立了“爱之家”公益小组，帮助需要修缮房屋的老年人。",
+          "zh": "我们成立了一个小组“爱之家”，帮助需要修缮房屋的老年人。",
           "words": [
             {
               "w": "fix up",
@@ -2397,8 +2591,7 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。阅读下列短文，从每题A、B、C、D四个选项中，选出一个能回答所提问题的最佳答案。",
       "type": "mcq",
       "passageTitle": "Egypt and Shandong Cultural Exchange",
-      "passage": "Wood-block printing, dyeing (染色) and making thread-binding (线装的) notebooks, students from different universities in Egypt took part in a cultural exchange activity to experience China's traditional crafts (工艺；手艺). The activity called \"China in Classic Books\" was held on September 14th between the young people of Egypt and China's Shandong Province through video link.\n\nAdham Ehab, a student in the Chinese Department at Cairo University, made the thread-binding notebooks in the same way that it's traditionally made in Shandong. \"Such activities make us know more about the Chinese culture and love the Chinese language more,\" the Egyptian student said.\n\nJiao Xinyue, a Chinese teacher at Cairo University who also teaches at the Confucius Institute of Cairo University, said that the increasing Chinese economic power and the growing cooperation between China and Egypt provide more chances for students to learn Chinese. \"The number of students in learning the Chinese language at Cairo University is on the ___▲___ every year,\" she added.\n\nECU vice-president Rasha El-Kholy said that, \"the event aims at connecting the Egyptian and the Chinese culture through learning about some traditional Chinese ways of printing and handicrafts. Connecting ancient civilizations (文明) can push us forward towards a future of innovation (创新), research and development,\" he said.\n\nGianna Xu, the head of the Chinese Bridge Club in Cairo, said \"the cultural exchange between the youths of the two countries will deepen the friendship among future generations, hoping that such cultural activities will nourish (滋养) 'the tree of friendship and cooperation between China and Egypt'\".",
-      "passageZh": "雕版印刷、染色以及制作线装笔记本——来自埃及多所大学的大学生参加了一场体验中国传统工艺的文化交流活动。这场名为“典籍里的中国”的活动于 9 月 14 日通过视频连线，在埃及青年与中国山东省青年之间举行。\n\n开罗大学中文系学生阿德姆·伊哈布按照山东传统工艺制作了线装笔记本。“这类活动让我们更加了解中国文化，也更加热爱汉语。”这位埃及学生说道。\n\n开罗大学中文教师、同时任教于开罗大学孔子学院的焦欣悦表示，中国日益增强的经济实力以及中埃之间不断深化的合作，为学生学习中文提供了更多机遇。“开罗大学学习汉语的学生人数每年都在【▲】。”她补充道。\n\n埃及中国大学副校长拉沙·埃尔-霍利说：“此次活动旨在通过学习中国传统印刷术和手工艺，将埃及文化与中国文化紧密相连。古老文明之间的交流互鉴能够推动我们迈向创新、科研与发展的未来。”\n\n开罗汉语桥俱乐部负责人许吉安娜表示：“两国青年之间的文化交流将加深未来几代人之间的友谊，希望此类文化活动能够滋养‘中埃友谊与合作之树’。”",
+      "passage": "Wood-block printing, dyeing (染色) and making thread-bound (线装的) notebooks, students from different universities in Egypt took part in a cultural exchange activity to experience China's traditional crafts (工艺；手艺). The activity called \"China in Classic Books\" was held on September 14th between the young people of Egypt and China's Shandong Province through video link.\n\nAdham Ehab, a student in the Chinese Department at Cairo University, made the thread-bound notebooks in the same way that it's traditionally made in Shandong. \"Such activities make us know more about the Chinese culture and love the Chinese language more,\" the Egyptian student said.\n\nJiao Xinyue, a Chinese teacher at Cairo University who also teaches at the Confucius Institute of Cairo University, said that the increasing Chinese economic power and the growing cooperation between China and Egypt provide more chances for students to learn Chinese. \"The number of students in learning the Chinese language at Cairo University is on the ___▲___ every year,\" she added.\n\nECU vice-president Rasha El-Kholy said that, \"the event aims at connecting the Egyptian and the Chinese culture through learning about some traditional Chinese ways of printing and handicrafts. Connecting ancient civilizations (文明) can push us forward towards a future of innovation (创新), research and development,\" she said.\n\nGianna Xu, the head of the Chinese Bridge Club in Cairo, said \"the cultural exchange between the youths of the two countries will deepen the friendship among future generations, hoping that such cultural activities will nourish (滋养) 'the tree of friendship and cooperation between China and Egypt'\".",
       "handout": {
         "title": "阅读 B 篇讲义 · 新闻报道“总—分”结构 + 叙事人称 + 语境填词",
         "corePoints": [
@@ -2419,7 +2612,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Wood-block printing, dyeing (染色) and making thread-binding (线装的) notebooks, students from different universities in Egypt took part in a cultural exchange activity to experience China's traditional crafts (工艺；手艺).",
+          "en": "Wood-block printing, dyeing (染色) and making thread-bound (线装的) notebooks, students from different universities in Egypt took part in a cultural exchange activity to experience China's traditional crafts (工艺；手艺).",
           "zh": "雕版印刷、染色以及制作线装笔记本，来自埃及不同大学的大学生参加了一场体验中国传统手艺的文化交流活动。",
           "words": [
             {
@@ -2448,7 +2641,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Adham Ehab, a student in the Chinese Department at Cairo University, made the thread-binding notebooks in the same way that it's traditionally made in Shandong.",
+          "en": "Adham Ehab, a student in the Chinese Department at Cairo University, made the thread-bound notebooks in the same way that it's traditionally made in Shandong.",
           "zh": "开罗大学中文系学生阿德姆·伊哈布用山东传统工艺制作了线装笔记本。",
           "words": [
             {
@@ -2484,7 +2677,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"The number of students in learning the Chinese language at Cairo University is on the ___▲___ every year,\" she added.",
-          "zh": "“开罗大学学习汉语的学生人数每年都在上升。”她补充道。",
+          "zh": "“开罗大学学习汉语的学生人数每年都在 ___▲___。”她补充道。",
           "words": [
             {
               "w": "on the rise",
@@ -2496,7 +2689,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "ECU vice-president Rasha El-Kholy said that, \"the event aims at connecting the Egyptian and the Chinese culture through learning about some traditional Chinese ways of printing and handicrafts.",
-          "zh": "埃及中国大学副校长拉沙·埃尔-霍利说：“此次活动旨在通过学习中国传统印刷术和手工艺，将埃及文化与中国文化连接起来。”",
+          "zh": "埃及中国大学副校长拉沙·埃尔-霍利说：“此次活动旨在通过了解一些中国传统的印刷方法和手工艺，将埃及文化与中国文化连接起来。”",
           "words": [
             {
               "w": "aim at",
@@ -2512,8 +2705,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Connecting ancient civilizations (文明) can push us forward towards a future of innovation (创新), research and development,\" he said.",
-          "zh": "“连接古老文明可以推动我们走向充满创新、研究与发展的未来。”他说。",
+          "en": "Connecting ancient civilizations (文明) can push us forward towards a future of innovation (创新), research and development,\" she said.",
+          "zh": "“连接古老文明可以推动我们走向充满创新、研究与发展的未来。”她说。",
           "words": [
             {
               "w": "civilization",
@@ -2578,7 +2771,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "knowledgePoint": "细节理解 · 多项要点组合核对（时间、内容、方式）",
           "keyPoint": "细节理解 · 多项要点组合核对（时间、内容、方式）",
-          "analysis": "**① 逐句拆解第 1 段**：\n- `on September 14th` → 交代活动时间（对应 **① when was the activity**）；\n- `Wood-block printing, dyeing and making thread-binding notebooks... cultural exchange activity to experience China's traditional crafts` → 交代活动内容（对应 **② what was the activity about**）；\n- `through video link` → 交代举办方式（对应 **⑤ how was the activity held**）。\n**② 排除未提及项**：第 1 段未提及活动规则（③）、活动影响（④ 在后文评价中体现）和具体参与人数（⑥）。\n**结论**：正确组合为 ①②⑤，选 A。参考答案：A。",
+          "analysis": "**① 逐句拆解第 1 段**：\n- `on September 14th` → 交代活动时间（对应 **① when was the activity**）；\n- `Wood-block printing, dyeing and making thread-bound notebooks... cultural exchange activity to experience China's traditional crafts` → 交代活动内容（对应 **② what was the activity about**）；\n- `through video link` → 交代举办方式（对应 **⑤ how was the activity held**）。\n**② 排除未提及项**：第 1 段未提及活动规则（③）、活动影响（④ 在后文评价中体现）和具体参与人数（⑥）。\n**结论**：正确组合为 ①②⑤，选 A。参考答案：A。",
           "handout": {
             "core": "第 1 段包含 September 14th（①）、traditional crafts（②）、through video link（⑤）→ ①②⑤（A）。",
             "trap": "活动影响在后四段人物采访中体现，不属于第 1 段内容。",
@@ -2780,8 +2973,7 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。阅读下列短文，从每题A、B、C、D四个选项中，选出一个能回答所提问题的最佳答案。",
       "type": "mcq",
       "passageTitle": "Zara Rutherford's Solo Flight Around the World",
-      "passage": "Zara Rutherford, a nineteen-year-old British-Belgian pilot, has set a new world record for being the youngest woman to fly alone around the world. She covered 51,000 kilometers over 52 countries and five continents (大洲) on her journey that started on August 18, 2022. The flight was supposed to take three months. But bad weather and visa delays (签证延误) kept her grounded and made the trip last longer by about two months. Rutherford landed her small plane back in western Belgium on Thursday.\n\nRutherford started in Belgium and headed west over Britain, Iceland, and Greenland. The path took her over Canada, the United States, and Latin America. Rutherford could not leave Alaska (阿拉斯加州) for a month because of weather and visa delays. A winter storm forced another long stop in the Russian Far East before she traveled to Korea, Indonesia, India, the Middle East, and back to Europe.\n\nRutherford had to land on two points opposite each other on Earth, Jambi in Indonesia and Tumaco in Colombia, to meet the requirements for a round-the-world flight. She said that the last part of her trip, from Germany, was difficult because of heavy rain and snow. But she was happy to be accompanied (陪伴) by the Belgian Air Force's Red Devils team before landing.\n\nRutherford said she has been traveling in small planes with her pilot parents since she was six. She gained her pilot's license in 2020 and after several months' further training, she started flying all by herself when her 17th birthday came. Rutherford dreams of being an astronaut. She hopes her trip will get more women interested in science, technology, and aviation (航空).\n\nOn her website, Rutherford wrote that young boys are often taught to be scientists, astronauts, CEOs, or presidents through toys, history classes, movies, and street names. However, girls are often encouraged to be kind, helpful, beautiful, and sweet. With her flight around the world, Rutherford wants to show young women that they can be **ambitious** and make their dreams come true too.",
-      "passageZh": "19 岁的英裔比利时飞行员扎拉·卢瑟福创下了新的世界纪录，成为独自驾驶飞机环游世界的最年轻女性。她于 2022 年 8 月 18 日启程，飞越五大洲 52 个国家，总航程达 51,000 公里。这次飞行原计划耗时三个月，但恶劣天气和签证延误迫使她多次停飞，使整个旅程延长了约两个月。本周四，卢瑟福驾驶她的小型飞机平安降落在比利时西部。\n\n卢瑟福从比利时出发，一路向西飞越英国、冰岛和格陵兰岛，随后航线经过加拿大、美国和拉丁美洲。由于天气和签证延误，她在阿拉斯加州滞留了整整一个月。随后一场冬季风暴又迫使她在俄罗斯远东地区长时间停留，之后她才继续飞往韩国、印度尼西亚、印度、中东，最终返回欧洲。\n\n为符合环球飞行的官方标准，卢瑟福必须在地球上彼此相对的两点——印度尼西亚的占碑和哥伦比亚的图马科——完成着陆。她表示，从德国出发的最后一段航程因大雨和大雪而格外艰难，不过降落前能得到比利时空军“红魔”飞行表演队的伴飞护航，她感到非常开心。\n\n卢瑟福说，从六岁起她就跟着当飞行员的父母搭乘小型飞机旅行。她于 2020 年考取飞行员执照，经过几个月的进一步训练后，在 17 岁生日到来之际开始独自飞行。卢瑟福梦想成为一名宇航员，她希望自己的这次环球飞行能激发更多女性对科学、技术和航空领域的兴趣。\n\n在个人网站上，卢瑟福写道，小男孩常常通过玩具、历史课、电影和街道名称被引导立志成为科学家、宇航员、企业高管或总统；然而，女孩往往只被鼓励变得善良、乐于助人、漂亮和甜美。通过这次环球飞行，卢瑟福想向年轻女性证明，她们同样可以胸怀抱负，实现自己的梦想。",
+      "passage": "Zara Rutherford, a nineteen-year-old British-Belgian pilot, has set a new world record for being the youngest woman to fly alone around the world. She covered 51,000 kilometers over 52 countries and five continents (大洲) on her journey that started on August 18, 2021. The flight was supposed to take three months. But bad weather and visa delays (签证延误) kept her grounded and made the trip last longer by about two months. Rutherford landed her small plane back in western Belgium on Thursday.\n\nRutherford started in Belgium and headed west over Britain, Iceland, and Greenland. The path took her over Canada, the United States, and Latin America. Rutherford could not leave Alaska (阿拉斯加州) for a month because of weather and visa delays. A winter storm forced another long stop in the Russian Far East before she traveled to Korea, Indonesia, India, the Middle East, and back to Europe.\n\nRutherford had to land on two points opposite each other on Earth, Jambi in Indonesia and Tumaco in Colombia, to meet the requirements for a round-the-world flight. She said that the last part of her trip, from Germany, was difficult because of heavy rain and snow. But she was happy to be accompanied (陪伴) by the Belgian Air Force's Red Devils team before landing.\n\nRutherford said she has been traveling in small planes with her pilot parents since she was six. She gained her pilot's license in 2020 and after several months' further training, she started flying all by herself when her 17th birthday came. Rutherford dreams of being an astronaut. She hopes her trip will get more women interested in science, technology, and aviation (航空).\n\nOn her website, Rutherford wrote that young boys are often taught to be scientists, astronauts, CEOs, or presidents through toys, history classes, movies, and street names. However, girls are often encouraged to be kind, helpful, beautiful, and sweet. With her flight around the world, Rutherford wants to show young women that they can be **ambitious** and make their dreams come true too.",
       "handout": {
         "title": "阅读 C 篇讲义 · 人物纪实数字推算 + 地理常识关联 + 逆向词义排查",
         "corePoints": [
@@ -2803,7 +2995,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Zara Rutherford, a nineteen-year-old British-Belgian pilot, has set a new world record for being the youngest woman to fly alone around the world.",
-          "zh": "19 岁的英裔比利时飞行员扎拉·卢瑟福创下了新的世界纪录，成为独自环游世界的最年轻女性。",
+          "zh": "19 岁的英国和比利时双重国籍飞行员扎拉·卢瑟福创下了新的世界纪录，成为独自驾机环球飞行的最年轻女性。",
           "words": [
             {
               "w": "pilot",
@@ -2819,8 +3011,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "She covered 51,000 kilometers over 52 countries and five continents (大洲) on her journey that started on August 18, 2022.",
-          "zh": "她于 2022 年 8 月 18 日启程，行程覆盖五大洲 52 个国家，总计 51,000 公里。",
+          "en": "She covered 51,000 kilometers over 52 countries and five continents (大洲) on her journey that started on August 18, 2021.",
+          "zh": "她于 2021 年 8 月 18 日启程，行程覆盖五大洲 52 个国家，总计 51,000 公里。",
           "words": [
             {
               "w": "cover",
@@ -2890,7 +3082,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Rutherford had to land on two points opposite each other on Earth, Jambi in Indonesia and Tumaco in Colombia, to meet the requirements for a round-the-world flight.",
-          "zh": "为了满足环球飞行的要求，卢瑟福必须在地球上互为对跖点的两个地点——印度尼西亚的占碑和哥伦比亚的图马科——降落。",
+          "zh": "为了满足环球飞行的要求，卢瑟福必须在地球上位置正好相对的两个地点——印度尼西亚的占碑和哥伦比亚的图马科——降落。",
           "words": [
             {
               "w": "opposite",
@@ -2907,7 +3099,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She said that the last part of her trip, from Germany, was difficult because of heavy rain and snow. But she was happy to be accompanied (陪伴) by the Belgian Air Force's Red Devils team before landing.",
-          "zh": "她说，从德国出发的最后一段旅程因雨雪交加而非常艰难，但在着陆前有比利时空军“红魔”飞行队伴飞，她感到很高兴。",
+          "zh": "她说，从德国出发的最后一段旅程因为大雨和大雪而很艰难，但在着陆前有比利时空军“红魔”飞行队伴飞，她感到很高兴。",
           "words": [
             {
               "w": "accompany",
@@ -2925,7 +3117,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "She gained her pilot's license in 2020 and after several months' further training, she started flying all by herself when her 17th birthday came.",
-          "zh": "她在 2020 年拿到飞行员执照，经过几个月的进阶训练后，在 17 岁生日到来时开始独自飞行。",
+          "zh": "她在 2020 年拿到飞行员执照，经过几个月的进一步训练后，在 17 岁生日到来时开始独自飞行。",
           "words": [
             {
               "w": "gain",
@@ -2959,7 +3151,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "On her website, Rutherford wrote that young boys are often taught to be scientists, astronauts, CEOs, or presidents through toys, history classes, movies, and street names. However, girls are often encouraged to be kind, helpful, beautiful, and sweet.",
-          "zh": "卢瑟福在网站上写道，小男孩常通过玩具、历史课、电影和街道命名被鼓励成为科学家、宇航员、首席执行官或总统；而女孩却常常只被鼓励变得善良、乐于助人、漂亮和甜美。",
+          "zh": "卢瑟福在网站上写道，小男孩常通过玩具、历史课、电影和街道命名被教导要成为科学家、宇航员、首席执行官或总统；而女孩却常常被鼓励变得善良、乐于助人、漂亮和甜美。",
           "words": []
         },
         {
@@ -3058,7 +3250,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "卢瑟福在哪些国家长时间停留了？",
           "optionsZh": {
             "A": "韩国、德国",
-            "B": "加拿大、格陵兰",
+            "B": "加拿大、格陵兰岛",
             "C": "印度尼西亚、哥伦比亚",
             "D": "俄罗斯、美国"
           }
@@ -3168,7 +3360,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "To encourage the young women achieve their dreams."
+              "text": "To encourage the young women to achieve their dreams."
             },
             {
               "key": "D",
@@ -3178,7 +3370,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "knowledgePoint": "写作意图与人物动机 · 跨段主旨句整合",
           "keyPoint": "写作意图与人物动机 · 跨段主旨句整合",
-          "analysis": "**① 原文定位**：第四段末句指出：“She hopes her trip will **get more women interested in science, technology, and aviation**.”，第五段尾句进一步点明：“With her flight around the world, Rutherford **wants to show young women that they can be ambitious and make their dreams come true too**.”。\n**② 选项匹配**：两句核心均指向鼓励年轻女性勇敢追梦、实现理想，与 C 项 **To encourage the young women achieve their dreams.** 完全吻合；B 项将“环球飞行”错改成了“太空飞行（in the space）”。\n**结论**：参考答案：C。",
+          "analysis": "**① 原文定位**：第四段末句指出：“She hopes her trip will **get more women interested in science, technology, and aviation**.”，第五段尾句进一步点明：“With her flight around the world, Rutherford **wants to show young women that they can be ambitious and make their dreams come true too**.”。\n**② 选项匹配**：两句核心均指向鼓励年轻女性勇敢追梦、实现理想，与 C 项 **To encourage the young women to achieve their dreams.** 完全吻合；B 项将“环球飞行”错改成了“太空飞行（in the space）”。\n**结论**：参考答案：C。",
           "handout": {
             "core": "show young women that they can be ambitious and make their dreams come true too → C。",
             "trap": "B 项把“环球飞行”偷换成了“太空飞行（in the space）”，宇航员只是她的梦想而非本次飞行纪录。",
@@ -3204,7 +3396,6 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "My Hometown Zhoushan",
       "passage": "What is your hometown like? We all have a picture of hometown in our minds. For me, my hometown—Zhoushan, a beautiful seaside city, has its own special lifestyles.\n\nThe old lanes (小路) and houses are still in my memory. And it was clearly remembered that before the Zhoushan sea-crossing bridges were built, I often heard some questions like \"**Do people in your place go to work or school by boat?**\" Such a question sounds a bit silly now, but twenty years ago, it was a fact that my hometown was little known in China. At that time, I did hope people could enjoy its beauty more.\n\nAfter graduation from middle school, I left my hometown to start my college life in Shanghai. It was my first time to live in a big city by myself. I was excited to find life in a big city was completely different from that in my hometown Zhoushan. Life was faster there and there were more places for shopping and entertainment (娱乐). At the beginning, I admired people living in Shanghai. But as time went by, I started to miss Zhoushan. Really tired of living in a noisy and crowded city, I wanted to hug my \"sweet island home\".\n\nThen I made the decision to return to my hometown after several years' working in Shanghai. I am happy to see everything is changing back home. Great changes have taken place in Zhoushan. More and more modern buildings have stood up alongside the streets. People living here have more convenience for communication than before. Fast public transportation enables us to reach almost everywhere. The quality of life is becoming better—people not only have free time, but also become richer. Zhoushan is no more only a fishing village in people's eyes. It has already become famous, not just for its seafood, but also for being a wonderful tourist attraction.\n\nMaybe that's what growing up is like: you don't expect changes to happen. You have to learn to live with **them** and use those changes in a positive (积极的) light. Now I have started my business there, in which way I hope to grow up with my hometown and witness (见证) its development. I'll always have confidence in Zhoushan and expect its new changes.",
-      "passageZh": "你的家乡是什么样的？我们每个人脑海里都有一幅家乡的画卷。对我而言，我的家乡——美丽的滨海城市舟山，有着自己独特的生活方式。\n\n古老的小路与老房子至今仍留在我的记忆中。我还清楚地记得，在舟山跨海大桥建成之前，我常常听到类似“**你们那儿的人是乘船上班或上学吗？**”这样的问题。如今听起来这问题有点好笑，但在二十年前，我的家乡在国内确实鲜为人知。那时，我由衷希望人们能更多地领略它的美丽。\n\n中学毕业后，我离开家乡去上海开启了大学生活。这是我第一次独自在大城市生活。我兴奋地发现，大城市的生活与家乡舟山截然不同：那里的生活节奏更快，购物和娱乐的去处也更多。起初，我很羡慕生活在上海的人。但随着时间推移，我开始想念舟山。真正厌倦了喧嚣拥挤的都市生活后，我渴望拥抱我那“温馨的海岛家园”。\n\n在上海工作几年后，我决定回到家乡。看到家乡的一切都在变化，我感到非常欣喜。舟山发生了翻天覆地的变化：越来越多现代化的高楼拔地而起，沿街林立；居民的对外交流比以往更加便捷；快捷的公共交通让我们几乎可以通达各处；生活品质不断提升——人们不仅拥有闲暇时光，而且变得更加富裕。在人们眼中，舟山不再只是一个小渔村，它不仅因海鲜闻名，也已成为一处绝佳的旅游胜地。\n\n或许成长就是如此：你无法预料变化的发生，你必须学会与**它们**共处，并以积极的眼光善加利用这些变化。如今我已在家乡创业，希望借此与家乡共同成长，见证它的发展。我对舟山永远充满信心，也期待着它崭新的变化。",
       "handout": {
         "title": "阅读 D 篇讲义 · 家乡变迁散文 + 写作手法判断 + 代词指代与主旨升华",
         "corePoints": [
@@ -3346,7 +3537,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Really tired of living in a noisy and crowded city, I wanted to hug my \"sweet island home\".",
-          "zh": "真正厌倦了嘈杂拥挤的城市后，我渴望拥抱我那“温馨的海岛家园”。",
+          "zh": "我真的厌倦了住在嘈杂拥挤的城市里，渴望拥抱我那“温馨的海岛家园”。",
           "words": [
             {
               "w": "be tired of",
@@ -3364,7 +3555,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I am happy to see everything is changing back home.",
-          "zh": "看到家里的一切都在改变，我很开心。",
+          "zh": "看到家乡的一切都在改变，我很开心。",
           "words": []
         },
         {
@@ -3388,7 +3579,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "People living here have more convenience for communication than before. Fast public transportation enables us to reach almost everywhere.",
-          "zh": "生活在这里的人们对外联系比以前方便得多，快捷的公共交通让我们几乎能到达每一个角落。",
+          "zh": "生活在这里的人们交流联系比以前更方便，快捷的公共交通让我们几乎能到达每一个角落。",
           "words": [
             {
               "w": "convenience",
@@ -3417,7 +3608,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Zhoushan is no more only a fishing village in people's eyes. It has already become famous, not just for its seafood, but also for being a wonderful tourist attraction.",
-          "zh": "舟山在人们眼中不再只是渔村，它不仅以海鲜出名，也成为了绝佳的旅游胜地。",
+          "zh": "舟山在人们眼中不再只是渔村，它已经出了名，不仅因为海鲜，还因为它是一个极好的旅游景点。",
           "words": [
             {
               "w": "tourist attraction",
@@ -3686,7 +3877,7 @@ window.JINAN_PAPERS.push({
             "A": "我们应该努力接受并善用生活中的变化。",
             "B": "作者的家乡在未来几年将变化得更快。",
             "C": "作者家乡的发展会带来许多变化。",
-            "D": "每个人都能为家乡的发展贡献力量。"
+            "D": "每个人都能对家乡的发展起到作用。"
           }
         }
       ]
@@ -3697,8 +3888,7 @@ window.JINAN_PAPERS.push({
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读下面短文，在空白处填入1个适当的单词或括号内单词的正确形式。",
       "type": "fill",
       "passageTitle": "Give Old Backpacks a Second Life",
-      "passage": "How many backpacks have you owned since you went to school? Backpacks have become common and popular (61)______ students in the past 30 years. If your backpacks become old, will you just treat them as rubbish and throw them away? Five years ago, a research showed that 85% of the old backpacks (62)______ (end) up in rubbish. But as we know, most backpacks (63)______ (produce) from different materials. If we throw them away, they will be harmful to our environment.\n\n(64)______ some of the old backpacks are no longer of their right color or size, there are still many things you can do with them. Here (65)______ (be) some useful ways for you. For example, do you feel it difficult (66)______ (find) your tools in the house? Well, you can solve this problem by making use of your old backpacks to store all kinds of tools. Also, it is (67)______ excellent idea that you can put your old backpacks online for sale. Besides, offering your backpacks to other poor kids is another good (68)______ (choose). Maybe those old backpacks will make their life (69)______ (convenient) than before.\n\nAll in all, old backpacks are still (70)______ (value) as long as we put them into use wisely. Remember: rubbish can be turned into treasures!",
-      "passageZh": "自从上学以来，你拥有过多少个双肩背包？在过去的 30 年里，背包在学生中变得非常普遍和流行。如果你的背包变旧了，你会直接把它们当成垃圾扔掉吗？五年前，一项研究表明，85% 的旧背包最终进了垃圾堆。但正如我们所知，大多数背包是由不同材料制成的。如果我们把它们扔掉，将会对我们的环境造成危害。\n\n虽然有些旧背包的颜色或尺寸不再合适，但你仍然有很多办法可以好好利用它们。这里有一些实用的方法供你参考。例如，你是否觉得在家里很难找到自己的工具？其实你可以利用旧背包来收纳各种工具，轻松解决这个问题。此外，把旧背包放到网上出售也是一个极好的主意。除此之外，把你的背包赠予其他贫困地区的孩子也是另一个不错的选择。也许那些旧背包会让他们的生活比以前更加便利。\n\n总而言之，只要我们明智地加以利用，旧背包依然很有价值。请记住：垃圾也能变成宝贝！",
+      "passage": "How many backpacks have you owned since you went to school? Backpacks have become common and popular (61)______ students in the past 30 years. If your backpacks become old, will you just treat them as rubbish and throw them away? Five years ago, research showed that 85% of the old backpacks (62)______ (end) up in rubbish. But as we know, most backpacks (63)______ (produce) from different materials. If we throw them away, they will be harmful to our environment.\n\n(64)______ some of the old backpacks are no longer of their right color or size, there are still many things you can do with them. Here (65)______ (be) some useful ways for you. For example, do you feel it difficult (66)______ (find) your tools in the house? Well, you can solve this problem by making use of your old backpacks to store all kinds of tools. Also, it is (67)______ excellent idea that you can put your old backpacks online for sale. Besides, offering your backpacks to other poor kids is another good (68)______ (choose). Maybe those old backpacks will make their life (69)______ (convenient) than before.\n\nAll in all, old backpacks are still (70)______ (value) as long as we put them into use wisely. Remember: rubbish can be turned into treasures!",
       "handout": {
         "title": "阅读填空专题讲义 · 谓语时态语态 + 形式宾语 + 词性转换与比较级",
         "corePoints": [
@@ -3759,7 +3949,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Five years ago, a research showed that 85% of the old backpacks [[62|ended]] up in rubbish.",
+          "en": "Five years ago, research showed that 85% of the old backpacks [[62|ended]] up in rubbish.",
           "zh": "五年前，一项研究表明 85% 的旧背包最终进了垃圾堆。",
           "words": [
             {
@@ -3796,7 +3986,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[64|Although]] some of the old backpacks are no longer of their right color or size, there are still many things you can do with them.",
-          "zh": "虽然有些旧背包的颜色或尺寸不再合适，但你仍然有很多办法可以处理利用它们。",
+          "zh": "虽然有些旧背包的颜色或尺寸不再合适，你仍然可以用它们做很多事情。",
           "words": [
             {
               "w": "no longer",
@@ -3814,13 +4004,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "For example, do you feel it difficult [[66|to find]] your tools in the house?",
-          "zh": "例如，你觉得在家里很难找到工具吗？",
+          "zh": "例如，你觉得在家里很难找到自己的工具吗？",
           "words": []
         },
         {
           "para": 2,
           "en": "Well, you can solve this problem by making use of your old backpacks to store all kinds of tools.",
-          "zh": "你可以利用旧背包收纳各种工具来解决这个问题。",
+          "zh": "嗯，你可以利用旧背包收纳各种工具来解决这个问题。",
           "words": [
             {
               "w": "make use of",
@@ -3883,7 +4073,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Remember: rubbish can be turned into treasures!",
-          "zh": "记住：垃圾可以变废为宝！",
+          "zh": "记住：垃圾可以变成宝贝！",
           "words": []
         }
       ],
@@ -3909,14 +4099,14 @@ window.JINAN_PAPERS.push({
               "popular among 在……中流行"
             ]
           },
-          "stemZh": "在过去 30 年里，背包在学生中变得常见且流行。"
+          "stemZh": "在过去 30 年里，背包 (61)______ 学生变得既普遍又流行。"
         },
         {
           "id": "62",
           "num": 62,
           "points": 1.5,
           "score": 1.5,
-          "stem": "Five years ago, a research showed that 85% of the old backpacks (62)______ (end) up in rubbish.",
+          "stem": "Five years ago, research showed that 85% of the old backpacks (62)______ (end) up in rubbish.",
           "answer": "ended",
           "accept": [
             "ended"
@@ -3931,7 +4121,7 @@ window.JINAN_PAPERS.push({
               "end up 最终处于；以……告终"
             ]
           },
-          "stemZh": "五年前，一项研究表明 85% 的旧背包最终进了垃圾堆。"
+          "stemZh": "五年前，一项研究表明 85% 的旧背包 (62)______ (end) 进了垃圾堆。"
         },
         {
           "id": "63",
@@ -3954,7 +4144,7 @@ window.JINAN_PAPERS.push({
               "material n. 材料"
             ]
           },
-          "stemZh": "但正如我们所知，大多数背包是由不同材料制成的。"
+          "stemZh": "但正如我们所知，大多数背包用不同材料 (63)______ (produce)。"
         },
         {
           "id": "64",
@@ -3977,7 +4167,7 @@ window.JINAN_PAPERS.push({
               "no longer 不再"
             ]
           },
-          "stemZh": "虽然有些旧背包不再是合适的颜色或尺寸，但你仍有很多办法可以利用它们。"
+          "stemZh": "(64)______ 有些旧背包的颜色或尺寸不再合适，你仍然可以用它们做很多事情。"
         },
         {
           "id": "65",
@@ -3999,7 +4189,7 @@ window.JINAN_PAPERS.push({
               "useful ways 实用的方法"
             ]
           },
-          "stemZh": "这里有一些对你有用的方法。"
+          "stemZh": "这里 (65)______ (be) 一些对你有用的方法。"
         },
         {
           "id": "66",
@@ -4021,7 +4211,7 @@ window.JINAN_PAPERS.push({
               "tool n. 工具"
             ]
           },
-          "stemZh": "例如，你觉得在家里很难找到自己的工具吗？"
+          "stemZh": "例如，你觉得在家里很难 (66)______ (find) 自己的工具吗？"
         },
         {
           "id": "67",
@@ -4043,7 +4233,7 @@ window.JINAN_PAPERS.push({
               "excellent adj. 极好的；优秀的"
             ]
           },
-          "stemZh": "此外，把旧背包放到网上出售也是一个极好的主意。"
+          "stemZh": "此外，把旧背包放到网上出售也是 (67)______ 极好的主意。"
         },
         {
           "id": "68",
@@ -4066,7 +4256,7 @@ window.JINAN_PAPERS.push({
               "offer sth. to sb. 把某物提供给某人"
             ]
           },
-          "stemZh": "此外，把背包送给其他贫困的孩子也是另一个不错的选择。"
+          "stemZh": "此外，把背包送给其他贫困孩子也是另一个好 (68)______ (choose)。"
         },
         {
           "id": "69",
@@ -4088,7 +4278,7 @@ window.JINAN_PAPERS.push({
               "convenient adj. 方便的；便利的"
             ]
           },
-          "stemZh": "也许那些旧背包会让他们的生活比以前更便利。"
+          "stemZh": "也许那些旧背包会让他们的生活比以前 (69)______ (convenient)。"
         },
         {
           "id": "70",
@@ -4111,7 +4301,7 @@ window.JINAN_PAPERS.push({
               "put ... into use 投入使用"
             ]
           },
-          "stemZh": "总而言之，只要我们明智地加以利用，旧背包依然很有价值。"
+          "stemZh": "总而言之，只要我们明智地加以利用，旧背包依然 (70)______ (value)。"
         }
       ]
     },
@@ -4122,7 +4312,6 @@ window.JINAN_PAPERS.push({
       "type": "gap75",
       "passageTitle": "The Power of Empathy",
       "passage": "Empathy means understanding and feeling other people's feelings. When you empathize (产生共鸣) with someone, you put yourself in their positions so you can understand them better. ____71____\n\nEmpathy can improve your relationships with other people. When you listen to people without judgment (判断，评价) and show them empathy, your friends, family, and loved ones will trust you. ____72____ When you empathize with someone, you'll be able to pick up on their emotions and figure out the best way to communicate with them. In a word, you'll raise your emotional intelligence. Besides, empathy can prevent and reduce interpersonal conflicts (人际冲突). When you empathize with someone, you're less likely to be argumentative—even if you disagree. So how can we be empathetic?\n\n____73____ Practice active listening when you talk to other people, and begin conversations with the aim of learning from them. Keep eye contact with other persons and fully face them while they are talking.\n\n____74____ When listening to someone, consider their life and the problems they face. Then, think about how you might feel if you were in their positions.\n\n____75____ Most people are more alike (相似的) than different, so it is almost always possible to find things in common with someone—whether it's a hobby, shared value, or even a favorite book. When you communicate with people who have different backgrounds, it's best to pay attention to their special qualities so as to get a better understanding of who they are!",
-      "passageZh": "同理心意味着理解和体会他人的感受。当你与某人产生共鸣时，你会设身处地为对方着想，从而更好地理解他们。【71】同理心在社会交往中至关重要。\n\n同理心能够改善你与他人的关系。当你不带评判地倾听他人并展现同理心时，你的朋友、家人和挚爱就会信任你。【72】同理心还能帮助你在社交沟通中做出更明智的决定。当你与他人产生共鸣时，你能够敏锐捕捉对方的情绪，找到与他们沟通的最佳方式。简言之，你会提升自己的情商。此外，同理心还能预防和减少人际冲突。当你理解对方时，即便意见不同，也不太容易争执不休。那么，我们该如何培养同理心呢？\n\n【73】倾听他人，并给予对方全部专注。与他人交谈时练习积极倾听，抱着向对方学习的心态开启对话。对方讲话时保持眼神交流，正面对着他们。\n\n【74】想象自己身处他人的处境。倾听他人时，体察他们的生活以及他们正面临的难题，然后思考如果换作自己在对方的位置上会有何感受。\n\n【75】寻找你与他人之间的相似之处，而非差异。大多数人的共同点远多于不同点，因此几乎总能找到与他人的共通之处——无论是兴趣爱好、共同价值观，还是同样喜爱的一本书。与不同背景的人交流时，最好关注他们的独特品质，从而更深入地了解他们究竟是怎样的人！",
       "sharedOptions": [
         {
           "key": "A",
@@ -4147,7 +4336,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "E",
           "text": "Listen to other people and give them your full focus.",
-          "zh": "倾听他人并给予他们全部关注。"
+          "zh": "倾听别人说话，把你全部的注意力给他们。"
         },
         {
           "key": "F",
@@ -4157,7 +4346,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "Empathy can help you make wiser decisions in social communication.",
-          "zh": "同理心可以帮助你在社会交往中做出更明智的决定。"
+          "zh": "同理心能帮助你在社会交往中做出更明智的决定。"
         }
       ],
       "handout": {
@@ -4276,7 +4465,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When you empathize with someone, you're less likely to be argumentative—even if you disagree.",
-          "zh": "当你理解他人时，即使意见不合，也不容易好辩争吵。",
+          "zh": "当你与某人产生共鸣时，你就不太可能爱争辩——即使你不同意对方。",
           "words": [
             {
               "w": "argumentative",
@@ -4336,7 +4525,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "When listening to someone, consider their life and the problems they face. Then, think about how you might feel if you were in their positions.",
-          "zh": "倾听他人时，体谅他们的生活与面临的难题，然后想一想如果换作自己在他们的位置上会是什么感受。",
+          "zh": "倾听别人时，考虑他们的生活和他们面临的难题，然后想一想，如果你处在他们的位置上，你可能会有什么感受。",
           "words": []
         },
         {
@@ -4348,7 +4537,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Most people are more alike (相似的) than different, so it is almost always possible to find things in common with someone—whether it's a hobby, shared value, or even a favorite book.",
-          "zh": "大多数人的相似之处多于差异，因此几乎总能找到与他人的共同点——不论是爱好、共同价值观，还是一本喜爱的书。",
+          "zh": "大多数人的相似之处多于差异，因此几乎总能找到与他人的共同点——不论是爱好、共同价值观，甚至是一本最喜爱的书。",
           "words": [
             {
               "w": "alike",
@@ -5494,7 +5683,7 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "I will never forget a rainy evening last term when my parents deeply moved me.",
-            "zh": "我永远不会忘记上学期那个雨夜，父母深深打动了我。",
+            "zh": "我永远不会忘记上学期那个雨夜，父母深深感动了我。",
             "pattern": "I will never forget + 时间 + when + 定语从句.",
             "note": "记叙文自然引出难忘往事的经典开头句型。"
           },
@@ -5506,7 +5695,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "To create a harmonious family atmosphere, we should communicate openly with our parents, understand their hard work, and share housework whenever possible.",
-            "zh": "为了营造和谐的家庭氛围，我们应该与父母坦诚沟通、理解他们的辛劳，并在力所能及的时候分担家务。",
+            "zh": "为了营造和谐的家庭氛围，我们应当与父母坦诚沟通、体谅他们的辛劳，并在力所能及的时候分担家务。",
             "pattern": "To create ..., we should do A, do B, and do C.",
             "note": "巧妙嵌入两个参考词汇并高效整合三条相处感恩建议。"
           }

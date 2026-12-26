@@ -33,7 +33,6 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "visualId": "eng9b_sz_ym1_24_read_a",
       "passageTitle": "A · Wellington School Teams",
-      "passageZh": "惠灵顿学校社团\n\n#1 体操队\n你喜欢运动吗？为什么不加入我们队，一起跳跃、跳舞、舒展身体呢？快来和我们一起在激动人心的比赛中起舞吧。在强身健体的同时结交新朋友。\n我们每周一下午 5 点训练，周末参加比赛。\n\n#2 园艺队\n你讨厌整天待在室内吗？你对环境感兴趣吗？那为什么不来帮帮我们呢？我们每周利用两个午餐时间聚会，辛勤培育令人惊叹的植物。它们在过去几年赢得了许多奖项。去年我们在一次水果比赛中凭着种出一个超大的西瓜获了奖！\n我们每周二和周四下午 1 点集合。果蔬比赛通常在夏天举行。\n\n#3 ________\n你对拍照和学习画画感兴趣吗？\n你喜欢绘画和挑选色彩吗？那就来玩转相机和颜料吧。制作精美的海报、拍出惊艳的照片去赢得比赛。\n我们每周三下午 5 点集合。我们总有“每周最佳作品”比赛等你参加。",
       "handout": {
         "title": "阅读理解 A 篇讲义 · 校园社团招新海报细节检索与标题归纳",
         "corePoints": [
@@ -467,7 +466,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。读懂暖心人物纪实报道，把握细节信息、看图匹配、人物品质与最佳标题。",
       "type": "mcq",
       "passageTitle": "B · Twin Sisters' Self-Built Public Library",
-      "passageZh": "27 岁的双胞胎姐妹赵文静和赵雅静计划于 2024 年晚春开放她们首座自建公共图书馆。这可能是中国首家由脊髓性肌萎缩症（SMA）患者开设的公共图书馆。\n\n因为患有脊髓性肌萎缩症，这对双胞胎只在学校读了两年书。不过，她们并未把这看作多大的损失。由于在家彼此互为学习伙伴，生活并不孤单。\n\n双胞胎的父亲一直鼓励她们阅读与旅行。他相信，阅读和体验世界比考试分数更重要。2017 年至 2019 年，全家人踏上了环游中国的旅程。他们改造了自家车辆，好让姐妹俩在长途旅行中能够躺下休息。\n\n在全家旅行途中，她们把书赠送给贫困地区的孩子们，希望能分享自己对阅读的热爱。但她们觉得这还不够，想做得更多、做得更好。\n\n姐妹俩筹划开设自己的图书馆已有好几年了。最近，她们决定把计划付诸行动，把自家客厅改造成了一座迷你图书馆。\n\n两年前，姐妹俩的父亲去世了，她们一直铭记父亲的教诲与回忆继续前行。“与脊髓性肌萎缩症相伴并不容易，但我们满怀希望，面对人生中的任何困难都永不放弃。我们想把这份希望传递给他人，”赵文静说。\n\n“就像健康人一样，我们也有丰富的情感和远大的梦想。我们与众不同，却又并无二致，”赵雅静说道。",
       "handout": {
         "title": "阅读理解 B 篇讲义 · 人物事迹细节定位、图文匹配与标题提炼",
         "corePoints": [
@@ -844,7 +842,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The twins had been thinking about opening their own library for several years.",
-          "zh": "姐妹俩筹划开办自己的图书馆已有几年。",
+          "zh": "几年来，姐妹俩一直在考虑开办自己的图书馆。",
           "words": []
         },
         {
@@ -932,7 +930,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。读懂科普说明文，把握水果特征、研发历程、词义猜测、稀缺原因与写作意图。",
       "type": "mcq",
       "passageTitle": "C · A New Fruit: The Lemon Melon",
-      "passageZh": "你大概听说过日本令人惊叹的高端水果市场。在那里，一串葡萄的价格就能超过 70 美元。尽管售价高昂，这些水果的口感却极佳。\n\n最近，日本的农民培育出了一种全新的水果。它外形圆润、汁水丰沛，像甜瓜一样甘甜，又带着一丝柠檬般的微酸。人们一听说它，便忍不住垂涎欲滴。\n\n这种新水果名叫“柠檬瓜”，目前由北海道富良野市的五位农民种植。它和西瓜形状相同，但表皮没有大家熟悉的条纹，里面的果肉呈白色。\n\n培育出柠檬瓜的日本三得利花卉公司表示，他们是以一种国外甜瓜为母本研发出该品种的。过去五年来，他们一直在努力改良。这种柠檬与甜瓜风味的融合是大量实验与研究的成果，而今年是他们第一年能够对外销售这种新水果。\n\n在一家超市里，柠檬瓜每个售价 22 美元。一位有幸品尝过的人说：“它真的很清爽。我喜欢它。甜味和酸味平衡得恰到好处，我觉得它会是炎热天气里的完美水果。”\n\n虽然柠檬瓜听起来很美味，但别指望很快就能买到。本季这种新水果仅出产约 3,800 个。从长远来看，如果柠檬瓜获得成功，它们或许会跻身日本高价水果市场。目前，人们只能梦想着它那独特的酸甜滋味了。",
       "handout": {
         "title": "阅读理解 C 篇讲义 · 科普说明文细节定位、词义猜测与写作目的",
         "corePoints": [
@@ -1177,7 +1174,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "You've probably heard about Japan's wild fruit market.",
-          "zh": "你可能听说过日本令人惊叹的高端水果市场。",
+          "zh": "你可能听说过日本疯狂的水果市场。",
           "words": []
         },
         {
@@ -1282,7 +1279,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The mix of lemon and melon is the result of very many experiments and studies. And this is the first year that they are able to sell the new fruit.",
-          "zh": "柠檬与甜瓜风味的融合是大量实验与研究的成果，而今年是他们第一年能够出售这种新水果。",
+          "zh": "柠檬与甜瓜的结合是大量实验与研究的成果，而今年是他们第一年能够出售这种新水果。",
           "words": [
             {
               "w": "experiment",
@@ -1348,7 +1345,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "If Lemon Melons become a success, they may become part of Japan's expensive fruit market in the long run.",
-          "zh": "如果柠檬瓜大获成功，从长远来看它们可能会成为日本高端水果市场的一员。",
+          "zh": "如果柠檬瓜大获成功，从长远来看它们可能会成为日本昂贵的水果市场的一员。",
           "words": [
             {
               "w": "in the long run",
@@ -1360,7 +1357,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "At present, one can only dream of their special sweet and sour taste.",
-          "zh": "目前，人们只能梦想着它独特的酸甜滋味了。",
+          "zh": "目前，人们只能梦想着它们独特的酸甜滋味了。",
           "words": [
             {
               "w": "at present",
@@ -1378,7 +1375,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。精读文化时事评述，把握剧情呈现方式、创作灵感、拍摄时长、创作目的与作者立场。",
       "type": "mcq",
       "passageTitle": "D · Escape from the British Museum",
-      "passageZh": "2023 年 8 月 30 日，一部名为《逃出大英博物馆》的新短剧系列上线。它近来在中国社交媒体上引发了热烈讨论。\n\n这部三集短剧由两位中国视频博主创作。剧中由一位女性扮演一件古代玉壶——中国历史的瑰宝。她的搭档是一名记者，帮助玉壶回到中国。两人共同讲述了这件象征中国工艺之美的玉壶如何逃出大英博物馆、踏上归国之路的故事。\n\n该短剧的灵感源自一位网友。他建议拍一部视频，记录中国文物从英国历经艰辛回家共度中国农历新年的历程，并借此提高人们对文化遗产重要性的认识。\n\n为了把这个故事鲜活地呈现出来，两位博主远赴英国，花费整整三个月时间拍摄。他们创作的故事基于真实事件与史实，旨在吸引人们关注流落在远离祖国博物馆中的中国文物。\n\n众所周知，大英博物馆收藏着多达 23,000 件中国文物，其中约 2,000 件长期展出。这些跨越新石器时代至今的中国藏品包括绘画、版画、玉器等。\n\n长期以来，英方一直以“文物在大英博物馆更安全、能得到更好保护”为由拒绝归还。但据报道，大英博物馆曾遗失部分文物，这在全世界引发了广泛担忧。\n\n这部短剧不仅观赏性十足，更时刻提醒着人们中华历史文化的博大精深。主创人员希望他们的作品能激发人们对中华文化遗产的热爱。\n\n尽管追索流失文物的道路依然漫长，但中国寻找海外流失文物的脚步永不会停歇。",
       "handout": {
         "title": "阅读理解 D 篇讲义 · 文化热点评述的细节同义替换与观点态度判断",
         "corePoints": [
@@ -1603,7 +1599,7 @@ window.JINAN_PAPERS.push({
           "analysis": "**① 态度定位**：第六段先用 `But` 驳斥英方“更安全、保护更好”的托辞，指出大英博物馆据报道丢失了部分文物并“**caused a lot of concern around the world**”（引发广泛担忧）；末段更是鲜明表态：“Though there is still a long way to go to return the cultural relics, **China's search for the lost cultural relics abroad will not stop.**”（追索海外流失文物的脚步绝不停止）。\n**② 排除干扰**：A（漠不关心）、C（感到自豪）、D（确信博物馆保护得好）均与作者立场完全相反，唯有 **B 项（既担忧又希望文物早日回归中国）**高度契合。\n**结论**：选 B。参考答案：B。",
           "handout": {
             "core": "大英博物馆丢失文物引发担忧（concern）+ 中国追索海外流失文物永不止步 → 担忧并盼归（B）。",
-            "trap": "D 项是英方的借口（the British has said...），已被后句的 But 明确反驳，绝非作者观点！",
+            "trap": "D 项是英方的借口（the British have said...），已被后句的 But 明确反驳，绝非作者观点！",
             "vocab": [
               "concern n. 担忧；关切",
               "search for 寻找；追索"
@@ -1675,7 +1671,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Together, they tell a tale of how the teapot, a symbol of Chinese artistry, escapes from the British Museum and finds its way back to China.",
-          "zh": "两人共同讲述了这件象征中国精湛工艺的玉壶如何逃离大英博物馆、踏上归乡之路的故事。",
+          "zh": "两人共同讲述了这件象征中国精湛工艺的玉壶如何逃离大英博物馆、找到回中国的路的故事。",
           "words": [
             {
               "w": "symbol",
@@ -1732,7 +1728,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The story they created is based on real events and facts, and aims to draw attention to the Chinese relics that are kept in museums far away from their home country.",
-          "zh": "他们创作的故事基于真实事件与史实，旨在吸引人们关注收藏在远离祖国博物馆中的中国文物。",
+          "zh": "他们创作的故事基于真实事件与史实，旨在吸引人们关注收藏在远离祖国的博物馆里的中国文物。",
           "words": [
             {
               "w": "be based on",
@@ -1771,7 +1767,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "For long, the British has said that the cultural relics are safer and better protected at the British Museum, to refuse their return.",
+          "en": "For long, the British have said that the cultural relics are safer and better protected at the British Museum, to refuse their return.",
           "zh": "长期以来，英方一直声称文物在大英博物馆更安全、受保护更好，借此拒绝归还。",
           "words": [
             {
@@ -1796,7 +1792,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "The videos are not only fun to watch but also serve as a reminder of the rich history and culture of China.",
-          "zh": "这些视频不仅有趣耐看，还提醒着人们中华悠久灿烂的历史文化。",
+          "zh": "这些视频不仅看起来有趣，还提醒着人们中国丰富的历史和文化。",
           "words": [
             {
               "w": "serve as",
@@ -1829,7 +1825,7 @@ window.JINAN_PAPERS.push({
           ]
         }
       ],
-      "passage": "A new video series (系列) called *Escape from the British Museum* came out on August 30th, 2023. It has caused heated discussions in China's social media recently.\n\nThe three-part series was created by two Chinese video vloggers. It features a woman who plays the role of an ancient jade teapot, a beautiful piece of China's history. Her partner is a reporter who helps the jade teapot return to China. Together, they tell a tale of how the teapot, a symbol of Chinese artistry, escapes from the British Museum and finds its way back to China.\n\nThe videos were inspired (赋予灵感) by an Internet friend. He suggested making a video to record the hard way of Chinese cultural relics (文物) returning home from the UK to celebrate the Chinese Lunar New Year and to raise awareness about the importance of cultural heritage (遗产).\n\nTo bring this story to life, the two vloggers travelled all the way to the UK and spent three whole months shooting the videos. The story they created is based on real events and facts, and aims to draw attention to the Chinese relics that are kept in museums far away from their home country.\n\nThe British Museum is known to have a total of 23,000 Chinese relics, while about 2,000 Chinese relics are on long-term display. The Chinese objects, from the New Stone Age to the present, include paintings, prints, jades and so on.\n\nFor long, the British has said that the cultural relics are safer and better protected at the British Museum, to refuse their return. But the British Museum was reported to have lost some cultural relics, which has caused a lot of concern around the world.\n\nThe videos are not only fun to watch but also serve as a reminder of the rich history and culture of China. The creators of the series hope that their work will inspire a love for Chinese heritage.\n\nThough there is still a long way to go to return the cultural relics, China's search for the lost cultural relics abroad will not stop."
+      "passage": "A new video series (系列) called *Escape from the British Museum* came out on August 30th, 2023. It has caused heated discussions in China's social media recently.\n\nThe three-part series was created by two Chinese video vloggers. It features a woman who plays the role of an ancient jade teapot, a beautiful piece of China's history. Her partner is a reporter who helps the jade teapot return to China. Together, they tell a tale of how the teapot, a symbol of Chinese artistry, escapes from the British Museum and finds its way back to China.\n\nThe videos were inspired (赋予灵感) by an Internet friend. He suggested making a video to record the hard way of Chinese cultural relics (文物) returning home from the UK to celebrate the Chinese Lunar New Year and to raise awareness about the importance of cultural heritage (遗产).\n\nTo bring this story to life, the two vloggers travelled all the way to the UK and spent three whole months shooting the videos. The story they created is based on real events and facts, and aims to draw attention to the Chinese relics that are kept in museums far away from their home country.\n\nThe British Museum is known to have a total of 23,000 Chinese relics, while about 2,000 Chinese relics are on long-term display. The Chinese objects, from the New Stone Age to the present, include paintings, prints, jades and so on.\n\nFor long, the British have said that the cultural relics are safer and better protected at the British Museum, to refuse their return. But the British Museum was reported to have lost some cultural relics, which has caused a lot of concern around the world.\n\nThe videos are not only fun to watch but also serve as a reminder of the rich history and culture of China. The creators of the series hope that their work will inspire a love for Chinese heritage.\n\nThough there is still a long way to go to return the cultural relics, China's search for the lost cultural relics abroad will not stop."
     },
     {
       "id": "sec-gap75",
@@ -1837,7 +1833,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。根据短文内容，从短文后的七个选项中选出五个最佳选项填入空白处（两项多余）。",
       "type": "gap75",
       "passageTitle": "Food Tourism",
-      "passageZh": "你平时通常如何决定去哪里度假？你会因为当地的地标建筑决定旅游目的地吗？【41】或者你会根据美食来选择去处吗？近来，一种全新的旅行方式——“美食旅游”流行起来。\n\n“美食旅游”是指人们前往新地方品尝当地美食。【42】你可以通过不同方式品尝美食。例如，你可以尝尝街头小吃、逛逛美食市集，或者在当地餐馆就餐。Hello Fresh 公司 2023 年的一项调查发现，过去五年出游的美国人中有 74% 是为了美食而行。美国人表示最想为了美食而探访的前四个国家是意大利、法国、西班牙和日本。\n\n【43】对英国人而言，美食同样是假期的重要组成部分。欧洲之星（Eurostar）2022 年的一项调查询问了 2,000 名英国人选择度假目的地的主要原因。61% 的人回答“美食”，41% 的人表示愿意跋涉数百公里去寻找一顿完美大餐。有些人甚至喜欢亲自参与烹饪。【44】46% 的人表示他们在旅行期间参加过烹饪课程。\n\n这项调查还发现，英国人在旅行时喜欢尝试新奇不同的食物。近一半的人认为自己离开家乡后在饮食上更大胆。【45】关于美食，他们有自己最喜欢前往的国家。2023 年的另一项调查显示，意大利、西班牙和法国是他们最想选择的欧洲前三名国家。",
       "sharedOptions": [
         {
           "key": "A",
@@ -2018,13 +2013,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[41|Or do you choose where to go according to the food?]]",
-          "zh": "或者你会根据美食来选择去处吗？",
+          "zh": "或者你会根据美食来选择去哪里吗？",
           "words": []
         },
         {
           "para": 1,
           "en": "Recently, a new way of travelling — \"food tourism\" has become popular.",
-          "zh": "近来，一种全新的旅行方式——“美食旅游”流行起来。",
+          "zh": "近来，一种新的旅行方式——“美食旅游”流行起来。",
           "words": []
         },
         {
@@ -2072,7 +2067,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[43|Food is an important part of vacations for British people, too.]]",
-          "zh": "对英国人而言，美食同样是假期的重要组成部分。",
+          "zh": "对英国人来说，美食也是假期的重要组成部分。",
           "words": []
         },
         {
@@ -2143,7 +2138,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[45|About the food, they have their favorite countries to go to.]]",
-          "zh": "说到美食，他们有自己最喜欢前往的国家。",
+          "zh": "关于美食，他们有自己最喜欢去的国家。",
           "words": []
         },
         {
@@ -2167,7 +2162,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题 A、B、C、D 四个选项中选出一个最佳答案完成对话。",
       "type": "mcq",
       "passageTitle": "Making the 50th Physics Short Video",
-      "passageZh": "A：嘿！猜猜我发现了什么！\nB：你好，迈克。【46】那是什么？\nA：我们团队已经制作了 49 期关于物理的短视频了！\nB：哇！太棒了！\nA：我们需要完成新的团队任务。今天下午制作第五十期视频怎么样？\nB：【47】听起来很棒。你对新主题有什么想法吗？\nA：我想想。嗯，做一个关于光如何传播的视频怎么样？\nB：【48】这是一个很有趣的主题。我们物理课上刚学了关于光的知识。\nA：没错。我相信大家都很期待了解更多相关内容。\nB：太激动人心了！我都迫不及待要开始了。【49】我们可以怎么做呢？\nA：我觉得我们可以画些图来展示光的传播方式。但在开始之前，我们最好先多找些相关资料。\nB：我明白了。【50】我去网上找些资料。找到后我就给你打电话。\nA：你真是太好了！我们回头再好好讨论一下。\nB：好的，到时候见。\nA：再见。",
       "handout": {
         "title": "补全对话讲义 · 紧扣提议、回应与行动分工的对话逻辑链",
         "corePoints": [
@@ -2464,7 +2458,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "B: [[48|It's an interesting topic.]] We just learned something about light in our physics class.",
-          "zh": "B：这是个很有趣的主题。我们物理课刚学了关于光的知识。",
+          "zh": "B：这是一个有趣的主题。我们物理课刚学了关于光的知识。",
           "words": []
         },
         {
@@ -2542,7 +2536,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共15小题，每小题1分，满分15分。阅读短文，从每题 A、B、C、D 四个选项中选出一个能填入文章中相应空白处的最佳答案。",
       "type": "cloze",
       "passageTitle": "Zheng Qinwen Makes History at the 2024 Australian Open",
-      "passageZh": "2024 年澳大利亚网球公开赛女单决赛落下帷幕。21 岁的中国选手郑钦文在决赛中惜败，斩获亚军。【51】尽管没有夺得冠军，但她依然创造了历史。她成为继李娜之后第二位【52】闯入大满贯单打决赛的中国女将。郑钦文的出色表现极大地【53】鼓舞了中国网球爱好者。“那是我第一次【54】对阵世界第一萨巴伦卡，所以我非常想抓住这次机会。我可以了解她的水平并检验自己，”郑钦文说。现场【55】狂热的中国观众为她呐喊助威。她的优异表现也【56】引发了墨尔本当地华人社区以及国内球迷的热烈庆祝。“考虑到郑钦文今年在法网的表现，她【57】无疑是一位真正的斗士，”体育评论员韩乔生在微博上写道。郑钦文的成绩让【58】她跻身 WTA 排名前十。\n\n【59】回顾这场决赛，对郑钦文而言确实非常艰难。萨巴伦卡实力过于强劲，留给郑钦文取胜的【60】机会寥寥无几。这位中国新星在技术和【61】心态两方面距离站上这项运动的最高峰仍有很长的路要走。\n\n“很遗憾，但结果就是如此，”【62】略显失望的郑钦文在赛后说道，“我想向所有来现场看我比赛的球迷表达感谢，也感谢团队对我的帮助。我【63】享受在澳网打球。这对我来说是一次【64】美妙的经历。我相信未来还会有更多这样的经历。”\n\n郑钦文还很年轻，她还有很大的发展【65】空间。请给她足够的时间。",
       "handout": {
         "title": "完形填空讲义 · 体育人物报道的“固定搭配 + 赛况逻辑 + 情感转折”解题法",
         "corePoints": [
@@ -2843,7 +2836,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "knowledgePoint": "副词辨析 · 评论员高度肯定语气（certainly a true fighter）",
           "keyPoint": "副词辨析 · 评论员高度肯定语气（certainly a true fighter）",
-          "analysis": "体育评论员韩乔生结合郑钦文在法网与澳网的拼搏表现，给予极高评价：“她**无疑/肯定（certainly）**是一位真正的斗士”。mostly（主要地）、simply（仅仅）、luckily（幸运地）均无法传达肯定赞叹的语气。选 C。参考答案：C。",
+          "analysis": "体育评论员韩乔生结合郑钦文在澳网与澳网的拼搏表现，给予极高评价：“她**无疑/肯定（certainly）**是一位真正的斗士”。mostly（主要地）、simply（仅仅）、luckily（幸运地）均无法传达肯定赞叹的语气。选 C。参考答案：C。",
           "handout": {
             "core": "高度肯定她是真正的斗士 → certainly（无疑/肯定，C）。",
             "trap": "无。",
@@ -3217,7 +3210,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "21-year-old Chinese player Zheng Qinwen lost the final game but won the second place.",
-          "zh": "21 岁的中国选手郑钦文在决赛中落败，获得亚军。",
+          "zh": "21 岁的中国选手郑钦文在决赛中落败，但获得了亚军。",
           "words": []
         },
         {
@@ -3299,8 +3292,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "\"Considering Zheng Qinwen's performances in this year's French Open, she's [[57|certainly]] a true fighter,\" sports commentator (评论员) Han Qiaosheng wrote on Weibo.",
-          "zh": "“考虑到郑钦文今年在法网的表现，她无疑是一位真正的斗士，”体育评论员韩乔生在微博上写道。",
+          "en": "\"Considering Zheng Qinwen's performances in this year's Australian Open, she's [[57|certainly]] a true fighter,\" sports commentator (评论员) Han Qiaosheng wrote on Weibo.",
+          "zh": "“考虑到郑钦文今年在澳网的表现，她无疑是一位真正的斗士，”体育评论员韩乔生在微博上写道。",
           "words": [
             {
               "w": "considering",
@@ -3336,7 +3329,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Sabalenka was so strong that few [[60|chances]] were given to Zheng to win.",
-          "zh": "萨巴伦卡如此强大，留给郑钦文赢球的机会微乎其微。",
+          "zh": "萨巴伦卡如此强大，留给郑钦文赢球的机会很少。",
           "words": []
         },
         {
@@ -3348,7 +3341,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"It's a pity but that's how it was,\" a(n) [[62|disappointed]] Zheng said after the final. \"I'd like to express my thanks to all the fans for coming here to watch me and thank my team for helping me.",
-          "zh": "“很遗憾，但结果就是如此，”难掩失望的郑钦文在赛后说，“我想感谢所有到场观赛的球迷，并感谢团队对我的帮助。”",
+          "zh": "“很遗憾，但结果就是如此，”失望的郑钦文在赛后说，“我想感谢所有到场观赛的球迷，并感谢团队对我的帮助。”",
           "words": [
             {
               "w": "express one's thanks",
@@ -3400,7 +3393,7 @@ window.JINAN_PAPERS.push({
           "words": []
         }
       ],
-      "passage": "The women's singles final of the 2024 Australian Open ended. 21-year-old Chinese player Zheng Qinwen lost the final game but won the second place. ____51____ she didn't get the first place, she still made history. She became the second Chinese woman after Li Na to ____52____ a Grand Slam (大满贯) singles final. Zheng's good performance greatly ____53____ Chinese tennis lovers. \"That was the first time I had played ____54____ the world No. 1 Sabalenka, so I really wanted to catch this chance. I could know about her level and test myself,\" said Zheng. She was cheered on by ____55____ Chinese crowd on-site. Her good job also ____56____ a wild celebration from the local Chinese community in Melbourne as well as the fans at home. \"Considering Zheng Qinwen's performances in this year's French Open, she's ____57____ a true fighter,\" sports commentator (评论员) Han Qiaosheng wrote on Weibo. Zheng's achievement has made ____58____ get a top-10 place on the WTA rankings (排名).\n\n____59____ the final, it was really hard for Zheng. Sabalenka was so strong that few ____60____ were given to Zheng to win. The Chinese star still has a long way to go before reaching the very top of the game in both her skills and ____61____.\n\n\"It's a pity but that's how it was,\" a(n) ____62____ Zheng said after the final. \"I'd like to express my thanks to all the fans for coming here to watch me and thank my team for helping me. I ____63____ playing in the Australian Open. It's a ____64____ experience for me. I'm sure there will be more such experiences in the future.\"\n\nZheng is still young and she has much ____65____ for development. Give her enough time."
+      "passage": "The women's singles final of the 2024 Australian Open ended. 21-year-old Chinese player Zheng Qinwen lost the final game but won the second place. ____51____ she didn't get the first place, she still made history. She became the second Chinese woman after Li Na to ____52____ a Grand Slam (大满贯) singles final. Zheng's good performance greatly ____53____ Chinese tennis lovers. \"That was the first time I had played ____54____ the world No. 1 Sabalenka, so I really wanted to catch this chance. I could know about her level and test myself,\" said Zheng. She was cheered on by ____55____ Chinese crowd on-site. Her good job also ____56____ a wild celebration from the local Chinese community in Melbourne as well as the fans at home. \"Considering Zheng Qinwen's performances in this year's Australian Open, she's ____57____ a true fighter,\" sports commentator (评论员) Han Qiaosheng wrote on Weibo. Zheng's achievement has made ____58____ get a top-10 place on the WTA rankings (排名).\n\n____59____ the final, it was really hard for Zheng. Sabalenka was so strong that few ____60____ were given to Zheng to win. The Chinese star still has a long way to go before reaching the very top of the game in both her skills and ____61____.\n\n\"It's a pity but that's how it was,\" a(n) ____62____ Zheng said after the final. \"I'd like to express my thanks to all the fans for coming here to watch me and thank my team for helping me. I ____63____ playing in the Australian Open. It's a ____64____ experience for me. I'm sure there will be more such experiences in the future.\"\n\nZheng is still young and she has much ____65____ for development. Give her enough time."
     },
     {
       "id": "sec-fill",
@@ -3408,7 +3401,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共10小题，每小题1.5分，满分15分。阅读下面短文，在空白处填入一个适当的单词或括号内单词的正确形式。",
       "type": "fill",
       "passageTitle": "The \"Little Oranges\" Educational Trip to Harbin",
-      "passageZh": "凭借独特的魅力，哈尔滨在社交媒体上越来越火。在众多美好风景之中，有一支来自广西壮族自治区南宁市、由十一名可爱的孩子组成的小队。他们勇敢地开启了一场前往哈尔滨的研学之旅，瞬间赢得了网友们的心。\n\n身穿亮橙色外套，他们被称为“小砂糖橘”。这个昵称既代表着他们可爱的橙色衣着，也象征着广西著名的柑橘产地。每天，他们有趣的旅程都受到成千上万人的关注。无论走到哪里，他们都受到当地人的热烈欢迎。在哈尔滨，他们品尝了美味的当地食物，还在冰雪大世界观看了烟花秀。在中国最北端的派出所，他们与边防官兵一起高唱国歌，这成为此次研学之行的重要一课。\n\n一位孩子的家长对东北朋友们的支持与关爱表达了感谢。给孩子们选用橙色外套主要是出于安全考虑。这样的贴心之举确实让家长们吃下了定心丸。\n\n这项活动赋予了孩子们一段人生经历，使他们变得更加坚强、更加自信。旅途中，他们可能需要面对语言沟通、交通出行等诸多难题。靠自己克服这些困难能让他们更加独立，更好地面对未来的人生。",
       "handout": {
         "title": "阅读填空讲义 · 词性转换 + 过去被动语态 + 比较级并列 + 反身代词",
         "corePoints": [
@@ -3447,7 +3439,7 @@ window.JINAN_PAPERS.push({
               "lovely adj. 可爱的；迷人的"
             ]
           },
-          "stemZh": "在这些美好风景之中，有一群来自广西壮族自治区南宁市的十一名可爱的孩子。"
+          "stemZh": "在这些美好风景之中，有来自广西壮族自治区南宁市的十一名______ (love) 孩子。"
         },
         {
           "id": "67",
@@ -3469,14 +3461,14 @@ window.JINAN_PAPERS.push({
               "an educational trip to 前往……的研学旅行"
             ]
           },
-          "stemZh": "他们勇敢地开启了一场前往哈尔滨的研学之旅，立刻赢得了网友们的心。"
+          "stemZh": "他们勇敢地开启了一场______哈尔滨的研学之旅，立刻赢得了网友们的心。"
         },
         {
           "id": "68",
           "num": 68,
           "points": 1.5,
           "score": 1.5,
-          "stem": "This nickname (68)______ (stand) for their cute orange clothing and the famous oranges production in Guangxi.",
+          "stem": "This nickname (68)______ (stand) for their cute orange clothing and the famous orange production in Guangxi.",
           "answer": "stands",
           "accept": [
             "stands"
@@ -3492,7 +3484,7 @@ window.JINAN_PAPERS.push({
               "nickname n. 昵称"
             ]
           },
-          "stemZh": "这个昵称代表着他们可爱的橙色衣服以及广西著名的柑橘产地。"
+          "stemZh": "这个昵称______ (stand) 他们可爱的橙色衣着和广西著名的柑橘生产。"
         },
         {
           "id": "69",
@@ -3515,7 +3507,7 @@ window.JINAN_PAPERS.push({
               "warmly welcome 热烈欢迎"
             ]
           },
-          "stemZh": "无论他们走到哪里，都受到当地人的热烈欢迎。"
+          "stemZh": "无论走到哪里，他们都受到______ (local) 的热烈欢迎。"
         },
         {
           "id": "70",
@@ -3538,7 +3530,7 @@ window.JINAN_PAPERS.push({
               "sing — sang — sung 唱"
             ]
           },
-          "stemZh": "在中国最北端的派出所，他们与官兵们一起高唱国歌，这成为他们研学之旅的重要组成部分。"
+          "stemZh": "在中国最北端的派出所，他们和士兵们一起______ (sing) 国歌，这成为他们研学之旅的一个重要部分。"
         },
         {
           "id": "71",
@@ -3561,14 +3553,14 @@ window.JINAN_PAPERS.push({
               "choose — chose — chosen 选择"
             ]
           },
-          "stemZh": "选用孩子们所穿的橙色外套主要是出于安全考虑。"
+          "stemZh": "让孩子们穿橙色外套这一做法______ (choose)，主要是出于安全原因。"
         },
         {
           "id": "72",
           "num": 72,
           "points": 1.5,
           "score": 1.5,
-          "stem": "Such action of care have (72)______ (true) provided the parents with peace of mind.",
+          "stem": "Such action of care has (72)______ (true) provided the parents with peace of mind.",
           "answer": "truly",
           "accept": [
             "truly"
@@ -3584,7 +3576,7 @@ window.JINAN_PAPERS.push({
               "peace of mind 安心；放心"
             ]
           },
-          "stemZh": "这样贴心的举动确实让家长们倍感安心。"
+          "stemZh": "这样关怀的举动______ (true) 让家长们感到安心。"
         },
         {
           "id": "73",
@@ -3607,7 +3599,7 @@ window.JINAN_PAPERS.push({
               "confident adj. 自信的"
             ]
           },
-          "stemZh": "这项活动为孩子们提供了一段人生体验，使他们变得更坚强、更自信。"
+          "stemZh": "这项活动为孩子们提供了一段人生经历，使他们变得______ (strong)、更自信。"
         },
         {
           "id": "74",
@@ -3630,7 +3622,7 @@ window.JINAN_PAPERS.push({
               "transportation n. 交通"
             ]
           },
-          "stemZh": "在旅途中，他们可能需要面对语言障碍、交通不便等许多问题。"
+          "stemZh": "在旅途中，他们可能需要______ (face) 许多问题，比如语言问题和交通困难。"
         },
         {
           "id": "75",
@@ -3654,7 +3646,7 @@ window.JINAN_PAPERS.push({
               "independent adj. 独立的"
             ]
           },
-          "stemZh": "靠自己克服这些问题能够让他们更加独立，更好地面对未来生活。"
+          "stemZh": "靠______ (they) 克服这些问题能够使他们更加独立，更好地面对未来生活。"
         }
       ],
       "translation": [
@@ -3673,7 +3665,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Among these wonderful sights are a group of eleven [[66|lovely]] children from Nanning, Guangxi Zhuang Autonomous Region.",
-          "zh": "在这些美好风景之中，有一支来自广西壮族自治区南宁市、由十一名可爱的孩子组成的小队。",
+          "zh": "在这些美好风景之中，有来自广西壮族自治区南宁市的十一名可爱的孩子。",
           "words": [
             {
               "w": "sight",
@@ -3685,7 +3677,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "They bravely started an educational trip [[67|to]] Harbin, immediately winning the hearts of online communities.",
-          "zh": "他们勇敢地开启了前往哈尔滨的研学之旅，迅速赢得了网友们的心。",
+          "zh": "他们勇敢地开启了一场前往哈尔滨的研学之旅，立刻赢得了网友们的心。",
           "words": [
             {
               "w": "educational",
@@ -3713,8 +3705,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "This nickname [[68|stands]] for their cute orange clothing and the famous oranges production in Guangxi.",
-          "zh": "这个昵称代表着他们可爱的橙色衣着和广西著名的柑橘生产。",
+          "en": "This nickname [[68|stands]] for their cute orange clothing and the famous orange production in Guangxi.",
+          "zh": "这个昵称代表他们可爱的橙色衣着和广西著名的柑橘生产。",
           "words": [
             {
               "w": "stand for",
@@ -3726,7 +3718,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Each day, their interesting trip is watched by thousands of people.",
-          "zh": "每天都有成千上万人关注他们有趣的旅程。",
+          "zh": "每天都有成千上万人观看他们有趣的旅程。",
           "words": [
             {
               "w": "thousands of",
@@ -3762,7 +3754,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "At the northernmost police station of China, they [[70|sang]] the national anthem (国歌) with the soldiers, marking an important part of their educational trip.",
-          "zh": "在中国最北端的派出所，他们与官兵一同高唱国歌，这成为此次研学之行的重要一课。",
+          "zh": "在中国最北端的派出所，他们和士兵们一起唱了国歌，这成为他们研学之旅的一个重要部分。",
           "words": [
             {
               "w": "northernmost",
@@ -3774,7 +3766,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A parent of one of the children expressed thanks for the support and attention by friends from Northeast China.",
-          "zh": "一位孩子的家长对东北朋友们的支持与关爱表达了感谢。",
+          "zh": "一位孩子的家长对东北朋友们的支持与关注表达了感谢。",
           "words": [
             {
               "w": "express thanks for",
@@ -3786,13 +3778,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The use of orange coats worn by the children [[71|was chosen]] mainly for safety reasons.",
-          "zh": "给孩子们选用橙色外套主要是出于安全原因。",
+          "zh": "让孩子们穿橙色外套这一做法被选用，主要是出于安全原因。",
           "words": []
         },
         {
           "para": 3,
-          "en": "Such action of care have [[72|truly]] provided the parents with peace of mind.",
-          "zh": "这样的贴心关怀确实让家长们倍感安心。",
+          "en": "Such action of care has [[72|truly]] provided the parents with peace of mind.",
+          "zh": "这样关怀的举动确实让家长们感到安心。",
           "words": [
             {
               "w": "peace of mind",
@@ -3804,7 +3796,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This activity provides children with a life experience which makes them [[73|stronger]] and more confident.",
-          "zh": "这项活动为孩子们带来了宝贵的人生经历，使他们变得更加坚强和自信。",
+          "zh": "这项活动为孩子们提供了一段人生经历，使他们变得更坚强、更自信。",
           "words": [
             {
               "w": "provide sb. with sth.",
@@ -3816,7 +3808,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "During the trip, they may need [[74|to face]] many problems such as language problems and transportation difficulties.",
-          "zh": "旅途中，他们可能需要面对语言问题和交通困难等诸多难题。",
+          "zh": "在旅途中，他们可能需要面对许多问题，比如语言问题和交通困难。",
           "words": []
         },
         {
@@ -3837,7 +3829,7 @@ window.JINAN_PAPERS.push({
           ]
         }
       ],
-      "passage": "With its special beauty, Harbin has become more and more popular on social media. Among these wonderful sights are a group of eleven (66)______ (love) children from Nanning, Guangxi Zhuang Autonomous Region. They bravely started an educational trip (67)______ Harbin, immediately winning the hearts of online communities.\n\nWearing bright orange clothes, they are known as \"Little Oranges\". This nickname (68)______ (stand) for their cute orange clothing and the famous oranges production in Guangxi. Each day, their interesting trip is watched by thousands of people. Wherever they go, they are warmly welcomed by the (69)______ (local). In Harbin, they tasted the delicious local food and watched a firework show in the Ice and Snow World. At the northernmost police station of China, they (70)______ (sing) the national anthem (国歌) with the soldiers, marking an important part of their educational trip.\n\nA parent of one of the children expressed thanks for the support and attention by friends from Northeast China. The use of orange coats worn by the children (71)______ (choose) mainly for safety reasons. Such action of care have (72)______ (true) provided the parents with peace of mind.\n\nThis activity provides children with a life experience which makes them (73)______ (strong) and more confident. During the trip, they may need (74)______ (face) many problems such as language problems and transportation difficulties. Getting over these problems by (75)______ (they) can make them more independent and face the future life better."
+      "passage": "With its special beauty, Harbin has become more and more popular on social media. Among these wonderful sights are a group of eleven (66)______ (love) children from Nanning, Guangxi Zhuang Autonomous Region. They bravely started an educational trip (67)______ Harbin, immediately winning the hearts of online communities.\n\nWearing bright orange clothes, they are known as \"Little Oranges\". This nickname (68)______ (stand) for their cute orange clothing and the famous orange production in Guangxi. Each day, their interesting trip is watched by thousands of people. Wherever they go, they are warmly welcomed by the (69)______ (local). In Harbin, they tasted the delicious local food and watched a firework show in the Ice and Snow World. At the northernmost police station of China, they (70)______ (sing) the national anthem (国歌) with the soldiers, marking an important part of their educational trip.\n\nA parent of one of the children expressed thanks for the support and attention by friends from Northeast China. The use of orange coats worn by the children (71)______ (choose) mainly for safety reasons. Such action of care has (72)______ (true) provided the parents with peace of mind.\n\nThis activity provides children with a life experience which makes them (73)______ (strong) and more confident. During the trip, they may need (74)______ (face) many problems such as language problems and transportation difficulties. Getting over these problems by (75)______ (they) can make them more independent and face the future life better."
     },
     {
       "id": "sec-situation",
@@ -3948,7 +3940,7 @@ window.JINAN_PAPERS.push({
               "wear glasses 戴眼镜"
             ]
           },
-          "stemZh": "A：______\nB：不，他以前没有。但他现在戴着。",
+          "stemZh": "A：______\nB：不，他以前不戴。但他现在戴着。",
           "sit": {
             "en": "Did Frank use to wear glasses?",
             "zh": "弗兰克过去常常戴眼镜吗？",
@@ -4080,11 +4072,11 @@ window.JINAN_PAPERS.push({
           "points": 2,
           "score": 2,
           "visual": "eng9b_sz_ym1_24_q79",
-          "stem": "A: What isn't allowed to do in the park?\nB: ________________________________________________",
+          "stem": "A: What aren't we allowed to do in the park?\nB: ________________________________________________",
           "answer": "Picking flowers isn't allowed in the park.|It isn't allowed to pick flowers in the park.|Picking the flower isn't allowed in the park.|It isn't allowed to pick the flower in the park.|Picking flowers is not allowed in the park.|It is not allowed to pick flowers in the park.|We aren't allowed to pick flowers in the park.|People aren't allowed to pick flowers in the park.|You aren't allowed to pick flowers in the park.",
           "knowledgePoint": "情境运用 · 动名词作主语与一般现在时被动语态（Picking flowers isn't allowed ...）",
           "keyPoint": "情境运用 · 动名词作主语与一般现在时被动语态（Picking flowers isn't allowed ...）",
-          "analysis": "**① 审问看图**：A 问“公园里不允许做什么？（What isn't allowed to do in the park?）”；图示为禁止标志（圆圈加斜杠）覆盖一只伸向花朵采摘的手，意为“禁止摘花（**pick flowers**）”。\n**② 规范成句**：① 动名词短语作主语 **Picking flowers / the flower isn't allowed in the park.**（单件事作主语谓语用单数 `isn't`）；② 形式主语结构 **It isn't allowed to pick flowers / the flower in the park.**。\n**③ 官方参考答案**：It isn't allowed to pick flowers / the flower in the park. / Picking flowers / the flower isn't allowed in the park.",
+          "analysis": "**① 审问看图**：A 问“公园里不允许做什么？（What aren't we allowed to do in the park?）”；图示为禁止标志（圆圈加斜杠）覆盖一只伸向花朵采摘的手，意为“禁止摘花（**pick flowers**）”。\n**② 规范成句**：① 动名词短语作主语 **Picking flowers / the flower isn't allowed in the park.**（单件事作主语谓语用单数 `isn't`）；② 形式主语结构 **It isn't allowed to pick flowers / the flower in the park.**。\n**③ 官方参考答案**：It isn't allowed to pick flowers / the flower in the park. / Picking flowers / the flower isn't allowed in the park.",
           "handout": {
             "core": "禁止摘花标志 + isn't allowed in the park → Picking flowers isn't allowed in the park. / It isn't allowed to pick flowers in the park.",
             "trap": "动名词短语 Picking flowers 作主语看作单数概念，be 动词须用 isn't，不可误用 aren't！",
@@ -4098,7 +4090,7 @@ window.JINAN_PAPERS.push({
             "en": "Picking flowers isn't allowed in the park.",
             "zh": "在公园里不允许摘花。",
             "see": "图里是一个禁止标志，圆圈加斜杠里面画着一朵花和一只伸过去要采摘的手，意思是禁止摘花。",
-            "ask": "A 问 What isn't allowed to do in the park（在公园里不允许做什么），看图里的禁止标志可知是不允许摘花。\nA 句里用了 isn't allowed（不被允许），说的是公园里的规定，所以 B 也用一般现在时的 isn't allowed 来回答。",
+            "ask": "A 问 What aren't we allowed to do in the park（在公园里不允许做什么），看图里的禁止标志可知是不允许摘花。\nA 句里用了 isn't allowed（不被允许），说的是公园里的规定，所以 B 也用一般现在时的 isn't allowed 来回答。",
             "parts": [
               [
                 "Picking flowers",

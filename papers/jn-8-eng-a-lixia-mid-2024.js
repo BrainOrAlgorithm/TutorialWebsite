@@ -110,7 +110,7 @@ window.JINAN_PAPERS.push({
               "sheet music 活页乐谱"
             ]
           },
-          "stemZh": "谁最有可能经常去汉考克与蒙克斯音乐书店？",
+          "stemZh": "谁可能会最经常去汉考克与蒙克斯音乐书店？",
           "optionsZh": {
             "A": "一位钢琴演奏者。",
             "B": "一位美食爱好者。",
@@ -236,7 +236,7 @@ window.JINAN_PAPERS.push({
               "attract visitors 吸引游客"
             ]
           },
-          "stemZh": "这篇文章最有可能出自哪里？",
+          "stemZh": "这篇文章可能出自哪里？",
           "optionsZh": {
             "A": "一本故事书。",
             "B": "一本旅游杂志。",
@@ -246,7 +246,7 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "Hay-on-Wye, a small town on the bank of River Wye, is famous as \"the town of books\". Now, the town has over 20 bookshops selling mostly used books. The followings are the four best bookshops of them.",
+        "Hay-on-Wye, a small town on the bank of River Wye, is famous as \"the town of books\". Now, the town has over 20 bookshops selling mostly used books. The following are the four best bookshops of them.",
         "| **Richard Booth's Bookshop** | **Murder and Mayhem** |\n| --- | --- |\n| This bookshop is filled with all kinds of books from near and far. People can sit down to relax while reading them. There's also a coffee shop and a film center inside.<br>**Opening time:**<br>Monday ~ Saturday 9:30 a.m. to 5:30 p.m.<br>Sunday 11:00 a.m. to 5:00 p.m. | As the UK is known across the world for its crime fiction (小说), this small bookshop attracts visitors from all over the world. It also has an area for some popular writers.<br>**Opening time:**<br>Monday ~ Saturday 10:00 a.m. to 5:30 p.m.<br>Sunday Closed |\n| **Hancock and Monks Music** | **Mostly Maps** |\n| It's a classical music shop selling new and used classical CDs, DVDs, second-hand sheet music (活页乐谱) and books on music, both in the store and on the Internet.<br>**Opening time:**<br>Monday ~ Sunday 10:30 a.m. to 4:30 p.m. | It sells maps and prints (版画) from the 16th to the 20th century. People come from afar to buy prints from the shop and those who cannot travel in person buy happily online at mostly maps.com!<br>**Opening time:**<br>Tuesday ~ Saturday 10:30 a.m. to 5:00 p.m.<br>Sunday ~ Monday Closed |"
       ],
       "translation": [
@@ -254,7 +254,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Four Best Bookshops in Hay-on-Wye",
-          "zh": "海伊镇最棒的四家书店",
+          "zh": "海伊镇最好的四家书店",
           "words": [
             {
               "w": "bookshop",
@@ -299,8 +299,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "The followings are the four best bookshops of them.",
-          "zh": "以下是其中最出色的四家书店。",
+          "en": "The following are the four best bookshops of them.",
+          "zh": "以下是其中最好的四家书店。",
           "words": []
         },
         {
@@ -388,7 +388,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Hancock and Monks Music: It's a classical music shop selling new and used classical CDs, DVDs, second-hand sheet music (活页乐谱) and books on music, both in the store and on the Internet.",
-          "zh": "汉考克与蒙克斯音乐书店：这是一家古典音乐书店，在线下门店和互联网上均售卖全新和二手古典音乐光盘、影碟、二手活页乐谱以及音乐书籍。",
+          "zh": "汉考克与蒙克斯音乐书店：这是一家古典音乐商店，在线下门店和互联网上均售卖全新和二手古典音乐光盘、影碟、二手活页乐谱以及音乐书籍。",
           "words": [
             {
               "w": "classical",
@@ -769,7 +769,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He was very thin and he lived on the street in a poor part of our city.",
-          "zh": "他非常瘦弱，住在我市贫困街区的街头。",
+          "zh": "他非常瘦，住在我市贫困街区的街头。",
           "words": []
         },
         {
@@ -840,7 +840,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "But he became a great friend to me.",
-          "zh": "但他成了我的好朋友。",
+          "zh": "但他成了我非常好的朋友。",
           "words": []
         },
         {
@@ -941,7 +941,7 @@ window.JINAN_PAPERS.push({
               "share v. 分享"
             ]
           },
-          "stemZh": "根据短文，聪明理财的三个关键词是什么？",
+          "stemZh": "根据短文，聪明理财的三个词是什么？",
           "optionsZh": {
             "A": "设定、消费和使用。",
             "B": "帮助、消费和保留。",
@@ -1137,7 +1137,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Eating healthily and exercising are good habits.",
-          "zh": "健康饮食和坚持锻炼都是好习惯。",
+          "zh": "健康饮食和锻炼都是好习惯。",
           "words": [
             {
               "w": "healthily",
@@ -1179,7 +1179,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Most young kids don't have real jobs.",
-          "zh": "大多数小孩子没有正式工作。",
+          "zh": "大多数小孩子没有真正的工作。",
           "words": []
         },
         {
@@ -1250,7 +1250,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "And people will say that you are a hard worker.",
-          "zh": "而且人们会称赞你是个勤劳能干的人。",
+          "zh": "而且人们会称赞你是个勤劳的人。",
           "words": []
         },
         {
@@ -1274,7 +1274,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "You can offer to do helpful housework around your home, such as taking out the trash, washing the dishes and so on.",
-          "zh": "你可以主动在家里做些力所能及的家务，比如倒垃圾、洗碗等等。",
+          "zh": "你可以主动在家里做些有帮助的家务，比如倒垃圾、洗碗等等。",
           "words": [
             {
               "w": "take out the trash",
@@ -1448,7 +1448,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "<u>Donate</u> to an animals' home.",
-          "zh": "向动物收容所捐赠善款吧。",
+          "zh": "向动物收容所捐赠吧。",
           "words": [
             {
               "w": "donate",
@@ -1490,7 +1490,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Your future self will thank you!",
-          "zh": "未来的自己一定会感谢你！",
+          "zh": "未来的你会感谢你自己！",
           "words": []
         }
       ]
@@ -1732,7 +1732,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Spring is a time to enjoy West Lake Longjing tea.",
-          "zh": "春天正是品味西湖龙井茶的好时节。",
+          "zh": "春天是品味西湖龙井茶的时节。",
           "words": []
         },
         {
@@ -1934,7 +1934,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "All these things make it hard for the robot to pick the right ones and pick them well.",
-          "zh": "所有这些因素都让机器人很难准确挑出合适的茶芽并采摘得恰到好处。",
+          "zh": "所有这些因素都让机器人很难挑出合适的茶芽并把它们采摘好。",
           "words": []
         },
         {
@@ -1998,7 +1998,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "F",
           "text": "Use a daily calendar to write down what you need to do every day.",
-          "zh": "使用日历写下你每天需要做的事情。"
+          "zh": "使用每日日历写下你每天需要做的事情。"
         },
         {
           "key": "G",
@@ -2275,7 +2275,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It gives more information.",
-          "zh": "它提供更详细的信息。",
+          "zh": "它提供更多信息。",
           "words": []
         },
         {
@@ -2311,7 +2311,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "If you keep a little time free, you can face any surprises that might come up.",
-          "zh": "如果你预留一点空闲时间，就能从容应对可能出现的任何突发状况。",
+          "zh": "如果你预留一点空闲时间，就能应对可能出现的任何意外情况。",
           "words": []
         },
         {
@@ -2329,7 +2329,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "[[44|Use a daily calendar to write down what you need to do every day.]]",
-          "zh": "使用日历写下你每天需要做的事情。",
+          "zh": "使用每日日历写下你每天需要做的事情。",
           "words": [
             {
               "w": "daily calendar",
@@ -2668,7 +2668,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Talking About Chinese Poetry Conference",
-          "zh": "畅聊《中国诗词大会》",
+          "zh": "谈论《中国诗词大会》",
           "words": []
         },
         {
@@ -2728,7 +2728,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Mike: Yeah, he's great. But I like Long Yang better. As a hostess, she knows so much about Chinese history. [[48|And she's creative enough.]] Did you watch the program last weekend?",
-          "zh": "迈克：是啊，他很棒。不过我更喜欢龙洋。作为一名女主持人，她了解那么多中国历史。而且她很有创造力。你上周末看这档节目了吗？",
+          "zh": "迈克：是啊，他很棒。不过我更喜欢龙洋。作为一名女主持人，她了解那么多中国历史。而且她足够有创造力。你上周末看这档节目了吗？",
           "words": [
             {
               "w": "hostess",
@@ -2751,7 +2751,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "Mike: Why not? It was so exciting.",
-          "zh": "迈克：为什么没看？那期可精彩了。",
+          "zh": "迈克：为什么没看？它非常令人兴奋。",
           "words": []
         },
         {
@@ -3469,7 +3469,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Today, during our [[52|science]] lesson, Mrs. Green told us that the whole world was getting [[53|dirtier]] and that many animals and plants were dying.",
-          "zh": "今天在我们的科学课上，格林老师告诉我们，整个世界正变得越来越脏，许多动植物正在灭绝。",
+          "zh": "今天在我们的科学课上，格林老师告诉我们，整个世界正变得越来越脏，许多动植物正在死去。",
           "words": [
             {
               "w": "dirty",
@@ -3481,7 +3481,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She wanted us to [[54|think of]] something we can do and share it in the next science class.",
-          "zh": "她要我们想出一些力所能及的事，并在下节科学课上分享。",
+          "zh": "她要我们想出一件我们能做的事，并在下节科学课上分享。",
           "words": [
             {
               "w": "think of",
@@ -3640,7 +3640,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He smiled to himself, realizing that sometimes a big lesson in our life comes [[63|from]] a small person and simple action.",
-          "zh": "他会心一笑，意识到有时候人生中深刻的一课正来自一个平凡的小人物和一次简单的善举。",
+          "zh": "他会心一笑，意识到有时候我们人生中重大的一课来自一个小小的人和一个简单的行动。",
           "words": [
             {
               "w": "realize",
@@ -3664,7 +3664,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He [[64|quietly]] turned on the computer and decided to find out some [[65|ways]] to help with the environment.",
-          "zh": "他平静地打开电脑，决定查找一些保护环境的方法。",
+          "zh": "他安静地打开电脑，决定查找一些保护环境的方法。",
           "words": [
             {
               "w": "quietly",
@@ -3725,7 +3725,7 @@ window.JINAN_PAPERS.push({
               "horseback riding 骑马"
             ]
           },
-          "stemZh": "我们什么事都一起做：钢琴课、______ (movie)、游泳和骑马。"
+          "stemZh": "我们什么事都一起做：上钢琴课、看______ (movie)、游泳和骑马。"
         },
         {
           "id": "68",
@@ -3827,7 +3827,7 @@ window.JINAN_PAPERS.push({
               "difference n. 差异；变化"
             ]
           },
-          "stemZh": "我想分享自从有了孩子和孙辈之后我生活中的______ (different)。"
+          "stemZh": "我想分享自从有了孩子、后来又有了孙辈之后我生活中的______ (different)。"
         },
         {
           "id": "73",
@@ -3847,7 +3847,7 @@ window.JINAN_PAPERS.push({
               "read a newspaper 看报纸"
             ]
           },
-          "stemZh": "有一天我正在看______报纸，突然注意到一张长得很像琳达的年轻女子照片。"
+          "stemZh": "有一天我正在看______报纸，突然注意到一张年轻女子的照片，她长得非常像琳达。"
         },
         {
           "id": "74",
@@ -3888,7 +3888,7 @@ window.JINAN_PAPERS.push({
               "catch up on 叙旧；了解近况"
             ]
           },
-          "stemZh": "几分钟后，我______ (hear) 了一个即使过了 40 年依然非常熟悉的声音……"
+          "stemZh": "几分钟后，我______ (hear) 了一个即使阔别四十年依然非常熟悉的声音……"
         }
       ],
       "passage": [
@@ -3961,7 +3961,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "We got [[70|busier]] than before and spent less time writing.",
-          "zh": "我们变得比以前更忙碌，写信的时间也越来越少。",
+          "zh": "我们变得比以前更忙碌，写信的时间也更少了。",
           "words": [
             {
               "w": "spend time doing",
@@ -4057,7 +4057,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Minutes later I [[75|heard]] a voice that I knew very much even after 40 years, and we laughed and cried and caught up on each other's lives.",
-          "zh": "几分钟后，我听到了一个即使阔别四十年依然无比熟悉的声音，我们又笑又哭，互相倾诉着彼此这些年的生活。",
+          "zh": "几分钟后，我听到了一个即使阔别四十年依然非常熟悉的声音，我们又笑又哭，互相倾诉着彼此这些年的生活。",
           "words": [
             {
               "w": "catch up on",
@@ -4069,7 +4069,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Now there's one thing that I know for sure: I won't lose her again!",
-          "zh": "现在有一件事我无比确信：我再也不会失去她了！",
+          "zh": "现在有一件事我很确信：我再也不会失去她了！",
           "words": [
             {
               "w": "for sure",
@@ -4166,7 +4166,7 @@ window.JINAN_PAPERS.push({
               ]
             ]
           },
-          "stemZh": "A：你给你妹妹买什么东西了吗？\nB：是的。______。"
+          "stemZh": "A：你给你姐姐/妹妹买什么东西了吗？\nB：是的。______。"
         },
         {
           "id": "77",
@@ -4536,7 +4536,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Recently, we asked 100 students if going to the cinema is better than watching movies at home.",
-          "zh": "最近，我们采访了 100 名学生，询问去电影院看电影是否比在家看电影更好。",
+          "zh": "最近，我们问了 100 名学生，去电影院看电影是否比在家看电影更好。",
           "words": [
             {
               "w": "recently",
@@ -4553,7 +4553,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Here are the results.",
-          "zh": "以下是采访结果。",
+          "zh": "以下是结果。",
           "words": [
             {
               "w": "result",
@@ -4663,7 +4663,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Watching a movie on a huge screen makes me feel part of the story, and discussing it with friends afterward brings me great joy.",
-          "zh": "在巨幕上看电影让我感觉仿佛置身于故事之中，而且观影后与朋友们讨论剧情会带给我极大的快乐。",
+          "zh": "在巨幕上看电影让我感觉仿佛置身于故事之中，而且之后与朋友们讨论它会带给我极大的快乐。",
           "words": [
             {
               "w": "huge",
@@ -4888,7 +4888,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Watching a movie on a huge screen makes me feel part of the story, and discussing it with friends afterward brings me great joy.",
-            "zh": "在巨幕上看电影让我感觉仿佛置身于故事之中，而且观影后与朋友们讨论剧情会带给我极大的快乐。",
+            "zh": "在巨幕上看电影让我感觉仿佛置身于故事之中，而且之后与朋友们讨论它会带给我极大的快乐。",
             "pattern": "Doing A makes me ..., and doing B brings me ...",
             "note": "双动名词主语句并列收尾，句式工整有画面感。"
           }

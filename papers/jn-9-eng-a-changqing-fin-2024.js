@@ -704,7 +704,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "弗朗茨·舒伯特一直过着幸福的生活吗？",
           "optionsZh": {
-            "A": "是的，他是。",
+            "A": "是的，他一直是这样。",
             "B": "不，他没有。",
             "C": "我们不知道。"
           }
@@ -741,7 +741,7 @@ window.JINAN_PAPERS.push({
               "look around 环顾四周"
             ]
           },
-          "stemZh": "舒伯特去餐馆原本是为了做什么？",
+          "stemZh": "舒伯特去餐馆是为了做什么？",
           "optionsZh": {
             "A": "做些食物。",
             "B": "写乐曲。",
@@ -841,15 +841,6 @@ window.JINAN_PAPERS.push({
         "\"Dad's right,\" said my mother. \"Sometimes ____27____ our friends do well, we may have feelings of envy (嫉妒). Try giving ____28____ a little time, space and understanding, and she will change her mind soon.\"",
         "Over the next week, I tried my best to give Li Hong some ____29____. Then one day, on the way to our practice, I ____30____ her: \"I just want to say, you're such a great actor when acting as the March Hare.\" I smiled. She seemed happy and ____31____ how she understood the role. She ____32____ said sorry to me for acting that way at first. Later, we became ____33____ to each other.",
         "I've learned that people often have a ____34____ time dealing with envy and disappointment. If you have similar ____35____, you could try taking my parents' advice. Give your friend a little time, space and understanding."
-      ],
-      "passageZh": [
-        "李红和我是好朋友，但当我们俩一起试演《爱丽丝梦游仙境》中的角色时，发生了一件不愉快的事。",
-        "李红非常想扮演爱丽丝，我也确信她能拿到这个角色。然而，结果却是我被选中扮演爱丽丝，而李红只拿到了三月兔的角色。“你想和我一起排练吗？”我问道。“抱歉，我这周很忙。”李红说着，连看都没看我一眼。",
-        "那天晚上吃晚饭时，父母注意到我对拿到主角并没有表现得很兴奋，便好奇发生了什么。“嗯，李红没被选上扮演爱丽丝，我却选上了。她很不开心。也许她会放弃我们的友谊吧。”",
-        "爸爸说：“别担心。我觉得这是你做一个格外贴心的好朋友的机会。”",
-        "“爸爸说得对，”妈妈接着说，“有时候，当我们的朋友表现得很出色时，我们可能会产生嫉妒的情绪。试着给她一点时间、空间和理解，她很快就会改变想法的。”",
-        "在接下来的一周里，我尽力给李红留出一些空间。后来有一天，在去排练的路上，我遇见了她：“我只想说，你演三月兔的时候真是一位很棒的演员。”我笑着说道。她看起来很开心，还向我讲解了她对这个角色的理解。她甚至为自己一开始的态度向我道了歉。后来，我们的关系比以前更亲密了。",
-        "我明白了，人们往往很难处理好嫉妒和失落的情绪。如果你也有类似的经历，不妨试着采纳我父母的建议：给朋友一点时间、空间和理解。"
       ],
       "handout": {
         "title": "完形填空专题讲义 · 校园友情记叙文“原词复现 + 情感转折 + 语境搭配”",
@@ -1557,7 +1548,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"Sorry, I'm busy this week,\" said Li Hong, [[23|without]] looking at me.",
-          "zh": "“抱歉，我这周很忙。”李红说着，连看都没看我一眼。",
+          "zh": "“抱歉，我这周很忙。”李红说这话时没有看我。",
           "words": []
         },
         {
@@ -1605,7 +1596,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I think this is a [[26|chance]] for you to be an extra-good friend.\"",
-          "zh": "我觉得这是你做一个格外贴心的好朋友的机会。”",
+          "zh": "我觉得这是你做一个格外好的朋友的机会。”",
           "words": [
             {
               "w": "chance",
@@ -1615,7 +1606,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "extra-good",
               "pos": "adj.",
-              "zh": "格外好的；贴心的"
+              "zh": "格外好的"
             }
           ]
         },
@@ -1715,8 +1706,7 @@ window.JINAN_PAPERS.push({
       "title": "第三部分 补全对话（听音乐引发的亲子沟通烦恼）",
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题A、B、C、D四个选项中，选出一个最佳答案完成对话。",
       "type": "mcq",
-      "passage": "A: Hi, Linda. You look sad. ____36____\nB: Well, I love music, but my mother doesn't allow me to listen to it.\nA: ____37____\nB: Because she thinks listening to music is not good for my study.\nA: ____38____I also love music. It makes me relaxed.\nB: Right. But what should I do? Can you give me some advice?\nA: Of course. ____39____\nB: No. I don't often talk with her. We often argue.\nA: You can have a good talk with your mother.\nB: ____40____Thanks for your advice.",
-      "passageZh": "A：嗨，琳达。你看起来很伤心。怎么了？\nB：嗯，我喜欢音乐，但妈妈不让我听音乐。\nA：她为什么不允许你听呢？\nB：因为她觉得听音乐对我的学习不好。\nA：我不这么认为。我也喜欢音乐，它能让我放松。\nB：没错。可是我该怎么办呢？你能给我点建议吗？\nA：当然可以。你经常和妈妈聊天吗？\nB：不，我不常和她聊，我们经常吵架。\nA：你可以和妈妈好好谈一次。\nB：那是个好主意。谢谢你的建议。",
+      "passage": "A: Hi, Linda. You look sad. ____36____\nB: Well, I love music, but my mother doesn't allow me to listen to it.\nA: ____37____\nB: Because she thinks listening to music is not good for my study.\nA: ____38____ I also love music. It makes me relaxed.\nB: Right. But what should I do? Can you give me some advice?\nA: Of course. ____39____\nB: No. I don't often talk with her. We often argue.\nA: You can have a good talk with your mother.\nB: ____40____ Thanks for your advice.",
       "handout": {
         "title": "补全对话专题讲义 · 亲子沟通烦恼与建议“看答定问 + 观点表态法”",
         "corePoints": [
@@ -1751,7 +1741,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "How do you like?"
+              "text": "How do you like it?"
             },
             {
               "key": "D",
@@ -1772,7 +1762,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "怎么了？",
             "B": "你觉得它怎么样？",
-            "C": "你觉得怎么样？（语法残缺）",
+            "C": "你觉得它怎么样？",
             "D": "你呢？"
           }
         },
@@ -1855,7 +1845,7 @@ window.JINAN_PAPERS.push({
           },
           "optionsZh": {
             "A": "我同意你。",
-            "B": "是的，我是。",
+            "B": "是的，我是这样。",
             "C": "我不这样认为。",
             "D": "抱歉，我不能。"
           }
@@ -1946,6 +1936,110 @@ window.JINAN_PAPERS.push({
             "D": "听起来很糟。"
           }
         }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "en": "A: Hi, Linda. You look sad. [[36|What's the matter?]]",
+          "zh": "A：嗨，琳达。你看起来很难过。怎么了？",
+          "words": [
+            {
+              "w": "What's the matter?",
+              "pos": "phr.",
+              "zh": "怎么了？"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: Well, I love music, but my mother doesn't allow me to listen to it.",
+          "zh": "B：嗯，我喜爱音乐，但我妈妈不允许我听音乐。",
+          "words": [
+            {
+              "w": "allow sb. to do sth.",
+              "pos": "phr.",
+              "zh": "允许某人做某事"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: [[37|Why doesn't she allow you to listen to it?]]",
+          "zh": "A：她为什么不允许你听音乐？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: Because she thinks listening to music is not good for my study.",
+          "zh": "B：因为她认为听音乐对我的学习不好。",
+          "words": [
+            {
+              "w": "be good for",
+              "pos": "phr.",
+              "zh": "对……有好处"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: [[38|I don't think so.]] I also love music. It makes me relaxed.",
+          "zh": "A：我不这样认为。我也喜爱音乐。它让我感到放松。",
+          "words": [
+            {
+              "w": "relaxed",
+              "pos": "adj.",
+              "zh": "放松的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: Right. But what should I do? Can you give me some advice?",
+          "zh": "B：对。但是我该怎么办呢？你能给我一些建议吗？",
+          "words": [
+            {
+              "w": "advice",
+              "pos": "n.",
+              "zh": "建议（不可数）"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: Of course. [[39|Do you often talk with your mother?]]",
+          "zh": "A：当然可以。你经常和你妈妈聊天吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: No. I don't often talk with her. We often argue.",
+          "zh": "B：不。我不常和她聊天。我们经常争吵。",
+          "words": [
+            {
+              "w": "argue",
+              "pos": "v.",
+              "zh": "争吵；争论"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: You can have a good talk with your mother.",
+          "zh": "A：你可以和你妈妈好好谈一谈。",
+          "words": [
+            {
+              "w": "have a talk with",
+              "pos": "phr.",
+              "zh": "和……谈话"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: [[40|That's a good idea.]] Thanks for your advice.",
+          "zh": "B：那是个好主意。谢谢你的建议。",
+          "words": []
+        }
       ]
     },
     {
@@ -1960,12 +2054,6 @@ window.JINAN_PAPERS.push({
         "<b>Actors are needed for the following roles.</b>\n- Flora the fast snail\n- Richard, the slow rabbit\n- Tim, the smart ox\n- James, the serious goose",
         "<b>Not an actor? We also need:</b>\n- Set Design: Someone to draw fun winter backgrounds. He or she also must find things such as umbrellas, gloves and ice skates to use in the play.\n- Light: Someone to make the actors \"shine\" on the stage. Green and blue lights follow each animal.\n- Sound: Someone to make sure every word is heard.",
         "<b>Auditions are on Friday, February 27, at 3:30, in the gym. Hot cocoa will be served.</b>"
-      ],
-      "passageZh": [
-        "校园戏剧\n面向全体学生招募试演人员\n《冰上的小动物！》是一部关于动物和滑冰鞋的戏剧。\n编剧兼导演是我们的戏剧老师安·布朗女士。",
-        "以下角色需要招募演员：\n- 弗洛拉：跑得很快的蜗牛\n- 理查德：动作缓慢的兔子\n- 蒂姆：聪明的公牛\n- 詹姆斯：严肃的大鹅",
-        "不想当演员？我们还需要：\n- 布景设计：负责绘制有趣的冬季背景，并寻找雨伞、手套、滑冰鞋等演出道具。\n- 灯光：负责让演员在舞台上“闪耀”，用绿色和蓝色灯光追随每只动物。\n- 音效：负责确保每一句台词都能被观众听清。",
-        "试演时间与地点：2月27日（星期五）下午3:30，体育馆。现场提供热可可。"
       ],
       "handout": {
         "title": "阅读理解 A 篇专题讲义 · 校园招募海报“分栏速查 + 角色计数 + 文体判定”",
@@ -2155,7 +2243,7 @@ window.JINAN_PAPERS.push({
             "A": "号召学生参加试演",
             "B": "准备有趣的背景",
             "C": "让灯光追随每只动物",
-            "D": "确保每句台词都被听清"
+            "D": "确保每一个词都能被听见"
           }
         },
         {
@@ -2225,7 +2313,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Actors are needed for the following roles. - Flora the fast snail · Richard, the slow rabbit · Tim, the smart ox · James, the serious goose",
-          "zh": "以下角色需要招募演员：- 弗洛拉：跑得很快的蜗牛 · - 理查德：动作缓慢的兔子 · - 蒂姆：聪明的公牛 · - 詹姆斯：严肃的大鹅",
+          "zh": "以下角色需要招募演员：- 弗洛拉：跑得很快的蜗牛 · - 理查德：动作缓慢的兔子 · - 蒂姆：聪明的公牛 · - 詹姆斯：严肃的鹅",
           "words": [
             {
               "w": "role",
@@ -2247,13 +2335,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Not an actor?",
-          "zh": "不想当演员？",
+          "zh": "不是演员？",
           "words": []
         },
         {
           "para": 3,
           "en": "We also need: - Set Design: Someone to draw fun winter backgrounds. He or she also must find things such as umbrellas, gloves and ice skates to use in the play.",
-          "zh": "我们还需要：- 布景设计：负责绘制有趣的冬季背景，并寻找雨伞、手套、滑冰鞋等演出道具。",
+          "zh": "我们还需要：- 布景设计：负责画有趣的冬季背景的人。他或她还必须找来雨伞、手套、滑冰鞋等在剧中使用的东西。",
           "words": [
             {
               "w": "set design",
@@ -2282,7 +2370,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Sound: Someone to make sure every word is heard.",
-          "zh": "音效：负责确保每一句台词都能被观众听清。",
+          "zh": "音效：负责确保每一个词都能被听见。",
           "words": []
         },
         {
@@ -2320,18 +2408,13 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Many people today like exercise. Some like to run, and some like to walk. Others dance or play ball games. They do different kinds of exercise. Why do people like exercising? It's good for their health. And exercise helps make them tired, so they sleep better at night. You may like to run. If you do, take care of your feet. Make sure you have the right shoes. Some people like to run on roads, but they must <u>watch out</u> for cars.",
         "There are many kinds of exercise. Walking is good exercise. You may take a long walk in the park. It's more fun if you don't go alone. Go with a friend. The two of you may have a great time. Some people like to swim. But others don't like to go into the water. If you like this kind of exercise, make sure that someone is watching you. You must always take care when you are in the water. Jumping rope (跳绳) or riding a bike is also good exercise.",
-        "There are many other kinds of exercise. Find out what you like. You may need help at first. Some people often do exercise, and they can help you. Do exercise every day, and you will know what it makes you feel."
-      ],
-      "passageZh": [
-        "如今许多人都喜欢锻炼。有些人喜欢跑步，有些人喜欢散步，还有些人跳舞或打球。他们进行各种不同形式的运动。为什么人们喜欢锻炼呢？因为锻炼有益健康。而且运动能让人感到疲倦，从而晚上睡得更香。你可能喜欢跑步。如果喜欢，要注意保护双脚，确保穿上合适的鞋子。有些人喜欢在马路上跑步，但他们必须当心来往车辆。",
-        "锻炼的方式有很多种。散步就是很好的锻炼。你可以在公园里长时间散步。如果不独自前往，乐趣会更多——和朋友结伴而行，你们俩可能会度过一段非常愉快的时光。有些人喜欢游泳，但也有人不喜欢下水。如果你喜欢这项运动，一定要确保旁边有人照看你，在水中时时刻刻都必须小心谨慎。跳绳或骑自行车也是很不错的锻炼方式。",
-        "此外还有许多其他种类的运动。去发现你真正喜欢的那一种吧。一开始你可能需要别人的帮助。有些经常锻炼的人可以指导你。坚持每天锻炼，你就会切身体会到它带来的美妙感受。"
+        "There are many other kinds of exercise. Find out what you like. You may need help at first. Some people often do exercise, and they can help you. Do exercise every day, and you will know how it makes you feel."
       ],
       "handout": {
         "title": "阅读理解 B 篇专题讲义 · 日常健康说明文“细节速查 + 语境猜词 + 主题归纳”",
         "corePoints": [
           "直白细节快速定位（第46、47题）：第46题定位第一段 <b>Others dance or play ball games. They do different kinds of exercise.</b>，确认跳舞属于锻炼（Yes, it is. → A）；第47题定位 <b>Why do people like exercising? It's good for their health.</b>，同义对应 keeps people healthy（B）。",
-          "语境猜词与细节排除（第48、49题）：第48题 <b>run on roads, but they must watch out for cars</b>，在马路上跑步显然要“小心车辆”＝ <b>Be careful of</b>（C）；第49题逐项核对文中提及运动——running、walking、dancing、ball games、swimming、jumping rope、riding a bike，唯独未提爬山（<b>Climbing mountain</b>，选 D）。",
+          "语境猜词与细节排除（第48、49题）：第48题 <b>run on roads, but they must watch out for cars</b>，在马路上跑步显然要“小心车辆”＝ <b>Be careful of</b>（C）；第49题逐项核对文中提及运动——running、walking、dancing、ball games、swimming、jumping rope、riding a bike，唯独未提爬山（<b>Climbing mountains</b>，选 D）。",
           "主旨大意高频词法（第50题）：全文三段首句反复出现核心词 <b>exercise</b>，围绕各类锻炼的好处与注意事项展开，主旨显然是 <b>Exercise</b>（C）。"
         ],
         "vocabulary": [
@@ -2495,13 +2578,13 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "Climbing mountain."
+              "text": "Climbing mountains."
             }
           ],
           "answer": "D",
           "knowledgePoint": "细节理解 · 逆向排除题（NOT mentioned）",
           "keyPoint": "细节理解 · 逆向排除题（NOT mentioned）",
-          "analysis": "通读全文核对各项运动：第一段提到 **run**（A）；第二段提到 **swim**（B）和 **Jumping rope**（C）；唯独全文未提及 **Climbing mountain**（爬山）。故选 D。",
+          "analysis": "通读全文核对各项运动：第一段提到 **run**（A）；第二段提到 **swim**（B）和 **Jumping rope**（C）；唯独全文未提及 **Climbing mountains**（爬山）。故选 D。",
           "handout": {
             "core": "文中提及跑步、游泳、跳绳，未提爬山 → D。",
             "trap": "看清题干中的否定词 not。",
@@ -2691,7 +2774,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Find out what you like.",
-          "zh": "去发现你真正喜欢的那一种吧。",
+          "zh": "去发现你喜欢什么吧。",
           "words": [
             {
               "w": "find out",
@@ -2715,13 +2798,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Some people often do exercise, and they can help you.",
-          "zh": "有些经常锻炼的人可以指导你。",
+          "zh": "有些人经常锻炼，他们可以帮助你。",
           "words": []
         },
         {
           "para": 3,
-          "en": "Do exercise every day, and you will know what it makes you feel.",
-          "zh": "坚持每天锻炼，你就会切身体会到它带来的美妙感受。",
+          "en": "Do exercise every day, and you will know how it makes you feel.",
+          "zh": "每天都锻炼，你就会知道它让你有什么感觉。",
           "words": []
         }
       ]
@@ -2735,16 +2818,9 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Hezhe people live along the rivers in the northeast of Heilongjiang, China. Today, Hezhe people are still mainly living on fishing. They fish and eat fish. They build houses, boats and make clothes with fish skin.",
         "Fish skin products are made of the skin of northern cold-water fish. The skin of cold-water fish has certain thickness and softness. Not all fish skin can be made into clothing. Different fish skin makes different clothing. The women of Hezhe people dry the skin a little and beat it with the wooden hammer (锤子) until the skin is soft. And then they make clothes with the soft fish skin.",
-        "Many ethnic groups (少数民族) in history had fish skin culture, but from the Qing Dynasty until now, only Hezhe people kept it. Before the 1950s, most Hezhe people liked to wear clothes made of fish skin, mainly trousers, gloves, and long dresses for women. They wore the clothes to celebrate their all kinds of festivals.",
+        "Many ethnic groups (少数民族) in history had fish skin culture, but from the Qing Dynasty until now, only Hezhe people kept it. Before the 1950s, most Hezhe people liked to wear clothes made of fish skin, mainly trousers, gloves, and long dresses for women. They wore the clothes to celebrate all kinds of their festivals.",
         "Some young people develop and create modern fish skin paintings using the traditional fish skin cutting, so that the ancient fish skin culture extends (扩展) to tourism, art and other fields.",
         "At present, most of the old people who master the skills of traditional fish skin have passed away. The ancient skills are dying out. It is our duty to save and protect them."
-      ],
-      "passageZh": [
-        "赫哲族人居住在中国黑龙江东北部沿江一带。如今，赫哲族人仍然主要以捕鱼为生。他们捕鱼、吃鱼，还用鱼皮盖房子、造船以及缝制衣服。",
-        "鱼皮制品是由北方冷水鱼的鱼皮制成的。冷水鱼的鱼皮具有一定的厚度和柔软度。并非所有鱼皮都能做成衣物，不同的鱼皮适合制作不同的服饰。赫哲族妇女会将鱼皮稍微晾干，再用木锤反复捶打直至鱼皮变软，随后便用柔软的鱼皮缝制衣服。",
-        "历史上许多民族都曾拥有鱼皮文化，但从清代至今，只有赫哲族完整保留了这一传统。20世纪50年代以前，大多数赫哲族人都喜欢穿鱼皮做的衣服，主要是裤子、手套以及女性的长裙。他们会穿上这些服饰来庆祝各种传统节日。",
-        "如今，一些年轻人运用传统鱼皮剪刻技艺开发并创作出现代鱼皮画，使古老的鱼皮文化延伸到了旅游、艺术等更多领域。",
-        "目前，大多数掌握传统鱼皮制作技艺的老人已经离世，这门古老的手艺正濒临失传。拯救并保护这项非遗技艺是我们的责任。"
       ],
       "handout": {
         "title": "阅读理解 C 篇专题讲义 · 民族非遗文化说明文“工艺流程排序 + 细节精准对应”",
@@ -2856,7 +2932,7 @@ window.JINAN_PAPERS.push({
           "num": 53,
           "points": 2,
           "score": 2,
-          "stem": "Who make the clothes with the soft fish skin according to the passage?",
+          "stem": "Who makes the clothes with the soft fish skin according to the passage?",
           "options": [
             {
               "key": "A",
@@ -2973,7 +3049,7 @@ window.JINAN_PAPERS.push({
               "beat v. 捶打"
             ]
           },
-          "stemZh": "赫哲族人用鱼皮制作衣服的正确步骤顺序是什么？",
+          "stemZh": "赫哲族人用鱼皮制作衣服的正确步骤顺序是什么？\n①用木锤捶打它。②选择合适种类的鱼皮。\n③用柔软的鱼皮做衣服。④把鱼皮稍微晾干。",
           "optionsZh": {
             "A": "①③②④",
             "B": "②③①④",
@@ -2987,6 +3063,12 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "en": "Hezhe people live along the rivers in the northeast of Heilongjiang, China.",
           "zh": "赫哲族人居住在中国黑龙江东北部沿江一带。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Today, Hezhe people are still mainly living on fishing.",
+          "zh": "如今，赫哲族人仍然主要以捕鱼为生。",
           "words": [
             {
               "w": "live on",
@@ -2994,12 +3076,6 @@ window.JINAN_PAPERS.push({
               "zh": "以……为生"
             }
           ]
-        },
-        {
-          "para": 1,
-          "en": "Today, Hezhe people are still mainly living on fishing.",
-          "zh": "如今，赫哲族人仍然主要以捕鱼为生。",
-          "words": []
         },
         {
           "para": 1,
@@ -3057,12 +3133,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Many ethnic groups (少数民族) in history had fish skin culture, but from the Qing Dynasty until now, only Hezhe people kept it.",
-          "zh": "历史上许多民族都曾拥有鱼皮文化，但从清代至今，只有赫哲族完整保留了这一传统。",
+          "zh": "历史上许多少数民族都有过鱼皮文化，但从清代至今，只有赫哲族人保留了它。",
           "words": [
             {
               "w": "ethnic group",
               "pos": "phr.",
-              "zh": "民族"
+              "zh": "少数民族"
             }
           ]
         },
@@ -3074,8 +3150,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "They wore the clothes to celebrate their all kinds of festivals.",
-          "zh": "他们会穿上这些服饰来庆祝各种传统节日。",
+          "en": "They wore the clothes to celebrate all kinds of their festivals.",
+          "zh": "他们会穿上这些服饰来庆祝各种节日。",
           "words": [
             {
               "w": "celebrate",
@@ -3087,7 +3163,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Some young people develop and create modern fish skin paintings using the traditional fish skin cutting, so that the ancient fish skin culture extends (扩展) to tourism, art and other fields.",
-          "zh": "如今，一些年轻人运用传统鱼皮剪刻技艺开发并创作出现代鱼皮画，使古老的鱼皮文化延伸到了旅游、艺术等更多领域。",
+          "zh": "一些年轻人运用传统鱼皮剪刻技艺开发并创作出现代鱼皮画，使古老的鱼皮文化延伸到了旅游、艺术和其他领域。",
           "words": [
             {
               "w": "extend to",
@@ -3121,7 +3197,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It is our duty to save and protect them.",
-          "zh": "拯救并保护这项非遗技艺是我们的责任。",
+          "zh": "拯救并保护它们是我们的责任。",
           "words": []
         }
       ]
@@ -3137,12 +3213,6 @@ window.JINAN_PAPERS.push({
         "It is the highest automatic weather station in the world now. It has taken the place of the station sitting at an altitude of 8,430 meters on the south side of the mountain, which is the second highest now. This allows Chinese scientists to directly collect data (数据) for the first time from the top of the world's highest mountain.",
         "Collecting and studying data from Qomolangma is not easy. But the data will give valuable information about the condition of local glaciers (冰川) and mountain snow. <u>It</u> will also help scientists study and understand the global monsoon (季风) system, so experts can make proper decisions about climate change.",
         "Yao Tandong, a famous expert, said Chinese scientists had set up eight weather stations from 5,200 to 8,830 meters above sea level. Half of the stations were set up at an altitude higher than 7,000 meters. \"Along with strong government support and hard work by scientists, China has become a global front-runner in fields such as climate change.\" Yao said."
-      ],
-      "passageZh": [
-        "2022年5月4日，中国科研人员成功登顶珠穆朗玛峰。他们在海拔8830米处架设了世界上海拔最高的自动气象站，这有助于他们研究气候变化对环境的影响。",
-        "这是目前世界上最高的自动气象站。它取代了位于珠峰南坡海拔8430米的气象站，后者目前位居世界第二高。这使得中国科学家首次能够直接从世界最高峰之巅采集气象数据。",
-        "从珠峰采集并研究数据并非易事。但这些数据将提供关于当地冰川和高山积雪状况的宝贵信息。它还将帮助科学家研究和了解全球季风系统，从而使专家能够针对气候变化作出合理决策。",
-        "著名专家姚檀栋表示，中国科学家已在海拔5200米至8830米之间建成了八座气象站，其中一半建在海拔7000米以上的高度。“在政府的大力支持和科学家的辛勤努力下，中国已在气候变化等领域成为全球领跑者。”姚檀栋说道。"
       ],
       "handout": {
         "title": "阅读理解 D 篇专题讲义 · 前沿科技新闻“数据计算 + 代词回指 + 方位排错”",
@@ -3245,7 +3315,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "登上珠穆朗玛峰之巅。",
             "B": "气候变化的影响。",
-            "C": "来自珠峰的气象数据。",
+            "C": "来自珠峰的数据。",
             "D": "最高的自动气象站。"
           }
         },
@@ -3331,7 +3401,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "根据文章内容，以下哪项陈述是不正确的？",
           "optionsZh": {
             "A": "中国科学家现在可以直接从珠峰顶部采集数据。",
-            "B": "从珠峰采集并研究数据非常困难。",
+            "B": "从珠峰采集并研究数据很难。",
             "C": "第二高的气象站位于珠峰北侧。",
             "D": "中国在气候变化等领域取得了巨大成就。"
           }
@@ -3431,7 +3501,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "This allows Chinese scientists to directly collect data (数据) for the first time from the top of the world's highest mountain.",
-          "zh": "这使得中国科学家首次能够直接从世界最高峰之巅采集气象数据。",
+          "zh": "这使得中国科学家首次能够直接从世界最高峰之巅采集数据。",
           "words": [
             {
               "w": "directly",
@@ -3522,15 +3592,6 @@ window.JINAN_PAPERS.push({
         "After a long wait, he flew into space by Shenzhou-15 spaceship in November 2022 at last.",
         "___70___ twenty-five years was quite a long time, Deng never gave up. Whenever the nation needs him, he is always waiting there, ready to take on any challenge."
       ],
-      "passageZh": [
-        "邓清明是执行中国神舟十五号载人飞船任务的三名中国航天员之一。经过近25年的准备，他终于获得了进入太空的机会。",
-        "1966年，邓清明出生在江西省的一个村庄。由于父母都在田间劳作，他不得不照顾弟弟妹妹。那时，他的梦想是考上大学，找一份工作来养家。",
-        "自1984年以来，邓清明一直是中国人民解放军空军的一员。那年离开村庄时，朋友们纷纷前来送行。他深受感动，下定决心刻苦努力。多年的艰苦训练使他成为一名优秀的飞行员，1998年他入选中国首批航天员。",
-        "很长一段时间里，邓清明一直担任备份航天员。他的飞天之路比队友们更加漫长。他几乎把所有时间都花在准备与等待上，最终获得了飞往太空的机会。",
-        "除此之外，邓清明的妻子也给予了他极大支持。她操持整个家庭，从无怨言。“你为我们的女儿树立了榜样，我们为你感到骄傲。”她对他说。",
-        "经过漫长的等待，2022年11月，他终于搭乘神舟十五号飞船飞入太空。",
-        "尽管二十五年是一段相当漫长的时光，但邓清明从未放弃。只要祖国需要，他始终在那里坚守待命，随时准备迎接任何挑战。"
-      ],
       "handout": {
         "title": "阅读填空专题讲义 · 航天英雄人物传记“标志词定态 + 语态判定 + 无提示词巧填”",
         "corePoints": [
@@ -3569,7 +3630,7 @@ window.JINAN_PAPERS.push({
               "finally adv. 终于；最终"
             ]
           },
-          "stemZh": "经过近25年的准备，他终于获得了进入太空的机会。"
+          "stemZh": "经过近25年的准备，他______(final)获得了进入太空的机会。"
         },
         {
           "id": "62",
@@ -3591,7 +3652,7 @@ window.JINAN_PAPERS.push({
               "in the fields 在田地里"
             ]
           },
-          "stemZh": "由于父母都在田间劳作，他不得不照顾弟弟妹妹。"
+          "stemZh": "由于______(parent)都在田间劳作，他不得不照顾弟弟妹妹。"
         },
         {
           "id": "63",
@@ -3613,7 +3674,7 @@ window.JINAN_PAPERS.push({
               "support v. 赡养；支持"
             ]
           },
-          "stemZh": "那时，他的梦想是上大学，找一份工作养家。"
+          "stemZh": "那时，他的梦想是考上大学，找一份工作______(support)家庭。"
         },
         {
           "id": "64",
@@ -3635,7 +3696,7 @@ window.JINAN_PAPERS.push({
               "PLA Air Force 中国人民解放军空军"
             ]
           },
-          "stemZh": "自1984年以来，邓清明一直是中国人民解放军空军的一员。"
+          "stemZh": "自1984年以来，邓清明一直______(be)中国人民解放军空军的一员。"
         },
         {
           "id": "65",
@@ -3658,7 +3719,7 @@ window.JINAN_PAPERS.push({
               "pilot n. 飞行员"
             ]
           },
-          "stemZh": "多年的艰苦训练使他成为一名优秀的飞行员。"
+          "stemZh": "多年的艰苦训练使他成为______优秀的飞行员，1998年他入选中国首批航天员。"
         },
         {
           "id": "66",
@@ -3680,7 +3741,7 @@ window.JINAN_PAPERS.push({
               "teammate n. 队友"
             ]
           },
-          "stemZh": "他的飞天之路比他的队友们更加漫长。"
+          "stemZh": "他的飞天之路比队友们______(long)。"
         },
         {
           "id": "67",
@@ -3702,7 +3763,7 @@ window.JINAN_PAPERS.push({
               "in the end 最终"
             ]
           },
-          "stemZh": "他几乎把所有时间都花在准备和等待上，最终获得了前往太空的机会。"
+          "stemZh": "他几乎把所有时间都花在准备与等待上，最终______(give)飞往太空的机会。"
         },
         {
           "id": "68",
@@ -3725,7 +3786,7 @@ window.JINAN_PAPERS.push({
               "complain v. 抱怨"
             ]
           },
-          "stemZh": "她照顾全家，从不抱怨。"
+          "stemZh": "她______(take)整个家庭，从无怨言。"
         },
         {
           "id": "69",
@@ -3747,7 +3808,7 @@ window.JINAN_PAPERS.push({
               "set an example to 为……树立榜样"
             ]
           },
-          "stemZh": "“你为我们的女儿树立了榜样，我们为你感到骄傲。”她对他说。"
+          "stemZh": "“你为______(we)女儿树立了榜样，我们为你感到骄傲。”她对他说。"
         },
         {
           "id": "70",
@@ -3770,14 +3831,14 @@ window.JINAN_PAPERS.push({
               "give up 放弃"
             ]
           },
-          "stemZh": "尽管二十五年是一段相当漫长的时光，但邓清明从未放弃。"
+          "stemZh": "______二十五年是一段相当漫长的时光，但邓清明从未放弃。"
         }
       ],
       "translation": [
         {
           "para": 1,
           "en": "Deng Qingming is one of the three Chinese astronauts carrying out China's Shenzhou-15 spaceship mission.",
-          "zh": "邓清明是执行中国神舟十五号载人飞船任务的三名中国航天员之一。",
+          "zh": "邓清明是执行中国神舟十五号飞船任务的三名中国航天员之一。",
           "words": [
             {
               "w": "carry out",
@@ -3970,22 +4031,15 @@ window.JINAN_PAPERS.push({
       "passage": [
         "The year 2050 sounds like a long way off. At that time, what will happen? What changes will they have brought to classrooms? ___71___ See them as follows.",
         "<b>• Interactive wall (互动墙)</b>\nIn traditional classrooms, teachers write on blackboards. ___72___ The difference is that interactive walls can also show what students have written on their own desks. It can encourage them to take part in classroom activities and to be interested in their learning.",
-        "<b>• Holograms (全息图)</b>\n___73___ Most of us learn about the planet from photos in books. But it is hard to imagine and to understand a planet only through the use of flat (平面的) picture. With the help of hologram, students can learn from 3D-images that are projected inside of the classroom.",
+        "<b>• Holograms (全息图)</b>\n___73___ Most of us learn about the planet from photos in books. But it is hard to imagine and to understand a planet only through the use of flat (平面的) pictures. With the help of holograms, students can learn from 3D-images that are projected inside of the classroom.",
         "<b>• Virtual reality (虚拟现实)</b>\n___74___ In 2050, it may provide students with immersive scenes (沉浸式场景). For example, when they learn about a king, they will be able to \"walk\" in his castle. They will not only read about history, but also \"experience\" it.",
         "Technology will play an important role in education in the future. ___75___ Teachers and students' hard work is the most important."
-      ],
-      "passageZh": [
-        "2050年听起来还很遥远。到那时，会发生什么变化？科技又会给课堂带来怎样的改变？以下是我们在未来几年里可能会在学校看到的一些例子。来看看下面的介绍吧。",
-        "• 互动墙\n在传统课堂上，老师在黑板上板书。但在未来的课堂里，老师会把所有重要知识点都写在互动墙上。不同之处在于，互动墙还能同步展示学生们写在自己课桌上的内容。这可以鼓励学生积极参与课堂活动，并对学习产生浓厚兴趣。",
-        "• 全息图\n一颗行星的内部是什么样子的？我们大多数人都是通过书本上的照片去了解行星的。但仅靠平面图片很难想象和理解一颗行星。借助全息图，学生可以从投射在教室里的三维立体图像中进行学习。",
-        "• 虚拟现实\n虚拟现实已经被用来教飞行员如何驾驶飞机。到2050年，它或许能为学生提供沉浸式场景。例如，当学习一位国王的历史时，学生们将能够“走进”他的城堡。他们不仅是在阅读历史，更是在亲身“体验”历史。",
-        "未来科技将在教育中发挥重要作用。然而，它并不会是唯一的影响因素。老师和学生自身的辛勤努力才是最重要的。"
       ],
       "sharedOptions": [
         {
           "key": "A",
           "text": "Free schoolwork and homework.",
-          "zh": "没有课业和家庭作业。"
+          "zh": "免费的课业和家庭作业。"
         },
         {
           "key": "B",
@@ -4014,7 +4068,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "key": "G",
-          "text": "But in future classroom, teachers will write all the important points on interactive walls.",
+          "text": "But in future classrooms, teachers will write all the important points on interactive walls.",
           "zh": "但在未来的课堂上，老师会把所有重点都写在互动墙上。"
         }
       ],
@@ -4022,7 +4076,7 @@ window.JINAN_PAPERS.push({
         "title": "阅读七选五专题讲义 · 未来科技说明文“小标题原词复现 + 对比转折衔接”",
         "corePoints": [
           "总领句与尾段转折句速破（第71、75题）：第71空位于首段末，前有设问、后接 <b>See them as follows</b>，其中 them 指代 <b>some examples</b>（F）；第75空前夸赞科技重要，后强调 <b>Teachers and students' hard work is the most important</b>，前后转折锁定 <b>However, it won't be the only influence.</b>（D）。",
-          "三大小标题原词复现精准对应（第72、73、74题）：① 互动墙段，空前写传统黑板，空后讲 <b>interactive walls</b> 的不同之处 → 对比句 G（<b>But in future classroom... on interactive walls</b>）；② 全息图段，空后连续两次复现 <b>the planet / a planet</b> → 设问引出话题 C（<b>the inside of a planet</b>）；③ 虚拟现实段，直接复现小标题 <b>Virtual reality</b> 且衔接空后 <b>In 2050, it may...</b> → 现状引入句 E（<b>Virtual reality has been used...</b>）。"
+          "三大小标题原词复现精准对应（第72、73、74题）：① 互动墙段，空前写传统黑板，空后讲 <b>interactive walls</b> 的不同之处 → 对比句 G（<b>But in future classrooms... on interactive walls</b>）；② 全息图段，空后连续两次复现 <b>the planet / a planet</b> → 设问引出话题 C（<b>the inside of a planet</b>）；③ 虚拟现实段，直接复现小标题 <b>Virtual reality</b> 且衔接空后 <b>In 2050, it may...</b> → 现状引入句 E（<b>Virtual reality has been used...</b>）。"
         ],
         "vocabulary": [
           "interactive adj. 互动的",
@@ -4123,7 +4177,7 @@ window.JINAN_PAPERS.push({
           "answer": "G",
           "knowledgePoint": "七选五 · 古今对比与关键词复现（blackboards ↔ interactive walls）",
           "keyPoint": "七选五 · 古今对比与关键词复现（blackboards ↔ interactive walls）",
-          "analysis": "空前说传统课堂老师在黑板上写字（write on blackboards），空后说“不同之处在于互动墙还能显示学生课桌上的内容”。G 项“But in future classroom, teachers will write all the important points on **interactive walls**.”既与前句形成传统与未来对比，又引出后句的 interactive walls。故选 G。",
+          "analysis": "空前说传统课堂老师在黑板上写字（write on blackboards），空后说“不同之处在于互动墙还能显示学生课桌上的内容”。G 项“But in future classrooms, teachers will write all the important points on **interactive walls**.”既与前句形成传统与未来对比，又引出后句的 interactive walls。故选 G。",
           "handout": {
             "core": "传统 blackboards 对比未来 interactive walls → G。",
             "trap": "无。",
@@ -4303,7 +4357,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "What changes will they have brought to classrooms?",
-          "zh": "科技又会给课堂带来怎样的改变？",
+          "zh": "它们会给课堂带来怎样的改变？",
           "words": []
         },
         {
@@ -4338,20 +4392,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "[[72|But in future classroom, teachers will write all the important points on interactive walls.]]",
+          "en": "[[72|But in future classrooms, teachers will write all the important points on interactive walls.]]",
           "zh": "但在未来的课堂里，老师会把所有重要知识点都写在互动墙上。",
           "words": []
         },
         {
           "para": 2,
           "en": "The difference is that interactive walls can also show what students have written on their own desks.",
-          "zh": "不同之处在于，互动墙还能同步展示学生们写在自己课桌上的内容。",
+          "zh": "不同之处在于，互动墙还能展示学生们写在自己课桌上的内容。",
           "words": []
         },
         {
           "para": 2,
           "en": "It can encourage them to take part in classroom activities and to be interested in their learning.",
-          "zh": "这可以鼓励学生积极参与课堂活动，并对学习产生浓厚兴趣。",
+          "zh": "这可以鼓励他们参与课堂活动，并对自己的学习感兴趣。",
           "words": [
             {
               "w": "take part in",
@@ -4380,7 +4434,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "But it is hard to imagine and to understand a planet only through the use of flat (平面的) picture.",
+          "en": "But it is hard to imagine and to understand a planet only through the use of flat (平面的) pictures.",
           "zh": "但仅靠平面图片很难想象和理解一颗行星。",
           "words": [
             {
@@ -4392,7 +4446,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "With the help of hologram, students can learn from 3D-images that are projected inside of the classroom.",
+          "en": "With the help of holograms, students can learn from 3D-images that are projected inside of the classroom.",
           "zh": "借助全息图，学生可以从投射在教室里的三维立体图像中进行学习。",
           "words": [
             {
@@ -4429,7 +4483,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "For example, when they learn about a king, they will be able to \"walk\" in his castle.",
-          "zh": "例如，当学习一位国王的历史时，学生们将能够“走进”他的城堡。",
+          "zh": "例如，当他们学习有关一位国王的知识时，他们将能够“走进”他的城堡。",
           "words": []
         },
         {
@@ -4776,7 +4830,7 @@ window.JINAN_PAPERS.push({
               "drive v. 驾驶"
             ]
           },
-          "stemZh": "A：______？（用关键词 teenagers, be allowed 提问）\nB：不，不应该。他们还不够沉稳。",
+          "stemZh": "A：______？（用关键词 teenagers, be allowed 提问）\nB：不，不应该。他们不稳重。",
           "sit": {
             "en": "Should teenagers be allowed to drive?",
             "zh": "青少年应该被允许开车吗？",
@@ -4858,7 +4912,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Happiness is everywhere around us. In my eyes, true happiness comes from sharing love and helping others.",
-          "zh": "幸福无处不在。在我眼中，真正的幸福源于分享爱与帮助他人。",
+          "zh": "我们身边处处都有幸福。在我眼中，真正的幸福源于分享爱与帮助他人。",
           "words": [
             {
               "w": "in one's eyes",
@@ -4875,7 +4929,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Last term, my deskmate fell behind in English and felt very upset. To help her, I spent twenty minutes after class reviewing new words and reading texts with her every day.",
-          "zh": "上学期，我的同桌在英语上落了后，心情非常沮丧。为了帮助她，我每天课后花二十分钟陪她复习生词、朗读课文。",
+          "zh": "上学期，我的同桌英语落后了，心情非常沮丧。为了帮助她，我每天课后花二十分钟陪她复习生词、朗读课文。",
           "words": [
             {
               "w": "fall behind",

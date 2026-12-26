@@ -491,7 +491,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They make you more comfortable (舒适的) and more likely to run.",
-          "zh": "它们会让你更舒适，也更愿意跑起来。",
+          "zh": "它们会让你更舒适，也更有可能去跑步。",
           "words": [
             {
               "w": "comfortable",
@@ -508,7 +508,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Always jog outdoors (户外).",
-          "zh": "坚持在户外慢跑。",
+          "zh": "要总是在户外慢跑。",
           "words": [
             {
               "w": "outdoors",
@@ -519,8 +519,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "By changing your <u>route</u> and choose another street, you will always have something interesting to enjoy while you jog.",
-          "zh": "通过改变你的路线、选择另一条街道，你在慢跑时总能欣赏到有趣的新风景。",
+          "en": "By changing your <u>route</u> and choosing another street, you will always have something interesting to enjoy while you jog.",
+          "zh": "通过改变你的路线、选择另一条街道，你在慢跑时总会有有趣的东西可以欣赏。",
           "words": [
             {
               "w": "route",
@@ -543,7 +543,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The music can make you exciting and run farther without feeling bored.",
+          "en": "The music can make you excited and run farther without feeling bored.",
           "zh": "音乐能让你感到振奋，跑得更远而不会觉得无聊。",
           "words": [
             {
@@ -590,7 +590,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "It's better to find a friend who runs a little faster than you. Then you can try to catch up him or her.",
+          "en": "It's better to find a friend who runs a little faster than you. Then you can try to catch up with him or her.",
           "zh": "最好找一位比你跑得稍快一点的朋友，这样你就能努力去追赶他或她。",
           "words": [
             {
@@ -713,10 +713,10 @@ window.JINAN_PAPERS.push({
           },
           "answer": "C",
           "score": 2,
-          "knowledgePoint": "词义猜测 · 依托并列短语推断词义（changing your route and choose another street）",
-          "analysis": "定位第 3 段：“Always jog outdoors (户外). By changing your route and choose another street, you will always have something interesting to enjoy while you jog.” 后半句的“choose another street”（选择另一条街道）正是对 changing your route 的具体解释，由此推知 route 意为“路线”，故选 C。官方答案：C。",
+          "knowledgePoint": "词义猜测 · 依托并列短语推断词义（changing your route and choosing another street）",
+          "analysis": "定位第 3 段：“Always jog outdoors (户外). By changing your route and choosing another street, you will always have something interesting to enjoy while you jog.” 后半句的“choose another street”（选择另一条街道）正是对 changing your route 的具体解释，由此推知 route 意为“路线”，故选 C。官方答案：C。",
           "handout": {
-            "core": "and choose another street（选另一条街）直接解释 changing your route → 路线（选 C）。",
+            "core": "and choosing another street（选另一条街）直接解释 changing your route → 路线（选 C）。",
             "trap": "遇到生词别慌，紧盯紧邻的 and 并列解释部分。",
             "vocab": [
               "route n. 路线；路途",
@@ -735,11 +735,11 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "By making us exciting and run farther."
+              "text": "By making us excited and run farther."
             },
             {
               "key": "C",
-              "text": "It can make us running faster."
+              "text": "It can make us run faster."
             },
             {
               "key": "D",
@@ -755,9 +755,9 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "细节理解 · 精准定位第 4 段音乐作用句",
-          "analysis": "定位第 4 段末句：“The music can make you exciting and run farther without feeling bored.”（音乐能让你振奋、跑得更远而不觉得无聊），与 B 项“By making us exciting and run farther.”完全一致，且以 By + doing 准确回答 How 引导的方式问句。C 项“跑得更快”文中未提（且 make sb. running 语法亦有误），故选 B。官方答案：B。",
+          "analysis": "定位第 4 段末句：“The music can make you excited and run farther without feeling bored.”（音乐能让你振奋、跑得更远而不觉得无聊），与 B 项“By making us excited and run farther.”完全一致，且以 By + doing 准确回答 How 引导的方式问句。C 项“跑得更快”文中未提（且 make sb. running 语法亦有误），故选 B。官方答案：B。",
           "handout": {
-            "core": "原文 make you exciting and run farther → 选 B。",
+            "core": "原文 make you excited and run farther → 选 B。",
             "trap": "注意区分 run farther（跑得更远）与 C 项 running faster（跑得更快）。",
             "vocab": [
               "farther adv. 更远地",
@@ -832,9 +832,9 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Jogging is good for us and helps us live longer and healthier lives. It's easy to do and free. You do not have to spend money jogging. You can do it in a park or even in your home. But many people find it boring after jogging for a while. Then how can we keep jogging fun? Here are some ideas to make your jogging more interesting.",
         "First, you should choose to wear your favorite sports clothes and shoes when you jog. They make you more comfortable (舒适的) and more likely to run.",
-        "Always jog outdoors (户外). By changing your <u>route</u> and choose another street, you will always have something interesting to enjoy while you jog.",
-        "Take along your MP3 player and listen to your favorite songs when you jog. The music can make you exciting and run farther without feeling bored.",
-        "It's always more enjoyable with a friend. Make friends while jogging. Join a running club, find a new running partner, or invite an old friend to go jogging. It's better to find a friend who runs a little faster than you. Then you can try to catch up him or her."
+        "Always jog outdoors (户外). By changing your <u>route</u> and choosing another street, you will always have something interesting to enjoy while you jog.",
+        "Take along your MP3 player and listen to your favorite songs when you jog. The music can make you excited and run farther without feeling bored.",
+        "It's always more enjoyable with a friend. Make friends while jogging. Join a running club, find a new running partner, or invite an old friend to go jogging. It's better to find a friend who runs a little faster than you. Then you can try to catch up with him or her."
       ]
     },
     {
@@ -894,7 +894,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "If you expect your parents to knock before entering your room, you should do the same to remind them that it is important to do so.",
-          "zh": "如果你希望父母进你房间前先敲门，你也应该这样做，以此提醒他们敲门的重要性。",
+          "zh": "如果你希望父母进你房间前先敲门，你也应该这样做，以此提醒他们这样做很重要。",
           "words": [
             {
               "w": "knock",
@@ -918,17 +918,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Whether your parents set some family rules for you or not, they want to be clear about your plans.",
-          "zh": "无论父母是否为你制定了家规，他们都希望能清楚你的计划。",
+          "zh": "无论父母是否为你制定了一些家规，他们都希望能清楚你的计划。",
           "words": [
             {
               "w": "be clear about",
               "pos": "phr.",
               "zh": "清楚；了解"
-            },
-            {
-              "w": "parental",
-              "pos": "adj.",
-              "zh": "父母的"
             }
           ]
         },
@@ -941,12 +936,17 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Doing this can avoid some parental worries.",
-          "zh": "这样做可以避免父母的担忧。",
+          "zh": "这样做可以避免父母的一些担忧。",
           "words": [
             {
               "w": "avoid",
               "pos": "v.",
               "zh": "避免"
+            },
+            {
+              "w": "parental",
+              "pos": "adj.",
+              "zh": "父母的"
             }
           ]
         },
@@ -977,8 +977,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "But if you choose to help with the housework with or before being asked to do so, you will be in control of your own time.",
-          "zh": "但如果你在被要求之前就主动帮忙做家务，你就能掌控自己的时间。",
+          "en": "But if you choose to help with the housework without or before being asked to do so, you will be in control of your own time.",
+          "zh": "但如果你选择不用别人要求、或者在被要求之前就帮忙做家务，你就能掌控自己的时间。",
           "words": [
             {
               "w": "in control of",
@@ -1015,7 +1015,7 @@ window.JINAN_PAPERS.push({
           "para": 5,
           "heading": true,
           "en": "4. Be polite",
-          "zh": "4. 保持礼貌",
+          "zh": "4. 要有礼貌",
           "words": [
             {
               "w": "polite",
@@ -1027,7 +1027,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "There is an expression <u>\"a little goes a long way\"</u> in English.",
-          "zh": "英语里有句俗语叫“一点心意作用大（礼轻情意重/小礼貌有大作用）”。",
+          "zh": "英语里有一种说法叫“一点点就能起很大作用”。",
           "words": [
             {
               "w": "expression",
@@ -1069,7 +1069,7 @@ window.JINAN_PAPERS.push({
           "para": 6,
           "heading": true,
           "en": "5. Apologise",
-          "zh": "5. 学会道歉",
+          "zh": "5. 道歉",
           "words": [
             {
               "w": "apologise",
@@ -1081,7 +1081,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Sometimes, when quarrels happen, we just can't get along well with each other.",
-          "zh": "有时争吵发生后，我们就无法和睦相处了。",
+          "zh": "有时，当争吵发生时，我们就是无法和睦相处。",
           "words": [
             {
               "w": "get along well with",
@@ -1093,32 +1093,33 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "However, there must be someone who needs to calm down and apologise.",
-          "zh": "然而，总得有人先冷静下来道歉。",
+          "zh": "然而，一定得有人冷静下来并道歉。",
           "words": [
             {
               "w": "calm down",
               "pos": "phr.",
               "zh": "冷静下来"
-            },
-            {
-              "w": "apology",
-              "pos": "n.",
-              "zh": "道歉（名词）"
             }
           ]
         },
         {
           "para": 6,
           "en": "Even if an apology is just \"I'm sorry that I fought with you\", it will work.",
-          "zh": "哪怕道歉只是简单一句“对不起，我不该和你吵架”，它也会起到作用。",
-          "words": []
+          "zh": "哪怕道歉只是一句“对不起，我和你吵架了”，它也会起作用。",
+          "words": [
+            {
+              "w": "apology",
+              "pos": "n.",
+              "zh": "道歉"
+            }
+          ]
         }
       ],
       "questions": [
         {
           "id": "11",
           "stem": "Which of the following can be put in the ___△___?",
-          "stemZh": "以下哪一项最适合填入 ___△___ 处作为第 1 条小标题？",
+          "stemZh": "以下哪一项可以填入 ___△___ 处？",
           "options": [
             {
               "key": "A",
@@ -1344,7 +1345,7 @@ window.JINAN_PAPERS.push({
         "Do you have a good time in your family? Whether you do or not, these rules will help you.",
         "**1. ___△___**\nMost people value some privacy in their lives. If you expect your parents to knock before entering your room, you should do the same to remind them that it is important to do so.",
         "**2. Let parents know your plans**\nWhether your parents set some family rules for you or not, they want to be clear about your plans. If you go out, let them know when you'll come back and who you're with. Doing this can avoid some parental worries.",
-        "**3. Help with the housework**\nEveryone knows that the housework is far from fun, including your parents! But if you choose to help with the housework with or before being asked to do so, you will be in control of your own time. Of course, you are <u>selective</u> about what you do around the house. That means you can choose the housework that you prefer to do and avoid the housework you dislike most.",
+        "**3. Help with the housework**\nEveryone knows that the housework is far from fun, including your parents! But if you choose to help with the housework without or before being asked to do so, you will be in control of your own time. Of course, you are <u>selective</u> about what you do around the house. That means you can choose the housework that you prefer to do and avoid the housework you dislike most.",
         "**4. Be polite**\nThere is an expression <u>\"a little goes a long way\"</u> in English. It means that a small polite gesture can have a big influence. Most quarrels (争吵) can be avoided by talking with each other nicely.",
         "**5. Apologise**\nSometimes, when quarrels happen, we just can't get along well with each other. However, there must be someone who needs to calm down and apologise. Even if an apology is just \"I'm sorry that I fought with you\", it will work."
       ]
@@ -1411,7 +1412,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Their work may help people who have memory problems. It may also help those with depression and dementia (抑郁症和痴呆症).",
-          "zh": "他们的研究可能会帮助有记忆问题的人，也可能帮助患有抑郁症和痴呆症的患者。",
+          "zh": "他们的研究可能会帮助有记忆问题的人，也可能帮助患有抑郁症和痴呆症的人。",
           "words": [
             {
               "w": "memory",
@@ -1492,7 +1493,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "However, although we can control what and how we forget, the act of forgetting is difficult and needs a lot of energy.",
-          "zh": "然而，尽管我们能够控制遗忘的内容和方式，但遗忘这一行为并不容易，而且需要消耗大量能量。",
+          "zh": "然而，尽管我们能够控制遗忘的内容和方式，但遗忘这一行为很困难，而且需要大量精力。",
           "words": [
             {
               "w": "although",
@@ -1533,7 +1534,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Researchers now will look at why we forget recent things, like where we left our keys.",
-          "zh": "研究人员接下来将探索我们为何会忘记近期发生的事情，比如把钥匙落在了哪里。",
+          "zh": "研究人员现在将研究我们为什么会忘记近期的事情，比如我们把钥匙落在了哪里。",
           "words": [
             {
               "w": "recent",
@@ -1592,7 +1593,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "17",
-          "stem": "Why do the scientists from the USA study on forgetting things?",
+          "stem": "Why do the scientists from the USA study forgetting things?",
           "stemZh": "来自美国的科学家们为什么要研究遗忘事物？",
           "options": [
             {
@@ -1655,7 +1656,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "我们总是忘记重要的事情。",
-            "B": "我们可以把精力留给更重要的事情。",
+            "B": "我们可以把精力留给重要的事情。",
             "C": "遗忘对人们来说相当容易。",
             "D": "遗忘总是给我们带来麻烦。"
           },
@@ -1716,7 +1717,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "20",
           "stem": "In which part of a magazine can you probably read the passage?",
-          "stemZh": "你最有可能在杂志的哪个栏目读到这篇文章？",
+          "stemZh": "你可能在杂志的哪个栏目读到这篇文章？",
           "options": [
             {
               "key": "A",
@@ -1824,7 +1825,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I really need a snack!",
-          "zh": "我真想吃点零食！",
+          "zh": "我真的需要吃点零食！",
           "words": [
             {
               "w": "snack",
@@ -1842,7 +1843,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Well, ice cream, of course...but wait. Am I making the right choice?",
-          "zh": "嗯，当然是冰淇淋啦……不过等等，我做出正确的选择了吗？",
+          "zh": "嗯，当然是冰淇淋啦……不过等等。我做的是正确的选择吗？",
           "words": [
             {
               "w": "choice",
@@ -1930,7 +1931,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "A sweet candy bar can make you feel energetic when you eat it. But after a while, you may feel uncomfortable, sleepy or unable to focus on anything.",
-          "zh": "一块甜糖棒在你刚吃下时可能会让你觉得精力充沛，但过一会儿，你可能会感到不舒服、犯困或无法集中注意力。",
+          "zh": "一块甜甜的糖果棒在你吃的时候能让你感到精力充沛，但过一会儿，你可能会感到不舒服、犯困，或者无法专注于任何事情。",
           "words": [
             {
               "w": "energetic",
@@ -1988,7 +1989,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Your body can digest (消化) that kind of sugar very quickly. Then you get a sudden increase in sugar, and shortly after that you fall asleep.",
-          "zh": "你的身体会非常迅速地消化那种糖，随后你的血糖会突然升高，紧接着不久就会犯困想睡。",
+          "zh": "你的身体能非常快地消化那种糖。然后你体内的糖分会突然增加，在那之后不久你就会睡着。",
           "words": [
             {
               "w": "digest",
@@ -2028,7 +2029,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "So when you want to eat a snack, be wise!",
-          "zh": "所以当你想吃零食时，要明智选择！",
+          "zh": "所以当你想吃零食时，要明智一点！",
           "words": [
             {
               "w": "wise",
@@ -2219,7 +2220,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "B: Yes, I like them. I have them for breakfast, too. [[28|How about you?]]",
-          "zh": "B：是的，我喜欢。我早餐也吃鸡蛋。你呢？",
+          "zh": "B：是的，我喜欢它们。我早餐也吃鸡蛋。你呢？",
           "words": []
         },
         {
@@ -2294,7 +2295,7 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "算不上（不太喜欢）。",
+            "A": "不太喜欢。",
             "B": "你呢？",
             "C": "你应该吃健康的饭菜。",
             "D": "我改吃面包。"
@@ -2524,7 +2525,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Mr. Wells, a zookeeper, [[31|shows]] them around and says, \"Let's go and see our new [[32|animal]]—Daisy, an otter (水獭)!\"",
-          "zh": "动物饲养员威尔斯先生带他们四处参观，说道：“咱们去看看我们的新动物——黛西，一只水獭！”",
+          "zh": "动物园饲养员威尔斯先生带他们四处参观，说道：“咱们去看看我们的新动物——黛西，一只水獭！”",
           "words": [
             {
               "w": "zookeeper",
@@ -2552,11 +2553,6 @@ window.JINAN_PAPERS.push({
               "w": "pool",
               "pos": "n.",
               "zh": "水池；池塘"
-            },
-            {
-              "w": "lie",
-              "pos": "v.",
-              "zh": "躺（现在分词 lying）"
             }
           ]
         },
@@ -2564,7 +2560,13 @@ window.JINAN_PAPERS.push({
           "para": 2,
           "en": "There, they see the otter lying near the water, looking sad.",
           "zh": "在那里，他们看见水獭正躺在水边，看起来很伤心。",
-          "words": []
+          "words": [
+            {
+              "w": "lie",
+              "pos": "v.",
+              "zh": "躺（现在分词 lying）"
+            }
+          ]
         },
         {
           "para": 3,
@@ -2615,7 +2617,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "The trip is fun, [[37|but]] the kids keep quiet on the bus ride back to the [[38|school]].",
-          "zh": "这次游览很有趣，但孩子们在乘校车返回学校的路上却一直很安静。",
+          "zh": "这次游览很有趣，但孩子们在乘车返回学校的路上却一直很安静。",
           "words": [
             {
               "w": "keep quiet",
@@ -2668,13 +2670,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "\"Great!\" the kids all say, \"People will love the idea and [[40|help]]!\"",
-          "zh": "“太棒了！”孩子们异口同声地说，“大家一定会喜欢这个主意并来帮忙的！”",
+          "zh": "“太棒了！”孩子们都说，“大家会喜欢这个主意并来帮忙的！”",
           "words": []
         },
         {
           "para": 9,
           "en": "The next morning, the class all [[41|bring]] their home-made cakes to school.",
-          "zh": "第二天早上，全班同学都把自己亲手做的蛋糕带到了学校。",
+          "zh": "第二天早上，全班同学都把自制的蛋糕带到了学校。",
           "words": [
             {
               "w": "home-made",
@@ -2756,7 +2758,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 11,
           "en": "Daisy has a friend.",
-          "zh": "黛西现在有朋友了。",
+          "zh": "黛西有一个朋友了。",
           "words": []
         },
         {
@@ -2971,7 +2973,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "其他的（常接复数）",
-            "B": "另一只（再买一只）",
+            "B": "另一个；又一个",
             "C": "其他的人或物（代词）",
             "D": "两者中的另一个"
           },
@@ -3286,7 +3288,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "经过；超过（时间）",
-            "B": "超过；多于（数量/金额）",
+            "B": "超过；多于",
             "C": "在……之间",
             "D": "通过；在……旁"
           },
@@ -3328,7 +3330,7 @@ window.JINAN_PAPERS.push({
             "A": "（信件、标牌等）写着",
             "B": "听起来",
             "C": "说（语言）",
-            "D": "书写（主语通常为人）"
+            "D": "写；书写"
           },
           "answer": "A",
           "score": 1,
@@ -3445,7 +3447,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "46",
           "stem": "She likes to put lots of ________ (sugar) in her coffee every morning.",
-          "stemZh": "她喜欢每天早上在咖啡里放很多______。",
+          "stemZh": "她喜欢每天早上在咖啡里放很多______ (sugar)。",
           "answer": "sugar",
           "accept": [
             "sugar"
@@ -3513,7 +3515,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "47",
           "stem": "It's a good ________ (choose) for you to keep running every day.",
-          "stemZh": "对你来说，每天坚持跑步是一个很好的______。",
+          "stemZh": "对你来说，每天坚持跑步是一个很好的______ (choose)。",
           "answer": "choice",
           "accept": [
             "choice"
@@ -3571,7 +3573,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "48",
           "stem": "Be careful! Snakes are ________ (danger) animals!",
-          "stemZh": "小心！蛇是______的动物！",
+          "stemZh": "小心！蛇是______ (danger) 动物！",
           "answer": "dangerous",
           "accept": [
             "dangerous"
@@ -3634,7 +3636,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "49",
           "stem": "Exercise can make us ________ (keep) strong and fit.",
-          "stemZh": "锻炼能让我们______强壮和健康。",
+          "stemZh": "锻炼能让我们______ (keep) 强壮和健康。",
           "answer": "keep",
           "accept": [
             "keep"
@@ -3697,7 +3699,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "50",
           "stem": "Ducks are good ________ (swim). They are very good at swimming.",
-          "stemZh": "鸭子是出色的______。它们非常擅长游泳。",
+          "stemZh": "鸭子是出色的______ (swim)。它们非常擅长游泳。",
           "answer": "swimmers",
           "accept": [
             "swimmers"
@@ -3755,7 +3757,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "51",
           "stem": "This toy bear ________ (not belong) to me. Is it yours?",
-          "stemZh": "这只玩具熊______我。它是你的吗？",
+          "stemZh": "这只玩具熊______ (not belong) 我。它是你的吗？",
           "answer": "doesn't belong",
           "accept": [
             "doesn't belong",
@@ -3869,7 +3871,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Ne Zha, Li Jing's son, is born with powerful magic but looks like a [[53|playful]] demon (恶魔).",
-          "zh": "李靖的儿子哪吒生来就拥有强大的法力，但看起来却像个顽皮的小恶魔。",
+          "zh": "李靖的儿子哪吒生来就拥有强大的法力，但看起来却像个顽皮的恶魔。",
           "words": [
             {
               "w": "be born with",
@@ -3891,7 +3893,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "People in Chentang fear him, [[54|but]] his parents never give up on him.",
-          "zh": "陈塘关的百姓害怕他，但他的父母从未放弃他。",
+          "zh": "陈塘关的人们害怕他，但他的父母从未放弃他。",
           "words": [
             {
               "w": "fear",
@@ -3908,7 +3910,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Ne Zha's father [[55|tries]] everything to help his son.",
-          "zh": "哪吒的父亲竭尽全力帮助儿子。",
+          "zh": "哪吒的父亲尝试一切办法帮助他的儿子。",
           "words": []
         },
         {
@@ -3926,7 +3928,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When Ne Zha trains, Master Taiyi watches [[56|quietly]], ready to give suggestions.",
-          "zh": "哪吒训练时，太乙真人在一旁安静地观察，随时准备给出建议。",
+          "zh": "哪吒训练时，太乙真人安静地看着，随时准备给出建议。",
           "words": [
             {
               "w": "train",
@@ -3947,7 +3949,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Ne Zha loves to play tricks, but he also dreams to become a hero.",
+          "en": "Ne Zha loves to play tricks, but he also dreams of becoming a hero.",
           "zh": "哪吒喜欢搞恶作剧，但他也梦想成为一名英雄。",
           "words": [
             {
@@ -3994,7 +3996,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Master Taiyi Zhenren uses his magic brush (刷子) [[57|to draw]] a magic ring to protect Ne Zha.",
-          "zh": "太乙真人用他的魔法画笔（刷子）画出一个法环来保护哪吒。",
+          "zh": "太乙真人用他的魔法刷子画出一个法环来保护哪吒。",
           "words": [
             {
               "w": "use ... to do",
@@ -4011,7 +4013,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "During the war, Ne Zha shows great bravery.",
-          "zh": "在战斗中，哪吒展现出非凡的勇气。",
+          "zh": "在战争中，哪吒展现出极大的勇气。",
           "words": [
             {
               "w": "bravery",
@@ -4023,7 +4025,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He shouts, \"My fate is decided by me!\"",
-          "zh": "他大喊道：“我命由我不由天！”",
+          "zh": "他大喊道：“我的命运由我决定！”",
           "words": [
             {
               "w": "fate",
@@ -4035,7 +4037,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[58|Winning]] the war isn't easy, but Ne Zha never gives up.",
-          "zh": "赢得这场战斗并不容易，但哪吒从不放弃。",
+          "zh": "赢得这场战争并不容易，但哪吒从不放弃。",
           "words": [
             {
               "w": "give up",
@@ -4047,7 +4049,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The movie teaches us two lessons: Don't judge others by [[59|their]] looks, and always follow your heart.",
-          "zh": "这部电影教会了我们两条道理：不要以貌取人，永远追随自己的内心。",
+          "zh": "这部电影教会了我们两条道理：评判别人时不要凭他们的外貌，并且永远追随自己的内心。",
           "words": [
             {
               "w": "judge",
@@ -4076,7 +4078,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Even today, the story still encourages young people around the world [[60|to work]] hard for their dreams.",
-          "zh": "即使到了今天，这个故事依然激励着全世界的年轻人为梦想而努力奋斗。",
+          "zh": "即使到了今天，这个故事依然鼓励着全世界的年轻人为自己的梦想努力奋斗。",
           "words": [
             {
               "w": "encourage sb. to do sth.",
@@ -4090,7 +4092,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "52",
           "stem": "In the popular Chinese movie *Ne Zha*, a little hero's story touches millions of ________ (heart).",
-          "stemZh": "在热门中国电影《哪吒》中，一位小英雄的故事触动了数百万人的______。",
+          "stemZh": "在热门的中国电影《哪吒》中，一位小英雄的故事触动了数百万人的______ (heart)。",
           "answer": "hearts",
           "accept": [
             "hearts"
@@ -4110,7 +4112,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "53",
           "stem": "Ne Zha, Li Jing's son, is born with powerful magic but looks like a ________ (play) demon (恶魔).",
-          "stemZh": "李靖的儿子哪吒生来就拥有强大法力，但看起来像一个______小恶魔。",
+          "stemZh": "李靖的儿子哪吒生来就拥有强大的法力，但看起来却像个______ (play) 恶魔。",
           "answer": "playful",
           "accept": [
             "playful"
@@ -4149,7 +4151,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "55",
           "stem": "Ne Zha's father ________ (try) everything to help his son.",
-          "stemZh": "哪吒的父亲______尽一切办法帮助他的儿子。",
+          "stemZh": "哪吒的父亲______ (try) 一切办法帮助他的儿子。",
           "answer": "tries",
           "accept": [
             "tries"
@@ -4168,7 +4170,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "56",
           "stem": "When Ne Zha trains, Master Taiyi watches ________ (quiet), ready to give suggestions.",
-          "stemZh": "哪吒训练时，太乙真人______观察着，随时准备给出建议。",
+          "stemZh": "哪吒训练时，太乙真人______ (quiet) 看着，随时准备给出建议。",
           "answer": "quietly",
           "accept": [
             "quietly"
@@ -4188,7 +4190,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "57",
           "stem": "Master Taiyi Zhenren uses his magic brush (刷子) ________ (draw) a magic ring to protect Ne Zha.",
-          "stemZh": "太乙真人用他的魔法刷子______出一个法环来保护哪吒。",
+          "stemZh": "太乙真人用他的魔法刷子______ (draw) 一个法环来保护哪吒。",
           "answer": "to draw",
           "accept": [
             "to draw"
@@ -4208,7 +4210,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "58",
           "stem": "________ (win) the war isn't easy, but Ne Zha never gives up.",
-          "stemZh": "______这场战争并不容易，但哪吒从不放弃。",
+          "stemZh": "______ (win) 这场战争并不容易，但哪吒从不放弃。",
           "answer": "Winning",
           "accept": [
             "Winning"
@@ -4228,7 +4230,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "59",
           "stem": "The movie teaches us two lessons: Don't judge others by ________ (they) looks, and always follow your heart.",
-          "stemZh": "电影教会我们两条道理：不要凭______外貌评判他人，并且永远追随自己的内心。",
+          "stemZh": "这部电影教会了我们两条道理：评判别人时不要凭______ (they) 外貌，并且永远追随自己的内心。",
           "answer": "their",
           "accept": [
             "their"
@@ -4248,7 +4250,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "60",
           "stem": "Even today, the story still encourages young people around the world ________ (work) hard for their dreams.",
-          "stemZh": "即使到了今天，这个故事依然鼓励全世界的年轻人为梦想______奋斗。",
+          "stemZh": "即使到了今天，这个故事依然鼓励着全世界的年轻人为自己的梦想努力______ (work)。",
           "answer": "to work",
           "accept": [
             "to work"
@@ -4268,7 +4270,7 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "In the popular Chinese movie *Ne Zha*, a little hero's story touches millions of (52) ______ (heart). Ne Zha, Li Jing's son, is born with powerful magic but looks like a (53) ______ (play) demon (恶魔). People in Chentang fear him, (54) ______ his parents never give up on him.",
-        "Ne Zha's father (55) ______ (try) everything to help his son. He asks Master Taiyi Zhenren to teach Ne Zha magic. When Ne Zha trains, Master Taiyi watches (56) ______ (quiet), ready to give suggestions. Ne Zha loves to play tricks, but he also dreams to become a hero. One day, an evil dragon threatens the town. Instead of hiding, Ne Zha decides to fight it bravely.",
+        "Ne Zha's father (55) ______ (try) everything to help his son. He asks Master Taiyi Zhenren to teach Ne Zha magic. When Ne Zha trains, Master Taiyi watches (56) ______ (quiet), ready to give suggestions. Ne Zha loves to play tricks, but he also dreams of becoming a hero. One day, an evil dragon threatens the town. Instead of hiding, Ne Zha decides to fight it bravely.",
         "Master Taiyi Zhenren uses his magic brush (刷子) (57) ______ (draw) a magic ring to protect Ne Zha. During the war, Ne Zha shows great bravery. He shouts, \"My fate is decided by me!\" (58) ______ (win) the war isn't easy, but Ne Zha never gives up. The movie teaches us two lessons: Don't judge others by (59) ______ (they) looks, and always follow your heart. Ne Zha's spirit of never giving up makes him a real hero. Even today, the story still encourages young people around the world (60) ______ (work) hard for their dreams."
       ]
     },
@@ -4789,7 +4791,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "For health, I exercise daily, like running or playing basketball, to stay energetic.",
-          "zh": "为了健康，我每天坚持锻炼，比如跑步或打篮球，以保持精力充沛。",
+          "zh": "为了健康，我每天锻炼，比如跑步或打篮球，以保持精力充沛。",
           "words": [
             {
               "w": "daily",
@@ -4806,7 +4808,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I also eat balanced meals, with more vegetables and less junk food. This keeps me strong and prevents sickness.",
-          "zh": "我也注重饮食均衡，多吃蔬菜、少吃垃圾食品。这让我保持强壮并预防生病。",
+          "zh": "我也吃均衡的饭菜，多吃蔬菜，少吃垃圾食品。这让我保持强壮，并预防生病。",
           "words": [
             {
               "w": "balanced",
@@ -4833,7 +4835,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Let's all develop healthy and orderly habits for a better life!",
-          "zh": "让我们一起养成健康有序的好习惯，迎接更美好的生活吧！",
+          "zh": "为了更美好的生活，让我们都养成健康有序的习惯吧！",
           "words": [
             {
               "w": "develop habits",
@@ -5023,7 +5025,7 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "At school, I strictly follow two important rules: keeping our classroom tidy and keeping quiet during self-study time.",
-            "zh": "在学校，我严格遵守两条重要规则：保持教室整洁和自习时间保持安静。",
+            "zh": "在学校，我严格遵守两条重要规则：保持教室整洁以及自习时间保持安静。",
             "pattern": "At school, I strictly follow two rules: doing A and doing B.",
             "note": "一句清晰列出两条具体校规，结构紧凑不啰嗦。"
           },
@@ -5035,13 +5037,13 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "For health, I exercise daily, like running or playing basketball, to stay energetic.",
-            "zh": "为了健康，我每天坚持锻炼，比如跑步或打篮球，以保持精力充沛。",
+            "zh": "为了健康，我每天锻炼，比如跑步或打篮球，以保持精力充沛。",
             "pattern": "For health, I exercise daily, like A or B, to stay + adj.",
             "note": "用介词短语和不定式目的状语，一句同时交代频率、项目和益处。"
           },
           {
             "en": "I also eat balanced meals, with more vegetables and less junk food. This keeps me strong and prevents sickness.",
-            "zh": "我也注重均衡饮食，多吃蔬菜、少吃垃圾食品。这让我保持强壮并预防生病。",
+            "zh": "我也吃均衡的饭菜，多吃蔬菜，少吃垃圾食品。这让我保持强壮，并预防生病。",
             "pattern": "eat balanced meals, with more A and less B. This keeps me + adj. and prevents ...",
             "note": "more + 可数复数与 less + 不可数名词对比工整，结尾紧跟积极影响。"
           }

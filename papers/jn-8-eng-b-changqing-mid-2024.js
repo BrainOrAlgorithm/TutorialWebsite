@@ -301,7 +301,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It will help provide clear water for some villages.",
-          "zh": "它将帮助为一些村庄提供清洁的饮用水。",
+          "zh": "它将帮助为一些村庄提供清洁的水。",
           "words": [
             {
               "w": "provide ... for ...",
@@ -364,7 +364,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 定位第1段人物动作（a passenger tried to stop her）",
-          "analysis": "定位第 1 段第 1 句：“A viral (爆红) video showing a school girl first argued with and kicked (踢) her mother and then **a passenger tried to stop her**.”（一段爆红视频显示，一名女学生先是和妈妈争吵并踢打妈妈，随后一名乘客试图制止她）。直接对应 C 项。A 地铁工作人员、B 警察均未提及，D 她的妈妈只是站在原地并未制止。官方答案：C。",
+          "analysis": "定位第 1 段第 1 句：“A viral (爆红) video showed a school girl first argued with and kicked (踢) her mother and then **a passenger tried to stop her**.”（一段爆红视频显示，一名女学生先是和妈妈争吵并踢打妈妈，随后一名乘客试图制止她）。直接对应 C 项。A 地铁工作人员、B 警察均未提及，D 她的妈妈只是站在原地并未制止。官方答案：C。",
           "handout": {
             "core": "第 1 段原文：and then a passenger tried to stop her → 选 C。",
             "trap": "第 3 段写妈妈只是站在那里（just stood there），并没有制止女孩，不要误选 D。",
@@ -408,7 +408,7 @@ window.JINAN_PAPERS.push({
           "knowledgePoint": "细节理解 · 定位首段视频核心事件（argued with and kicked her mother）",
           "analysis": "定位第 1 段首句：“A viral (爆红) video showing **a school girl first argued with and kicked (踢) her mother**...”（视频拍到一名女学生和妈妈争吵并踢打妈妈），与 D 项完全一致。A 项丢包、B 项与乘客打架均与原文不符；C 项错在是母女俩“坐错了地铁（took the wrong subway）”，而非地铁停错站。官方答案：D。",
           "handout": {
-            "core": "首句 video showing a school girl first argued with and kicked her mother → 选 D。",
+            "core": "首句 video showed a school girl first argued with and kicked her mother → 选 D。",
             "trap": "注意 C 项偷换概念：是母女坐错地铁，不是地铁停错站。",
             "vocab": [
               "viral adj. 爆红的；迅速传播的",
@@ -532,9 +532,9 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "主旨推理 · 综合第4、5段作者关于家庭教育的核心观点",
-          "analysis": "定位第 4、5 段作者评论：第 4 段指出“Parents are responsible for **telling children what are impolite and can't be accepted**. Only by pointing out their **small mistake**, parents can stop them from making bigger ones.”（父母有责任告诉孩子什么是无礼和不可接受的，指出小错才能防微杜渐）；第 5 段强调“it is necessary for them to **set examples themselves**. Also, they should **pass on these values** to their children.”（父母有必要以身作则并传递正确价值观）。综合两段即 B 项：父母应当教导孩子明辨是非并树立好榜样。A 项与 pass on these values 相反，C 项颠倒了身教与言传，D 项与原文“指出小错以防犯大错”相悖。官方答案：B。",
+          "analysis": "定位第 4、5 段作者评论：第 4 段指出“Parents are responsible for **telling children what is impolite and can't be accepted**. Only by pointing out their **small mistake**, parents can stop them from making bigger ones.”（父母有责任告诉孩子什么是无礼和不可接受的，指出小错才能防微杜渐）；第 5 段强调“it is necessary for them to **set examples themselves**. Also, they should **pass on these values** to their children.”（父母有必要以身作则并传递正确价值观）。综合两段即 B 项：父母应当教导孩子明辨是非并树立好榜样。A 项与 pass on these values 相反，C 项颠倒了身教与言传，D 项与原文“指出小错以防犯大错”相悖。官方答案：B。",
           "handout": {
-            "core": "第 4 段明辨是非（telling children what are impolite）+ 第 5 段以身作则（set examples themselves）→ 选 B。",
+            "core": "第 4 段明辨是非（telling children what is impolite）+ 第 5 段以身作则（set examples themselves）→ 选 B。",
             "trap": "D 项错在原文强调指出“小错（small mistake）”以防止大错，而不是只关注大错。",
             "vocab": [
               "be responsible for 对……负责",
@@ -556,13 +556,13 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Online Discussion on Children's Upbringing",
-          "zh": "由地铁视频引发的儿童教养热议",
+          "zh": "关于孩子教养的网络讨论",
           "words": []
         },
         {
           "para": 1,
-          "en": "A viral (爆红) video showing a school girl first argued with and kicked (踢) her mother and then a passenger tried to stop her.",
-          "zh": "一段爆红网络的视频显示，一名女学生先是和妈妈争吵并踢打她，随后一名乘客试图上前制止。",
+          "en": "A viral (爆红) video showed a school girl first argued with and kicked (踢) her mother and then a passenger tried to stop her.",
+          "zh": "一段爆红网络的视频显示，一名女学生先是和妈妈争吵并踢了妈妈，随后一名乘客试图制止她。",
           "words": [
             {
               "w": "viral",
@@ -624,7 +624,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Then the girl began to argue with her mother, though the mother was carrying their bags, the girl offering little or no help.",
-          "zh": "接着女孩便开始和妈妈争吵起来，尽管妈妈提着她们的包，女孩却几乎没有帮忙。",
+          "zh": "接着女孩便开始和妈妈争吵起来，尽管妈妈提着她们的包，而女孩几乎没有或根本没有帮忙。",
           "words": [
             {
               "w": "carry",
@@ -670,7 +670,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Parents are responsible (负责的) for telling children what are impolite and can't be accepted.",
+          "en": "Parents are responsible (负责的) for telling children what is impolite and can't be accepted.",
           "zh": "父母有责任告诉孩子哪些行为是不礼貌且不可接受的。",
           "words": [
             {
@@ -692,7 +692,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Only by pointing out their small mistake, parents can stop them from making bigger ones.",
+          "en": "Only by pointing out their small mistakes can parents stop them from making bigger ones.",
           "zh": "只有指出孩子的小错误，父母才能阻止他们犯下更大的错误。",
           "words": [
             {
@@ -727,7 +727,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Also, they should pass on these values (价值观) to their children.",
-          "zh": "此外，他们还应当把这些正确的价值观传递给孩子。",
+          "zh": "此外，他们还应当把这些价值观传递给孩子。",
           "words": [
             {
               "w": "pass on",
@@ -743,10 +743,10 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "A viral (爆红) video showing a school girl first argued with and kicked (踢) her mother and then a passenger tried to stop her. This video has started an online discussion about children's upbringing (教养).",
+        "A viral (爆红) video showed a school girl first argued with and kicked (踢) her mother and then a passenger tried to stop her. This video has started an online discussion about children's upbringing (教养).",
         "It all started when the woman and her daughter took the wrong subway. They got off at a station after realizing that. Then the girl began to argue with her mother, though the mother was carrying their bags, the girl offering little or no help. During the argument, the girl kicked her mother six times.",
         "When the girl kicked her mother, the mother just stood there. And she wasn't angry with her daughter for kicking her at all.",
-        "Parents are responsible (负责的) for telling children what are impolite and can't be accepted. Only by pointing out their small mistake, parents can stop them from making bigger ones.",
+        "Parents are responsible (负责的) for telling children what is impolite and can't be accepted. Only by pointing out their small mistakes can parents stop them from making bigger ones.",
         "To be good parents, it is necessary for them to set examples themselves. Also, they should pass on these values (价值观) to their children."
       ]
     },
@@ -973,13 +973,13 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Learning Self-Protection at School",
-          "zh": "校园安全与急救教育",
+          "zh": "在学校学习自我保护",
           "words": []
         },
         {
           "para": 1,
           "en": "Teenager safety (安全) is becoming a serious problem these days.",
-          "zh": "如今，青少年安全正成为一个严肃的问题。",
+          "zh": "如今，青少年安全正成为一个严重的问题。",
           "words": [
             {
               "w": "safety",
@@ -1012,7 +1012,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The 12-year-old Sun Xiao was riding home when a man suddenly jumped out from the roadside, stopped him and rode Sun Xiao's bike away.",
+          "en": "12-year-old Sun Xiao was riding home when a man suddenly jumped out from the roadside, stopped him and rode Sun Xiao's bike away.",
           "zh": "12 岁的孙肖正在骑车回家，突然一名男子从路边跳出来拦住他，并骑走了他的自行车。",
           "words": [
             {
@@ -1202,7 +1202,7 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "Teenager safety (安全) is becoming a serious problem these days. According to a survey, all kinds of accidents happen to teenagers in China every year.",
-        "The 12-year-old Sun Xiao was riding home when a man suddenly jumped out from the roadside, stopped him and rode Sun Xiao's bike away. Sun Xiao was really scared, but he didn't run after the robber (盗匪). Instead, he called the police quickly.",
+        "12-year-old Sun Xiao was riding home when a man suddenly jumped out from the roadside, stopped him and rode Sun Xiao's bike away. Sun Xiao was really scared, but he didn't run after the robber (盗匪). Instead, he called the police quickly.",
         "\"Safety is the most important,\" Sun Xiao said. He remembered what his teacher told him in his <u>first aid</u> class. \"It is not safe to run after a man who is much stronger than you.\"",
         "Sun Xiao is a junior school student. His school is one of the first to have first aid education in China. Junior 1 students at the school must take the class once a week. The first aid classes are to teach students skills so that they can save themselves in the dangerous situation.",
         "Students at his school often learn by role-playing in first aid classes. \"I acted as a stranger knocking (敲) at the door. A classmate stood inside the door and asked several questions before letting me in. Then we changed roles and did it again,\" Liu Lei said. \"We learned a lot while having fun at role-playing.\"",
@@ -1283,9 +1283,9 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "细节理解 · 定位第3段太空垃圾的危害（break satellites / dangerous to astronauts / crash）",
-          "analysis": "定位第 3 段：“even a very small piece can **break important satellites or become dangerous to astronauts**. If the smallest piece of rubbish **crashed (碰撞) a spaceship**, something would go wrong.”（哪怕极小的碎片也会撞坏重要卫星或危及宇航员安全，撞上飞船就会出故障）。这正对应 D 项：它可能撞上其他航天器并造成损毁或人员伤亡。A 项是解决措施而非危害，B、C 两项文中均未提及。官方答案：D。",
+          "analysis": "定位第 3 段：“even a very small piece can **break important satellites or become dangerous to astronauts**. If the smallest piece of rubbish **crashed (碰撞) into a spaceship**, something would go wrong.”（哪怕极小的碎片也会撞坏重要卫星或危及宇航员安全，撞上飞船就会出故障）。这正对应 D 项：它可能撞上其他航天器并造成损毁或人员伤亡。A 项是解决措施而非危害，B、C 两项文中均未提及。官方答案：D。",
           "handout": {
-            "core": "第 3 段 break important satellites / become dangerous to astronauts / crashed a spaceship → 选 D。",
+            "core": "第 3 段 break important satellites / become dangerous to astronauts / crashed into a spaceship → 选 D。",
             "trap": "不要混淆第 5 段的清理手段（burn up in the atmosphere）与太空垃圾造成危害的原因。",
             "vocab": [
               "satellite n. 卫星",
@@ -1298,7 +1298,7 @@ window.JINAN_PAPERS.push({
             "A": "它重新进入大气层后会燃烧殆尽。",
             "B": "它经常遮挡地球上望远镜的视线。",
             "C": "它可能迫使新的航天器减速航行。",
-            "D": "它可能撞上其他航天器造成损毁或伤亡。"
+            "D": "它可能撞上其他航天器造成损坏或死亡。"
           }
         },
         {
@@ -1510,7 +1510,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "If the smallest piece of rubbish crashed (碰撞) a spaceship, something would go wrong.",
+          "en": "If the smallest piece of rubbish crashed (碰撞) into a spaceship, something would go wrong.",
           "zh": "即使最小的一块垃圾撞上宇宙飞船，也会出故障。",
           "words": [
             {
@@ -1544,7 +1544,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "For example, when a US satellite crashed an old Russian rocket in 2009, it broke into more than 2,000 pieces, increasing the amount of space rubbish.",
+          "en": "For example, when a US satellite crashed into an old Russian rocket in 2009, it broke into more than 2,000 pieces, increasing the amount of space rubbish.",
           "zh": "例如，2009 年一颗美国卫星撞上一枚俄罗斯旧火箭后，碎成了 2,000 多块碎片，增加了太空垃圾的数量。",
           "words": [
             {
@@ -1610,7 +1610,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "In England, scientists are testing a special net that can be sent into space.",
-          "zh": "在英国，科学家们正在测试一种可以送入太空的特制捕捞网。",
+          "zh": "在英国，科学家们正在测试一种可以送入太空的特殊的网。",
           "words": []
         },
         {
@@ -1651,7 +1651,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "The longer we leave the problem, the bigger it will become.\" he says.",
+          "en": "The longer we leave the problem, the bigger it will become,\" he says.",
           "zh": "我们把这个问题搁置得越久，它就会变得越严重。”他说道。",
           "words": []
         }
@@ -1659,12 +1659,12 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Many people know that rubbish is a big problem on the planet Earth. What many people don't know is that rubbish has become a problem in outer space too.",
         "According to BBC News, there are more than 22,000 pieces of space rubbish around the Earth. And <u>these</u> are just the things that we can see from the Earth. There are also millions of smaller pieces of rubbish that we can't see.",
-        "Things, like bits of old spaceships or satellites (卫星), move around the planet so fast that even a very small piece can break important satellites or become dangerous to astronauts. If the smallest piece of rubbish crashed (碰撞) a spaceship, something would go wrong.",
-        "To make things worse, when two things in space crash, they break into many smaller pieces. For example, when a US satellite crashed an old Russian rocket in 2009, it broke into more than 2,000 pieces, increasing the amount of space rubbish.",
+        "Things, like bits of old spaceships or satellites (卫星), move around the planet so fast that even a very small piece can break important satellites or become dangerous to astronauts. If the smallest piece of rubbish crashed (碰撞) into a spaceship, something would go wrong.",
+        "To make things worse, when two things in space crash, they break into many smaller pieces. For example, when a US satellite crashed into an old Russian rocket in 2009, it broke into more than 2,000 pieces, increasing the amount of space rubbish.",
         "To make space rubbish less, countries have agreed that all new space tools can only stay in space for 25 years at most. Each tool must be built to fall safely into the Earth's atmosphere (大气层) after that time. In the upper parts of the atmosphere, it will burn up.",
         "Many scientists also suggest different ways to clean up space rubbish. In England, scientists are testing a special net that can be sent into space. The net catches the rubbish and then pulls it into the Earth's atmosphere to burn up. The Germans are building robots that can collect pieces of space rubbish and bring them back to the Earth to make it safe.",
         "\"The problem is becoming more difficult because we're sending more things into space to help people use their mobile phones and computers,\" says Marco Castronuovo, an Italian space researcher.",
-        "\"The time to act is now. The longer we leave the problem, the bigger it will become.\" he says."
+        "\"The time to act is now. The longer we leave the problem, the bigger it will become,\" he says."
       ]
     },
     {
@@ -2013,7 +2013,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Every head is a world.",
-          "zh": "人心各不同（每个人都是一个独立的世界）。",
+          "zh": "每个人的头脑都是一个世界。",
           "words": []
         },
         {
@@ -2263,13 +2263,13 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "After-School Reading Volunteer",
-          "zh": "课后阅读志愿活动",
+          "zh": "课后阅读志愿者",
           "words": []
         },
         {
           "para": 1,
           "en": "A: Hi, Alice! I called you at ten last Saturday, but you didn't pick up. [[46|What were you doing at that time?]]",
-          "zh": "A：嗨，爱丽丝！上周六十点我给你打电话，但你没接。你那时正在做什么？",
+          "zh": "A：嗨，爱丽丝！上周六的十点钟我给你打电话，但你没接。你那时正在做什么？",
           "words": [
             {
               "w": "pick up",
@@ -2813,7 +2813,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "告诉；对……说",
             "B": "大笑",
-            "C": "说（后接人须加 to）",
+            "C": "说",
             "D": "打电话；称呼"
           }
         },
@@ -3175,7 +3175,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When it was my turn, I was very [[59|scared]] and tried to hide around a corner.",
-          "zh": "轮到我时，我非常害怕，试图躲到角落里去。",
+          "zh": "轮到我时，我非常害怕，试图躲到拐角处。",
           "words": [
             {
               "w": "scared",
@@ -3263,7 +3263,7 @@ window.JINAN_PAPERS.push({
               "choose to do sth. 选择做某事"
             ]
           },
-          "stemZh": "我们大多数人会选择帮助他，______我们知道这样做是对的。"
+          "stemZh": "我们大多数人都会选择帮助他，______我们知道这样做是对的。"
         },
         {
           "id": "67",
@@ -3283,7 +3283,7 @@ window.JINAN_PAPERS.push({
               "refuse to do sth. 拒绝做某事"
             ]
           },
-          "stemZh": "但另一些人可能会拒绝______ (do) 这样做。"
+          "stemZh": "但另一些人可能会拒绝这样______ (do)。"
         },
         {
           "id": "68",
@@ -3304,7 +3304,7 @@ window.JINAN_PAPERS.push({
               "ourselves pron. 我们自己"
             ]
           },
-          "stemZh": "在我看来，我们不仅应该考虑______ (we)，也要考虑别人。"
+          "stemZh": "在我看来，我们不仅应该考虑______ (we)，也应该考虑他人。"
         },
         {
           "id": "69",
@@ -3325,12 +3325,12 @@ window.JINAN_PAPERS.push({
               "in one's arms 抱在怀里"
             ]
           },
-          "stemZh": "我看见一位女士怀里抱着婴儿走着，当时天正______ (rain) 大雨。"
+          "stemZh": "我看见一位女士怀里抱着婴儿走着，当时______ (rain) 大雨。"
         },
         {
           "id": "70",
           "num": 70,
-          "stem": "They were both wet because they don't have ______ umbrella.",
+          "stem": "They were both wet because they didn't have ______ umbrella.",
           "answer": "an",
           "accept": [
             "an"
@@ -3407,7 +3407,7 @@ window.JINAN_PAPERS.push({
               "a feeling of satisfaction 满足感"
             ]
           },
-          "stemZh": "向处于困境______的人们提供帮助会让他们感到非常温暖。"
+          "stemZh": "向______困境中的人们提供帮助会让他们感到非常温暖。"
         },
         {
           "id": "74",
@@ -3428,12 +3428,12 @@ window.JINAN_PAPERS.push({
               "each other 互相"
             ]
           },
-          "stemZh": "我们彼此越信任、越互相帮助，我们的世界就会越______ (good)。"
+          "stemZh": "我们彼此越信任、越互助，我们的世界就会越______ (good)。"
         },
         {
           "id": "75",
           "num": 75,
-          "stem": "It's a high time for us to show our ______ (kind) to others.",
+          "stem": "It's high time for us to show our ______ (kind) to others.",
           "answer": "kindness",
           "accept": [
             "kindness"
@@ -3448,7 +3448,7 @@ window.JINAN_PAPERS.push({
               "kindness n. 善良；仁慈；善意"
             ]
           },
-          "stemZh": "现在正是我们向他人展现我们的______ (kind) 的好时机。"
+          "stemZh": "现在正是我们该向他人展现我们的______ (kind) 的时候了。"
         }
       ],
       "translation": [
@@ -3462,7 +3462,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "If an old man suddenly falls down in front of you, will you help him?",
-          "zh": "如果一位老人突然在你面前摔倒，你会扶他吗？",
+          "zh": "如果一位老人突然在你面前摔倒，你会帮助他吗？",
           "words": [
             {
               "w": "fall down",
@@ -3515,7 +3515,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I saw a woman walking with a baby in her arms while it [[69|was raining]] heavily.",
-          "zh": "下大雨的时候，我看见一位女士怀里抱着婴儿在行走。",
+          "zh": "我看见一位女士怀里抱着婴儿走着，当时正下着大雨。",
           "words": [
             {
               "w": "heavily",
@@ -3526,7 +3526,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "They were both wet because they don't have [[70|an]] umbrella.",
+          "en": "They were both wet because they didn't have [[70|an]] umbrella.",
           "zh": "她们俩都淋湿了，因为没有雨伞。",
           "words": [
             {
@@ -3557,13 +3557,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The woman thanked me a lot for what I [[72|did]] for her.",
-          "zh": "这位女士非常感谢我为她所做的一切。",
+          "zh": "这位女士非常感谢我为她做的事。",
           "words": []
         },
         {
           "para": 2,
           "en": "At that moment, I had such a strong feeling of satisfaction.",
-          "zh": "那一刻，我产生了一种无比强烈的满足感。",
+          "zh": "那一刻，我产生了一种非常强烈的满足感。",
           "words": [
             {
               "w": "satisfaction",
@@ -3575,7 +3575,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Offering help to people [[73|in]] trouble can make them feel really warm.",
-          "zh": "向陷入困境的人们提供帮助会让他们感到无比温暖。",
+          "zh": "向处于困境中的人们提供帮助会让他们感到非常温暖。",
           "words": [
             {
               "w": "in trouble",
@@ -3593,7 +3593,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "So why don't we just reach out a helpful hand whenever we can.",
-          "zh": "那么，为什么我们不随时伸出援助之手呢？",
+          "zh": "那么，只要我们能做到，为什么不伸出援助之手呢？",
           "words": [
             {
               "w": "reach out",
@@ -3616,8 +3616,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "It's a high time for us to show our [[75|kindness]] to others.",
-          "zh": "现在正是我们向他人展现善意的好时机。",
+          "en": "It's high time for us to show our [[75|kindness]] to others.",
+          "zh": "现在正是我们该向他人展现我们的善意的时候了。",
           "words": [
             {
               "w": "kindness",
@@ -3629,8 +3629,8 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "If an old man suddenly falls down in front of you, will you help him? Most of us would choose to help him (66) ______ we know it's the right thing to do. But others might refuse (67) ______ (do) so. In my opinion, we should not only think about (68) ______ (we) but others as well.",
-        "I've had an experience like this before. I saw a woman walking with a baby in her arms while it (69) ______ (rain) heavily. They were both wet because they don't have (70) ______ umbrella. I held out my umbrella for them (71) ______ (quick). I walked several miles with them till they got home. The woman thanked me a lot for what I (72) ______ (do) for her. At that moment, I had such a strong feeling of satisfaction. Offering help to people (73) ______ trouble can make them feel really warm. And perhaps one day we'll become the one who needs help. So why don't we just reach out a helpful hand whenever we can. The more we trust and help each other, the (74) ______ (good) our world will be.",
-        "It's a high time for us to show our (75) ______ (kind) to others."
+        "I've had an experience like this before. I saw a woman walking with a baby in her arms while it (69) ______ (rain) heavily. They were both wet because they didn't have (70) ______ umbrella. I held out my umbrella for them (71) ______ (quick). I walked several miles with them till they got home. The woman thanked me a lot for what I (72) ______ (do) for her. At that moment, I had such a strong feeling of satisfaction. Offering help to people (73) ______ trouble can make them feel really warm. And perhaps one day we'll become the one who needs help. So why don't we just reach out a helpful hand whenever we can. The more we trust and help each other, the (74) ______ (good) our world will be.",
+        "It's high time for us to show our (75) ______ (kind) to others."
       ]
     },
     {
@@ -4087,7 +4087,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "On May 1st, I will go to the city park with my classmates to pick up rubbish and put up signs.",
-          "zh": "5 月 1 日，我将和同学们一起去城市公园捡垃圾并张贴环保标牌。",
+          "zh": "5 月 1 日，我将和同学们一起去城市公园捡垃圾并张贴标牌。",
           "words": [
             {
               "w": "pick up",

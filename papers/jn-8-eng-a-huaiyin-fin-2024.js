@@ -542,7 +542,7 @@ window.JINAN_PAPERS.push({
               "DJ 唱片骑师；音乐主持人"
             ]
           },
-          "stemZh": "琳达的哥哥是做什么的？",
+          "stemZh": "琳达的哥哥（或弟弟）是做什么的？",
           "optionsZh": {
             "A": "一名歌手。",
             "B": "一名DJ。",
@@ -657,7 +657,7 @@ window.JINAN_PAPERS.push({
               "14-year-old 14岁的"
             ]
           },
-          "stemZh": "汤姆几岁了？",
+          "stemZh": "汤姆当时几岁？",
           "optionsZh": {
             "A": "14岁。",
             "B": "15岁。",
@@ -698,7 +698,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "汤姆和他爸爸去哪里钓鱼？",
           "optionsZh": {
-            "A": "在池塘边。",
+            "A": "在水池边。",
             "B": "在公园里。",
             "C": "在河边。"
           }
@@ -835,7 +835,6 @@ window.JINAN_PAPERS.push({
         "After a few months, all the baby birds grew well. Mama Bird got them together and taught them to ____31____. Nobody believed Little Six could make it. To everyone's ____32____, he was the first to start flying!",
         "\"Chirp! Chirp! ____33____ at me!\" Little Six cried ____34____. While his brothers and sisters still practiced hard, he was able to fly ____35____."
       ],
-      "passageZh": "那是森林里一个美丽的春日。在高高的树梢上，一只鸟妈妈正看着她的六只雏鸟破壳而出。其中五只都很强壮，它们大声地吱喳叫着。但最后出来的那一只却一点也不强壮。鸟妈妈给最后这只取名叫“小六”。他既弱小又安静。他动作不够快，抢不到鸟妈妈带回来的虫子。小六吃到的食物很少，所以他总是饿着肚子。而他并不喜欢这样。\n小六没有强壮的身体，但他有着坚强的意志。他希望能变得更强壮。他每天都坚持锻炼并拍动翅膀。\n每天清晨，太阳还没升起，小六就起床了。当哥哥姐姐们醒来时，小六早已完成了所有的锻炼。日复一日的清晨，他不停拍动翅膀，翅膀变得越来越强壮。他总是能抢到妈妈带回家的第一批虫子。\n整个春天，小六都比哥哥姐姐们起得更早。一周又一周，他比他们更加刻苦努力。他能吃上饱饭，再也不用挨饿了。\n几个月后，所有雏鸟都长得很好。鸟妈妈把它们聚在一起教它们飞翔。没人相信小六能做到。令大家惊讶的是，他是第一个开始起飞的！\n“吱喳！吱喳！快看我！”小六开心地喊道。当哥哥姐姐们仍在刻苦练习时，他已经能够展翅高飞了。",
       "handout": {
         "title": "完形填空讲义 · 雏鸟“小六”逆袭记（原词复现 + 转折逻辑 + 比较级串联）",
         "corePoints": [
@@ -1587,7 +1586,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He did exercises and flapped the wings(拍动翅膀) every day.",
-          "zh": "他每天都坚持锻炼并拍动翅膀。",
+          "zh": "他每天都锻炼并拍动翅膀。",
           "words": [
             {
               "w": "flap the wings",
@@ -1617,7 +1616,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Morning after morning, he flapped his wings, and they were getting stronger and stronger.",
-          "zh": "日复一日的清晨，他不停拍动翅膀，翅膀变得越来越强壮。",
+          "zh": "一个又一个早晨，他拍动翅膀，翅膀变得越来越强壮。",
           "words": [
             {
               "w": "stronger and stronger",
@@ -1719,7 +1718,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "While his brothers and sisters still practiced hard, he was able to fly [[35|up]].",
-          "zh": "当哥哥姐姐们仍在刻苦练习时，他已经能够展翅高飞了。",
+          "zh": "当哥哥姐姐们仍在刻苦练习时，他已经能够向上飞起来了。",
           "words": [
             {
               "w": "be able to",
@@ -1741,7 +1740,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题A、B、C、D四个选项中，选出一个最佳答案完成对话。",
       "type": "mcq",
       "passage": "A: Hello, Peter speaking.\nB: Hi, Peter. This is Rick. ____36____\nA: Not bad, thanks.\nB: ____37____\nA: I'm doing my homework.\nB: ____38____\nA: Sounds great! Which movie theater do you want to go to?\nB: Movie World. ____39____\nA: That's right.\nB: Shall we meet at seven?\nA: ____40____ It takes me at least forty minutes to get there by bike.\nB: OK. Let's meet at seven thirty.",
-      "passageZh": "A：你好，我是彼得。\nB：嗨，彼得。我是里克。最近怎么样？\nA：还不错，谢谢。\nB：你现在正在做什么？\nA：我正在写作业。\nB：你想去看电影吗？\nA：听起来很棒！你想去哪家电影院？\nB：电影世界。那里的音效最好。\nA：没错。\nB：我们七点见面好吗？\nA：恐怕我七点到不了那里。我骑自行车去那儿至少要花四十分钟。\nB：好的，那我们七点半见面吧。",
       "handout": {
         "title": "补全对话讲义 · 电话邀约与影院评价（八上 Units 4 & 9 交际高频句型）",
         "corePoints": [
@@ -2053,7 +2051,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "B: Movie World. [[39|It has the best sound.]]",
-          "zh": "B：电影世界。那里的音效最好。",
+          "zh": "B：电影世界。它有最好的音效。",
           "words": [
             {
               "w": "sound",
@@ -2109,7 +2107,6 @@ window.JINAN_PAPERS.push({
         "<b>Fees(费用)</b><br/>4:10 p.m. - 6:00 p.m. &nbsp; $3<br/>6:00 p.m. - 7:00 p.m. &nbsp; $5<br/>*Free fruit and drinks.",
         "<b>Tips(建议)</b><br/>Twelve students for each room.<br/>Bring the things you need for the activity.<br/>If you want to be one of us, please email us at sunshineclub@163.com."
       ],
-      "passageZh": "阳光俱乐部\n一起来共享欢乐吧！\n时间：\n周日和周六：下午5:00 - 晚上7:00\n周一、周二和周四：下午5:00 - 6:00\n周三和周五：下午4:10 - 6:00\n*请于当天下午2:00前预定。\n地点：\n周日和周六：你可以使用所有房间。\n周一、周二和周四：202室和203室。\n周三和周五：203室。\n活动：\n烹饪  玩游戏  讲故事\n绘画  练习英语\n费用：\n下午4:10 - 6:00  3美元\n下午6:00 - 7:00  5美元\n*免费提供水果和饮品。\n建议：\n每个房间限12名学生。\n请自带活动所需物品。\n如果你想成为我们的一员，请发送邮件至 sunshineclub@163.com。",
       "handout": {
         "title": "阅读理解 A 篇讲义 · 俱乐部公告表分栏检索与交集排查",
         "corePoints": [
@@ -2205,7 +2202,7 @@ window.JINAN_PAPERS.push({
               "every day 每天"
             ]
           },
-          "stemZh": "哪间教室你每天都可以使用？",
+          "stemZh": "哪个房间你每天都可以使用？",
           "optionsZh": {
             "A": "202室。",
             "B": "203室。",
@@ -2337,7 +2334,7 @@ window.JINAN_PAPERS.push({
               "guide book 旅游指南"
             ]
           },
-          "stemZh": "这篇文章最可能出自哪里？",
+          "stemZh": "这篇文章很可能出自哪里？",
           "optionsZh": {
             "A": "一本日记。",
             "B": "一本故事书。",
@@ -2427,7 +2424,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Tips(建议) Twelve students for each room.",
-          "zh": "建议：每个房间限12名学生。",
+          "zh": "建议：每个房间12名学生。",
           "words": [
             {
               "w": "tip",
@@ -2465,14 +2462,13 @@ window.JINAN_PAPERS.push({
       "passage": [
         "\"I can't believe the robot can make delicious food. I had two dishes and I only spent 15 yuan,\" says Aunt Wang. She just finished her breakfast at the AI restaurant. The restaurant is about 130m². It's on Hongqiao Road in Shanghai, and it opened on July 19th this year. The opening hours of the restaurant are from 7:00 a.m. to 7:00 p.m. every day. A meat dish here costs only 8 yuan and a vegetable dish costs 3.5 yuan. Food and other dishes are 6-10 yuan.",
         "It's the first AI restaurant in our country. About 300 customers(顾客) come to the restaurant every day. First, customers order dishes on a screen. If they aren't sure what they want to eat, the AI system(系统) can even give them some advice. The robots then cook all kinds of dishes. They can also prepare the dishes for customers to take away. Before eating, customers put their dishes on the smart desks and the system in it will show them the price of the meal. They can use their mobile phone to pay, or they can just show their faces or fingerprints(指纹). It's easy.",
-        "Now, more and more people go to the AI restaurant from faraway to have a meal."
+        "Now, more and more people go to the AI restaurant from far away to have a meal."
       ],
-      "passageZh": "“真不敢相信机器人能做出这么美味的饭菜。我点了两道菜，只花了15元！”王阿姨说道。她刚刚在人工智能（AI）餐厅吃完了早餐。这家餐厅面积约130平方米，位于上海虹桥路，于今年7月19日开业。餐厅每天的营业时间为早上7:00至晚上7:00。这里一道荤菜只需8元，一道素菜只需3.5元。主食和其他菜品价格在6至10元之间。\n这是我国第一家AI餐厅，每天约有300名顾客前来就餐。首先，顾客在屏幕上点餐。如果他们不确定想吃什么，AI系统甚至还能给他们提供一些建议。随后机器人会烹饪各式菜肴，还可以为顾客准备好外带餐品。就餐前，顾客把菜放到智能餐桌上，餐桌内置的系统便会显示这顿饭的价格。他们可以用手机付款，也可以直接刷脸或按指纹支付，十分便捷。\n如今，越来越多的人从很远的地方慕名前来这家AI餐厅用餐。",
       "handout": {
         "title": "阅读理解 B 篇讲义 · 科技新闻细节定位、营业时长计算与末段趋势推理",
         "corePoints": [
           "本文介绍中国首家AI餐厅（上海虹桥路）的亲民定价、营业时长、全流程智能点餐/烹饪/计价/支付体验及不断升温的人气。",
-          "五大考点精析：① 第46题通过 only spent 15 yuan / only 8 yuan / 3.5 yuan 概括出菜价实惠（Cheap）；② 第47题核算营业时长 7:00 a.m. to 7:00 p.m. = 12 hours；③ 第48题区分 give them some advice（提供建议→获得帮助 Get help）与 Let the AI choose for them（替顾客做决定，过度推断）；④ 第49题精准区分计价方式（smart desks）与付款方式（mobile phones / faces / fingerprints）；⑤ 第50题紧扣末段“more and more people go to the AI restaurant from faraway”推断其将越来越受欢迎。"
+          "五大考点精析：① 第46题通过 only spent 15 yuan / only 8 yuan / 3.5 yuan 概括出菜价实惠（Cheap）；② 第47题核算营业时长 7:00 a.m. to 7:00 p.m. = 12 hours；③ 第48题区分 give them some advice（提供建议→获得帮助 Get help）与 Let the AI choose for them（替顾客做决定，过度推断）；④ 第49题精准区分计价方式（smart desks）与付款方式（mobile phones / faces / fingerprints）；⑤ 第50题紧扣末段“more and more people go to the AI restaurant from far away”推断其将越来越受欢迎。"
         ],
         "vocabulary": [
           "opening hours 营业时间",
@@ -2672,7 +2668,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "There will be less AI restaurants in the future."
+              "text": "There will be fewer AI restaurants in the future."
             },
             {
               "key": "C",
@@ -2686,16 +2682,16 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "knowledgePoint": "段落主旨与续写推理 · 紧扣末段句意",
           "keyPoint": "段落主旨与续写推理 · 紧扣末段句意",
-          "analysis": "**① 定位原文**：文章末段写道“Now, **more and more people** go to the AI restaurant from faraway to have a meal.”（如今越来越多的人不远千里前来AI餐厅就餐）。\n**② 推理判断**：越来越多食客慕名而来，表明这家AI餐厅人气不断走高，将比以往更受欢迎（more popular than before）。A 项是第二段已讲过的内容，B、D 与全文积极基调相反。\n**结论**：选 C。官方答案：C。",
+          "analysis": "**① 定位原文**：文章末段写道“Now, **more and more people** go to the AI restaurant from far away to have a meal.”（如今越来越多的人不远千里前来AI餐厅就餐）。\n**② 推理判断**：越来越多食客慕名而来，表明这家AI餐厅人气不断走高，将比以往更受欢迎（more popular than before）。A 项是第二段已讲过的内容，B、D 与全文积极基调相反。\n**结论**：选 C。官方答案：C。",
           "handout": {
-            "core": "more and more people go from faraway → more popular than before（C）。",
+            "core": "more and more people go from far away → more popular than before（C）。",
             "trap": "A 项已在上一段论述，B、D 与文章发展趋势完全相悖。",
             "vocab": [
               "more and more 越来越多",
               "popular adj. 受欢迎的"
             ]
           },
-          "stemZh": "作者在最后一段最可能要说明什么？",
+          "stemZh": "作者在最后一段可能会谈到什么？",
           "optionsZh": {
             "A": "AI让人们有更多支付方式。",
             "B": "未来AI餐厅会变少。",
@@ -2708,7 +2704,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "\"I can't believe the robot can make delicious food.",
-          "zh": "“真不敢相信机器人能做出这么美味的饭菜。",
+          "zh": "“真不敢相信机器人能做出美味的饭菜。",
           "words": []
         },
         {
@@ -2804,7 +2800,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They can use their mobile phone to pay, or they can just show their faces or fingerprints(指纹). It's easy.",
-          "zh": "他们可以用手机付款，也可以直接刷脸或按指纹支付，十分便捷。",
+          "zh": "他们可以用手机付款，也可以直接刷脸或按指纹支付，这很简单。",
           "words": [
             {
               "w": "fingerprint",
@@ -2815,8 +2811,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Now, more and more people go to the AI restaurant from faraway to have a meal.",
-          "zh": "如今，越来越多的人从很远的地方慕名前来这家AI餐厅用餐。",
+          "en": "Now, more and more people go to the AI restaurant from far away to have a meal.",
+          "zh": "如今，越来越多的人从很远的地方来这家AI餐厅吃饭。",
           "words": [
             {
               "w": "faraway",
@@ -2842,7 +2838,6 @@ window.JINAN_PAPERS.push({
         "15 minutes passed and no one was able to find his balloon, and then the manager decided to go on to the third round. For the third round, the manager told his group to pick any balloons from the room and give it to the person whose name was on it.",
         "Within just a few minutes, everyone had his balloon with his own name. The manager was very happy and discussed with his group about the reason why they didn't find their balloons in the second round. That was because everyone paid too much attention(注意力) to his own target(目标). However, in just a short time, they could make it in the third round because of the power of teamwork and sharing with each other."
       ],
-      "passageZh": "从前有一位经理，手下有一支约40名勤奋成员组成的团队。一切看似都很出色，但有一件事令他担忧：团队成员彼此之间很难交流和共享信息。\n后来有一天，经理想到一个主意。他决定带团队一起玩游戏，并精心准备了三轮游戏。\n在第一轮中，经理让每个人吹起一个气球，并在不弄破气球的情况下写上自己的名字。团队成员很快便顺利完成了。\n之后，经理让他们到房间外等候下一轮。当他们再次走进房间时，发现满屋子多出了许许多多没有写名字的气球。\n经理让他们去寻找写有自己名字的气球。第一个把气球交给经理的人获胜，而弄破气球的人将被淘汰。\n15分钟过去了，没有一个人找到自己的气球，于是经理决定进入第三轮。在第三轮中，经理让团队成员在房间里随便捡起任何一个气球，然后把它交给气球上写着名字的那个人。\n仅仅几分钟之内，每个人都拿到了写着自己名字的气球。经理非常高兴，并和团队一起讨论第二轮没能找到气球的原因。那是因为每个人都过于关注自己的目标；然而，在第三轮里他们却在很短的时间内做到了，这正是源于团队合作与彼此分享的力量。",
       "handout": {
         "title": "阅读理解 C 篇讲义 · 寓言式管理故事（对比论证 + 写作目的 + 人物性格评价）",
         "corePoints": [
@@ -3033,7 +3028,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "找出最有天赋的成员。",
             "B": "让团队摆脱工作中的压力。",
-            "C": "提醒团队合作的重要性。",
+            "C": "提醒团队成员：团队合作很重要。",
             "D": "鼓励团队成员更加努力工作。"
           }
         },
@@ -3098,7 +3093,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Everything seemed great. But one thing worried him: the group had a hard time communicating(交流) and sharing information with each other.",
-          "zh": "一切看似都很出色，但有一件事令他担忧：团队成员彼此之间很难交流和共享信息。",
+          "zh": "一切看起来都很好，但有一件事令他担忧：团队成员彼此之间很难交流和共享信息。",
           "words": [
             {
               "w": "communicate",
@@ -3259,12 +3254,11 @@ window.JINAN_PAPERS.push({
         "Scientists in England have shown that music helps students learn. Listening to music can help you when you're learning something new. It can also help you better remember what you've learned. It can even help when you take a test. Students who listened to background(背景的) music during a test answered more test questions. They got more correct answers, too.",
         "Music is more than a beautiful art. It can make your lives better. It can improve your mood, your health, and even your grades. In short, it's good for you. So make time for music, and you won't be sorry!"
       ],
-      "passageZh": "你是一个喜欢听音乐的人吗？如果是的话，你正在做一件有益身心健康的事情。\n科学家们认为音乐与人们的情感息息相关。麦吉尔大学的瓦莱丽·N·萨利姆普尔一直致力于研究音乐与人类大脑。她发现聆听美妙的音乐能让人感到兴奋、快乐和放松。德国的专家也发现，听音乐能够改善一个人的情绪。\n音乐对你的身体同样大有裨益。例如，一项名为“从音乐节拍到心跳节拍”的研究表明，音乐能够降低血压，这对你的健康很有好处。此外，当你运动时，音乐能促进血液循环。一组科学家发现，人们听着音乐跑步时会跑得更快、更久。他们研究了听着快节奏音乐的骑行者——骑行过程中，节拍越快，骑行者骑得就越快。\n音乐还有哪些益处能增进健康呢？根据一项名为“音乐改善学生睡眠质量”的研究，它能帮助你睡得更好。这项研究表明大学生们存在入睡困难的问题。其中一部分学生被安排在睡前聆听舒缓的古典音乐，结果这些学生睡得更香，甚至感觉更开心了。\n英国的科学家已经证明音乐有助于学生学习。当你学习新知识时，听音乐能助你一臂之力；它还能帮助你更好地记住学过的内容；甚至在你参加考试时也能发挥作用。考试期间听背景音乐的学生答完了更多考题，并且答对的题目也更多。\n音乐不仅仅是一门优美的艺术，它还能让我们的生活更美好。它能改善你的情绪、增进你的健康，甚至提升你的成绩。简而言之，音乐对你有益。所以抽出时间听听音乐吧，你绝不会后悔！",
       "handout": {
         "title": "阅读理解 D 篇讲义 · 总—分—总科普说明文（词义猜测 + 论证手法 + 写作意图）",
         "corePoints": [
           "本文采用典范的“总—分—总”科普说明结构：第1段总起提出音乐有益身心（mind and body）；第2–5段分别从调节情绪（feelings）、强健体魄（body）、改善睡眠（sleep）、助力学习（learn）四个维度援引多国科研实例加以论证；第6段总结呼吁大家抽出时间聆听音乐。",
-          "五大典型中考阅读题型全覆盖：① 词义猜测（56 boost a person's mood → 承接前句 excited, happy and relaxed 及末段 improve your mood → Help a person feel better）；② 论证方法（57 第3段出现标志词 For example 及骑行者研究实例 → By taking examples）；③ 细节精准对应（58 relaxing classical music 属于某种特定音乐 → A certain kind of music helps to sleep）；④ 因果细节归纳（59 answered more test questions + got more correct answers → Improve their test grades）；⑤ 写作意图（60 首尾点题，说明音乐在生活中的重要作用）。"
+          "五大典型中考阅读题型全覆盖：① 词义猜测（56 boost a person's mood → 承接前句 excited, happy and relaxed 及末段 improve your mood → Help a person feel better）；② 论证方法（57 第3段出现标志词 For example 及骑行者研究实例 → By giving examples）；③ 细节精准对应（58 relaxing classical music 属于某种特定音乐 → A certain kind of music helps to sleep）；④ 因果细节归纳（59 answered more test questions + got more correct answers → Improve their test grades）；⑤ 写作意图（60 首尾点题，说明音乐在生活中的重要作用）。"
         ],
         "vocabulary": [
           "have something to do with 与……有关",
@@ -3313,7 +3307,7 @@ window.JINAN_PAPERS.push({
               "mood n. 情绪；心情"
             ]
           },
-          "stemZh": "第二段中的短语“boost a person's mood”最可能是什么意思？",
+          "stemZh": "第二段中的短语“boost a person's mood”很可能是什么意思？",
           "optionsZh": {
             "A": "使人沮丧。",
             "B": "保持身体健康。",
@@ -3334,7 +3328,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "By taking examples."
+              "text": "By giving examples."
             },
             {
               "key": "C",
@@ -3348,9 +3342,9 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "knowledgePoint": "写作手法识别 · 举例论证标志词（For example）",
           "keyPoint": "写作手法识别 · 举例论证标志词（For example）",
-          "analysis": "**① 定位原文**：第三段首句亮明观点“Music is also good for your body.”，第二句立刻用显性标志词 **For example** 引出研究《From Music-Beat to Heart-Beat》，随后又举了听音乐跑步和骑行者的研究实例加以佐证。\n**② 排除干扰**：本段未列出具体数字（A），未描述作者开展问卷调查（C），也未采用设问（D，设问出现在第4段段首）。\n**结论**：作者通过举例子（By taking examples）论证观点，选 B。官方答案：B。",
+          "analysis": "**① 定位原文**：第三段首句亮明观点“Music is also good for your body.”，第二句立刻用显性标志词 **For example** 引出研究《From Music-Beat to Heart-Beat》，随后又举了听音乐跑步和骑行者的研究实例加以佐证。\n**② 排除干扰**：本段未列出具体数字（A），未描述作者开展问卷调查（C），也未采用设问（D，设问出现在第4段段首）。\n**结论**：作者通过举例子（By giving examples）论证观点，选 B。官方答案：B。",
           "handout": {
-            "core": "标志词 For example + 两项研究实例 → By taking examples（B）。",
+            "core": "标志词 For example + 两项研究实例 → By giving examples（B）。",
             "trap": "D 项 asking questions 是第 1、4 段的开头写法，不是第 3 段。",
             "vocab": [
               "take examples 举例子",
@@ -3382,7 +3376,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "A certain kind of music helps to sleep for college students."
+              "text": "A certain kind of music helps college students to sleep."
             },
             {
               "key": "D",
@@ -3520,7 +3514,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Scientists believe that music has something to do with people's feelings.",
-          "zh": "科学家们认为音乐与人们的情感息息相关。",
+          "zh": "科学家们认为音乐与人们的情感有关。",
           "words": [
             {
               "w": "have something to do with",
@@ -3544,7 +3538,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Experts in Germany have found that listening to music can boost a person's mood.",
-          "zh": "德国的专家也发现，听音乐能够改善一个人的情绪。",
+          "zh": "德国的专家发现，听音乐能够改善一个人的情绪。",
           "words": [
             {
               "w": "boost a person's mood",
@@ -3556,14 +3550,8 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Music is also good for your body.",
-          "zh": "音乐对你的身体同样大有裨益。",
-          "words": [
-            {
-              "w": "the + 比较级, the + 比较级",
-              "pos": "phr.",
-              "zh": "越……，就越……"
-            }
-          ]
+          "zh": "音乐对你的身体也有好处。",
+          "words": []
         },
         {
           "para": 3,
@@ -3593,7 +3581,13 @@ window.JINAN_PAPERS.push({
           "para": 3,
           "en": "They studied bikers who listened to music with a fast beat. While riding, the faster the beat was, the faster the bikers rode.",
           "zh": "他们研究了听着快节奏音乐的骑行者——骑行过程中，节拍越快，骑行者骑得就越快。",
-          "words": []
+          "words": [
+            {
+              "w": "the + 比较级, the + 比较级",
+              "pos": "phr.",
+              "zh": "越……，就越……"
+            }
+          ]
         },
         {
           "para": 4,
@@ -3616,7 +3610,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This study showed college students had a difficult time sleeping.",
-          "zh": "这项研究表明大学生们存在入睡困难的问题。",
+          "zh": "这项研究表明大学生们存在睡眠困难的问题。",
           "words": []
         },
         {
@@ -3640,7 +3634,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Listening to music can help you when you're learning something new. It can also help you better remember what you've learned. It can even help when you take a test.",
-          "zh": "当你学习新知识时，听音乐能助你一臂之力；它还能帮助你更好地记住学过的内容；甚至在你参加考试时也能发挥作用。",
+          "zh": "当你学习新知识时，听音乐能帮助你；它还能帮助你更好地记住学过的内容；甚至在你参加考试时也能发挥作用。",
           "words": [
             {
               "w": "take a test",
@@ -3664,7 +3658,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Music is more than a beautiful art. It can make your lives better.",
-          "zh": "音乐不仅仅是一门优美的艺术，它还能让我们的生活更美好。",
+          "zh": "音乐不仅仅是一门优美的艺术，它还能让你们的生活更美好。",
           "words": [
             {
               "w": "more than",
@@ -3709,7 +3703,6 @@ window.JINAN_PAPERS.push({
         "Surprise parties are very popular because many people would like to give ____61____ (they) family and friends a great surprise when a big day comes. However, do you know what a surprise party is like? Let me give you ____62____ example. It was half past six ____63____ Sunday evening. Bob invited his father Mr. Green ____64____ (play) chess. When Mr. Green ____65____ (open) the door, he found the room was dark. He couldn't see ____66____ (clear). Suddenly, a lion caught him. He was a little afraid. Then the light was on. He found the lion was Bob! Behind Bob, Mr. Green saw his wife and a few ____67____ (guest). All of them said to Mr. Green, \"Happy birthday!\" Mr. Green smiled happily.",
         "You think a gift is good, but in fact, to your family, a surprise party is much ____68____ (good). We hope that a surprise party ____69____ (make) them feel they are the happiest people in the world. Finally, if the party ____70____ (be) successful, you will feel glad."
       ],
-      "passageZh": "惊喜派对非常受欢迎，因为许多人都想在重要日子到来时给家人和朋友一个大惊喜。不过，你知道惊喜派对是什么样的吗？让我给你举个例子。那是一个周日晚上六点半。鲍勃邀请父亲格林先生一起下国际象棋。当格林先生推开门时，他发现房间里漆黑一片，看不清楚。突然，一只“狮子”抓住了他，他吓了一跳。接着灯光亮起，他发现那只狮子竟是鲍勃！在鲍勃身后，格林先生看到了自己的妻子和几位客人。所有人齐声对格林先生说：“生日快乐！”格林先生开心地笑了。\n你也许觉得送一件礼物很不错，但事实上，对你的家人来说，一场惊喜派对要好得多。我们希望惊喜派对能让他们觉得自己是世界上最幸福的人。最后，如果这场派对办得很成功，你也会感到十分欣喜。",
       "handout": {
         "title": "阅读填空讲义 · 惊喜派对温情故事（代词 + 冠词介词 + 动词时态非谓语 + 比较级 + 主将从现）",
         "corePoints": [
@@ -3746,7 +3739,7 @@ window.JINAN_PAPERS.push({
               "give sb. a surprise 给某人一个惊喜"
             ]
           },
-          "stemZh": "惊喜派对非常受欢迎，因为许多人都想在重要日子到来时给他们的家人和朋友一个大惊喜。"
+          "stemZh": "惊喜派对非常受欢迎，因为许多人都想在重要日子到来时给______ (they) 家人和朋友一个大惊喜。"
         },
         {
           "id": "62",
@@ -3768,7 +3761,7 @@ window.JINAN_PAPERS.push({
               "give sb. an example 给某人举个例子"
             ]
           },
-          "stemZh": "让我给你举一个例子。"
+          "stemZh": "让我给你举______例子。"
         },
         {
           "id": "63",
@@ -3790,7 +3783,7 @@ window.JINAN_PAPERS.push({
               "on Sunday evening 在周日晚上"
             ]
           },
-          "stemZh": "那是周日晚上六点半。"
+          "stemZh": "那是______一个周日晚上六点半。"
         },
         {
           "id": "64",
@@ -3813,7 +3806,7 @@ window.JINAN_PAPERS.push({
               "play chess 下国际象棋"
             ]
           },
-          "stemZh": "鲍勃邀请父亲格林先生一起下国际象棋。"
+          "stemZh": "鲍勃邀请父亲格林先生一起______ (play) 国际象棋。"
         },
         {
           "id": "65",
@@ -3835,7 +3828,7 @@ window.JINAN_PAPERS.push({
               "open the door 开门"
             ]
           },
-          "stemZh": "当格林先生推开门时，他发现房间里一片漆黑。"
+          "stemZh": "当格林先生______ (open) 门时，他发现房间里漆黑一片。"
         },
         {
           "id": "66",
@@ -3857,7 +3850,7 @@ window.JINAN_PAPERS.push({
               "clearly adv. 清楚地；清晰地"
             ]
           },
-          "stemZh": "他看不清楚。"
+          "stemZh": "他看不______ (clear)。"
         },
         {
           "id": "67",
@@ -3880,7 +3873,7 @@ window.JINAN_PAPERS.push({
               "a few 几个；少数"
             ]
           },
-          "stemZh": "在鲍勃身后，格林先生看到了自己的妻子和几位客人。"
+          "stemZh": "在鲍勃身后，格林先生看到了自己的妻子和几位______ (guest)。"
         },
         {
           "id": "68",
@@ -3903,7 +3896,7 @@ window.JINAN_PAPERS.push({
               "in fact 事实上"
             ]
           },
-          "stemZh": "你觉得送一份礼物很不错，但事实上，对你的家人来说，一场惊喜派对要好得多。"
+          "stemZh": "你也许觉得送一件礼物很不错，但事实上，对你的家人来说，一场惊喜派对要______ (good) 得多。"
         },
         {
           "id": "69",
@@ -3925,7 +3918,7 @@ window.JINAN_PAPERS.push({
               "hope that ... will ... 希望……将会……"
             ]
           },
-          "stemZh": "我们希望一场惊喜派对会让他们觉得自己是世界上最幸福的人。"
+          "stemZh": "我们希望惊喜派对______ (make) 他们觉得自己是世界上最幸福的人。"
         },
         {
           "id": "70",
@@ -3948,7 +3941,7 @@ window.JINAN_PAPERS.push({
               "glad adj. 高兴的；欣喜的"
             ]
           },
-          "stemZh": "最后，如果这场派对办得很成功，你也会感到十分高兴。"
+          "stemZh": "最后，如果这场派对______ (be) 成功的，你也会感到高兴。"
         }
       ],
       "translation": [
@@ -3997,13 +3990,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "When Mr. Green [[65|opened]] the door, he found the room was dark. He couldn't see [[66|clearly]].",
-          "zh": "当格林先生推开门时，他发现房间里漆黑一片，看不清楚。",
+          "zh": "当格林先生打开门时，他发现房间里漆黑一片，看不清楚。",
           "words": []
         },
         {
           "para": 1,
           "en": "Suddenly, a lion caught him. He was a little afraid.",
-          "zh": "突然，一只“狮子”抓住了他，他吓了一跳。",
+          "zh": "突然，一只“狮子”抓住了他，他有点害怕。",
           "words": []
         },
         {
@@ -4027,7 +4020,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "All of them said to Mr. Green, \"Happy birthday!\" Mr. Green smiled happily.",
-          "zh": "所有人齐声对格林先生说：“生日快乐！”格林先生开心地笑了。",
+          "zh": "他们所有人都对格林先生说：“生日快乐！”格林先生开心地笑了。",
           "words": []
         },
         {
@@ -4051,7 +4044,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Finally, if the party [[70|is]] successful, you will feel glad.",
-          "zh": "最后，如果这场派对办得很成功，你也会感到十分欣喜。",
+          "zh": "最后，如果这场派对办得很成功，你也会感到高兴。",
           "words": [
             {
               "w": "successful",
@@ -4074,7 +4067,6 @@ window.JINAN_PAPERS.push({
         "Where are the students going? They travel to fishing villages and farming villages in China. Some even go to English classes in England. Wherever they go, these travel programs help students get around. What's more, they can learn a lot from traveling. ___74___ It's an experience that students will never forget.",
         "___75___ Fishing and farming villagers have a hard time in some places. It was not easy for them to make enough money. But now many people come to visit their villages. Visitors and groups of students' coming every year bring them a lot of income(收入) and a better life."
       ],
-      "passageZh": "如今，学生们正在尝试一种全新的旅行方式。过去，他们只能去博物馆，这对青少年来说很无聊。他们常常乘公交车前往，许多人在博物馆里昏昏欲睡，旅途中几乎毫无乐趣。但现在他们可以走出户外，参加各种户外活动。他们可以去工厂、乡村以及许多其他自己喜欢的地方。他们探索广阔的大自然、向社会学习，其中一些人甚至会前往遥远的地方。\n体验式教育如今在许多国家都非常流行。它在中国也正变得越来越受欢迎。看看中国最大的旅游机构——中国国际旅行社总社就知道了，它为学生和学校提供了超过300个不同的旅行项目。2023年有超过33所学校参与了这些项目。\n学生们都去哪里呢？他们前往中国的渔村和农庄，有些人甚至前往英国上英语课。无论走到哪里，这些旅行项目都能帮助学生们四处走走看看。更重要的是，他们能从旅行中学到很多东西。通过这样做，他们可以学会如何关爱他人。这是学生们永生难忘的经历。\n旅行对农民和渔民同样大有好处。在一些地方，渔民和农民过着艰难的生活，赚到足够的钱并不容易。但现在许多人前来参观他们的村庄。每年络绎不绝的游客和学生团体为他们带来了可观的收入和更美好的生活。",
       "sharedOptions": [
         {
           "key": "A",
@@ -4400,7 +4392,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "But now they can go outdoors and take some outdoor activities.",
-          "zh": "但现在他们可以走出户外，参加各种户外活动。",
+          "zh": "但现在他们可以走出户外，参加一些户外活动。",
           "words": []
         },
         {
@@ -4471,7 +4463,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They travel to fishing villages and farming villages in China. Some even go to English classes in England.",
-          "zh": "他们前往中国的渔村和农庄，有些人甚至前往英国上英语课。",
+          "zh": "他们前往中国的渔村和农村，有些人甚至前往英国上英语课。",
           "words": []
         },
         {
@@ -4489,7 +4481,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "What's more, they can learn a lot from traveling.",
-          "zh": "更重要的是，他们能从旅行中学到很多东西。",
+          "zh": "而且，他们能从旅行中学到很多东西。",
           "words": []
         },
         {
@@ -4513,7 +4505,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[75|Traveling is also good for the farmers and fishermen.]]",
-          "zh": "旅行对农民和渔民同样大有好处。",
+          "zh": "旅行对农民和渔民同样有好处。",
           "words": []
         },
         {
@@ -4537,7 +4529,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Visitors and groups of students' coming every year bring them a lot of income(收入) and a better life.",
-          "zh": "每年络绎不绝的游客和学生团体为他们带来了可观的收入和更美好的生活。",
+          "zh": "每年到来的游客和学生团体给他们带来了很多收入和更好的生活。",
           "words": [
             {
               "w": "income",
@@ -4961,7 +4953,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "First, although you are shy, why not join a school club or smile at your classmates first? If you share your hobbies with others, you will make friends more easily.",
-          "zh": "首先，尽管你比较内向害羞，何不加入一个校园社团，或者先主动朝同学微笑呢？如果你和别人分享自己的爱好，你就会更容易交到朋友。",
+          "zh": "首先，尽管你很害羞，何不加入一个校园社团，或者先主动朝同学微笑呢？如果你和别人分享自己的爱好，你就会更容易交到朋友。",
           "words": [
             {
               "w": "smile at",
@@ -4995,7 +4987,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Finally, making a weekly study plan will help you improve your grades. Finish your homework on time and review key points every evening.",
-          "zh": "最后，制定一份每周学习计划会帮助你提高成绩。每天按时完成作业，并在晚上复习重点知识。",
+          "zh": "最后，制定一份每周学习计划会帮助你提高成绩。按时完成作业，并在每天晚上复习重点知识。",
           "words": [
             {
               "w": "study plan",
@@ -5231,7 +5223,7 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "First, although you are shy, why not join a school club or smile at your classmates first?",
-            "zh": "首先，尽管你比较内向，何不加入一个校园社团或先主动朝同学微笑呢？",
+            "zh": "首先，尽管你很害羞，何不加入一个校园社团，或者先主动朝同学微笑呢？",
             "pattern": "Although ..., why not do A or do B?",
             "note": "让步从句衔接委婉建议问句，贴心自然且避免 although/but 连用错句。"
           },

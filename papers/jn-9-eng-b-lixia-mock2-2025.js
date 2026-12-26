@@ -122,8 +122,8 @@ window.JINAN_PAPERS.push({
           "stemZh": "选出你所听到的句子。",
           "optionsZh": {
             "A": "那是你的体育老师吗？",
-            "B": "他养宠物了吗？",
-            "C": "你能顺路载我一程吗？"
+            "B": "他有宠物吗？",
+            "C": "你能载我一程吗？"
           }
         },
         {
@@ -471,7 +471,7 @@ window.JINAN_PAPERS.push({
               "whether conj. 是否"
             ]
           },
-          "stemZh": "莎拉邀请李明明天去做什么？",
+          "stemZh": "莎拉请李明明天去做什么？",
           "optionsZh": {
             "A": "去徒步远足。",
             "B": "去购物。",
@@ -840,8 +840,7 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "visualId": "eng9b_lx_m2_25_read_a",
       "passageTitle": "The Place for Spring Fun",
-      "passage": "**The Place for Spring Fun**\n\n**You can do lots of fun activities at Uncle Bob's Farm Day Camp:**\n* Feed the chickens.\n* Make rose flower cakes.\n* See how horseshoes are made.\n* Sleep in the tent at night.\n\n**When & Where**\n* Every Saturday in April, 10:00 a.m.–4:00 p.m.\n* Uncle Bob's farm, 102 Green Road\n\n**How much**\n* $24 for an adult and a kid\n* $5 more for each another person\n\n**How to join**\nBring a parent to the Uncle Bob's office and sign up (报名).\n\n**What to wear**\nJeans and a T-shirt",
-      "passageZh": "**春日欢乐好去处**\n\n**在鲍勃叔叔的农场日营，你可以体验许多有趣的活动：**\n• 喂小鸡。\n• 制作玫瑰鲜花饼。\n• 观看马蹄铁是如何制作的。\n• 晚上睡在帐篷里。\n\n**时间与地点**\n• 四月的每个周六，上午 10:00 至下午 4:00\n• 鲍勃叔叔的农场，格林路 102 号\n\n**费用标准**\n• 一名成人加一名儿童共 24 美元\n• 每增加一人另加 5 美元\n\n**报名方式**\n带一位家长前往鲍勃叔叔的办公室报名。\n\n**着装要求**\n牛仔裤和 T 恤衫",
+      "passage": "**The Place for Spring Fun**\n\n**You can do lots of fun activities at Uncle Bob's Farm Day Camp:**\n* Feed the chickens.\n* Make rose flower cakes.\n* See how horseshoes are made.\n* Sleep in the tent at night.\n\n**When & Where**\n* Every Saturday in April, 10:00 a.m.–4:00 p.m.\n* Uncle Bob's farm, 102 Green Road\n\n**How much**\n* $24 for an adult and a kid\n* $5 more for each additional person\n\n**How to join**\nBring a parent to Uncle Bob's office and sign up (报名).\n\n**What to wear**\nJeans and a T-shirt",
       "handout": {
         "title": "阅读 A 篇讲义 · 宣传海报精准扫读与费用计算",
         "corePoints": [
@@ -913,7 +912,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "How much · $24 for an adult and a kid · $5 more for each another person",
+          "en": "How much · $24 for an adult and a kid · $5 more for each additional person",
           "zh": "费用：一名成人和一名儿童 24 美元；每增加一人另加 5 美元。",
           "words": [
             {
@@ -925,7 +924,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "How to join · Bring a parent to the Uncle Bob's office and sign up (报名).",
+          "en": "How to join · Bring a parent to Uncle Bob's office and sign up (报名).",
           "zh": "报名方式：带一位家长到鲍勃叔叔的办公室报名。",
           "words": [
             {
@@ -1030,7 +1029,7 @@ window.JINAN_PAPERS.push({
               "April 四月"
             ]
           },
-          "stemZh": "你什么时候可以去农场参加这些活动？",
+          "stemZh": "你什么时候可以去农场享受这些活动？",
           "optionsZh": {
             "A": "4 月 19 日周六上午 9 点。",
             "B": "4 月 26 日周六下午 1 点。",
@@ -1065,7 +1064,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "knowledgePoint": "数字计算 · 单复数人数识别与票价计算",
           "keyPoint": "数字计算 · 单复数人数识别与票价计算",
-          "analysis": "**① 原文定位**：**How much** 栏写明：**$24 for an adult and a kid**（一大一小共 24 美元），**$5 more for each another person**（每增加一人加收 5 美元）。\n**② 精确计算**：题干为 **a kid with his parents**，注意 **parents** 为复数（父母 2 名成人）+ 1 名孩子 = **2 名成人 + 1 名儿童**。其中一大一小花费 $24，多出的 1 名成人再加 $5，合计 $24 + $5 = **$29**。\n**结论**：官方答案：B。",
+          "analysis": "**① 原文定位**：**How much** 栏写明：**$24 for an adult and a kid**（一大一小共 24 美元），**$5 more for each additional person**（每增加一人加收 5 美元）。\n**② 精确计算**：题干为 **a kid with his parents**，注意 **parents** 为复数（父母 2 名成人）+ 1 名孩子 = **2 名成人 + 1 名儿童**。其中一大一小花费 $24，多出的 1 名成人再加 $5，合计 $24 + $5 = **$29**。\n**结论**：官方答案：B。",
           "handout": {
             "core": "1 孩 + 2 家长（parents）= $24（一大一小）+ $5（另加一人）= $29 → B。",
             "trap": "紧盯 parents 的复数 -s！若误算成 1 位家长会错选 A（$24）。",
@@ -1109,7 +1108,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "knowledgePoint": "细节定位 · 报名条件同义替换",
           "keyPoint": "细节定位 · 报名条件同义替换",
-          "analysis": "**① 原文定位**：**How to join** 栏明确要求：**Bring a parent to the Uncle Bob's office and sign up (报名).**（带一位家长去办公室报名）。\n**② 逐项排除**：\n- A 项把原文的 Jeans（牛仔裤）偷换成了 shorts（短裤），错误；\n- B 项拍照、D 项种花原文均未提及；\n- C 项 Have a parent come with you 与 Bring a parent 同义。\n**结论**：官方答案：C。",
+          "analysis": "**① 原文定位**：**How to join** 栏明确要求：**Bring a parent to Uncle Bob's office and sign up (报名).**（带一位家长去办公室报名）。\n**② 逐项排除**：\n- A 项把原文的 Jeans（牛仔裤）偷换成了 shorts（短裤），错误；\n- B 项拍照、D 项种花原文均未提及；\n- C 项 Have a parent come with you 与 Bring a parent 同义。\n**结论**：官方答案：C。",
           "handout": {
             "core": "Bring a parent ... and sign up → Have a parent come with you（C）。",
             "trap": "A 项把 Jeans 偷换成 shorts，是经典细节偷换干扰项。",
@@ -1180,8 +1179,7 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。阅读短文，从每题所给的A、B、C、D四个选项中选出最佳选项。",
       "type": "mcq",
       "passageTitle": "The Teacher Who Closed His Eyes",
-      "passage": "One day on the street, Mr. Wilson met a young man, who asked him, \"Do you remember me?\" Mr. Wilson said, \"No.\" Then the young man told him he was his student and now he was a teacher as well. Mr. Wilson asked the young man at what time he decided to be a teacher.\n\nThe young man then told him the following story:\n\nWhen I was a little boy, I used to be very quiet. At that time my parents were busy with their work. I had to live with my grandparents. It seemed that nobody cared much about me.\n\nOne day, a friend of mine, Martin, came in with a nice new watch. It was shiny brightly in the sun and I knew I wanted it. I took it out of Martin's pocket.\n\nShortly later, Martin noticed that his watch was missing and immediately told you about it. You told the class that whoever took it, he should return it. I didn't give it back. You closed the door and told us all to stand up and form a circle. You were going to search our pockets. However, you asked us to close our eyes because you would only look for his watch if we all had our eyes closed.\n\nYou searched my pocket and found the watch there. You kept searching everyone's pockets and when you were done, you said, \"We have the watch.\" You never said who took the watch to save my dignity (尊严) forever. But it was the greatest shame of my life. You never said anything. You never shouted at me or took me aside to give me a lesson. I received your message clearly.\n\n\"Do you remember this story, Mr. Wilson?\" The old man answered, \"Yes. I remember the situation with the missing watch. I was looking for it in everyone's pocket. I didn't remember you because I closed my eyes, too. You know, young man, I gave knowledge and I also did what a teacher would do for students.\"",
-      "passageZh": "一天在街上，威尔逊先生遇到了一位年轻人。年轻人问他：“您还记得我吗？”威尔逊先生说：“不记得了。”于是年轻人告诉他，自己曾是他的学生，如今也成了一名老师。威尔逊先生便问年轻人，他是什么时候决定当老师的。\n\n年轻人随后向他讲述了下面这个故事：\n\n“我小时候非常安静。那时父母忙于工作，我不得不和祖父母一起生活。似乎没有人在意我。\n\n有一天，我的朋友马丁带着一块漂亮的新手表来到班上。手表在阳光下闪闪发光，我心里很想要它，就从马丁口袋里把它拿走了。\n\n没过多久，马丁发现手表丢了，立刻告诉了您。您告诉全班，不管是谁拿的，都应该归还。我没有还回去。您关上门，让我们全部站起来围成一圈，准备搜查大家的口袋。不过，您让我们闭上眼睛，说只有大家都闭上眼您才会去寻找手表。\n\n您搜到我的口袋，在那里找到了手表。您没有停下，而是继续搜完了每个人的口袋，搜完后才说：‘手表找到了。’您从未说出是谁拿了手表，永远保住了我的尊严。但那是我一生中最大的羞愧。您什么也没说，既没有冲我大喊大叫，也没有把我拉到一旁训斥一顿。我清清楚楚地领会了您的用意。\n\n‘威尔逊先生，您还记得这件事吗？’”老人回答道：“记得。我记得手表失窃的那件事，当时我在每个人的口袋里寻找。我没认出你，是因为当时我也闭上了眼睛。年轻人，你知道的，我传授知识，也做了老师该为学生做的事。”",
+      "passage": "One day on the street, Mr. Wilson met a young man, who asked him, \"Do you remember me?\" Mr. Wilson said, \"No.\" Then the young man told him he was his student and now he was a teacher as well. Mr. Wilson asked the young man at what time he decided to be a teacher.\n\nThe young man then told him the following story:\n\nWhen I was a little boy, I used to be very quiet. At that time my parents were busy with their work. I had to live with my grandparents. It seemed that nobody cared much about me.\n\nOne day, a friend of mine, Martin, came in with a nice new watch. It was shining brightly in the sun and I knew I wanted it. I took it out of Martin's pocket.\n\nShortly later, Martin noticed that his watch was missing and immediately told you about it. You told the class that whoever took it, he should return it. I didn't give it back. You closed the door and told us all to stand up and form a circle. You were going to search our pockets. However, you asked us to close our eyes because you would only look for his watch if we all had our eyes closed.\n\nYou searched my pocket and found the watch there. You kept searching everyone's pockets and when you were done, you said, \"We have the watch.\" You never said who took the watch to save my dignity (尊严) forever. But it was the greatest shame of my life. You never said anything. You never shouted at me or took me aside to give me a lesson. I received your message clearly.\n\n\"Do you remember this story, Mr. Wilson?\" The old man answered, \"Yes. I remember the situation with the missing watch. I was looking for it in everyone's pocket. I didn't remember you because I closed my eyes, too. You know, young man, I gave knowledge and I also did what a teacher would do for students.\"",
       "handout": {
         "title": "阅读 B 篇讲义 · 记叙文人物情感与温情主旨把握",
         "corePoints": [
@@ -1209,7 +1207,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Mr. Wilson said, \"No.\" Then the young man told him he was his student and now he was a teacher as well.",
-          "zh": "威尔逊先生说：“不记得。”接着年轻人告诉他，自己是他的学生，如今也成了一名老师。",
+          "zh": "威尔逊先生说：“不记得。”接着年轻人告诉他，自己曾是他的学生，现在也是一名老师。",
           "words": [
             {
               "w": "as well",
@@ -1274,13 +1272,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "One day, a friend of mine, Martin, came in with a nice new watch.",
-          "zh": "一天，我的朋友马丁戴着一块漂亮的新手表进来。",
+          "zh": "一天，我的一个朋友马丁带着一块漂亮的新手表走了进来。",
           "words": []
         },
         {
           "para": 4,
-          "en": "It was shiny brightly in the sun and I knew I wanted it. I took it out of Martin's pocket.",
-          "zh": "它在阳光下闪闪发亮，我心里很想要，便从马丁口袋里拿走了它。",
+          "en": "It was shining brightly in the sun and I knew I wanted it. I took it out of Martin's pocket.",
+          "zh": "它在阳光下闪闪发亮，我知道自己想要它。我把它从马丁的口袋里拿了出来。",
           "words": [
             {
               "w": "shiny",
@@ -1314,7 +1312,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "You told the class that whoever took it, he should return it. I didn't give it back.",
-          "zh": "您对全班说不管谁拿了都应该归还，但我没有交出来。",
+          "zh": "您对全班说，不管是谁拿了它，都应该还回来。我没有还回去。",
           "words": [
             {
               "w": "whoever",
@@ -1349,7 +1347,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "You searched my pocket and found the watch there. You kept searching everyone's pockets and when you were done, you said, \"We have the watch.\"",
-          "zh": "您搜到我口袋并找到了手表，但您依然搜完了每个人的口袋，结束后才说“手表找到了”。",
+          "zh": "您搜了我的口袋，在那里找到了手表。您继续搜每个人的口袋，搜完以后，您说：“手表找到了。”",
           "words": []
         },
         {
@@ -1379,7 +1377,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "You never said anything. You never shouted at me or took me aside to give me a lesson.",
-          "zh": "您什么都没说，没吼我，也没把我拉到一旁训斥。",
+          "zh": "您从来没有说过什么。您从来没有吼过我，也没有把我拉到一旁教训我。",
           "words": [
             {
               "w": "take sb. aside",
@@ -1397,7 +1395,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "\"Do you remember this story, Mr. Wilson?\" The old man answered, \"Yes. I remember the situation with the missing watch. I was looking for it in everyone's pocket. I didn't remember you because I closed my eyes, too. You know, young man, I gave knowledge and I also did what a teacher would do for students.\"",
-          "zh": "“威尔逊先生，您记得这个故事吗？”老人答道：“记得，我记得丢手表的事，当时我在每个人口袋里找。我没记住你是因为我也闭上了眼睛。年轻人，我传授知识，也做了老师会为学生做的事。”",
+          "zh": "“威尔逊先生，您记得这个故事吗？”老人答道：“记得，我记得丢手表的事，当时我在每个人口袋里找。我没记住你是因为我也闭上了眼睛。你知道，年轻人，我传授知识，也做了一位老师会为学生做的事。”",
           "words": [
             {
               "w": "situation",
@@ -1585,7 +1583,7 @@ window.JINAN_PAPERS.push({
             "A": "因为他的学生太多了。",
             "B": "因为这个年轻人变化很大。",
             "C": "因为他并不关心这个年轻人。",
-            "D": "因为他搜查口袋时也闭着眼睛。"
+            "D": "因为他搜查口袋时闭着眼睛。"
           }
         },
         {
@@ -1640,8 +1638,7 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。阅读科普说明文，从每题所给的A、B、C、D四个选项中选出最佳选项。",
       "type": "mcq",
       "passageTitle": "Ethiopian Wolves: Unexpected Pollinators",
-      "passage": "Ethiopian wolves (埃塞俄比亚狼) mostly choose mice and rabbits as their main food resources. However, these animals also have a sweet tooth. They sometimes drink nectar (花蜜) from flowers, scientists say. The research was published in the journal *Ecology*.\n\nThis points to an unexpected role for wolves in the ecosystem: pollinators (传粉者). As a wolf licks (舔) the nectar from a flower, its nose and mouth get covered in pollen. The fine powder then gets passed from flower to flower.\n\nWhen we think of pollinators, birds and bees often come to mind. But it turns out that mammals have joined the party as well. They are usually small animals, such as squirrels and bats. Ethiopian wolves, however, weigh about 15 kilograms. They are the first large carnivorous predators (食肉性捕食者) known to use flowers as a sugary snack.\n\nLocal people have seen wolves lick red hot poker flowers for many years. The nectar of the flower is pleasantly sweet. This behavior, however, hadn't been recorded in a scientific paper.\n\nSandra Lai is an ecologist at the University of Oxford. Two years ago, she learned about the wolves' unusual behavior. She wanted to see if the rumors (谣传) were true. Do they go from flower to flower like a busy bee? She decided to find out more.\n\nIn May and June 2023, Lai and her team followed six Ethiopian wolves. These wolves came from three different packs. Four of them visited just a handful of mature flowers to drink from them, while the other two enjoyed more than 20 flowers.\n\nSince the wolves belong to different packs, Lai says the behavior appears to be a widespread practice. But it's unclear whether the pollen carried by wolves help flowers bear fruit.\n\nEven so, the new finding is exciting enough. It suggests that the relationships between plants and animals are beyond our imagination.\n\nResearchers hope this report will help protect the Ethiopian wolf. The species gets the title of the rarest wolf in the world. It's also Africa's endangered carnivore. Fewer than 500 are believed to be alive today. They can only be found in the Ethiopian highlands.",
-      "passageZh": "埃塞俄比亚狼主要以老鼠和兔子作为主要食物来源。不过，这些动物也爱吃甜食。科学家说，它们有时会吸食花朵中的花蜜。这项研究发表在《生态学》期刊上。\n\n这指向了狼在生态系统中的一个意想不到的角色：传粉者。当狼舔食花蜜时，它的口鼻会沾满花粉，随后这些细小粉末便从一朵花传到另一朵花。\n\n提到传粉者，人们常想到鸟类和蜜蜂。但事实证明，哺乳动物也加入了这一行列，它们通常是松鼠和蝙蝠等小型动物。然而，埃塞俄比亚狼体重约 15 千克，是已知首批以花朵作为甜食零食的大型食肉性捕食者。\n\n多年来当地人一直见到狼舔食火炬花。这种花的花蜜清甜可口，但这一行为此前从未载入科学论文。\n\n桑德拉·赖是牛津大学的一位生态学家。两年前，她得知了狼群这一不寻常的行为，想验证这些谣传是否属实：它们真像忙碌的蜜蜂那样从一朵花走向另一朵花吗？她决定进一步调查。\n\n2023 年 5 月至 6 月，赖和团队追踪了来自三个不同狼群的六只埃塞俄比亚狼。其中四只只吸食了几朵成熟花朵的花蜜，另外两只则享用了超过 20 朵花。\n\n由于这些狼属于不同狼群，赖认为该行为似乎颇为普遍，但尚不清楚狼携带的花粉能否帮助花朵结果。\n\n即便如此，这一新发现已足够令人振奋，表明动植物之间的关系远超我们的想象。\n\n研究人员希望这份报告有助于保护埃塞俄比亚狼。它被誉为世界上最稀有的狼，也是非洲濒危食肉动物，据信目前仅存不足 500 只，只分布在埃塞俄比亚高原。",
+      "passage": "Ethiopian wolves (埃塞俄比亚狼) mostly choose mice and rabbits as their main food resources. However, these animals also have a sweet tooth. They sometimes drink nectar (花蜜) from flowers, scientists say. The research was published in the journal *Ecology*.\n\nThis points to an unexpected role for wolves in the ecosystem: pollinators (传粉者). As a wolf licks (舔) the nectar from a flower, its nose and mouth get covered in pollen. The fine powder then gets passed from flower to flower.\n\nWhen we think of pollinators, birds and bees often come to mind. But it turns out that mammals have joined the party as well. They are usually small animals, such as squirrels and bats. Ethiopian wolves, however, weigh about 15 kilograms. They are the first large carnivorous predators (食肉性捕食者) known to use flowers as a sugary snack.\n\nLocal people have seen wolves lick red hot poker flowers for many years. The nectar of the flower is pleasantly sweet. This behavior, however, hadn't been recorded in a scientific paper.\n\nSandra Lai is an ecologist at the University of Oxford. Two years ago, she learned about the wolves' unusual behavior. She wanted to see if the rumors (谣传) were true. Do they go from flower to flower like a busy bee? She decided to find out more.\n\nIn May and June 2023, Lai and her team followed six Ethiopian wolves. These wolves came from three different packs. Four of them visited just a handful of mature flowers to drink from them, while the other two enjoyed more than 20 flowers.\n\nSince the wolves belong to different packs, Lai says the behavior appears to be a widespread practice. But it's unclear whether the pollen carried by wolves helps flowers bear fruit.\n\nEven so, the new finding is exciting enough. It suggests that the relationships between plants and animals are beyond our imagination.\n\nResearchers hope this report will help protect the Ethiopian wolf. The species gets the title of the rarest wolf in the world. It's also Africa's endangered carnivore. Fewer than 500 are believed to be alive today. They can only be found in the Ethiopian highlands.",
       "handout": {
         "title": "阅读 C 篇讲义 · 科普说明文写作手法、科研态度与文章出处",
         "corePoints": [
@@ -1739,7 +1736,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "As a wolf licks (舔) the nectar from a flower, its nose and mouth get covered in pollen.",
-          "zh": "当狼舔食花蜜时，它的鼻子和嘴巴会沾满花粉。",
+          "zh": "当狼从花朵上舔食花蜜时，它的鼻子和嘴巴会沾满花粉。",
           "words": [
             {
               "w": "lick",
@@ -1768,7 +1765,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "When we think of pollinators, birds and bees often come to mind.",
-          "zh": "提到传粉者，人们脑海中常浮现鸟类和蜜蜂。",
+          "zh": "当我们想到传粉者时，脑海中常常会浮现鸟类和蜜蜂。",
           "words": [
             {
               "w": "come to mind",
@@ -1826,7 +1823,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They are the first large carnivorous predators (食肉性捕食者) known to use flowers as a sugary snack.",
-          "zh": "它们是已知首批把花朵当甜点食用的大型食肉性捕食者。",
+          "zh": "它们是已知的首批把花朵当作含糖小零食的大型食肉性捕食者。",
           "words": [
             {
               "w": "carnivorous predator",
@@ -1855,7 +1852,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The nectar of the flower is pleasantly sweet.",
-          "zh": "这种花的花蜜清甜可口。",
+          "zh": "这种花的花蜜甜甜的，令人愉悦。",
           "words": [
             {
               "w": "pleasantly",
@@ -1915,13 +1912,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Do they go from flower to flower like a busy bee?",
-          "zh": "它们真的会像忙碌的蜜蜂那样从一朵花奔向另一朵花吗？",
+          "zh": "它们会像忙碌的蜜蜂那样从一朵花奔向另一朵花吗？",
           "words": []
         },
         {
           "para": 5,
           "en": "She decided to find out more.",
-          "zh": "她决定深入查明真相。",
+          "zh": "她决定查明更多情况。",
           "words": [
             {
               "w": "find out",
@@ -1957,7 +1954,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Four of them visited just a handful of mature flowers to drink from them, while the other two enjoyed more than 20 flowers.",
-          "zh": "其中四只只拜访了几朵成熟的花朵吸蜜，而另外两只则享用了超过 20 朵花。",
+          "zh": "其中四只狼仅仅拜访了少数几朵成熟的花，从中吸食花蜜，而另外两只狼则享用了 20 多朵花。",
           "words": [
             {
               "w": "a handful of",
@@ -1985,7 +1982,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "But it's unclear whether the pollen carried by wolves help flowers bear fruit.",
+          "en": "But it's unclear whether the pollen carried by wolves helps flowers bear fruit.",
           "zh": "但目前尚不清楚狼携带的花粉能否帮助花朵结果。",
           "words": [
             {
@@ -2010,7 +2007,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "It suggests that the relationships between plants and animals are beyond our imagination.",
-          "zh": "它表明动植物之间的关系远超我们的想象。",
+          "zh": "它表明动植物之间的关系超出了我们的想象。",
           "words": [
             {
               "w": "beyond one's imagination",
@@ -2034,7 +2031,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "The species gets the title of the rarest wolf in the world.",
-          "zh": "该物种素有“世界上最稀有狼种”之称。",
+          "zh": "该物种获得了“世界上最稀有的狼”的称号。",
           "words": [
             {
               "w": "species",
@@ -2080,7 +2077,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "They can only be found in the Ethiopian highlands.",
-          "zh": "它们仅栖息于埃塞俄比亚高原地区。",
+          "zh": "只有在埃塞俄比亚高原才能找到它们。",
           "words": [
             {
               "w": "highlands",
@@ -2215,7 +2212,7 @@ window.JINAN_PAPERS.push({
               "rumor n. 谣传；传闻"
             ]
           },
-          "stemZh": "在第五段中，桑德拉·赖对狼的这种行为持什么态度？",
+          "stemZh": "在第五段中，桑德拉·赖怎么看狼的这种行为？",
           "optionsZh": {
             "A": "令人惊讶的。",
             "B": "怀疑的。",
@@ -2303,7 +2300,7 @@ window.JINAN_PAPERS.push({
               "business ad 商业广告"
             ]
           },
-          "stemZh": "这篇文章最可能节选自哪里？",
+          "stemZh": "这篇文章可能选自哪里？",
           "optionsZh": {
             "A": "一本故事书。",
             "B": "一首现代诗。",
@@ -2320,13 +2317,12 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "Hope Justman and China's Old Road to Shu",
       "passage": "\"The road to Shu is difficult, even more difficult than climbing to the blue sky,\" as Li Bai's poem goes. For over two thousand years, the ancient road system has been a treasure of Chinese culture. But for American scholar Hope Justman, it is even more than that. She sees it as a living record of history worthy of UNESCO World Heritage status.\n\nShe visited an exhibition in Boston when she was in college, where a painting drew her attention. Huge mountains, verdant trees, and mountain streams made that painting look deep and gorgeous, with a certain sense of mystery. **<u>Intrigued</u>** by the mystery, Justman's journey with the Shu Road system began in 2001. Since then, she has hiked the \"greatest road\" in China 24 times in 24 years. \"It is a timeless experience for me,\" she says. She can't forget walking on the ancient flagstones under the shade of the centuries-old cypresses (柏树).\n\nIn 2007, Justman published her book, *Guide to Hiking China's Old Road to Shu*. She still remembers the biggest challenge in writing it: finding the real road. When she finally found a section of the road system with the help of the locals, she was very excited. That gave her hope that \"more sections of the road to Shu might have survived.\" Justman believes that readers will find her book very helpful, as most of them do not know the ancient road still exists and can be hiked for many hours. In October this year, the Chinese version of her book was published.\n\nThe Three Kingdoms period is Justman's favorite part of the road's history. Many of the battles between Shu and Wei took place here. Many towns along the road still have temples to honor the heroes of that time.\n\nJustman's love for the ancient road system never fades, and she is pleased to see that China has worked hard to protect it. Big projects have been carried out to improve its condition. For example, damaged stones have been repaired and benches have been added for hikers. But this raises an interesting question. Li Bai and Du Fu described in their poems how dangerous it could be to travel along the road. But if both great poets were alive today, would they be inspired to write any new poems? Justman says, \"No.\"",
-      "passageZh": "正如李白诗中所写：“蜀道之难，难于上青天。”两千多年来，这套古老的道路系统一直是中华文化的瑰宝。但对美国学者贾和普（Hope Justman）而言，它远不止于此。她视之为一部活的历史记录，值得列入联合国教科文组织世界遗产名录。\n\n大学时她在波士顿参观一场展览，一幅画作吸引了她的注意。巍峨的群山、青翠的树木和山间溪流让那幅画显得深邃壮丽，透着几分神秘感。被这份神秘深深吸引，贾和普与古蜀道的缘分从 2001 年开始。自那以后，24 年间她已 24 次徒步走过中国这条“最伟大的古道”。“这对我来说是一段超越时光的体验。”她说，自己忘不了在数百年古柏树荫下踩着古老青石板行走的感受。\n\n2007 年，贾和普出版了《中国古蜀道徒步指南》一书。她至今记得写作过程中最大的挑战：找到真正的古道。在当地人的帮助下，当她终于找到古道的一段遗迹时，她激动不已，这让她燃起希望——“或许还有更多段古蜀道留存了下来。”贾和普相信读者会觉得这本书非常有用，因为大多数人不知道古蜀道依然存在，而且可以徒步数小时。今年十月，该书中文版正式出版。\n\n三国时期是贾和普最喜欢的古蜀道历史篇章。蜀魏之间的许多战役曾发生在这里，沿途许多城镇至今仍保留着纪念当时英雄的祠庙。\n\n贾和普对古蜀道的热爱从未消退，看到中国倾力保护古道她十分欣慰。多项大型工程已经实施以改善古道条件，例如破损石板得到修复，还为徒步者增添了长椅。但这引发了一个耐人寻味的问题：李白和杜甫曾在诗中写下沿路跋涉的艰险，可如果两位大诗人活在今天，他们还会被触动而写下新诗吗？贾和普答道：“不会。”",
       "handout": {
         "title": "阅读 D 篇讲义 · 熟词生义/词义猜测、段落主旨与深层推理",
         "corePoints": [
           "第 37 题语境猜词（**Intrigued**）：前文刚铺垫画作 `drew her attention`、`deep and gorgeous`、`with a certain sense of mystery`，后文紧接她因此坚持 24 年徒步 24 次，可知 `Intrigued by the mystery` 意为“被神秘感**深深迷住**”→ **Fascinated**（A）。",
           "第 38 题段落大意抓核心：第 3 段围绕写书与寻路过程展开（published her book → biggest challenge in writing it: finding the real road → found a section → book's usefulness & Chinese version），精准概括为 **The process and challenges in writing**（D）。",
-          "第 40 题文末反问巧推理：李白、杜甫当年之所以吟出《蜀道难》，是因为旅途极度险峻（how dangerous it could be）；如今修缮石板、增设长椅让古道不再像过去那样险象环生，因此诗人不会再有当年那种惊险灵感 → **Because Shu road system is not as dangerous as it used to.**（C）。"
+          "第 40 题文末反问巧推理：李白、杜甫当年之所以吟出《蜀道难》，是因为旅途极度险峻（how dangerous it could be）；如今修缮石板、增设长椅让古道不再像过去那样险象环生，因此诗人不会再有当年那种惊险灵感 → **Because Shu road system is not as dangerous as it used to be.**（C）。"
         ],
         "vocabulary": [
           "living record 活的记录",
@@ -2417,7 +2413,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Huge mountains, verdant trees, and mountain streams made that painting look deep and gorgeous, with a certain sense of mystery.",
-          "zh": "巍峨群山、苍翠古木与山间溪流让那幅画显得深邃壮丽，透着一种神秘感。",
+          "zh": "巍峨群山、青翠的树木与山间溪流让那幅画显得深邃壮丽，带有某种神秘感。",
           "words": [
             {
               "w": "verdant",
@@ -2439,7 +2435,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "<u>Intrigued</u> by the mystery, Justman's journey with the Shu Road system began in 2001.",
-          "zh": "被这份神秘深深吸引，贾和普与古蜀道的情缘始于 2001 年。",
+          "zh": "贾和普被这份神秘所吸引，她与古蜀道系统的旅程始于 2001 年。",
           "words": [
             {
               "w": "intrigued",
@@ -2451,7 +2447,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Since then, she has hiked the \"greatest road\" in China 24 times in 24 years.",
-          "zh": "自那时起，24 年间她已 24 次徒步走过中国这条“最伟大的古道”。",
+          "zh": "自那时起，24 年间她已 24 次徒步走过中国这条“最伟大的道路”。",
           "words": [
             {
               "w": "hike",
@@ -2463,7 +2459,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"It is a timeless experience for me,\" she says.",
-          "zh": "“对我而言，这是一次超越时光的体验。”她说。",
+          "zh": "“对我而言，这是一种超越时光的体验。”她说。",
           "words": [
             {
               "w": "timeless",
@@ -2475,7 +2471,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "She can't forget walking on the ancient flagstones under the shade of the centuries-old cypresses (柏树).",
-          "zh": "她难忘在百年古柏树荫下漫步青石古道的时光。",
+          "zh": "她忘不了在树龄数百年的柏树树荫下，走在古老石板上的情景。",
           "words": [
             {
               "w": "flagstone",
@@ -2504,7 +2500,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She still remembers the biggest challenge in writing it: finding the real road.",
-          "zh": "她至今记得写书时最大的难题：找到真正的古道。",
+          "zh": "她至今记得写书时最大的难题：找到真正的那条路。",
           "words": [
             {
               "w": "challenge",
@@ -2516,7 +2512,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "When she finally found a section of the road system with the help of the locals, she was very excited.",
-          "zh": "当她在当地人帮助下终于找到其中一段古道时，她激动不已。",
+          "zh": "当她在当地人的帮助下终于找到这个道路系统的一段时，她非常激动。",
           "words": [
             {
               "w": "section",
@@ -2540,7 +2536,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Justman believes that readers will find her book very helpful, as most of them do not know the ancient road still exists and can be hiked for many hours.",
-          "zh": "贾和普相信读者会觉得她的书很有帮助，因为大多数人并不知道古蜀道依然存在且可以徒步数小时。",
+          "zh": "贾和普相信读者会觉得她的书很有帮助，因为他们大多数人并不知道这条古道依然存在，而且可以在上面徒步很多个小时。",
           "words": [
             {
               "w": "exist",
@@ -2552,7 +2548,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "In October this year, the Chinese version of her book was published.",
-          "zh": "今年十月，她这部书的中文版正式出版。",
+          "zh": "今年十月，她这本书的中文版出版了。",
           "words": [
             {
               "w": "version",
@@ -2564,7 +2560,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The Three Kingdoms period is Justman's favorite part of the road's history.",
-          "zh": "三国时期是古蜀道历史中贾和普最钟爱的篇章。",
+          "zh": "三国时期是古蜀道历史中贾和普最喜爱的部分。",
           "words": [
             {
               "w": "Three Kingdoms period",
@@ -2610,7 +2606,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Justman's love for the ancient road system never fades, and she is pleased to see that China has worked hard to protect it.",
-          "zh": "贾和普对古蜀道的热爱从未减退，看到中国大力保护古道她倍感欣慰。",
+          "zh": "贾和普对古蜀道的热爱从未减退，看到中国一直在努力保护它，她很高兴。",
           "words": [
             {
               "w": "fade",
@@ -2673,7 +2669,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Li Bai and Du Fu described in their poems how dangerous it could be to travel along the road.",
-          "zh": "李白和杜甫曾在诗中描绘沿此路跋涉是何等险峻。",
+          "zh": "李白和杜甫曾在诗中描绘沿着这条路行走会有多么危险。",
           "words": [
             {
               "w": "describe",
@@ -2738,7 +2734,7 @@ window.JINAN_PAPERS.push({
               "in one's eyes 在某人眼中"
             ]
           },
-          "stemZh": "在霍普·贾斯特曼（贾和普）眼中，蜀道是什么样的？",
+          "stemZh": "在贾和普（Hope Justman）眼中，蜀道是什么样的？",
           "optionsZh": {
             "A": "只是李白诗中的一个地方。",
             "B": "一部令人惊叹的活的历史记录。",
@@ -2871,7 +2867,7 @@ window.JINAN_PAPERS.push({
               "temple n. 寺庙；祠庙"
             ]
           },
-          "stemZh": "如今沿着古蜀道系统步行时，我们可能会看到哪些景象？\n① 几部新建的长电梯\n② 有数百年树龄的大树\n③ 纪念蜀汉英雄的祠庙\n④ 为游客增设的礼品店",
+          "stemZh": "如今沿着古蜀道系统步行时，我们可能会看到哪些景象？\n① 几部新建的长电梯\n② 有数百年树龄的树\n③ 纪念蜀汉英雄的祠庙\n④ 为游客增设的礼品店",
           "optionsZh": {
             "A": "①②",
             "B": "①④",
@@ -2896,7 +2892,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "Because Shu road system is not as dangerous as it used to."
+              "text": "Because Shu road system is not as dangerous as it used to be."
             },
             {
               "key": "D",
@@ -2932,7 +2928,6 @@ window.JINAN_PAPERS.push({
       "type": "gap75",
       "passageTitle": "Miniature Old Homes Keep Childhood Memories Alive",
       "passage": "Most people remember their childhood by looking at old photos or videos. ____41____ They make models of their old homes where they grew up.\n\nDu Yi, a Chinese miniature (微缩模型) artist, used to make models of historic buildings. One day, a friend asked him to make a model of his old home in the countryside. He thought it was meaningful, so he helped. After he posted a short video online, it went viral. He got tons of attention. ____42____\n\nDu often makes the miniature house 30 times smaller than its real size. It usually takes him one to two months to make a model with the pictures provided by customers. Hundreds of small pieces and about 50 different materials, including wood, paper, and materials straight from nature are used. ____43____ He can spend the whole week studying one building, trying to understand the story, shapes and colors. \"I have to be very careful about the details. ____44____\" Du says. His miniature houses are sold at a starting price of around 20,000 yuan.\n\n\"When I first saw the model of my old home, it took me back to my childhood. ____45____ Twigs (细枝) became swords, old cloth turned into kites, and empty cans transformed into little cars. His hands, rough but gentle, showed me how to find joy in simple things. Those moments stayed with me, even now.\" says Hao Wei, one of Du's customers.\n\nWhen a skillful hand meets the need of people, a good business starts.",
-      "passageZh": "大多数人通过翻看老照片或老视频来回忆童年。【41】但对一些人来说，他们选择用另一种方式来铭记童年。他们会把自己从小长大的老房子做成模型。\n\n中国微缩模型艺术家杜毅过去常制作古建筑模型。有一天，一位朋友请他为自己乡下的老房子做个模型。他觉得这很有意义，便帮了这个忙。他把短视频发到网上后迅速走红，收获了大量关注。【42】如今，他在网上拥有超过 20 万粉丝。\n\n杜毅制作的微缩老屋通常比实物缩小 30 倍。根据顾客提供的照片，他通常需要一到两个月才能完成一件模型，要用到数百个小部件以及包括木材、纸张和天然材料在内的约 50 种材料。【43】他经常实地走访村庄，更仔细地观察建筑细节。他可以花整整一周去研究一栋老屋，力求读懂它的故事、形制与色彩。“我对细节必须非常用心。【44】只要细节做好了，作品就会鲜活起来。”杜毅说。他的微缩老屋起售价在两万元左右。\n\n“当我第一次看到老家模型时，它立刻把我带回了童年。【45】爷爷教我用身边的物件做玩具。细枝变成宝剑，旧布化作风筝，空罐头变成小汽车。他那双粗糙却温柔的手教会我如何在简朴事物中发现快乐。那些瞬间至今仍留在我的心间。”杜毅的一位顾客郝伟说道。\n\n当一双巧手遇上人们的情感需求，一门好生意也就开启了。",
       "sharedOptions": [
         {
           "key": "A",
@@ -2952,7 +2947,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "But for some, they choose to remember it in another way.",
-          "zh": "但对一些人来说，他们选择用另一种方式来铭记它。"
+          "zh": "但对一些人来说，他们选择用另一种方式来回忆它。"
         },
         {
           "key": "E",
@@ -2967,7 +2962,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "The price of a model of your old homes is usually not very cheap.",
-          "zh": "一座老房子模型的价格通常并不便宜。"
+          "zh": "你老房子的模型，价格通常不是很便宜。"
         }
       ],
       "handout": {
@@ -2989,7 +2984,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Most people remember their childhood by looking at old photos or videos.",
-          "zh": "大多数人通过翻看老照片或老视频来怀念童年。",
+          "zh": "大多数人通过翻看老照片或老视频来回忆童年。",
           "words": [
             {
               "w": "childhood",
@@ -3001,13 +2996,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[41|But for some, they choose to remember it in another way.]]",
-          "zh": "但对一些人来说，他们选择用另一种方式来铭记它。",
+          "zh": "但对一些人来说，他们选择用另一种方式来回忆它。",
           "words": []
         },
         {
           "para": 1,
           "en": "They make models of their old homes where they grew up.",
-          "zh": "他们把自己成长过的老房子做成微缩模型。",
+          "zh": "他们给自己从小长大的老房子制作模型。",
           "words": [
             {
               "w": "grow up",
@@ -3019,7 +3014,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Du Yi, a Chinese miniature (微缩模型) artist, used to make models of historic buildings.",
-          "zh": "中国微缩模型艺术家杜毅过去常制作古建筑模型。",
+          "zh": "中国微缩模型艺术家杜毅过去常制作历史建筑的模型。",
           "words": [
             {
               "w": "miniature",
@@ -3048,7 +3043,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He thought it was meaningful, so he helped.",
-          "zh": "他觉得这很有意义，便欣然相助。",
+          "zh": "他觉得这很有意义，所以就帮了忙。",
           "words": [
             {
               "w": "meaningful",
@@ -3060,7 +3055,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "After he posted a short video online, it went viral.",
-          "zh": "他把制作过程拍成短视频发到网上后，视频迅速走红。",
+          "zh": "他把一段短视频发到网上后，视频迅速走红。",
           "words": [
             {
               "w": "go viral",
@@ -3090,7 +3085,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Du often makes the miniature house 30 times smaller than its real size.",
-          "zh": "杜毅通常按实物 1:30 的比例缩小制作微缩老屋。",
+          "zh": "杜毅常常把微缩房屋做成实际尺寸的三十分之一大小。",
           "words": [
             {
               "w": "real size",
@@ -3137,7 +3132,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He can spend the whole week studying one building, trying to understand the story, shapes and colors.",
-          "zh": "他会花整整一周研究一座建筑，努力体悟它的故事、形制与色彩。",
+          "zh": "他可以花整整一周研究一座建筑，努力弄懂它的故事、形状和颜色。",
           "words": [
             {
               "w": "shape",
@@ -3149,7 +3144,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"I have to be very careful about the details.",
-          "zh": "“我对细节必须格外用心。",
+          "zh": "“我必须非常仔细地对待细节。",
           "words": [
             {
               "w": "detail",
@@ -3173,7 +3168,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "His miniature houses are sold at a starting price of around 20,000 yuan.",
-          "zh": "他的微缩老屋起售价约两万元人民币。",
+          "zh": "他的微缩房屋起售价约两万元人民币。",
           "words": [
             {
               "w": "starting price",
@@ -3185,7 +3180,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"When I first saw the model of my old home, it took me back to my childhood.",
-          "zh": "“第一次看到老家模型时，它一下子把我带回了童年。",
+          "zh": "“第一次看到我老屋的模型时，它把我带回了童年。",
           "words": [
             {
               "w": "take sb. back to",
@@ -3220,7 +3215,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "His hands, rough but gentle, showed me how to find joy in simple things.",
-          "zh": "他那双粗糙却温柔的手教会我如何在简朴事物中发现快乐。",
+          "zh": "他那双粗糙却温柔的手教会我如何在简单的事物中找到快乐。",
           "words": [
             {
               "w": "rough",
@@ -3243,7 +3238,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "When a skillful hand meets the need of people, a good business starts.",
-          "zh": "当一双巧手遇上人们的深层需求，一门好生意就此诞生。",
+          "zh": "当一双巧手遇上人们的需求，一门好生意就此诞生。",
           "words": [
             {
               "w": "skillful",
@@ -3504,7 +3499,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读下面对话，从每题所给的A、B、C、D四个选项中选出最佳答案完成对话。",
       "type": "mcq",
       "passage": "Dave: Hi, Lucy! Did you watch the 2025 CCTV Spring Festival Gala (晚会)?\nLucy: Of course! ____46____ It's a big event for Chinese. What about you?\nDave: Me too. There were so many great programs. ____47____\nLucy: Yes! I really loved the YangBOT performance. The robots were so modern and cute.\nDave: Exactly. Did you notice the colors of their clothes?\nLucy: Yeah! ____48____ It really felt like the Spring Festival. What was your favorite part?\nDave: It was a song. When the Olympic winners sang *A Hero Inside* together, their voices were so powerful. ____49____\nLucy: Great! It also made me feel proud.\nDave: You see, the Spring Festival Gala is always full of joy and warmth.\nLucy: That's for sure! ____50____",
-      "passageZh": "戴夫：嗨，露西！你看 2025 年央视春晚了吗？\n露西：当然看了！【46】我从不错过它！对中国人来说这是一场盛事。你呢？\n戴夫：我也看了。精彩节目真多啊。【47】你有最喜欢的节目吗？\n露西：有！我特别喜欢《秧 BOT》机器人表演，那些机器人既现代又可爱。\n戴夫：没错。你注意到它们衣服的颜色了吗？\n露西：注意到了！【48】它们颜色很鲜艳喜庆。真的太有春节氛围了。你最喜欢哪个部分？\n戴夫：是一首歌。奥运冠军们一起合唱《孤勇者》时，歌声太有力量了。【49】你觉得这首歌怎么样？\n露西：太棒了！我也感到非常自豪。\n戴夫：你看，春晚总是充满欢乐与温暖。\n露西：那是肯定的！【50】我都迫不及待想看明年的春晚了！",
       "handout": {
         "title": "补全对话专题讲义 · 紧扣 2025 春晚热点与问答照应",
         "corePoints": [
@@ -3603,7 +3597,7 @@ window.JINAN_PAPERS.push({
             "A": "你想喝点咖啡吗？",
             "B": "你能把垃圾倒了吗？",
             "C": "你有最喜欢的节目吗？",
-            "D": "你是和爸爸一起看的吗？"
+            "D": "你和你爸爸一起看得开心吗？"
           }
         },
         {
@@ -3642,9 +3636,9 @@ window.JINAN_PAPERS.push({
             ]
           },
           "optionsZh": {
-            "A": "它们颜色很鲜艳。",
-            "B": "它们看起来像气球。",
-            "C": "它们的衣服很新。",
+            "A": "它们相当鲜艳。",
+            "B": "它们看起来像一些气球。",
+            "C": "它们的衣服真的很新。",
             "D": "机器人的动作很奇怪。"
           }
         },
@@ -3712,15 +3706,15 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "I can't wait to enjoy the next year's gala!"
+              "text": "I can't wait to enjoy next year's gala!"
             }
           ],
           "answer": "D",
-          "knowledgePoint": "情景交际 · 积极展望结尾（can't wait to enjoy the next year's gala!）",
-          "keyPoint": "情景交际 · 积极展望结尾（can't wait to enjoy the next year's gala!）",
-          "analysis": "**① 语境判断**：Dave 总结“the Spring Festival Gala is always full of joy and warmth.”，Lucy 热情赞同“**That's for sure!**”，随后自然收尾表达对明年春晚的期待：**I can't wait to enjoy the next year's gala!**。\n**② 排除干扰**：A 项前文未谈喜剧；B 项消极厌倦与 That's for sure 冲突；C 项周六派对偏题。\n**结论**：官方答案：D。",
+          "knowledgePoint": "情景交际 · 积极展望结尾（can't wait to enjoy next year's gala!）",
+          "keyPoint": "情景交际 · 积极展望结尾（can't wait to enjoy next year's gala!）",
+          "analysis": "**① 语境判断**：Dave 总结“the Spring Festival Gala is always full of joy and warmth.”，Lucy 热情赞同“**That's for sure!**”，随后自然收尾表达对明年春晚的期待：**I can't wait to enjoy next year's gala!**。\n**② 排除干扰**：A 项前文未谈喜剧；B 项消极厌倦与 That's for sure 冲突；C 项周六派对偏题。\n**结论**：官方答案：D。",
           "handout": {
-            "core": "赞同春晚充满欢乐与温暖 → 期待明年春晚 I can't wait to enjoy the next year's gala!（D）。",
+            "core": "赞同春晚充满欢乐与温暖 → 期待明年春晚 I can't wait to enjoy next year's gala!（D）。",
             "trap": "无。",
             "vocab": [
               "can't wait to do 迫不及待做某事",
@@ -3729,10 +3723,177 @@ window.JINAN_PAPERS.push({
           },
           "optionsZh": {
             "A": "我们真的很喜欢那个喜剧！",
-            "B": "我厌倦每年看它了！",
+            "B": "我厌倦了每年都看它！",
             "C": "咱们这周六办个派对吧！",
             "D": "我都迫不及待想看明年的春晚了！"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "en": "Dave: Hi, Lucy! Did you watch the 2025 CCTV Spring Festival Gala (晚会)?",
+          "zh": "戴夫：嗨，露西！你看 2025 年中央电视台春节联欢晚会了吗？",
+          "words": [
+            {
+              "w": "the Spring Festival",
+              "pos": "phr.",
+              "zh": "春节"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Lucy: Of course! [[46|I never miss it!]] It's a big event for Chinese. What about you?",
+          "zh": "露西：当然看了！我从不错过它！对中国人来说，它是一件大事。你呢？",
+          "words": [
+            {
+              "w": "miss",
+              "pos": "v.",
+              "zh": "错过"
+            },
+            {
+              "w": "event",
+              "pos": "n.",
+              "zh": "大事；活动"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Dave: Me too. There were so many great programs. [[47|Do you have a favorite program?]]",
+          "zh": "戴夫：我也看了。有非常多很棒的节目。你有最喜欢的节目吗？",
+          "words": [
+            {
+              "w": "program",
+              "pos": "n.",
+              "zh": "节目"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Lucy: Yes! I really loved the YangBOT performance. The robots were so modern and cute.",
+          "zh": "露西：有！我真的很喜爱 YangBOT（秧歌机器人）的表演。那些机器人真是又现代又可爱。",
+          "words": [
+            {
+              "w": "performance",
+              "pos": "n.",
+              "zh": "表演"
+            },
+            {
+              "w": "robot",
+              "pos": "n.",
+              "zh": "机器人"
+            },
+            {
+              "w": "modern",
+              "pos": "adj.",
+              "zh": "现代的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Dave: Exactly. Did you notice the colors of their clothes?",
+          "zh": "戴夫：没错。你注意到它们衣服的颜色了吗？",
+          "words": [
+            {
+              "w": "exactly",
+              "pos": "adv.",
+              "zh": "没错；正是如此"
+            },
+            {
+              "w": "notice",
+              "pos": "v.",
+              "zh": "注意到"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Lucy: Yeah! [[48|They were quite bright.]] It really felt like the Spring Festival. What was your favorite part?",
+          "zh": "露西：注意到了！它们相当鲜艳。那真的有春节的感觉。你最喜欢的部分是什么？",
+          "words": [
+            {
+              "w": "feel like",
+              "pos": "phr.",
+              "zh": "感觉像"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Dave: It was a song. When the Olympic winners sang *A Hero Inside* together, their voices were so powerful. [[49|What do you think of this song?]]",
+          "zh": "戴夫：是一首歌。当那些奥运冠军一起唱《A Hero Inside》时，他们的歌声非常有力量。你觉得这首歌怎么样？",
+          "words": [
+            {
+              "w": "Olympic",
+              "pos": "adj.",
+              "zh": "奥林匹克的"
+            },
+            {
+              "w": "winner",
+              "pos": "n.",
+              "zh": "获胜者"
+            },
+            {
+              "w": "powerful",
+              "pos": "adj.",
+              "zh": "有力量的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Lucy: Great! It also made me feel proud.",
+          "zh": "露西：很棒！它还让我感到自豪。",
+          "words": [
+            {
+              "w": "proud",
+              "pos": "adj.",
+              "zh": "自豪的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Dave: You see, the Spring Festival Gala is always full of joy and warmth.",
+          "zh": "戴夫：你看，春节联欢晚会总是充满欢乐和温暖。",
+          "words": [
+            {
+              "w": "be full of",
+              "pos": "phr.",
+              "zh": "充满"
+            },
+            {
+              "w": "joy",
+              "pos": "n.",
+              "zh": "欢乐"
+            },
+            {
+              "w": "warmth",
+              "pos": "n.",
+              "zh": "温暖"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Lucy: That's for sure! [[50|I can't wait to enjoy next year's gala!]]",
+          "zh": "露西：那是当然！我都迫不及待想看明年的春晚了！",
+          "words": [
+            {
+              "w": "That's for sure!",
+              "pos": "phr.",
+              "zh": "那是当然！"
+            },
+            {
+              "w": "can't wait to do sth.",
+              "pos": "phr.",
+              "zh": "迫不及待做某事"
+            }
+          ]
         }
       ]
     },
@@ -3742,8 +3903,7 @@ window.JINAN_PAPERS.push({
       "subtitle": "共15小题，每小题1分，满分15分。阅读下面短文，从每题所给的A、B、C、D四个选项中选出可以填入空白处的最佳选项。",
       "type": "cloze",
       "passageTitle": "Facing My Fear of Snakes",
-      "passage": "I felt a heavy weight on my shoulders. Then I noticed something on my arms, and it was moving. A snake! My body began to ____51____, and my heart was beating so loudly that as if it was going to jump out of my chest.\n\n____52____ many years have passed, I still recall the day I visited the zoo ____53____ a child. One zookeeper was holding a python (蟒蛇) and ____54____ people to take pictures with it. It never ____55____ my mind that he would drop the snake on me. When he did, I was scared. The large, long animal was ____56____ but felt like a burning fire. Every hair on my arm stood on end. I didn't know ____57____ to do then.\n\nAll snakes feed on meat. ____58____, most of them eat mice and birds. But why do we fear them so much? Scientists say we're born with a ____59____ of snakes. And my ____60____ prove (证实) it. Years before the zoo visit, I saw a king cobra (眼镜王蛇) in India while I stepped out of the rickshaw to have a short break. It stared at ____61____. I ran to my parents as fast as I could, with tears in my eyes. Although I had never seen a snake ____62____ before, I could tell that it was an unfriendly animal that I should stay away from.\n\nSnakes are often seen a symbol of evil in many cultures, but they aren't always ____63____ to humans. After I calmed down, I smiled at the ____64____ as the python slowly moved over my arms. My parents took a photo of me with the snake on my shoulders, showing that what we fear may not be as ____65____ as it seems.",
-      "passageZh": "我感到肩上一阵沉重，接着发现手臂上有东西在动。是一条蛇！我的身体开始发抖，心跳剧烈得仿佛要跳出胸膛。\n\n尽管许多年过去了，我依然记得小时候去动物园的那天。一位饲养员正抱着一条蟒蛇，邀请人们和它拍照。我从未想到他会把蛇放到我身上。当他真的放上来时，我吓坏了。这条又大又长的动物凉冰冰的，却让人感觉像一团燃烧的火焰。我手臂上的汗毛根根竖起，当时根本不知所措。\n\n所有的蛇都吃肉。一般来说，它们大多吃老鼠和鸟。但我们为什么如此害怕蛇呢？科学家说我们天生就对蛇心怀恐惧，而我的经历证实了这一点。去动物园的几年前，我在印度走下人力车稍作休息时见过一条眼镜王蛇。它盯着我看，我含着泪拼命跑向父母。虽然此前从未亲眼见过蛇，但我一眼就能判断那是应该远离的不友善动物。\n\n在许多文化中，蛇常被视作邪恶的象征，但它们对人类并不总是有害。冷静下来后，当蟒蛇缓缓游过我的手臂时，我对着镜头笑了。父母拍下了我肩扛蟒蛇的照片——这说明，我们所畏惧的事物也许并没有看上去那么糟糕。",
+      "passage": "I felt a heavy weight on my shoulders. Then I noticed something on my arms, and it was moving. A snake! My body began to ____51____, and my heart was beating so loudly as if it was going to jump out of my chest.\n\n____52____ many years have passed, I still recall the day I visited the zoo ____53____ a child. One zookeeper was holding a python (蟒蛇) and ____54____ people to take pictures with it. It never ____55____ my mind that he would drop the snake on me. When he did, I was scared. The large, long animal was ____56____ but felt like a burning fire. Every hair on my arm stood on end. I didn't know ____57____ to do then.\n\nAll snakes feed on meat. ____58____, most of them eat mice and birds. But why do we fear them so much? Scientists say we're born with a ____59____ of snakes. And my ____60____ prove (证实) it. Years before the zoo visit, I saw a king cobra (眼镜王蛇) in India while I stepped out of the rickshaw to have a short break. It stared at ____61____. I ran to my parents as fast as I could, with tears in my eyes. Although I had never seen a snake ____62____ before, I could tell that it was an unfriendly animal that I should stay away from.\n\nSnakes are often seen as a symbol of evil in many cultures, but they aren't always ____63____ to humans. After I calmed down, I smiled at the ____64____ as the python slowly moved over my arms. My parents took a photo of me with the snake on my shoulders, showing that what we fear may not be as ____65____ as it seems.",
       "handout": {
         "title": "完形填空专题讲义 · 心理描写、固定习语与跨句照应",
         "corePoints": [
@@ -3799,8 +3959,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "My body began to [[51|shake]], and my heart was beating so loudly that as if it was going to jump out of my chest.",
-          "zh": "我的身体开始发抖，心跳剧烈得仿佛要跳出胸膛。",
+          "en": "My body began to [[51|shake]], and my heart was beating so loudly as if it was going to jump out of my chest.",
+          "zh": "我的身体开始发抖，心跳得很响，仿佛要跳出胸膛。",
           "words": [
             {
               "w": "shake",
@@ -3829,7 +3989,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "One zookeeper was holding a python (蟒蛇) and [[54|inviting]] people to take pictures with it.",
-          "zh": "一位饲养员正抱着一条蟒蛇，邀请游客和它合影。",
+          "zh": "一位饲养员正抱着一条蟒蛇，邀请人们和它合影。",
           "words": [
             {
               "w": "zookeeper",
@@ -3851,7 +4011,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It never [[55|crossed]] my mind that he would drop the snake on me.",
-          "zh": "我从未想过他会把蛇放到我身上。",
+          "zh": "我从未想过他会把蛇丢到我身上。",
           "words": [
             {
               "w": "cross one's mind",
@@ -3863,7 +4023,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When he did, I was scared.",
-          "zh": "当他真这么做时，我吓坏了。",
+          "zh": "当他真这么做时，我很害怕。",
           "words": [
             {
               "w": "scared",
@@ -3899,7 +4059,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I didn't know [[57|what]] to do then.",
-          "zh": "那时我完全不知道该怎么办。",
+          "zh": "那时我不知道该怎么办。",
           "words": [
             {
               "w": "what to do",
@@ -3993,7 +4153,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It stared at [[61|me]].",
-          "zh": "它死死盯着我。",
+          "zh": "它盯着我看。",
           "words": [
             {
               "w": "stare at",
@@ -4017,7 +4177,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Although I had never seen a snake [[62|in person]] before, I could tell that it was an unfriendly animal that I should stay away from.",
-          "zh": "虽然以前从未亲眼见过蛇，但我一眼就能看出那是一种我该远离的不友善动物。",
+          "zh": "虽然以前从未亲眼见过蛇，但我能看出那是一种我该远离的不友善动物。",
           "words": [
             {
               "w": "in person",
@@ -4033,7 +4193,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Snakes are often seen a symbol of evil in many cultures, but they aren't always [[63|harmful]] to humans.",
+          "en": "Snakes are often seen as a symbol of evil in many cultures, but they aren't always [[63|harmful]] to humans.",
           "zh": "蛇在许多文化中常被视为邪恶的象征，但它们对人类并不总是有害的。",
           "words": [
             {
@@ -4101,7 +4261,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "knowledgePoint": "动词辨析 · 极度恐惧时的身体反应（shake）",
           "keyPoint": "动词辨析 · 极度恐惧时的身体反应（shake）",
-          "analysis": "前句发现手臂上是一条蛇，后句紧接“my heart was beating so loudly that as if it was going to jump out of my chest”（心剧烈狂跳），极度惊恐下身体自然开始**发抖（shake）**。relax（放松）、dance（跳舞）、change（改变）均不合情境。官方答案：C。",
+          "analysis": "前句发现手臂上是一条蛇，后句紧接“my heart was beating so loudly as if it was going to jump out of my chest”（心剧烈狂跳），极度惊恐下身体自然开始**发抖（shake）**。relax（放松）、dance（跳舞）、change（改变）均不合情境。官方答案：C。",
           "handout": {
             "core": "发现蛇 + 心跳剧烈 → 身体发抖 shake（C）。",
             "trap": "无。",
@@ -4716,7 +4876,6 @@ window.JINAN_PAPERS.push({
       "type": "fill",
       "passageTitle": "The Graduation Gift",
       "passage": "There once was a young man who had just graduated from university. He was hoping to get a very nice gift from his parents.\n\nWhen he graduated from high school, he got a pair of basketball shoes. So he expected that his university gift would be even (66)______ (big). He was hoping that he might even get a car. Even an old, used car would be perfect. He gave many hints (暗示) to his parents about it.\n\nThe day of his graduation finally came. That night, the young man (67)______ (call) into the living room by his father. \"Son, do you know how I would read you stories from your favorite book when you were a little boy?\" the father said, \"Well, it took me a few (68)______ (day) of searching, but I finally found that book. I (69)______ (get) it cleaned, fixed up and a new cover put on it. Maybe one day you can give it to your son.\" His father had a tear in his eye when he (70)______ (hug) his son.\n\nThe young man, who loved his father very much, (71)______ (sudden) felt guilty. He could see that he was just being greedy (贪婪的) by hoping for (72)______ expensive graduation gift. To his father, this small gift had more meaning than all the riches in the world.\n\n\"Thank you, Dad,\" he said. \"It's a great gift. And you're right. Maybe one day I (73)______ (give) it to my son or daughter.\" He had learned a great lesson.\n\nThe family had a wonderful dinner together. After the meal, they sat around the table and the young man read stories to the family. His mother said with a smile, \"You know, my favorite story is the last one (74)______ the book. Please read that one, dear.\" The young man turned to the back of the book. At that moment, he was totally shocked. Taped to the back cover was a car key!\n\nIt was the key to a used car, not a new one, but it didn't matter to the son. The lesson he learned that day made him (75)______ (value) it even more.",
-      "passageZh": "从前有一位刚从大学毕业的年轻人，他一直盼着能从父母那里收到一份非常棒的礼物。\n\n高中毕业时，他收到了一双篮球鞋，所以他期待大学毕业礼物会更贵重、更大件。他甚至盼着能得到一辆汽车，哪怕是辆旧的二手车也会很完美。为此他向父母明示暗示了不少回。\n\n毕业的日子终于到了。那天晚上，年轻人被父亲叫进客厅。“儿子，还记得小时候我常从你最爱的书里给你讲故事吗？”父亲说，“我找了好几天，终于找到了那本书。我找人把它清理干净、修补好，还换上了新封面。也许有一天你可以把它传给你的儿子。”父亲拥抱儿子时，眼里噙着泪花。\n\n深爱着父亲的年轻人突然感到无比愧疚。他意识到，自己一直期盼昂贵的毕业礼物实在太贪婪了。对父亲而言，这份小小的礼物比世上所有财富都更有意义。\n\n“谢谢您，爸爸。”他说，“这是一份极好的礼物，您说得对。也许有一天我会把它送给我的儿子或女儿。”他学到了珍贵的一课。\n\n一家人共进了一顿温馨的晚餐。饭后，大家围坐在桌旁，年轻人给家人朗读书中的故事。母亲微笑着说：“你知道吗，我最喜欢的故事是这本书里的最后一篇。亲爱的，请读那篇吧。”年轻人翻到书的背面。那一刻，他彻底惊呆了——封底上用胶带粘着一把车钥匙！\n\n那是一辆二手车的钥匙，不是新车，但儿子根本不在乎。那天学到的这一课，让他更加珍惜这份礼物。",
       "handout": {
         "title": "阅读填空专题讲义 · 谓语时态语态 + 非谓语 + 词性变形 + 冠介虚词",
         "corePoints": [
@@ -4760,7 +4919,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "So he expected that his university gift would be even [[66|bigger]].",
-          "zh": "因此他期待大学毕业礼物会更贵重、更大件。",
+          "zh": "因此他期待自己的大学毕业礼物甚至会更大。",
           "words": [
             {
               "w": "expect",
@@ -4826,7 +4985,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"Son, do you know how I would read you stories from your favorite book when you were a little boy?\" the father said, \"Well, it took me a few [[68|days]] of searching, but I finally found that book.",
-          "zh": "“儿子，你还记得小时候我常从你最爱的书里给你读故事吗？”父亲说，“我找了好几天，终于找到了那本书。”",
+          "zh": "“儿子，你还记得你小时候，我常常从你最喜欢的那本书里给你读故事吗？”父亲说，“嗯，我找了几天，但终于找到了那本书。”",
           "words": [
             {
               "w": "search",
@@ -4838,7 +4997,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I [[69|have got]] it cleaned, fixed up and a new cover put on it.",
-          "zh": "“我找人把它清理干净、修补好，还换上了新封面。”",
+          "zh": "“我已经请人把它清理干净、修补好，并换上了新封面。”",
           "words": [
             {
               "w": "fix up",
@@ -4855,7 +5014,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Maybe one day you can give it to your son.\"",
-          "zh": "“也许有一天你可以把它传给你的儿子。”",
+          "zh": "“也许有一天你可以把它送给你的儿子。”",
           "words": []
         },
         {
@@ -4890,7 +5049,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He could see that he was just being greedy (贪婪的) by hoping for [[72|an]] expensive graduation gift.",
-          "zh": "他意识到自己期盼昂贵毕业礼物的想法太贪婪了。",
+          "zh": "他看得出，自己盼着得到一份昂贵的毕业礼物，只不过是贪婪罢了。",
           "words": [
             {
               "w": "greedy",
@@ -4938,7 +5097,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "He had learned a great lesson.",
-          "zh": "他上了一堂深刻的人生课。",
+          "zh": "他学到了很重要的一课。",
           "words": [
             {
               "w": "learn a lesson",
@@ -4956,7 +5115,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "After the meal, they sat around the table and the young man read stories to the family.",
-          "zh": "饭后，大家围坐在桌旁，年轻人给家人读起书里的故事。",
+          "zh": "饭后，大家围坐在桌旁，年轻人给家人读故事。",
           "words": []
         },
         {
@@ -4974,7 +5133,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "The young man turned to the back of the book.",
-          "zh": "年轻人翻到了书的背面。",
+          "zh": "年轻人翻到了书的最后面。",
           "words": [
             {
               "w": "turn to",
@@ -5015,7 +5174,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "It was the key to a used car, not a new one, but it didn't matter to the son.",
-          "zh": "那是一辆二手车的钥匙，不是新车，但儿子根本不在乎。",
+          "zh": "那是一辆二手车的钥匙，不是新车的，但这对儿子来说并不要紧。",
           "words": [
             {
               "w": "matter",
@@ -5058,7 +5217,7 @@ window.JINAN_PAPERS.push({
               "even + 比较级 更加……"
             ]
           },
-          "stemZh": "因此他期待他的大学毕业礼物会更大件、更贵重。"
+          "stemZh": "因此他期待自己的大学毕业礼物甚至会______ (big)。"
         },
         {
           "id": "67",
@@ -5080,7 +5239,7 @@ window.JINAN_PAPERS.push({
               "be called into 被叫进……"
             ]
           },
-          "stemZh": "那天晚上，年轻人被父亲叫进了客厅。"
+          "stemZh": "那天晚上，年轻人由父亲______ (call) 进了客厅。"
         },
         {
           "id": "68",
@@ -5102,7 +5261,7 @@ window.JINAN_PAPERS.push({
               "a few days 几天"
             ]
           },
-          "stemZh": "“嗯，我找了好几天，但终于找到了那本书。”"
+          "stemZh": "“儿子，你还记得你小时候，我常常从你最喜欢的那本书里给你读故事吗？”父亲说，“嗯，我找了几______ (day)，但终于找到了那本书。”"
         },
         {
           "id": "69",
@@ -5125,7 +5284,7 @@ window.JINAN_PAPERS.push({
               "fix up 修补"
             ]
           },
-          "stemZh": "我已经请人把它清理干净、修补好，并换上了新封面。"
+          "stemZh": "我______ (get) 人把它清理干净、修补好，并换上了新封面。"
         },
         {
           "id": "70",
@@ -5148,7 +5307,7 @@ window.JINAN_PAPERS.push({
               "hug v. 拥抱"
             ]
           },
-          "stemZh": "当父亲拥抱儿子时，他的眼里噙着泪花。"
+          "stemZh": "父亲______ (hug) 儿子时，眼里噙着泪花。"
         },
         {
           "id": "71",
@@ -5171,7 +5330,7 @@ window.JINAN_PAPERS.push({
               "feel guilty 感到内疚"
             ]
           },
-          "stemZh": "深爱着父亲的年轻人突然感到一阵愧疚。"
+          "stemZh": "深爱着父亲的年轻人______ (sudden) 感到一阵愧疚。"
         },
         {
           "id": "72",
@@ -5193,7 +5352,7 @@ window.JINAN_PAPERS.push({
               "graduation gift 毕业礼物"
             ]
           },
-          "stemZh": "他看出自己期盼一份昂贵的毕业礼物不过是出于贪婪。"
+          "stemZh": "他看得出，自己盼着得到______昂贵的毕业礼物，只不过是贪婪罢了。"
         },
         {
           "id": "73",
@@ -5215,7 +5374,7 @@ window.JINAN_PAPERS.push({
               "one day （将来）有一天"
             ]
           },
-          "stemZh": "也许有一天我会把它送给我的儿子或女儿。"
+          "stemZh": "也许有一天我把它______ (give) 我的儿子或女儿。"
         },
         {
           "id": "74",
@@ -5238,7 +5397,7 @@ window.JINAN_PAPERS.push({
               "the last one 最后一个"
             ]
           },
-          "stemZh": "母亲微笑着说：“你知道吗，我最喜欢的故事是这本书里的最后一个。”"
+          "stemZh": "母亲微笑着说：“你知道吗，我最喜欢的是这本书______最后一个故事。”"
         },
         {
           "id": "75",
@@ -5261,7 +5420,7 @@ window.JINAN_PAPERS.push({
               "value v. 珍惜；重视"
             ]
           },
-          "stemZh": "那天学到的那一课让他更加珍惜它。"
+          "stemZh": "那天学到的这一课让他更加______ (value) 这份礼物。"
         }
       ]
     },

@@ -146,7 +146,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2.5,
           "knowledgePoint": "细节理解 · 评价词对应（looks great → Nice）",
-          "analysis": "定位 Sam 写给 Linda 的信首句：“I get this leaflet (宣传页) on my way to school this morning and I think the zoo looks great.”。great 意为“很棒的、极好的”，与 D 项 Nice 意思相近；文中未提及动物园新、大或干净，故选 D。",
+          "analysis": "定位 Sam 写给 Linda 的信首句：“I got this leaflet (宣传页) on my way to school this morning and I think the zoo looks great.”。great 意为“很棒的、极好的”，与 D 项 Nice 意思相近；文中未提及动物园新、大或干净，故选 D。",
           "handout": {
             "core": "I think the zoo looks great → Nice（选 D）。",
             "trap": "New / Big / Clean 文中均未出现，注意用 great 对接 Nice。",
@@ -320,7 +320,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "I get this leaflet (宣传页) on my way to school this morning and I think the zoo looks great.",
+          "en": "I got this leaflet (宣传页) on my way to school this morning and I think the zoo looks great.",
           "zh": "今天早上我在上学的路上拿到这张宣传页，我觉得这个动物园看起来很棒。",
           "words": [
             {
@@ -356,7 +356,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I know you also like animals.",
-          "zh": "我知道你也很喜欢动物。",
+          "zh": "我知道你也喜欢动物。",
           "words": []
         },
         {
@@ -424,7 +424,7 @@ window.JINAN_PAPERS.push({
         "**Prices:** Adults (成年人): 10 dollars\nChildren (4~16): 6 dollars\n**Family (2 adults and 2 children):** 28 dollars\n**Phone:** 6878-4789\n**Website:** www.centralparkzoo.com",
         "---",
         "Dear Linda,",
-        "I get this leaflet (宣传页) on my way to school this morning and I think the zoo looks great. What do you think of it? Do you want to go there tomorrow afternoon? I know you also like animals.",
+        "I got this leaflet (宣传页) on my way to school this morning and I think the zoo looks great. What do you think of it? Do you want to go there tomorrow afternoon? I know you also like animals.",
         "If you want to go, you can look through (浏览) the website to see tomorrow's activities. I really want to be there for feeding time. My mum says she wants to go too. My dad wants to but he can't go because he will be busy working.",
         "See you later!\nSam"
       ]
@@ -642,7 +642,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Maybe a plastic bottle, some paper, or an empty can.",
-          "zh": "也许是一个塑料瓶、一些纸片，或者一个空罐子。",
+          "zh": "也许是一个塑料瓶、一些纸，或者一个空罐子。",
           "words": [
             {
               "w": "plastic bottle",
@@ -688,7 +688,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Well, a new sport called \"plogging\" is encouraging people to do just that.",
-          "zh": "嗯，一项名为“plogging”（拾荒慢跑）的新运动正在鼓励人们正是这样做。",
+          "zh": "嗯，一项名为“plogging”（拾荒慢跑）的新运动正在鼓励人们就这样做。",
           "words": [
             {
               "w": "encourage",
@@ -789,7 +789,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Plogging also burns more calories (卡路里) than just jogging.",
-          "zh": "拾荒慢跑比单纯慢跑消耗更多卡路里。",
+          "zh": "拾荒慢跑还比只是慢跑消耗更多卡路里。",
           "words": [
             {
               "w": "burn",
@@ -806,7 +806,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "If you invite others to plog with you, it becomes a fun group activity, and you'll collect more rubbish together!",
-          "zh": "如果你邀请别人一起参与，它就会变成一项有趣的团体活动，你们一起还能捡到更多垃圾！",
+          "zh": "如果你邀请别人和你一起拾荒慢跑，它就会变成一项有趣的团体活动，你们一起还能捡到更多垃圾！",
           "words": [
             {
               "w": "invite",
@@ -937,7 +937,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "我们在口渴之前不应该喝水。",
-            "B": "在较冷地区的人们需要喝更多水。",
+            "B": "在较冷地区的人们需要更多水。",
             "C": "起床后喝水对我们很有帮助。",
             "D": "每个人都应该每天喝八杯水。"
           },
@@ -977,7 +977,7 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "总—分—总：① / ②③④ / ⑤",
+            "A": "① / ②③④ / ⑤",
             "B": "①② / ③④ / ⑤",
             "C": "①②③④ / ⑤",
             "D": "① / ②③④⑤"
@@ -1153,7 +1153,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Our bodies get hot and sweaty when we play outside or run around.",
-          "zh": "当我们在户外玩耍或奔跑时，身体会变得又热又爱出汗。",
+          "zh": "当我们在户外玩耍或奔跑时，身体会变得很热，满身是汗。",
           "words": [
             {
               "w": "sweaty",
@@ -1207,7 +1207,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "So, if we want nice skin, we can drink enough water.",
-          "zh": "所以，如果我们想要好皮肤，就可以多喝足够的水。",
+          "zh": "所以，如果我们想要好皮肤，就可以喝足够的水。",
           "words": [
             {
               "w": "enough",
@@ -1309,7 +1309,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "You see, water is so good for us.",
-          "zh": "你看，水对我们真是大有裨益。",
+          "zh": "你看，水对我们真的很有好处。",
           "words": []
         },
         {
@@ -1352,7 +1352,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "They see their pets as their children and love them very much.",
-          "zh": "他们把宠物当作自己的孩子一样非常疼爱。"
+          "zh": "他们把宠物看作自己的孩子，非常爱它们。"
         },
         {
           "key": "D",
@@ -1620,7 +1620,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They keep pets at home just because they often feel lonely (孤独的).",
-          "zh": "他们在家里养宠物正是因为常常感到孤独。",
+          "zh": "他们在家里养宠物只是因为常常感到孤独。",
           "words": [
             {
               "w": "lonely",
@@ -1632,7 +1632,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[37|They see their pets as their children and love them very much.]]",
-          "zh": "他们把宠物当作自己的孩子一样非常疼爱。",
+          "zh": "他们把宠物看作自己的孩子，非常爱它们。",
           "words": []
         },
         {
@@ -1662,7 +1662,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "B",
           "text": "The Black-and-White Swimmers.",
-          "zh": "黑白相间的游泳健将。"
+          "zh": "黑白相间的游泳者。"
         },
         {
           "key": "C",
@@ -1734,7 +1734,7 @@ window.JINAN_PAPERS.push({
           "stem": "请为第 41 段语段选择最佳小标题：",
           "answer": "A",
           "score": 2,
-          "knowledgePoint": "标题匹配 · 动物饮食枚举（Pandas eat bamboos / lions eat meat / Elephants eat plants → What do animals eat?）",
+          "knowledgePoint": "标题匹配 · 动物饮食枚举（Pandas eat bamboo / lions eat meat / Elephants eat plants → What do animals eat?）",
           "analysis": "本段首句点明“Different animals usually eat different kinds of food.”，随后依次介绍熊猫吃竹子、狮子吃肉、大象吃植物，整段都在回答“动物吃什么？”，精准对应 A 项 What do animals eat?，故选 A。",
           "handout": {
             "core": "Different animals usually eat different kinds of food → What do animals eat?（选 A）。",
@@ -1822,7 +1822,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They may be sports teams, art or music groups.",
-          "zh": "它们可以是运动队、艺术社团或音乐团体。",
+          "zh": "它们可以是运动队、艺术团体或音乐团体。",
           "words": []
         },
         {
@@ -1840,7 +1840,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "And an active mind is a healthy mind.",
-          "zh": "活跃的头脑就是健康的头脑。",
+          "zh": "而且，活跃的头脑就是健康的头脑。",
           "words": []
         },
         {
@@ -1870,18 +1870,18 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[41|What do animals eat?]]",
-          "zh": "【动物吃什么？",
+          "zh": "【动物吃什么？】",
           "words": []
         },
         {
           "para": 4,
           "en": "Different animals usually eat different kinds of food.",
-          "zh": "】不同的动物通常吃不同种类的食物。",
+          "zh": "不同的动物通常吃不同种类的食物。",
           "words": []
         },
         {
           "para": 4,
-          "en": "Pandas eat bamboos.",
+          "en": "Pandas eat bamboo.",
           "zh": "熊猫吃竹子。",
           "words": [
             {
@@ -1900,7 +1900,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "No, they eat meat. They eat other animals.",
-          "zh": "不，它们吃肉，捕食其他动物。",
+          "zh": "不，它们吃肉。它们吃其他动物。",
           "words": []
         },
         {
@@ -1918,7 +1918,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[42|The Black-and-White Swimmers.]] Penguins are black and white birds in Antarctica.",
-          "zh": "【黑白相间的游泳健将】企鹅是生活在南极洲的黑白相间的鸟类。",
+          "zh": "【黑白相间的游泳者】企鹅是生活在南极洲的黑白相间的鸟类。",
           "words": [
             {
               "w": "Antarctica",
@@ -1962,7 +1962,7 @@ window.JINAN_PAPERS.push({
         "___38___ You can do better when you do something with your classmates or group members. Many problems can be easier to work out when you discuss with each other.",
         "___39___ Social groups can give help. They may be sports teams, art or music groups. The people in the group can give advice and can help each other in difficult times. And an active mind is a healthy mind.",
         "___40___ Junk food is not healthy, but that does not mean that you can never eat it. When you have a birthday party or other important days, it's OK to treat yourself to a large hamburger or some ice cream.",
-        "___41___ Different animals usually eat different kinds of food. Pandas eat bamboos. Do lions eat them, too? No, they eat meat. They eat other animals. Elephants don't eat meat. They usually eat plants.",
+        "___41___ Different animals usually eat different kinds of food. Pandas eat bamboo. Do lions eat them, too? No, they eat meat. They eat other animals. Elephants don't eat meat. They usually eat plants.",
         "___42___ Penguins are black and white birds in Antarctica. They can't fly but swim fast! Parents take turns to keep eggs warm. Their thick feathers can block (阻挡) cold wind."
       ]
     },
@@ -1995,7 +1995,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "那是你的朋友吗？",
-            "B": "你喜欢它（新学校）吗？",
+            "B": "你喜欢它吗？",
             "C": "你有妹妹/姐姐吗？",
             "D": "她正在锻炼吗？"
           },
@@ -2153,7 +2153,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "我们通常乘公交车去上学。",
             "B": "我喜欢和朋友们一起玩。",
-            "C": "我们在上学日必须穿它们（校服）。",
+            "C": "我们在上学日必须穿它们。",
             "D": "我晚饭后从不洗碗。"
           },
           "answer": "C",
@@ -2678,7 +2678,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "People in China like eating dumplings not only (不仅) [[48|because]] they are delicious but also (而且) they carry special meanings.",
+          "en": "People in China like eating dumplings not only (不仅) [[48|because]] they are delicious but also (而且) because they carry special meanings.",
           "zh": "中国人喜欢吃饺子不仅因为它们美味，而且因为它们承载着特殊的寓意。",
           "words": [
             {
@@ -2786,7 +2786,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "One reason is that the Chinese word for \"celery\" sounds similar to the words for \"hard-working\" and \"rich\", while the word for \"cabbage\" [[51|sounds]] like the words for \"a hundred\" and \"rich\".",
-          "zh": "一个原因是中文里的“芹菜”听起来与“勤劳”和“发财”相近，而“白菜”听起来像“百”和“财”。",
+          "zh": "一个原因是中文里的“芹菜”听起来与“勤”（勤劳）和“财”（富有）相近，而“白菜”听起来像“百”（一百）和“财”（富有）。",
           "words": [
             {
               "w": "sound similar to",
@@ -2902,7 +2902,7 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "Chinese dumplings, or <i>jiaozi</i>, are a traditional Chinese food with a long history. People in China like eating dumplings not only (不仅) ___48___ they are delicious but also (而且) they carry special meanings.",
+        "Chinese dumplings, or <i>jiaozi</i>, are a traditional Chinese food with a long history. People in China like eating dumplings not only (不仅) ___48___ they are delicious but also (而且) because they carry special meanings.",
         "Dumplings are a symbol of wealth (财富) because they look like <i>yuanbao</i>, an ancient Chinese currency (货币). There are ___49___ kinds of dumplings like beef and carrot dumplings, mutton and onion dumplings, and so on. They are very popular among Chinese people and even loved by people around the world. Of all the types of dumplings, celery (芹菜) and cabbage dumplings are especially popular. There are many ___50___ for this. One reason is that the Chinese word for \"celery\" sounds similar to the words for \"hard-working\" and \"rich\", while the word for \"cabbage\" ___51___ like the words for \"a hundred\" and \"rich\". This is why Chinese people often eat dumplings at the start of the new year—they ___52___ to have lots of money in the coming year.",
         "Time changes, but the tradition of eating dumplings stays the same. Chinese people would always like to enjoy a hot bowl of dumplings with family love and good ___53___. On the night before Chinese New Year, all the family members often make dumplings ___54___. It is a happy time for everyone. While making dumplings, they talk, laugh, and share stories, which makes the activity even more interesting. Sometimes, they put coins (硬币) in some of the dumplings. People believe that they will be very lucky in the new year if they can eat the ___55___ ones."
       ]
@@ -3259,7 +3259,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "61",
           "stem": "This is our classroom. The next one is ________ (they).",
-          "stemZh": "这是我们的教室。隔壁那间是______（他们）。",
+          "stemZh": "这是我们的教室。隔壁那间是______ (they)。",
           "answer": "theirs",
           "accept": [
             "theirs"
@@ -3311,7 +3311,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "62",
           "stem": "Sometimes some students feel ________ (sleep) in class.",
-          "stemZh": "有时一些学生在课堂上会感到______（困倦的）。",
+          "stemZh": "有时一些学生在课堂上会感到______ (sleep)。",
           "answer": "sleepy",
           "accept": [
             "sleepy"
@@ -3374,7 +3374,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "63",
           "stem": "Tom's things are everywhere in his bedroom. He is an ________ (tidy) boy.",
-          "stemZh": "汤姆的东西在卧室里到处都是。他是一个______（不整洁的）男孩。",
+          "stemZh": "汤姆的东西在卧室里到处都是。他是一个______ (tidy) 的男孩。",
           "answer": "untidy",
           "accept": [
             "untidy"
@@ -3437,7 +3437,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "64",
           "stem": "Mr Li encourages me ________ (practise) playing baseball.",
-          "stemZh": "李老师鼓励我______（练习）打棒球。",
+          "stemZh": "李老师鼓励我______ (practise)打棒球。",
           "answer": "to practise",
           "accept": [
             "to practise",
@@ -3496,7 +3496,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "65",
           "stem": "What about ________ (feed) those animals together?",
-          "stemZh": "一起______（喂养）那些动物怎么样？",
+          "stemZh": "一起______ (feed)那些动物怎么样？",
           "answer": "feeding",
           "accept": [
             "feeding"
@@ -3559,7 +3559,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "66",
           "stem": "There are a lot of ________ (wolf) in the nature park.",
-          "stemZh": "自然公园里有很多______（狼）。",
+          "stemZh": "自然公园里有很多______ (wolf)。",
           "answer": "wolves",
           "accept": [
             "wolves"

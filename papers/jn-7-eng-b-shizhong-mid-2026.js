@@ -614,7 +614,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Some students are shouting and drawing on the blackboard. The teacher cannot start the class.",
-          "zh": "一些学生在大喊大叫，还在黑板上乱画，老师根本没法开始上课。",
+          "zh": "一些学生在大喊大叫，还在黑板上画画，老师没法开始上课。",
           "words": [
             {
               "w": "shout",
@@ -649,7 +649,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "10:30 AM (World B): Students are running. Books are everywhere. Li Ming can't find his favourite book.",
-          "zh": "上午 10:30（世界 B）：学生们到处乱跑，书扔得满地都是，李明找不到自己最喜欢的书。",
+          "zh": "上午 10:30（世界 B）：学生们在奔跑，书到处都是，李明找不到自己最喜欢的书。",
           "words": [
             {
               "w": "everywhere",
@@ -667,7 +667,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He waits for his turn. He gets his food in 5 minutes.",
-          "zh": "他耐心等轮到自己，5 分钟就领到了饭菜。",
+          "zh": "他等着轮到自己，5 分钟就拿到了饭菜。",
           "words": [
             {
               "w": "wait for one's turn",
@@ -679,7 +679,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "12:00 PM (World B): Some students always jump the queue. And older students take all the pizza, so Li Ming gets nothing.",
-          "zh": "中午 12:00（世界 B）：有些学生总是插队，高年级学生把所有披萨都拿光了，结果李明什么也没吃到。",
+          "zh": "中午 12:00（世界 B）：有些学生总是插队，而且高年级学生把所有披萨都拿走了，所以李明什么也没拿到。",
           "words": [
             {
               "w": "jump the queue",
@@ -725,7 +725,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Li Ming takes three tomatoes and shares with other students. Everyone gets some.",
-          "zh": "李明摘了三个西红柿和其他同学分享，每个人都分到了一些。",
+          "zh": "李明拿了三个西红柿和其他同学分享，每个人都分到了一些。",
           "words": []
         },
         {
@@ -737,19 +737,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "No one listens.",
-          "zh": "没人听老师的话。",
-          "words": [
-            {
-              "w": "step on",
-              "pos": "phr.",
-              "zh": "踩；踏在……上"
-            }
-          ]
+          "zh": "没有人听。",
+          "words": []
         },
         {
           "para": 2,
           "en": "Students pull vegetables quickly and step on the plants. The garden is messy and noisy.",
-          "zh": "学生们飞快地乱拔蔬菜，还踩踏植物，整个菜园又乱又吵。",
+          "zh": "学生们飞快地拔蔬菜，还踩踏植物，整个菜园又乱又吵。",
           "words": [
             {
               "w": "messy",
@@ -760,6 +754,11 @@ window.JINAN_PAPERS.push({
               "w": "noisy",
               "pos": "adj.",
               "zh": "吵闹的"
+            },
+            {
+              "w": "step on",
+              "pos": "phr.",
+              "zh": "踩；踏在……上"
             }
           ]
         },
@@ -778,7 +777,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Rules are not there to make life hard. They help us know what to do and what not to do.",
-          "zh": "规则的存在并不是为了刁难生活，它们帮助我们明辨什么该做、什么不该做。",
+          "zh": "规则的存在并不是为了让生活变得艰难，它们帮助我们知道什么该做、什么不该做。",
           "words": []
         },
         {
@@ -845,7 +844,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "27",
           "stem": "In World B, why does Li Ming get nothing for lunch?",
-          "stemZh": "在世界 B 中，为什么李明午饭什么也没吃到？",
+          "stemZh": "在世界 B 中，为什么李明午饭什么也没拿到？",
           "options": [
             {
               "key": "A",
@@ -865,7 +864,7 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "因为没有多余的披萨了。",
+            "A": "因为披萨已经没有了。",
             "B": "因为他不喜欢吃披萨。",
             "C": "因为他吃午饭迟到了。",
             "D": "因为他身体不舒服。"
@@ -951,7 +950,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "规则很枯燥，而且阻止我们做想做的事。",
-            "B": "没有规则人们办事更快，但会让别人不开心。",
+            "B": "没有规则，人们能更快地得到东西，但这会让别人不开心。",
             "C": "学会遵守规则非常重要。",
             "D": "规则只在学校重要，在家里或其他地方不重要。"
           },
@@ -1073,7 +1072,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "In return, Chen can learn about the panda's daily activities online and enter the zoo without paying any money. She is also given the chance to take care of the animal in person.",
-          "zh": "作为回报，陈凯茵可以在网上了解这只大熊猫的日常动态，还可以免费入园参观，同时也有机会亲自照料它。",
+          "zh": "作为回报，陈凯茵可以在网上了解这只大熊猫的日常活动，还可以免费入园参观，同时也有机会亲自照料它。",
           "words": [
             {
               "w": "in return",
@@ -1147,7 +1146,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Online adoption has become a helpful way for Nanjing Hongshan Forest Zoo to get through difficult times.",
-          "zh": "线上领养已经成为南京红山森林动物园渡过难关的有效方式。",
+          "zh": "线上领养已经成为南京红山森林动物园渡过难关的有帮助的方式。",
           "words": [
             {
               "w": "get through",
@@ -1176,7 +1175,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[33|But some of them think of new ideas to make money.]]",
-          "zh": "但其中一些动物园想出了增收的新点子。",
+          "zh": "但其中一些动物园想出了赚钱的新点子。",
           "words": []
         },
         {
@@ -1194,7 +1193,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Thousands of people watch pandas eating bamboo online. As a result, the zoo has gained many followers on Douyin.",
-          "zh": "成千上万的人在网上观看大熊猫吃竹子，因此该动物园在短视频平台（Douyin）上收获了大量粉丝。",
+          "zh": "成千上万的人在网上观看大熊猫吃竹子，因此该动物园在抖音（Douyin）上收获了大量粉丝。",
           "words": [
             {
               "w": "as a result",
@@ -1233,7 +1232,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Beijing Zoo, on the other hand, has introduced ice creams shaped like elephants, giraffes, and pandas. It also produces lovely toy tigers.",
-          "zh": "另一方面，北京动物园推出了大象、长颈鹿和大熊猫造型的文创雪糕，还生产了可爱的老虎玩偶。",
+          "zh": "另一方面，北京动物园推出了大象、长颈鹿和大熊猫造型的冰淇淋，还生产了可爱的老虎玩偶。",
           "words": [
             {
               "w": "on the other hand",
@@ -1279,7 +1278,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "31",
           "stem": "After adopting a panda at Nanjing Hongshan Forest Zoo, Chen Kaiyin can ______.\n① enter the zoo for free　　　　② give the panda a new name\n③ learn about the panda's daily life　④ broadcast the panda's life on Douyin",
-          "stemZh": "在南京红山森林动物园领养一只大熊猫后，陈凯茵可以______。\n① 免费进入动物园　② 给大熊猫起个新名字　③ 了解大熊猫的日常生活　④ 在短视频平台（Douyin）直播大熊猫的生活",
+          "stemZh": "在南京红山森林动物园领养一只大熊猫后，陈凯茵可以______。\n① 免费进入动物园　② 给大熊猫起个新名字　③ 了解大熊猫的日常生活　④ 在抖音（Douyin）上直播大熊猫的生活",
           "options": [
             {
               "key": "A",
@@ -1385,7 +1384,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "而且它们正在向政府寻求资金支持。",
             "B": "但它们没有采取任何措施来解决这个问题。",
-            "C": "但其中一些动物园想出了赚钱增收的新点子。",
+            "C": "但其中一些动物园想出了赚钱的新点子。",
             "D": "于是它们联手合作，找到了一种让动物园变得更好的新方法。"
           },
           "answer": "C",
@@ -1427,7 +1426,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "每天早晨直播动物生活。",
             "B": "让一只可爱的猴子走红成名。",
-            "C": "售卖动物造型的雪糕。",
+            "C": "售卖动物造型的冰淇淋。",
             "D": "制作老虎玩偶作为礼品。"
           },
           "answer": "B",
@@ -1563,7 +1562,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In the old times, people needed to keep themselves safe from wild animals in a hard environment, so they slowly created fighting skills.",
-          "zh": "在远古时期，人们需要在艰苦的环境中保护自己免受野生动物的伤害，于是逐渐创造了格斗技艺。",
+          "zh": "在古时候，人们需要在艰苦的环境中保护自己免受野生动物的伤害，于是逐渐创造了格斗技艺。",
           "words": [
             {
               "w": "keep ... safe from ...",
@@ -1727,7 +1726,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "They help people who are not strong and fight for fairness (公平).",
-          "zh": "他们扶弱济困，为公平正义而战。",
+          "zh": "他们帮助不强壮的人，为公平而战。",
           "words": [
             {
               "w": "fight for",
@@ -1750,11 +1749,6 @@ window.JINAN_PAPERS.push({
               "w": "modern",
               "pos": "adj.",
               "zh": "现代的"
-            },
-            {
-              "w": "art",
-              "pos": "n.",
-              "zh": "艺术"
             }
           ]
         },
@@ -1768,7 +1762,13 @@ window.JINAN_PAPERS.push({
           "para": 5,
           "en": "Because Wushu is not just about fighting. It is also an art. It looks like a beautiful dance.",
           "zh": "因为武术不仅仅是格斗，它也是一门艺术，看起来宛如一支优美的舞蹈。",
-          "words": []
+          "words": [
+            {
+              "w": "art",
+              "pos": "n.",
+              "zh": "艺术"
+            }
+          ]
         },
         {
           "para": 5,
@@ -1846,7 +1846,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "37",
           "stem": "Which martial art was popular during the <i>Qin</i> and <i>Han</i> dynasties?",
-          "stemZh": "秦汉时期哪一项武术非常流行？",
+          "stemZh": "秦汉时期哪一项武术很流行？",
           "options": [
             {
               "key": "A",
@@ -2051,31 +2051,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "You want the meal to be good for the people you care about."
+          "text": "You want the meal to be good for the people you care about.",
+          "zh": "你希望这顿饭对你在乎的人有好处。"
         },
         {
           "key": "B",
-          "text": "Sharing a home-cooked meal brings families together."
+          "text": "Sharing a home-cooked meal brings families together.",
+          "zh": "共享一顿家常饭能让家人聚在一起。"
         },
         {
           "key": "C",
-          "text": "both the one that beats and the one that feels."
+          "text": "both the one that beats and the one that feels.",
+          "zh": "无论是跳动的心脏，还是感受情感的心灵。"
         },
         {
           "key": "D",
-          "text": "If you want to be a good cook, you must practise every day."
+          "text": "If you want to be a good cook, you must practise every day.",
+          "zh": "如果你想成为一名好厨师，你必须每天练习。"
         },
         {
           "key": "E",
-          "text": "Eating a balanced diet is the only way to stay healthy."
+          "text": "Eating a balanced diet is the only way to stay healthy.",
+          "zh": "均衡饮食是保持健康的唯一方法。"
         },
         {
           "key": "F",
-          "text": "So next time you help in the kitchen, remember: the best ingredient costs nothing — but it means everything."
+          "text": "So next time you help in the kitchen, remember: the best ingredient costs nothing — but it means everything.",
+          "zh": "所以下次你在厨房帮忙时请记住：最好的佐料分文不花——却意味着一切。"
         },
         {
           "key": "G",
-          "text": "That's not magic."
+          "text": "That's not magic.",
+          "zh": "那不是魔法。"
         }
       ],
       "translation": [
@@ -2157,7 +2164,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[42|You want the meal to be good for the people you care about.]]",
-          "zh": "因为你希望这顿饭对你在乎的人有益健康。",
+          "zh": "你希望这顿饭对你在乎的人有好处。",
           "words": [
             {
               "w": "be good for",
@@ -2169,7 +2176,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Cooking with love is also good for your heart — [[43|both the one that beats and the one that feels.]]",
-          "zh": "用爱烹饪对你的“心”也大有裨益——无论是跳动的心脏，还是感受情感的心灵。",
+          "zh": "用爱烹饪对你的“心”也有好处——无论是跳动的心脏，还是感受情感的心灵。",
           "words": [
             {
               "w": "beat",
@@ -2198,7 +2205,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[44|Sharing a home-cooked meal brings families together.]]",
-          "zh": "共享一顿家常饭能把家人紧紧凝聚在一起。",
+          "zh": "共享一顿家常饭能让家人聚在一起。",
           "words": [
             {
               "w": "home-cooked",
@@ -2210,7 +2217,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Sitting around the table, talking and eating food made with love creates warm memories and encourages everyone to eat better.",
-          "zh": "围坐在餐桌旁，边聊边品尝饱含爱意的饭菜，既能创造温暖回忆，也能激励大家吃得更健康。",
+          "zh": "围坐在餐桌旁，边聊边品尝饱含爱意的饭菜，既能创造温暖回忆，也能激励大家吃得更好。",
           "words": [
             {
               "w": "memory",
@@ -2227,7 +2234,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "You don't need to be a great cook. Even a simple dish like tomato egg soup can be full of love.",
-          "zh": "你不必成为厨艺大师，哪怕是一道简单的西红柿鸡蛋汤也能充满爱意。",
+          "zh": "你不必是一位很棒的厨师，哪怕是一道简单的西红柿鸡蛋汤也能充满爱意。",
           "words": [
             {
               "w": "dish",
@@ -2244,7 +2251,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[45|So next time you help in the kitchen, remember: the best ingredient costs nothing — but it means everything.]]",
-          "zh": "所以下次你在厨房帮忙时请记住：最好的佐料分文不花——却意义非凡。",
+          "zh": "所以下次你在厨房帮忙时请记住：最好的佐料分文不花——却意味着一切。",
           "words": [
             {
               "w": "cost",
@@ -2375,7 +2382,7 @@ window.JINAN_PAPERS.push({
         "B: It's great. The teachers are kind and the students are friendly.",
         "A: Wow! ___48___",
         "B: We must wear the school uniform. And we can't run in the hallways.",
-        "A: It's right. Can we play football in our free time?",
+        "A: That's right. Can we play football in our free time?",
         "B: Sure. Doing sport is good for our body and mind, isn't it?",
         "A: ___49___ I often play it on weekends!",
         "B: Me too!",
@@ -2416,7 +2423,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "A: Wow! [[48|What rules do we have to follow?]] B: We must wear the school uniform. And we can't run in the hallways.",
-          "zh": "A：哇！我们必须遵守哪些校规呢？/ B：我们必须穿校服，而且不能在走廊里奔跑。",
+          "zh": "A：哇！我们必须遵守什么规则？/ B：我们必须穿校服，而且不能在走廊里奔跑。",
           "words": [
             {
               "w": "school uniform",
@@ -2432,7 +2439,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "A: It's right. Can we play football in our free time? B: Sure. Doing sport is good for our body and mind, isn't it?",
+          "en": "A: That's right. Can we play football in our free time? B: Sure. Doing sport is good for our body and mind, isn't it?",
           "zh": "A：确实如此。我们空闲时间可以踢足球吗？/ B：当然可以。运动对我们的身心都有好处，不是吗？",
           "words": [
             {
@@ -2709,7 +2716,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Ollie is a two-year-old dog. He doesn't wear a white coat like a doctor, but he has ___51___ important job at St. Mary's Children's Hospital. He works for the \"Paws for Hope\" program. Every Monday morning, he walks into the ___52___ with his partner, Linda.",
         "For many young patients, staying in a hospital for treatment will make them feel lonely and ___53___. But when Ollie comes into the room, everything changes. He walks slowly and sits ___54___ beside the bed. Sometimes he puts his head ___55___ the child's hand. That simple act helps the child feel safe.",
-        "Ollie gets strict training and masters (掌握) many ___56___. When the child drops a toy ball on the floor, he can ___57___ the ball and gives it back to the child who is in bed. He can call a nurse with a soft ___58___ if something seems wrong. He even knows ___59___ to walk next to a wheelchair (轮椅) without getting in the way.",
+        "Ollie gets strict training and masters (掌握) many ___56___. When the child drops a toy ball on the floor, he can ___57___ the ball and give it back to the child who is in bed. He can call a nurse with a soft ___58___ if something seems wrong. He even knows ___59___ to walk next to a wheelchair (轮椅) without getting in the way.",
         "\"Dogs don't talk with words, but they understand ___60___,\" says Linda. \"When Ollie stays with a child, the child often forgets the pain for a while.\"",
         "Parents are thankful, ___61___. They say the dogs bring happiness to the rooms. They often send thank-you cards to the manager (管理者) of the program. One mother wrote, \"My daughter was always unhappy before. Now Ollie comes, she often ___62___.\"",
         "The doctors and nurses also see the difference. They say that children who ___63___ time with helper dogs often feel less scared before operations (手术). Some even ask, \"Can Ollie come with me?\" before ___64___ go to the operating room.",
@@ -2725,7 +2732,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "He doesn't wear a white coat like a doctor, but he has [[51|an]] important job at St. Mary's Children's Hospital.",
-          "zh": "它不像医生那样穿着白大褂，但在圣玛丽儿童医院肩负着一份重要的工作。",
+          "zh": "它不像医生那样穿着白大褂，但它在圣玛丽儿童医院有一份重要的工作。",
           "words": [
             {
               "w": "white coat",
@@ -2737,7 +2744,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "He works for the \"Paws for Hope\" program.",
-          "zh": "它服务于“希望之爪”公益项目。",
+          "zh": "它服务于“希望之爪”项目。",
           "words": [
             {
               "w": "paw",
@@ -2766,7 +2773,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "For many young patients, staying in a hospital for treatment will make them feel lonely and [[53|scared]].",
-          "zh": "对许多年幼的小病人来说，住在医院接受治疗会让他们感到孤独和害怕。",
+          "zh": "对许多年幼的病人来说，住在医院接受治疗会让他们感到孤独和害怕。",
           "words": [
             {
               "w": "patient",
@@ -2816,7 +2823,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Sometimes he puts his head [[55|on]] the child's hand.",
-          "zh": "有时它会把头轻轻靠在孩子的手上。",
+          "zh": "有时它会把头放在孩子的手上。",
           "words": []
         },
         {
@@ -2855,8 +2862,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "When the child drops a toy ball on the floor, he can [[57|pick up]] the ball and gives it back to the child who is in bed.",
-          "zh": "当孩子把玩具球掉在地板上时，它能把球捡起来，还给躺在床上的孩子。",
+          "en": "When the child drops a toy ball on the floor, he can [[57|pick up]] the ball and give it back to the child who is in bed.",
+          "zh": "当孩子把玩具球掉在地板上时，它能捡起球，还给躺在床上的孩子。",
           "words": [
             {
               "w": "pick up",
@@ -2897,7 +2904,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"Dogs don't talk with words, but they understand [[60|feelings]],\" says Linda. \"When Ollie stays with a child, the child often forgets the pain for a while.\"",
-          "zh": "“狗狗不会用言语交谈，但它们能读懂情绪感受，”琳达说，“当 Ollie 陪在孩子身边时，孩子常常会暂时忘记病痛。”",
+          "zh": "“狗狗不会用言语交谈，但它们能理解感受，”琳达说，“当 Ollie 陪在孩子身边时，孩子常常会暂时忘记病痛。”",
           "words": [
             {
               "w": "feeling",
@@ -2919,7 +2926,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Parents are thankful, [[61|too]].",
-          "zh": "家长们也心怀感激。",
+          "zh": "家长们也很感激。",
           "words": [
             {
               "w": "thankful",
@@ -2954,7 +2961,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Now Ollie comes, she often [[62|laughs]].\"",
-          "zh": "现在 Ollie 来了，她常常开怀大笑。”",
+          "zh": "现在 Ollie 来了，她常常大笑。”",
           "words": [
             {
               "w": "laugh",
@@ -2978,7 +2985,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "They say that children who [[63|spend]] time with helper dogs often feel less scared before operations (手术).",
-          "zh": "他们说，与疗愈犬共度时光的孩子们在手术前往往没那么害怕了。",
+          "zh": "他们说，与助手犬共度时光的孩子们在手术前往往没那么害怕了。",
           "words": [
             {
               "w": "spend time with",
@@ -3007,7 +3014,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Ollie doesn't know he is a helper. He thinks he's just being a friend.",
-          "zh": "Ollie 并不知道自己是一名疗愈助手，它以为自己只是在当一个朋友。",
+          "zh": "Ollie 并不知道自己是一名帮手，它以为自己只是在当一个朋友。",
           "words": [
             {
               "w": "helper",
@@ -3019,7 +3026,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "[[65|But]] for the children at St. Mary's, he is much more than that.",
-          "zh": "但对圣玛丽儿童医院的孩子们来说，它的意义远不止于此。",
+          "zh": "但对圣玛丽儿童医院的孩子们来说，它远不止于此。",
           "words": [
             {
               "w": "more than",
@@ -3033,7 +3040,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "51",
           "stem": "He doesn't wear a white coat like a doctor, but he has ______ important job at St. Mary's Children's Hospital.",
-          "stemZh": "它不像医生那样穿白大褂，但在圣玛丽儿童医院有着______重要的工作。",
+          "stemZh": "它不像医生那样穿着白大褂，但它在圣玛丽儿童医院有______重要的工作。",
           "options": [
             {
               "key": "A",
@@ -3115,7 +3122,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "53",
           "stem": "For many young patients, staying in a hospital for treatment will make them feel lonely and ______.",
-          "stemZh": "对许多小病人来说，住院接受治疗会让他们感到孤独和______。",
+          "stemZh": "对许多年幼的病人来说，住在医院接受治疗会让他们感到孤独和______。",
           "options": [
             {
               "key": "A",
@@ -3199,7 +3206,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "55",
           "stem": "Sometimes he puts his head ______ the child's hand. That simple act helps the child feel safe.",
-          "stemZh": "有时它会把头轻轻靠在孩子的手______。这个简单的举动让孩子感到安心。",
+          "stemZh": "有时它会把头放在孩子的手______。这个简单的举动让孩子感到安心。",
           "options": [
             {
               "key": "A",
@@ -3241,7 +3248,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "56",
           "stem": "Ollie gets strict training and masters (掌握) many ______.",
-          "stemZh": "Ollie 接受了严格的训练，掌握了许多______。",
+          "stemZh": "Ollie 接受过严格训练，掌握了许多______。",
           "options": [
             {
               "key": "A",
@@ -3283,8 +3290,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "57",
-          "stem": "When the child drops a toy ball on the floor, he can ______ the ball and gives it back to the child who is in bed.",
-          "stemZh": "当孩子把玩具球掉在地板上时，它能______球并还给床上的孩子。",
+          "stem": "When the child drops a toy ball on the floor, he can ______ the ball and give it back to the child who is in bed.",
+          "stemZh": "当孩子把玩具球掉在地板上时，它能______球，还给躺在床上的孩子。",
           "options": [
             {
               "key": "A",
@@ -3411,7 +3418,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "60",
           "stem": "\"Dogs don't talk with words, but they understand ______,\" says Linda.",
-          "stemZh": "“狗狗不会用言语交谈，但它们懂得______，”琳达说。",
+          "stemZh": "“狗狗不会用言语交谈，但它们能理解______，”琳达说。",
           "options": [
             {
               "key": "A",
@@ -3453,7 +3460,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "61",
           "stem": "Parents are thankful, ______.",
-          "stemZh": "家长们______非常感激。",
+          "stemZh": "家长们______很感激。",
           "options": [
             {
               "key": "A",
@@ -3536,7 +3543,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "63",
           "stem": "They say that children who ______ time with helper dogs often feel less scared before operations (手术).",
-          "stemZh": "他们说，与疗愈犬______时光的孩子们在手术前往往没那么害怕了。",
+          "stemZh": "他们说，与助手犬______时光的孩子们在手术前往往没那么害怕了。",
           "options": [
             {
               "key": "A",
@@ -3619,7 +3626,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "65",
           "stem": "Ollie doesn't know he is a helper. He thinks he's just being a friend. ______ for the children at St. Mary's, he is much more than that.",
-          "stemZh": "Ollie 不知道自己是个帮手，它以为自己只是在当朋友。______对圣玛丽医院的孩子们而言，它远不止于此。",
+          "stemZh": "Ollie 并不知道自己是一名帮手，它以为自己只是在当一个朋友。______对圣玛丽儿童医院的孩子们来说，它远不止于此。",
           "options": [
             {
               "key": "A",
@@ -3742,7 +3749,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "70. Jack is always full of [[70|energy]] after jogging.",
-          "zh": "70. 杰克慢跑之后总是精力充沛。",
+          "zh": "70. 杰克慢跑之后总是充满精力。",
           "words": [
             {
               "w": "be full of energy",
@@ -3788,7 +3795,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "73. We always feel [[73|relaxed]] after taking a shower.",
-          "zh": "73. 洗完淋浴后我们总是感到很放松。",
+          "zh": "73. 洗完淋浴后我们总是感到放松。",
           "words": [
             {
               "w": "relaxed",
@@ -3907,7 +3914,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "80. We may think that doing exercise is good for our health. [[80|However]], too much of that can be bad for us.",
-          "zh": "80. 我们可能会认为做运动对健康有益。然而，运动过量对我们有害。",
+          "zh": "80. 我们可能会认为做运动对健康有益。然而，运动过量可能对我们有害。",
           "words": [
             {
               "w": "however",
@@ -3940,7 +3947,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "fox n. 狐狸（复数 foxes）"
             ]
-          }
+          },
+          "stemZh": "大多数人不喜欢______ /fɒks/。"
         },
         {
           "id": "67",
@@ -3960,7 +3968,8 @@ window.JINAN_PAPERS.push({
               "progress n. 进步；进展",
               "app n. 应用程序"
             ]
-          }
+          },
+          "stemZh": "玛丽用这款应用程序来展示她在跑步方面的______ /ˈprəʊɡres/。"
         },
         {
           "id": "68",
@@ -3980,7 +3989,8 @@ window.JINAN_PAPERS.push({
               "lend v. 借给；借出",
               "dictionary n. 词典"
             ]
-          }
+          },
+          "stemZh": "如果你没有词典，我可以把我的______ (借给) 你。"
         },
         {
           "id": "69",
@@ -3999,7 +4009,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "respect v. & n. 尊重；尊敬"
             ]
-          }
+          },
+          "stemZh": "我们应该______ (尊重) 他人。"
         },
         {
           "id": "70",
@@ -4019,7 +4030,8 @@ window.JINAN_PAPERS.push({
               "energy n. 精力；能量",
               "be full of 充满"
             ]
-          }
+          },
+          "stemZh": "杰克慢跑之后总是充满______ (精力)。"
         },
         {
           "id": "71",
@@ -4038,7 +4050,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "focus on 专注于"
             ]
-          }
+          },
+          "stemZh": "在课堂上______ (focus) 听老师讲课很重要。"
         },
         {
           "id": "72",
@@ -4058,7 +4071,8 @@ window.JINAN_PAPERS.push({
               "be absent from 缺席",
               "excellent adj. 优秀的"
             ]
-          }
+          },
+          "stemZh": "埃里克是一名优秀的学生，他从不缺席______学校。"
         },
         {
           "id": "73",
@@ -4078,7 +4092,8 @@ window.JINAN_PAPERS.push({
               "relaxed adj. 放松的",
               "take a shower 洗淋浴"
             ]
-          }
+          },
+          "stemZh": "洗完淋浴后我们总是感到______ (relax)。"
         },
         {
           "id": "74",
@@ -4099,7 +4114,8 @@ window.JINAN_PAPERS.push({
               "waitress n. 女服务员",
               "customer n. 顾客"
             ]
-          }
+          },
+          "stemZh": "“欢迎光临本餐厅。”女服务员______ (polite) 对顾客说道。"
         },
         {
           "id": "75",
@@ -4119,7 +4135,8 @@ window.JINAN_PAPERS.push({
               "theirs pron. 他们的/她们的",
               "locker n. 储物柜"
             ]
-          }
+          },
+          "stemZh": "这些棒球不是艾玛和埃拉的，______ (they) 在各自的储物柜里。"
         },
         {
           "id": "76",
@@ -4139,7 +4156,8 @@ window.JINAN_PAPERS.push({
               "match n. 比赛",
               "not a big deal 没什么大不了"
             ]
-          }
+          },
+          "stemZh": "输掉几场______ (match) 没什么大不了，真正重要的是不断尝试。"
         },
         {
           "id": "77",
@@ -4158,7 +4176,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "practise doing sth. 练习做某事"
             ]
-          }
+          },
+          "stemZh": "安妮每周六下午练习______ (play) 小提琴。"
         },
         {
           "id": "78",
@@ -4179,7 +4198,8 @@ window.JINAN_PAPERS.push({
               "advice n. 建议（不可数）",
               "follow one's advice 听从某人的建议"
             ]
-          }
+          },
+          "stemZh": "我们的父母和老师真心关心我们，所以我们应该听从他们的______ (advise)。"
         },
         {
           "id": "79",
@@ -4198,7 +4218,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "improve v. 提高；改善"
             ]
-          }
+          },
+          "stemZh": "Malee 经常清晨读英语______ (improve) 他的英语水平。"
         },
         {
           "id": "80",
@@ -4218,7 +4239,8 @@ window.JINAN_PAPERS.push({
               "however adv. 然而；不过",
               "be bad for 对……有害"
             ]
-          }
+          },
+          "stemZh": "我们可能会认为做运动对健康有益。______，运动过量可能对我们有害。"
         }
       ],
       "handout": {
@@ -4277,7 +4299,8 @@ window.JINAN_PAPERS.push({
               "kind of 有点儿",
               "scary adj. 吓人的；恐怖的"
             ]
-          }
+          },
+          "stemZh": "—______？\n—因为它们有点吓人。"
         },
         {
           "id": "82",
@@ -4317,7 +4340,8 @@ window.JINAN_PAPERS.push({
               "mean v. 意思是",
               "litter v. 乱扔垃圾"
             ]
-          }
+          },
+          "stemZh": "—这个标志是什么意思？\n—______。"
         },
         {
           "id": "83",
@@ -4345,7 +4369,8 @@ window.JINAN_PAPERS.push({
               "how often 多久一次",
               "three times a week 一周三次"
             ]
-          }
+          },
+          "stemZh": "—韩林多久踢一次足球？\n—______。"
         },
         {
           "id": "84",
@@ -4374,7 +4399,8 @@ window.JINAN_PAPERS.push({
               "have ... for breakfast 早餐吃……",
               "usually adv. 通常"
             ]
-          }
+          },
+          "stemZh": "—______？\n—她通常吃些面包、喝些牛奶。"
         },
         {
           "id": "85",
@@ -4408,7 +4434,8 @@ window.JINAN_PAPERS.push({
               "Would you like ...? 你想要……吗？",
               "a cup of tea 一杯茶"
             ]
-          }
+          },
+          "stemZh": "—你想要果汁还是咖啡？\n—______。"
         }
       ],
       "handout": {
